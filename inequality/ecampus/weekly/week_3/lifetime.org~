@@ -1,0 +1,7 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Lifetime vs Cross-sectional Income
+#+date: Winter 2018
+#+author: ECON 491
+
+Consider a ficticious economy consisting of three people, Daniel, Michael, and Llewelyn. Each person works for 60 years and has three distinct phases in their life as workers: Early carreer, late carreer, and retirment. Each 

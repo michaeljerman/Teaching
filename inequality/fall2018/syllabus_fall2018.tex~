@@ -1,0 +1,213 @@
+\documentclass[12pt]{article}
+
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{times}
+\usepackage[backend=bibtex, natbib=true, style=authoryear]{biblatex}
+\addbibresource{templatebib.bib}
+\usepackage{url}
+\usepackage{float}
+\usepackage[nottoc, notlof]{tocbibind}
+\usepackage{graphicx}
+\usepackage{ctable}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{threeparttable}
+%\usepackage{subfigure}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumerate}
+\usepackage{setspace}
+\usepackage{epigraph}
+\usepackage{appendix}
+\usepackage{etoolbox}
+\usepackage{bm} %use \boldsymbol{} for greek bold
+\usepackage{mathrsfs} %$\mathscr{L}$ or B for script letters
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+\usepackage{chngcntr}
+\usepackage{framed}
+
+\newcommand{\diff}{\mbox{Diff}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathcal{P}}
+\newcommand{\e}{\varepsilon}
+\newcommand{\av}{\mbox{Av}}
+\renewcommand{\l}{\lim_{n\rightarrow\infty}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bS}{\mathbf{\Sigma}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bM}{\mathbf{M}}
+\renewcommand{\wp}{\succeq}
+\renewcommand{\sp}{\succ}
+\newcommand{\wlp}{\preceq}
+\newcommand{\slp}{\prec}
+\newcommand{\ind}{\sim}
+\newcommand{\B}{\mathscr{B}}
+\renewcommand{\L}{\mathscr{L}}
+\newcommand{\der}[2]{\ensuremath{\dfrac{\partial #1}{\partial 
+#2}}}
+\renewcommand{\a}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\anum}[1]{\begin{align}#1\end{align}}
+
+
+
+%\bibpunct{(}{)}{;}{a}{,}{,}
+
+
+\frenchspacing
+
+%\doublespace
+
+% \setcounter{secnumdepth}{0}
+
+% \renewcommand*\thechapter{\Roman{chapter}}
+% \renewcommand*\thepart{\Roman{part}}
+% %\renewcommand*\thesection{\arabic{section}.}
+% \renewcommand*\thesubsection{\Alph{subsection}.}
+% \renewcommand*\thesubsubsection{\roman{subsubsection}}
+% \renewcommand*\theparagraph{\thesubsubsection}
+% \renewcommand*\thesubparagraph{\thesubsubsection}
+% %\renewcommand*\subsection{\thesection.}
+% %\renewcommand*\subsubsection{\thesubsection.}
+% %\renewcommand*\paragraph{\thesubsubsection.}
+% %\renewcommand*\subparagraph{\theparagraph.}
+
+% \setcounter{tocdepth}{1}
+% 
+
+
+% \usepackage{titlesec}
+% \titleformat{\chapter}[display]{\normalfont\centering\bfseries}{\MakeUppercase{\chaptertitlename}~\MakeUppercase{\thechapter}}{12pt}{\MakeUppercase}
+% \titleformat{\section}[display]{\normalfont\centering\bfseries}{\thesection}{}{}
+% \titleformat{\subsection}[display]{\normalfont\bfseries}{\thesubsection}{}{}
+
+\usepackage[parfill]{parskip}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\textsc{Economics 491 \\ Economics of Inequality \\ Oregon State University \\ Fall 2018}}
+\end{center}
+
+\bigskip
+
+\begin{center} 
+  Bexell Hall, Room 103 \\
+  MW 8:00--9:50AM (4 Credits)
+\end{center}
+
+\bigskip
+
+\hrule
+\begin{center} \textbf{Instructor:} Michael Jerman \end{center}
+\begin{minipage}[t]{.49\textwidth}
+\begin{tabular}{ll}
+    \multicolumn{2}{l}{\underline{Contact Information:}} \\
+    Office: & BEXL 342 \\
+    Email: & michael.jerman@oregonstate.edu
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{.49\textwidth}
+\hfill
+\begin{tabular}{lr}
+    \multicolumn{2}{l}{\underline{Office Hours:}} \\
+     Monday, Tuesday &  10:30--11:30AM\\
+     Wednesday & 2:30--3:30AM \\
+  TBD & TBD \\
+  \multicolumn{2}{l}{Or by appointment}
+\end{tabular}
+\end{minipage}
+\hrule
+
+\paragraph*{Course Description:} An analysis of economic inequality. Describing and measuring inequality, historical and current trends in inequality, causes and consequences of inequality, and policy implications. 
+
+
+\paragraph{Student Learning Outcomes:} Student outcomes will be measured by performance on quizzes and exams. 
+\begin{itemize}
+\item Recognize economic inequality along various dimensions
+\item Describe inequality from a normative perspective
+\item Identify the causes and consequences of inequality
+\item Predict how inequality will evolve in the future
+  \item Analyze policy designed to reduce inequality
+\end{itemize}
+
+
+\paragraph{Prerequisites:} The prerequisites for this course are ECON 311 or ECON 411.
+
+\paragraph{Course Credits:} This four-credit course combines 40 hours of lecture with approximately 40 to 80 hours of outside student participation.
+
+\paragraph{Canvas:} All announcements, assignments, and grades will be will be posted on Canvas (canvas.oregonstate.edu). This is the official website for the course, and you will be responsible for any and all information that is posted there. Therefore if you have any difficulties accessing Canvas it is imperative that you resolve them as quickly as possible by contacting the Canvas support at canvas@oregonstate.edu.
+
+\paragraph{Textbook:} There is no textbook for this course. Weekly readings will be posted on Canvas.
+
+\paragraph{Attendance:} Your grade will not formally depend on your attendance during the lectures, but you will be responsible for everything that is discussed in class. As a general rule you should NOT expect, slides, notes, or other materials to be made available outside of class.
+
+\paragraph{Homework:} There will be weekly homework assignemets due at the beginning of class each Monday. The homework will be posted to Canvas on Wednesday evenings. You are encouraged to work in together in groups, but each person must submit their own assignment. 
+
+\paragraph{Exams:} The one hour, fifty minute midterm examination is scheduled for Wednesday, 10/22. The comprehensive final examination is scheduled for Tuesday, 12/4 at 2:00PM. A non-graphing calculator is permitted for each exam. 
+
+\paragraph{Make-up and late quiz policy:} There will be no make-up exams or quizzes in this course. If the midterm exam is missed due to a \textit{documented} emergency, the weight of the exam will be moved to the final.
+
+\paragraph{Grades:} Your grade will be calculated based on the following weights:
+
+\begin{center}
+\begin{tabular}{rl}
+    Homework: & 30\% \\
+    Midterm: & 30\% \\
+    Final: & 40\%
+\end{tabular}
+\end{center}
+
+The \textit{minimum} letter grade that you will receive based on your weighted total of points earned is given below:
+
+\begin{center}
+\begin{tabular}{ccccccccccc}
+    A & A- & B+ & B & B- & C+ & C & C- & D+ & D & D- \\
+    93 & 90 & 87 & 83 & 80 & 77 & 73 & 70 & 67 & 63 & 60
+\end{tabular}
+\end{center}
+
+\paragraph{Statement Regarding Students with Disabilities:} Accommodations for students with disabilities are determined and approved by Disability Access Services (DAS). If you, as a student, believe you are eligible for accommodations but have not obtained approval please contact DAS immediately at 541-737-4098 or at http://ds.oregonstate.edu. DAS notifies students and faculty members of approved academic accommodations and coordinates implementation of those accommodations. While not required, students and faculty members are encouraged to discuss details of the implementation of individual accommodations.
+
+\paragraph{Student Conduct:} You are expected to adhere to the university's Code of Student Conduct, which is available at the following website:
+
+\begin{center}\footnotesize{\url{http://studentlife.oregonstate.edu/sites/studentlife.oregonstate.edu/files/final_code_of_student_conduct_updated_1_8_18.pdf}}\end{center}
+
+At a minimum, any incidence of academic misconduct (as defined by the above code) will result in a grade of ``F'' for the course.
+
+\smallskip
+
+\hrule
+
+\begin{center}
+	
+\textbf{Tentative Schedule} 
+
+\begin{tabular}{|r|l|}
+  \hline
+  Week 1 & Introduction and measurement \\
+  Week 2 & Normative theory \\
+  Week 3 & US income inequality \\
+  Week 4 & The top 1\% and wealth inequality \\
+  Week 5 & Piketty's \textit{Capital} \\
+  Week 6 & Labor market polarization \\
+  Week 7 & Equality of opportunity \\
+  Week 8 & Race and gender \\
+  Week 9 & Growth and international inquality \\
+  Week 10 & Policy \\
+  \hline
+  % \multicolumn{2}{|c|}{\textbf{Final Exam: Tuesday 3/20 at 6:00pm}}\\
+  \hline
+\end{tabular}
+	
+\end{center}
+
+
+%\printbibliography[title={\normalsize References}]
+\end{document}

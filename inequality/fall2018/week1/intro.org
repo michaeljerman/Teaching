@@ -1,0 +1,174 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: Introduction
+#+AUTHOR: ECON 491: Economics of Inequality
+#+DATE: Fall 2018 
+
+* Thinking about inequality: Pen's parade
+
+- Suppose each person's height is proportional to their income (in the US)
+- People with 0 income are invisible
+- People with the average income are average height (5 feet 10 inches, 177cm)
+- Everyone lines up for a parade, and we sit in one place and watch them walk by at a constant speed
+- The entire parade lasts 1 hour
+
+* Pen's parade	
+The first people to walk by are invisible
+- People with negative incomes from business losses
+
+* Pen's parade
+After 10 minutes, the people are 11 inches (27 cm) tall
+- 1/12 of the population earns less than $9,500 per year
+
+* Pen's parade
+Halfway through, the people are 3ft 4in (103 cm) tall
+- Half the population earn less than $36,000 per year (median income)
+
+* Pen's parade
+After 42 minutes, we finally see people with the average height
+- 70% of the population earn less than the average
+
+* Pen's parade
+At 50 minutes, the people are 9ft tall (277 cm)
+
+* Pen's parade
+At 57 minutes, the people are 28ft 6in (871 cm) tall
+
+* Pen's parade 
+With 6 seconds left in the parade, the people are 342ft (104 meters) tall
+
+* Pen's parade
+With 1 second left, people are 480ft (146 meters) tall
+
+* Pen's parade
+The last few people in the parade are 11,500 feet (3.5 km) tall
+- Mt Hood: 11,250 feet
+
+* Class overview
+In this class we will try to answer four questions about economic inequality:
+1. What is it?
+2. What causes it?
+3. What are the consequences?
+4. What can we do about it?
+
+* What is inequality?
+"Economic" inequality:
+- Income vs wealth
+- Individual vs household
+- Adults vs children
+
+Other outcomes:
+- Race
+- Gender
+- Health	  	  
+
+* What does "inequality" mean?
+- We know what "no inequality" looks like
+- We know what "perfect inequality" looks like
+- In between, what does it mean for one distribution to have "more inequality" than another?
+
+* Examples
+- Consider an "economy" with five agents (A-E), each with a different amount of resources (income, wealth, etc)
+- Can we compare distributions?
+
+* Example 1
+Which distribution has more inequality?
+	  
+- Distribution A:
+
+| A | B | C |  D |  E |
+|---+---+---+----+----|
+| 2 | 5 | 9 | 20 | 30 |
+
+- Distribution B:
+
+| A | B | C |  D |  E |
+|---+---+---+----+----|
+| 2 | 6 | 8 | 20 | 30 |
+
+* Example 2
+Which distribution has more inequality?
+
+- Distribution A:
+
+| A | B | C |  D |  E |
+|---+---+---+----+----|
+| 2 | 5 | 9 | 20 | 30 |
+
+	  
+- Distribution B:
+
+| A | B | C |  D |  E |
+|---+---+---+----+----|
+| 2 | 6 | 9 | 19 | 30 |
+
+
+* Example 3
+ Which distribution has more inequality?
+	  
+ - Distribution A:
+
+|  A |  B |  C |  D |  E |
+|----+----+----+----+----|
+| 10 | 10 | 10 | 10 | 30 |
+
+- Distribution B:
+
+|  A |  B |  C |  D |  E |
+|----+----+----+----+----|
+| 10 | 10 | 10 | 20 | 20 |
+
+* What causes inequality?
+On one side:
+- Immigration
+- Unnecessary regulations
+- Welfare discourages work
+- Excessive taxation
+- Obamacare
+
+On the other side:
+- Barriers to education
+- Corrupt executives
+- Taxes too low for the wealthy
+- Technology and automation
+- Access to health care
+
+* What are the consequences of inequality?
+- Is inequality bad for the economy?
+- What does it mean for something to be "bad for the economy?"
+- How do economists think about the well-being of a society?
+	  
+* Do we care about inequality?
+The LeBron James parable (Robert Nozick, /Anarchy, State, and Utopia/, 1974):
+- Suppose resources are equally distributed among everyone in the economy
+- Now suppose that one of the people in our economy is LeBron James
+- Lebron decides that he will only play basketball if everyone that comes to see him pays $1
+- If 1 million people pay to see Lebron, then he has $1 million more than everyone else
+- If people choose to watch LeBron, then is there any injustice? Is LeBron entitled to keep his extra money?
+
+* The philosophy of inequality
+- These philosophical issues are largely beyond the scope of this course
+- These issues are largely beyond the scope of economics!
+ We will need to be careful whenever we use terms like "better" or "worse."
+
+* How do we reduce inequality?
+- Minimum wage?
+- Basic income?
+- Cash assistance?
+- Education?
+- Taxation?
+
+

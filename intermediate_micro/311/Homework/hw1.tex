@@ -1,0 +1,235 @@
+\documentclass[12pt]{article}
+
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{times}
+\usepackage[backend=bibtex, natbib=true, style=authoryear]{biblatex}
+%\addbibresource{IndiaRiversbib.bib}
+\usepackage{url}
+\usepackage{float}
+\usepackage[nottoc, notlof]{tocbibind}
+\usepackage{graphicx}
+\usepackage{ctable}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{threeparttable}
+%\usepackage{subfigure}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumerate}
+\usepackage{setspace}
+\usepackage{epigraph}
+\usepackage{appendix}
+\usepackage{etoolbox}
+\usepackage{bm} %use \boldsymbol{} for greek bold
+\usepackage{mathrsfs} %$\mathscr{L}$ or B for script letters
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+\usepackage{chngcntr}
+\usepackage{framed}
+
+\newcommand{\diff}{\mbox{Diff}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathcal{P}}
+\newcommand{\e}{\varepsilon}
+\newcommand{\av}{\mbox{Av}}
+\renewcommand{\l}{\lim_{n\rightarrow\infty}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bS}{\mathbf{\Sigma}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bM}{\mathbf{M}}
+\renewcommand{\wp}{\succeq}
+\renewcommand{\sp}{\succ}
+\newcommand{\wlp}{\preceq}
+\newcommand{\slp}{\prec}
+\newcommand{\ind}{\sim}
+\newcommand{\B}{\mathscr{B}}
+\renewcommand{\L}{\mathscr{L}}
+\newcommand{\der}[2]{\ensuremath{\dfrac{\partial #1}{\partial 
+#2}}}
+\renewcommand{\a}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\anum}[1]{\begin{align}#1\end{align}}
+
+
+
+%\bibpunct{(}{)}{;}{a}{,}{,}
+
+
+\frenchspacing
+
+%\doublespace
+
+% \setcounter{secnumdepth}{0}
+
+% \renewcommand*\thechapter{\Roman{chapter}}
+% \renewcommand*\thepart{\Roman{part}}
+% %\renewcommand*\thesection{\arabic{section}.}
+% \renewcommand*\thesubsection{\Alph{subsection}.}
+% \renewcommand*\thesubsubsection{\roman{subsubsection}}
+% \renewcommand*\theparagraph{\thesubsubsection}
+% \renewcommand*\thesubparagraph{\thesubsubsection}
+% %\renewcommand*\subsection{\thesection.}
+% %\renewcommand*\subsubsection{\thesubsection.}
+% %\renewcommand*\paragraph{\thesubsubsection.}
+% %\renewcommand*\subparagraph{\theparagraph.}
+
+% \setcounter{tocdepth}{1}
+% 
+
+
+% \usepackage{titlesec}
+% \titleformat{\chapter}[display]{\normalfont\centering\bfseries}{\MakeUppercase{\chaptertitlename}~\MakeUppercase{\thechapter}}{12pt}{\MakeUppercase}
+% \titleformat{\section}[display]{\normalfont\centering\bfseries}{\thesection}{}{}
+% \titleformat{\subsection}[display]{\normalfont\bfseries}{\thesubsection}{}{}
+
+% \usepackage[parfill]{parskip}
+
+\begin{document}
+	
+	\begin{centering} 
+		
+		\textbf{
+			EC311 \\ Intermediate Microeconomics \\ Homework 1 \\ Due Friday, 1/29 at 5:00 PM
+		} 
+		
+	\end{centering}
+	
+	\hrule
+	
+	\bigskip
+	
+	\noindent \textit{Complete each of the problems on a separate sheet(s) of paper with your name and date on the top of the front page. The homework will be graded primarily on completeness and effort. Show your work -- answers with no support will be scored zero. I reserve the right to grade only a subset of the problems.}
+	
+	\bigskip
+	
+	\hrule
+	
+	\begin{enumerate}
+		
+		\item List the two rationality assumptions and the two assumptions necessary for ``well-behaved'' preferences. Briefly discuss (in no more than a paragraph or two) whether you think each of the assumptions is reasonable. (There is no ``right'' answer for the discussion part of this question).
+		
+		\item Consider the constrained optimization problem
+		
+		\a{
+			\max_{x,y} ~~ &xy \\ \text{subject to}~~ &p_x x + p_y y = M
+		}
+		
+		We will try to solve this problem graphically in $(x,y)$ space.
+		
+		\begin{enumerate}
+			\item Using the utility function $u(x,y) = xy$, solve for $y$ as a function of $x$ and some utility level $\overline{u}$ (begin by writing $\overline{u}=xy$, then just solve for $y$).
+			
+			\item Solve the budget constraint for $y$.
+			
+			\item \label{part} Suppose $p_x = 9$, $p_y = 4$, and $M = 12$. Using a graphing calculator or computer program, plot the budget constraint and the utility function for utility levels $\overline{u} = 1,\frac{4}{3},3$. For instance, using Google we can do this by entering each function into the search bar separated by a comma. For instance, if we wanted to plot the functions
+			\a{
+				y &= \frac{1}{x} \\
+				y &= \frac{3}{x}
+			}
+			We would type \texttt{y=1/x, y=3/x} directly into the Google search bar. Clicking the circle in the top-right corner of the graph allows us to follow the curve of our choice.
+			
+			What is the optimal value of $x$ and $y$? (Your answer does not need to be precise, just do as good as you can by looking at the graph).
+			
+			\item What is the level of utility that the agent achieves when consuming the optimal bundle?
+			
+			\item Now suppose that $p_x$ decreases to $3$. What is the new optimal bundle? What is the level of utility at this consumption level?
+			
+			\item Continue to let $p_x = 3$. Now suppose income decreases to $M = 8$. Is the optimal bundle found in part \ref{part} affordable with these new prices and income?
+			
+			\item What is the optimal bundle when $p_x = 3$ and $M=8$? What is the utility that the agent achieves?
+			
+			\item Use your above answers to calculate the income and substitution effects of the price change in $x$. 
+			
+		\end{enumerate}
+		
+		\item A consumer has preferences represented by the utility function 
+		\a{
+			u(x_1,x_2) = x_1^3 x_2^5.
+		}
+		The consumer faces prices $p_2 = 10$ and their income is $M = 75$. 
+		
+		\begin{enumerate}
+			
+			\item Write down the consumer's constrained maximization problem.
+			
+			\item Find $u_1(x_1,x_2)$ and $u_2(x_1,x_2)$. 
+			
+			\item Define $\tilde{u}(x_1,x_2) = \ln(u(x_1,x_2))$. Calculate $\tilde{u}_1(x_1,x_2)$ and $\tilde{u}_2(x_1,x_2)$. \\ \textit{Hint:} Recall $\ln(z^a) = a\ln(z)$ and $\ln(xy) = \ln(x) + \ln(y)$.
+			
+			\item Verify 
+			\a{
+				\dfrac{u_1(x_1,x_2)}{u_2(x_1,x_2)} = \dfrac{\tilde{u}_1(x_1,x_2)}{\tilde{u}_2(x_1,x_2)}
+			}
+			
+			\item State the optimality condition in terms of $p_1$. 
+			
+			\item Solve for $x_2$ and plug into the budget constraint to find the optimal level $x_1^*$ (as a function of $p_1$). Denote this function $x^* = x_1(p_1)$.
+			
+			\item Is $x_1$ a Giffen good? How do you know?
+			
+			\item Suppose $p_1 = 5$. Find $x_1^*$.
+			
+			\item Using $x_1^*$ and the budget constraint, find $x_2^*$.
+			
+		\end{enumerate}
+		
+		\item Jerry Dipoto, the new general manager of the Seattle Mariners (a baseball team), chooses how to allocate money between baseball players and all other aspects of baseball operations, including stadium amenities, coaching staff, administration, etc. Forbes magazine estimates that the Mariners had \$250 million budget in 2015. By purchasing players, Dipoto can ensure that the Mariners win more games during the season. By allocating the money elsewhere, such as stadium renovations, Dipoto can improve the fans' (and his own) experience watching the team play.
+		
+		We will model Dipoto's choice as follows: Dipoto chooses between the number wins in a season $w$ and a composite good $c$. The price of a win, on average, is \$2 million, and the price of the composite good is \$1. Dipoto's preferences can be represented by the utility function $U(w, c) = w^{3/5}c^{2/5}$. As a rational ``consumer,'' Dipoto solves the constrained optimization problem:
+		
+		\a{
+			\max_{w,c} ~~ &w^{3/5}c^{2/5} \\ \text{subject to}~~ &2w+c=250
+		}
+		
+		\begin{enumerate}
+			\item Write down the Lagrangian function for this optimization problem, $L(w, c, \lambda)$.
+			
+			\item Evaluate the partial derivatives $L_w$, $L_c$, and $L_\lambda$.
+			
+			\item Set the partial derivatives $L_w$ and $L_c$ equal to zero and rearrange so that the $\lambda$ term is on the right-hand side of the equals sign.
+			
+			\item Divide the two expressions by each other (the $\lambda$s should cancel out). Confirm that this is the optimality condition.
+			
+			\item Solve the optimality condition for $c$ and plug into the expression for $L_\lambda = 0$ (the budget constraint). Now solve for the optimal number of wins $w^*$. How much money does Dipoto spend on wins?
+			
+			\item Now suppose that the recent diplomatic breakthroughs between the United States and Cuba have resulted in an influx of Cuban baseball players, which reduces the price of a win to \$1.5 million. How many wins does Dipoto choose at this price? Does the law of demand hold for wins?
+			
+			\item Using the number of wins Dipoto chooses at the two different price levels, sketch a graph of Dipoto's demand function for wins.
+			
+			\item Major League Baseball dictates that when player salaries are greater than \$189 million teams must pay a ``luxury tax'' of 17.5\%. First, draw Dipoto's budget constraint on a graph with wins on the horizontal axis and the composite good on the vertical axis when there is no luxury tax. Now, on the same graph, sketch the new budget constraint when the tax of 17.5\% holds for spending on wins over \$189 million (assume that the tax only applies to spending over \$189 million). Does this new budget constraint impact Dipoto's optimal choice?
+		\end{enumerate}
+		
+		
+		
+		
+		
+
+
+		
+
+		
+%		\item UO economics professor Ben Hansen has conducted research on the effects of marijuana decriminalization and legalization. In one of his papers, \textit{Medical Marijuana Laws, Traffic Fatalities, and Alcohol Consumption} (2013, Journal of Law and Economics), Professor Hansen and coauthors attempt to determine if marijuana and alcohol are substitutes or complements. The paper can be found on the web at:
+%		
+%		\begin{centering}
+%			\url{http://pages.uoregon.edu/bchansen/MML_Alcohol_Consumption.pdf}
+%		\end{centering}
+%		
+%		Read the abstract and introduction to this paper (they are short).
+%		
+%		\begin{enumerate}
+%			\item Does Professor Hansen find that alcohol and marijuana are complements or substitutes?
+%			
+%			\item In a few sentences, explain how the authors come to this conclusion.
+%			
+%			\item Do the authors find evidence that driving under the influence of marijuana is safer than driving under the influence of alcohol? Explain.
+%		\end{enumerate}
+		
+	\end{enumerate}
+	
+	%\printbibliography[title={\normalsize References}]
+\end{document}
+\grid

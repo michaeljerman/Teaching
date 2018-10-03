@@ -1,0 +1,58 @@
+#+OPTIONS: toc:nil num:nil
+ 
+#+TITLE: Week 2
+#+AUTHOR: Winter 2019
+#+DATE: ECON 491
+
+#+latex_header: \usepackage{fullpage}
+#+latex_header: \frenchspacing
+
+* Weekly Overview
+Welcome to week 2!
+
+We saw last week that it is sometimes difficult to agree on what inequality is -- reasonable people can disagree on what constitutes more or less inequality! One possible way to overcome this problem is to focus on the normative properties of our various measures of inequality. If we can agree on which normative properties are most important (a big "if"...), then we can construct inequality measures that satisfy those properties and rank distributions accordingly. 
+
+This week will focus on two normative methods that can be used to rank distributions in a consistent manner. First we will consider a /normative/ approach, wherein distributions are ranked based on a philosophical framework known as /the veil of ignorance/. Secondly, we will consider an /axiomatic/ approach, where we express a set of principles that we can use to construct inequality measures that allow us to rank distributions. 
+
+The theoretical results we derive this week heavily depend on /expected utility theory,/ which you may have covered in an intermediate microeconomics course. Regardless of whether you have seen expected utility theory before, I urge all of you to review the chapter before watching the video lectures.
+
+* Learning Outcomes
+1. Calculate and plot generalized Lorenz curves
+2. Calculate the Gini index
+3. Compare distributions based on a normative approach
+4. Identify and interpret the axiomatic properties of inequality indices
+
+* To-Do Checklist
+- Complete the reading materials
+  - Learning outcome 3
+- Watch the video lectures
+  - Learning outcomes 1,2,3,4
+- Complete the assignment
+  - Learning outcomes 1,2,3,4
+- Contribute to the discussion
+  - Learning outcome 4
+
+* Readings
+- Expected Utility Theory (30 minutes)
+  - Frank, Robert. /Microeconomics and Behavior/. McGraw-Hill Higher Education, 2014. ISBN 0077723759.
+    - Chapter 6, pages 178 to 187 only
+
+* Lectures
+- Comparing distributions part I: Normative approach
+- Comparing distributions part II: Axiomatic approach
+- Example: Calculating the Gini index
+
+* Additional Resources
+- Comparing indices graphic (?)
+
+* Assignments
+- Lorenz and Gini (lorenz_gini.pdf)
+  - 8 points, due Sunday evening at midnight
+
+* Discussions
+- 2 points, due Sunday evening at midnight
+- Threaded
+/Write a paragraph in which you discuss which of the properties of inequality measures (see lecture I) you think are most important when comparing distributions./
+  
+* Quizzes
+- None

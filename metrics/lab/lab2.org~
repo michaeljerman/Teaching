@@ -1,0 +1,65 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Lab 1: Using Stata and Statistics Review
+#+date: \today 
+#+author: ECON 424
+
+Goals for this lab:
+- Learn how to load data into Stata and create log- and do-files
+- Learn how to summarize data in Stata
+- Learn how to create new variables in Stata
+- Learn how to conduct hypothesis tests using Stata
+
+*  Opening and using Stata
+1. Open Stata: if the program is available directly on the computer, open it. Otherwise, go to apps.oregonstate.edu. (If using this website for  the first time, see [[http://oregonstate.edu/helpdocs/book/export/html/1038]] for instructions.)  Sign in using your ONID account and open the Stata app.
+2. Open the do-file editor.
+3. Practice loading the dataset \texttt{GPA1} in various ways:
+  - using the menu
+  - using the \texttt{cd} and \texttt{use}
+  - commands in the command window and do-file
+  - pasting the data into the Data Editor from an Excel spreadsheet
+4. Open the help file for the use command by typing \texttt{help use}
+5. Open a log file called \texttt{lastname\_lab1}. Be sure to close the log file at the end of your do-file with the command log close
+
+* Summarizing data
+1. Using the dataset \texttt{GPA1.dta}, explore the data by using the following commands:
+  - \texttt{describe}
+  - \texttt{browse}
+  - \texttt{count}
+  - \texttt{summarize}
+2. For the variables \texttt{male}, \texttt{colGPA}, and \texttt{ACT}, run the following commands:
+  - \texttt{summarize [varname], detail}
+  - \texttt{tabulate [varname]}
+  - \texttt{histogram [varname]}
+
+* Creating new variables
+1. Use the following command to create a new variable indicating whether a student is an upperclassman (junior or senior):
+  - \texttt{generate upperclass=(junior==1|senior==1|senior5==1)}
+2. Use the following command to create a new variable for the ratio of high school to college GPA:
+  - \texttt{generate gparatio=hsGPA/colGPA}
+ 
+* Exploring relationships between variables
+1. Use  the  command \texttt{tabulate colGPA male} to  get  the  distribution  of  college  grades, conditional on gender.
+2. Use the command \texttt{correlate colGPA hsGPA} to find the correlation coefficient between college and high school GPA.
+3. Use the command \texttt{summarize [varname] if [varname]==x} to find the average college GPA of students who drink alcohol 0, 1 and 2 times per week.
+* Testing hypotheses
+1. Use the command \texttt{ttest colGPA==3} to test if mean college GPA is significantly different from 3.
+2. Use  the  command \texttt{ttest colGPA, by(male)} to  test  if  mean  college  GPA  is  significantly different between male and female students.
+3. Use the command \texttt{ttest hsGPA==colGPA} to test if mean high school GPA is significantly different from mean college GPA.
+
+* Finishing up
+1. Be sure to save your work.  Save your do-file as \texttt{lastname\_lab1.do}.
+2. Make sure your log file is closed by running the command \texttt{log close} at the end of your do-file.
+
+* Complete and submit the following questions to Canvas along with your do-file by Monday 4pm:
+1. What is the standard deviation of the variable \texttt{hsGPA}?
+2. What is the median college GPA in the sample?
+3. What percentage of the sample has an ACT score below 25?
+4. What is the standard deviation of the \texttt{gparatio} variable that you created?
+5. What  is  the  correlation  coefficient  between  number  of  skipped  lectures  and  college GPA? Is skipping class associated with lower GPA?
+6. What is the average college CPA of students whose fathers went to college?
+7. What is the p-value of the test that the mean ACT score is 22?
+8. Are students with cars more likely to have a boy- or girlfriend?  Is the difference statistically significant?
+9. Are male students with cars more likely to have a boy- or girlfriend?  Is the difference statistically significant?
+
+

@@ -1,0 +1,120 @@
+% Created 2018-08-13 Mon 16:47
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\frenchspacing
+\author{Winter 2019}
+\date{ECON 491}
+\title{Week 3}
+\hypersetup{
+ pdfauthor={Winter 2019},
+ pdftitle={Week 3},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\section*{Weekly Overview}
+\label{sec:org3b1a812}
+Welcome to week 3!
+
+Now that we have a solid theoretical background on inequality, we can begin to analyze the data and describe broad trends in income inequality in the United States (we will look at other forms of inequality and inequality in other countries in the coming weeks). However, we will quickly see that there remain some considerable conceptual problems that must be overcome before we describe income inequality.
+
+Beginning this week, many of our readings will be in the form published journal articles. Since these articles tend to be extremely dense and jargon-filled, we will start this week by developing some strategies to efficiently read academic papers to ascertain their scope, methods, and contributions. In the discussion for this week, you will practice this skill by choosing one of the readings for this week and summarizing it for your classmates. 
+
+
+\section*{Learning Outcomes}
+\label{sec:org3db7e85}
+\begin{enumerate}
+\item Understand and discuss the methods, findings, and scope of published economic papers
+\item Assess the relative strengths and weaknesses of different definitions of income and sources of data when measuring inequality
+\item Describe the state and evolution of income inequality in the United States
+\end{enumerate}
+
+\section*{To-Do Checklist}
+\label{sec:orgbdd7bba}
+\begin{itemize}
+\item Complete the reading materials
+\begin{itemize}
+\item Learning outcomes 2,3
+\end{itemize}
+\item Watch the video lectures
+\begin{itemize}
+\item Learning outcomes 1,2
+\end{itemize}
+\item Complete the assignment
+\begin{itemize}
+\item Learning outcomes 2
+\end{itemize}
+\item Contribute to the discussion
+\begin{itemize}
+\item Learning outcomes 1,2,3
+\end{itemize}
+\item (Optional) Listen to the podcast
+\begin{itemize}
+\item Learning outcomes 1,2,3
+\end{itemize}
+\end{itemize}
+
+\section*{Readings}
+\label{sec:org8c8c946}
+\begin{itemize}
+\item \href{https://eml.berkeley.edu/\~saez/pikettyqje.pdf}{Piketty and Saez (2003)}
+\item \href{http://www.nber.org/papers/w19110}{Armour et al (2013)}
+\item \href{http://www.nber.org/papers/w23371}{Guevenen et al (2017)}
+\item \href{https://gabriel-zucman.eu/files/PSZ2017.pdf}{Piketty, Saez, Zucman (2017)}
+\end{itemize}
+
+\section*{Lectures}
+\label{sec:org3175700}
+\begin{itemize}
+\item How to read an academic paper
+\item Reading an academic paper: Piketty and Saez (2003)
+\item What is income?
+\end{itemize}
+
+\section*{Additional Resources}
+\label{sec:orgdd5cd1d}
+\begin{itemize}
+\item Zucman econtalk podcast
+\end{itemize}
+
+\section*{Assignments}
+\label{sec:orge686200}
+\begin{itemize}
+\item Lifetime vs cross-sectional income (lifetime.pdf)
+\begin{itemize}
+\item 2 points, due Sunday evening at midnight
+\end{itemize}
+\end{itemize}
+
+\section*{Discussions}
+\label{sec:org03405b6}
+\begin{itemize}
+\item 7 points, due Sunday evening at midnight
+\item Threaded
+\end{itemize}
+\emph{Select one of the papers from this week's reading list. Using the prompts below and the lecture from this week as a guide, post your summary of the paper. When you have finished, offer feedback on someone a classmate's summary. Do you disagree with any aspect of their summary? Did one of you classmates emphasize a different aspect of the paper than you did? Let them know!}
+
+\section*{Quizzes}
+\label{sec:org01b3367}
+\begin{itemize}
+\item None
+\end{itemize}
+\end{document}

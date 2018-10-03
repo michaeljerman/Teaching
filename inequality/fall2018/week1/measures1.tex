@@ -1,0 +1,181 @@
+% Created 2018-09-25 Tue 21:33
+% Intended LaTeX compiler: pdflatex
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Fall 2018}
+\title{Measuring Inequality}
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\hypersetup{
+ pdfauthor={ECON 491: Economics of Inequality},
+ pdftitle={Measuring Inequality},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label={sec:org2a387bb}]{What is inequality?}
+\begin{itemize}
+\item We can use an inequality index to rank distributions
+\item There might be disagreements on what inequality means
+\item Different indices have different properties that we might agree on
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgbdf97ac}]{Notation}
+\begin{itemize}
+\item Suppose there are \(N\) people in the economy (for the US, \(N\approx 242,000,000\))
+\item Each person is (arbitrarily) assigned an index number \(i\) between 1 and \(N\)
+\item The income of person \(i\) is \(x_i\)
+\item Our income distribution is then a \alert{vector}
+\end{itemize}
+$$x = (x_1, x_2, x_3, ..., x_N)$$
+\end{frame}
+
+\begin{frame}[label={sec:orgad35562}]{Example}
+\begin{center}
+\begin{tabular}{rrrrr}
+A & B & C & D & E\\
+\hline
+2 & 5 & 9 & 20 & 30\\
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item Income distribution:
+\end{itemize}
+$$x = (2,5,9,20,30)$$
+\end{frame}
+
+\begin{frame}[label={sec:org903474f}]{The Lorenz Curve}
+\begin{itemize}
+\item A way to graphically represent an income distribution
+\item Plot the percentage of the population against their cumulative income share
+\item How to calculate:
+\begin{itemize}
+\item Calculate the cumulative income for each \(x_i\) (\(i = 1,2,...,N\))
+\item Divide this by the total income (this give the cumulative income share)
+\item Plot against \(x_i\)'s quantile
+\begin{itemize}
+\item A quantile is a position in the distribution
+\item Example: A person with income at the 0.9 quantile of the income distribution has more income than 90\% of the population
+\end{itemize}
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgc48021d}]{Inequality indices}
+\begin{itemize}
+\item An inequality index is a function that maps from a vector (distribution) to a real number
+\end{itemize}
+$$I = I(x)$$
+\begin{itemize}
+\item In other words, it's just a number!
+\item Allows us to rank distributions
+\item Higher numbers mean more inequality
+\item \(I=0\) means \(x_1 = x_2 = x_3 = ... = x_N\) (perfect equality)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org804e451}]{Gini coefficient}
+\begin{itemize}
+\item Given a distribution \(x = (x_1, x_2, x_3, ..., x_N)\), the Gini index is:
+\item $$I_G(x) = \dfrac{1}{2N^2\mu} \sum_{i=1}^N\sum_{j=1}^N |x_i - x_j|$$
+\item It looks scary, but it's just an average of the difference in income between each pair of people in the economy
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org1433bcd}]{}
+\begin{center}
+\includegraphics[width=.9\linewidth]{./img/lorenzGini1.png}
+\end{center}
+$$~$$
+\end{frame}
+
+\begin{frame}[label={sec:org31b0181}]{}
+\begin{center}
+\includegraphics[width=.9\linewidth]{./img/lorenzGini2.png}
+\end{center}
+$$ ~ $$
+\end{frame}
+
+\begin{frame}[label={sec:org226d4b2}]{}
+\begin{center}
+\includegraphics[width=.9\linewidth]{./img/lorenzGini3.png}
+\end{center}
+$$ ~ $$
+\end{frame}
+
+\begin{frame}[label={sec:org5146ddc}]{}
+\begin{center}
+\includegraphics[width=.9\linewidth]{./img/lorenzGini3.png}
+\end{center}
+$$ \text{Gini}=A/(A+B)$$
+\end{frame}
+
+
+\begin{frame}[label={sec:org2a8a852}]{Quantile ratio}
+\begin{itemize}
+\item A quantile ratio is a simple fraction of the incomes of people at various points in the distribution
+\item Common ratios: 90/10, 90/50, 50/10, 80/20 (Kuznets ratio)
+\item Intuition for the 90/10 ratio: how much more income does a person richer than 90\% of the population have than someone who is poorer than 90\% of the population?
+\item Sometimes called "income gap"
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org40645aa}]{Example}
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+\(x:\) & 2 & 5 & 9 & 20 & 30\\
+Percentile: & 20 & 40 & 60 & 80 & 100\\
+\end{tabular}
+\end{center}
+
+\(I_{80/20}(x) = 20/2 = 10\)
+\end{frame}
+
+\begin{frame}[label={sec:org35be701}]{Atkinson measure}
+$$I_A(x, \epsilon) = 1 - \left(\dfrac{1}{N}\sum_{i=1}^N\left(\dfrac{x_i}{\mu}\right)^{1-\epsilon}\right)^{\frac{1}{1-\epsilon}}$$
+\begin{itemize}
+\item A "weighted average" of each income's deviation from the mean
+\item Index goes up as incomes become more "spread out"
+\item Depends on an additional parameter \(\epsilon\), which captures the amount of inequality aversion
+\item \(\epsilon=0 \Rightarrow I_A(x,\epsilon) = 0\), for all distributions. This means we don't care about inequality
+\item \(\epsilon = \infty \Rightarrow I_A(x, \epsilon) = 1\), for all distributions. Inequality is infinitely bad!
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgce6a3b8}]{Theil Index}
+$$I_T(x) = \dfrac{1}{N}\sum_{i=1}^N\dfrac{x_i}{\mu}\ln\left(\dfrac{x_i}{\mu}\right)$$
+\begin{itemize}
+\item In a class of measures called "generalized entropy measures"
+\item \emph{Entropy} is a concept from physics that measures the amount of disorder in a system
+\item Here, disorder is a deviation from perfect equality
+\end{itemize}
+\end{frame}
+\end{document}

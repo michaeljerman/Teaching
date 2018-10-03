@@ -1,0 +1,107 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: Measuring Inequality
+#+AUTHOR: ECON 491: Economics of Inequality
+#+DATE: Fall 2018 
+
+* What is inequality?
+- We can use an inequality index to rank distributions
+- There might be disagreements on what inequality means
+- Different indices have different properties that we might agree on
+
+* Notation
+- Suppose there are $N$ people in the economy (for the US, $N\approx 242,000,000$)
+- Each person is (arbitrarily) assigned an index number $i$ between 1 and $N$
+- The income of person $i$ is $x_i$
+- Our income distribution is then a *vector*
+$$x = (x_1, x_2, x_3, ..., x_N)$$
+
+* Example
+| A | B | C |  D |  E |
+|---+---+---+----+----|
+| 2 | 5 | 9 | 20 | 30 |
+
+- Income distribution:
+$$x = (2,5,9,20,30)$$
+
+* The Lorenz Curve
+- A way to graphically represent an income distribution
+- Plot the percentage of the population against their cumulative income share
+- How to calculate:
+  - Calculate the cumulative income for each $x_i$ ($i = 1,2,...,N$)
+  - Divide this by the total income (this give the cumulative income share)
+  - Plot against $x_i$'s quantile
+    - A quantile is a position in the distribution
+    - Example: A person with income at the 0.9 quantile of the income distribution has more income than 90% of the population
+
+* Inequality indices
+- An inequality index is a function that maps from a vector (distribution) to a real number
+$$I = I(x)$$
+- In other words, it's just a number!
+- Allows us to rank distributions
+- Higher numbers mean more inequality
+- $I=0$ means $x_1 = x_2 = x_3 = ... = x_N$ (perfect equality)
+
+* Gini coefficient 
+- Given a distribution $x = (x_1, x_2, x_3, ..., x_N)$, the Gini index is: 
+- $$I_G(x) = \dfrac{1}{2N^2\mu} \sum_{i=1}^N\sum_{j=1}^N |x_i - x_j|$$
+- It looks scary, but it's just an average of the difference in income between each pair of people in the economy 
+
+* 
+[[./img/lorenzGini1.png]]
+$$~$$
+
+* 
+[[./img/lorenzGini2.png]]
+$$ ~ $$
+
+* 
+[[./img/lorenzGini3.png]]
+$$ ~ $$
+
+* 
+[[./img/lorenzGini3.png]]
+$$ \text{Gini}=A/(A+B)$$
+	  
+
+* Quantile ratio
+- A quantile ratio is a simple fraction of the incomes of people at various points in the distribution
+- Common ratios: 90/10, 90/50, 50/10, 80/20 (Kuznets ratio)
+- Intuition for the 90/10 ratio: how much more income does a person richer than 90% of the population have than someone who is poorer than 90% of the population?
+- Sometimes called "income gap"
+
+* Example
+|             |     A |     B |     C |     D |     E |
+|-------------+-------+-------+-------+-------+-------|
+| $x:$        |     2 |     5 |     9 |    20 |    30 |
+| Percentile: |    20 |    40 |    60 |    80 |   100 |
+
+	  $I_{80/20}(x) = 20/2 = 10$
+
+* Atkinson measure 
+$$I_A(x, \epsilon) = 1 - \left(\dfrac{1}{N}\sum_{i=1}^N\left(\dfrac{x_i}{\mu}\right)^{1-\epsilon}\right)^{\frac{1}{1-\epsilon}}$$
+- A "weighted average" of each income's deviation from the mean 
+- Index goes up as incomes become more "spread out" 
+- Depends on an additional parameter $\epsilon$, which captures the amount of inequality aversion 
+- $\epsilon=0 \Rightarrow I_A(x,\epsilon) = 0$, for all distributions. This means we don't care about inequality 
+- $\epsilon = \infty \Rightarrow I_A(x, \epsilon) = 1$, for all distributions. Inequality is infinitely bad! 
+
+* Theil Index 
+$$I_T(x) = \dfrac{1}{N}\sum_{i=1}^N\dfrac{x_i}{\mu}\ln\left(\dfrac{x_i}{\mu}\right)$$
+- In a class of measures called "generalized entropy measures" 
+- /Entropy/ is a concept from physics that measures the amount of disorder in a system 
+- Here, disorder is a deviation from perfect equality 
+

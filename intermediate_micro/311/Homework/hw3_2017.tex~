@@ -1,0 +1,118 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+\usepackage{multirow}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{}{}{}
+\runningheader{\bfseries Economics 311}{}{\bfseries Homework 2}
+\firstpagefooter{}{Page \thepage\ of \numpages}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\textbf{EC311 \\ Intermediate Microeconomics \\ Homework 2 \\ Due in class Wednesday, March 9\textsuperscript{th}}
+
+
+\bigskip
+
+    \fbox{\parbox{5.5in}{\centering \textit{Complete each of the problems on a separate sheet(s) of paper with your name and date on the top of the front page. The homework will be graded primarily on completeness and effort. Show your work -- answers with no support will be scored zero. I reserve the right to grade only a subset of the problems.} }}
+    
+\end{center}
+
+\begin{questions}
+
+
+\question[30] Michael is the owner of a fast-food restaurant in Portland. Each week his restaurant produces cheeseburgers $c$ using workers $L$ (measured in worker-hours per week) and kitchen machines $K$ (toasters, grills, fryers, etc), measured similarly. The number of cheeseburgers that can be produced is constrained by the technology function 
+\[ c = 5 K^{1/3}L^{1/2}. \]
+Michael employs mostly high school students and is able to pay them the minimum wage of $w=\$9.25$ per hour. The rate at which his kitchen equipment depreciates is $r = \$3.00$ per hour, which is his rental rate of capital. Cheeseburgers sell for $\$8.00$ each.
+
+\begin{parts}
+	\part Does the cheeseburger production function exhibit constant, increasing, or decreasing returns to scale?
+	
+	\part Write down the restaurant's long run profit maximization problem.
+	
+	\part Find the optimal values of $K$ and $L$, the hours of capital and labor employed per week.
+	
+	\part How many cheeseburgers are sold each week? What are the restaurant's weekly profits?
+	
+	\part The State of Oregon has instituted a new minimum wage of $\$14.75$ in Portland. Suppose that his new wage rate is adopted immediately. In the short run, Michael's capital stock is fixed at the previous level of capital. How much labor will he now use? How many cheeseburgers are produced? What is the total profit?
+	
+	\part Now suppose that the state decides to implement the minimum wage slowly, over the period of many years (as is actually the case). Now Michael's decision is in the long run, so he is able to choose labor and capital optimally. How much labor will he choose in the long run? How many cheeseburgers are produced? What is the total profit?
+	
+	\part Given you answers above, should the state implement the new minimum wage immediately or phase it in slowly? Explain.
+	
+
+\end{parts}
+
+
+
+\question[30] Suppose a firm has the (short run) cost function 
+\[ c(y) = y^2 + 2y + 9. \]
+\begin{parts}
+\part Suppose the firm is in a perfectly competitive market.
+\begin{subparts}
+\subpart Derive the firm's average variable cost curve, average total cost curve, and marginal cost curve. Plot these functions on a graph and highlight the firm's short-run supply curve. (You can use a graphing calculator or Google to plot the AVC and MC curves, then copy them down and highlight the supply curve.)
+\subpart Suppose the market is at the long-run equilibrium price. What quantity does the firm produce? What is the long-run equilibrium price in this market? 
+\subpart Now suppose that there is a sudden increase in demand that raises the market price to $p=10$. How much does the firm produce at this price? what are the firm's profits?
+\subpart Use a diagram to explain what will happen to the long run equilibrium price and profits if the demand curve remains at this new level.
+\end{subparts}
+
+\part Now suppose the firm is a monopolist. Market demand is 
+\[ y(p) = 50 - 3p \]
+\begin{subparts}
+\subpart Find the inverse demand function $p(y) = y^{-1}(y)$.
+\subpart Find the expression for the firm's total revenue function $r(y)$. 
+\subpart Find $r'(y)$ and $c'(y)$. What is the firm's profit maximization condition?
+\subpart Find the profit maximizing quantity and price. What are the firm's profits?
+\end{subparts}
+
+\end{parts}
+
+\question[20] Two firms are engaged in Cournot competition. Their best response functions are given by
+\begin{align*}
+y_1(y_2) &= 10 - \frac{y_2}{3} \\
+y_2(y_1) &= 15 - \frac{y_1}{2}
+\end{align*}
+\begin{parts}
+\part Suppose firm 1 is producing 10 units of output ($y_1 = 10$). If firm 2 is profit maximizing, what level of output should the choose?
+\part What is the Nash equilibrium quantity for each firm?
+\part Suppose both firms are producing at their Nash equilibrium quantities. If firm 1 were to unilaterally decide to increase production, what would happen to their profits? Why?
+\end{parts}
+
+\question[20]
+
+Two players are engaged in the following simultaneous-move game:
+
+\begin{center}
+\begin{tabular}{cr|c|c|c|}
+ & \multicolumn{1}{c}{} & \multicolumn{3}{c}{\textbf{Player 2}} \\
+ & \multicolumn{1}{c}{} & \multicolumn{1}{c}{Left} & \multicolumn{1}{c}{Middle} & \multicolumn{1}{c}{Right} \\
+ \cline{3-5}
+ \multirow{2}{*}{\textbf{Player 1}} 
+ & Top &    $10,2$ & $5,4$ & $7,1$ \\
+ \cline{3-5}
+ & Bottom & $5,1$ & $3,1$ & $6,11$\\
+ \cline{3-5}
+\end{tabular}
+\end{center}
+
+\begin{parts}
+\part Does player 1 have a dominant strategy?
+\part Does player 2 have a dominant strategy?
+\part What is the Nash equilibrium of this game?
+\part Is there an outcome where both players are better off? Explain.
+\end{parts}
+
+
+
+\end{questions}
+
+\end{document}
+

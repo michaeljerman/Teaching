@@ -1,0 +1,50 @@
+% Created 2018-07-30 Mon 20:39
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\frenchspacing
+\author{Winter 2019}
+\date{Assignment 1: Comparing inequality across countries}
+\title{ECON 491}
+\hypersetup{
+ pdfauthor={Winter 2019},
+ pdftitle={ECON 491},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\section*{Purpose}
+\label{sec:org4354f0c}
+
+In this assignment you will investigate cross-country differences in the Gini index using the World Bank website.
+
+To begin, go the website \url{http://databank.worldbank.org}. Search for "gini index" and select "GINI Index (World Bank Estimate)", which should be the first search result listed.
+
+\section*{Questions}
+\label{sec:orge48b16c}
+
+\begin{enumerate}
+\item (1 point) If you followed the above instructions, you should be on a web page with a table on the right-hand-side that lists countries and years. Each entry in the table is the Gini index for that country in the given year. You will see that for many of the country/years, there is no Gini index available. Scroll through the table, and choose a year that appears to have data for most of the countries in the data set.
+
+\item (1 point) On the left-hand-side of the screen you will see the parameters for the data displayed in the table to the right. Click the arrow next to the "Time" heading to expand that section. Click on the boxes next to the years to unselect all of the years except for the year you chose in the previous question. Click the "Apply Changes" button on the right to save your selection. Finally, click the "Map" button above the table on the right. According to the map, which countries/regions appear to have the highest inequality? Which countries/regions appear to have the lowest inequality?
+
+\item (1 point) Click the "Table" button above the map to return to the data table. In the "Time" section on the left, select all available years (the button that looks like a check-box will automatically select all of the years). Next, click the arrow next to the "Country" section on the left, and unselect all countries except for the United States. Click "Apply Changes" to view the data. How has inequality changed in the United States over time, according to the Gini coefficient? Does inequality appear to be getting better or getting worse?
+\end{enumerate}
+\end{document}

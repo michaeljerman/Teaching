@@ -1,0 +1,96 @@
+% Created 2018-10-03 Wed 11:10
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\author{ECON 424}
+\date{\today}
+\title{Lab 2: Using Stata and Statistics Review}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+Goals for this lab:
+\begin{itemize}
+\item Continue learning how to explore and manipulate data using Stata
+\item Learn how to create scatterplots
+\item Learn how to estimate and interpret a univariate regression
+\end{itemize}
+
+\section*{Setup}
+\label{sec-1}
+\begin{enumerate}
+\item Open Stata and open a new do-file.
+\item Open the dataset wine.dta.
+\item Examine the data using the commands describe, list, and summarize.
+\item Note that the variable country is not numeric, but is what is called a “string” variable because it is stored as a string of non-numeric characters. Create a new numeric variable corresponding to country by doing the following:
+\begin{itemize}
+\item Type \texttt{encode country, generate(country\_num)}
+\item Compare the values of \texttt{country} and \texttt{country\_num} using the list and summarize commands.
+\end{itemize}
+\item Type \texttt{labelbook country\_num}
+\end{enumerate}
+
+\section*{Creating scatterplots}
+\label{sec-2}
+In this lab, we will analyze the relationship between wine consumption, disease and death. We will begin by looking at scatterplots to visualize this relationship.
+\begin{enumerate}
+\item Create a scatterplot of deaths against wine consumption by typing \texttt{scatter death alcohol}. You can learn more about where individual countries fall on this graph by typing \texttt{scatter death alcohol, mlabel(country)}.
+\item Create a scatterplot with a fitted regression line through it by typing \texttt{twoway (scatter death alcohol) (lfit death alcohol)}.
+\item Suppose instead we want to estimate the elasticity of death with respect to wine consumption. To do this, we generate new variables from the natural logs of the original variables by typing:
+\begin{itemize}
+\item \texttt{generate ldeaths=ln(deaths)}
+\item \texttt{generate lalcohol=ln(alcohol)}
+\item Label these variables by typing \texttt{label variable ldeaths "log deaths per 100,000"} and \texttt{label variable lalcohol "log wine consumption per capita"}.
+\end{itemize}
+\item Create analogous scatterplots to those you created above using the new variables \texttt{ldeaths} and \texttt{lalcohol}.
+\end{enumerate}
+
+\section*{Running regressions}
+\label{sec-3}
+\begin{enumerate}
+\item Run a regression of deaths on wine consumption by typing \texttt{regress deaths alcohol}.
+\item Get the residuals and fitted values from the regression by typing:
+\begin{itemize}
+\item \texttt{predict uhat, residuals}
+\item \texttt{predict death\_hat, xb}
+\end{itemize}
+\item Generate an alternate version of the deaths variable as \texttt{generate death\_alt = death\_hat + uhat}. Compare the variables \texttt{deaths}, \texttt{death\_alt} and \texttt{death\_hat} by typing \texttt{summarize deaths death\_alt death\_hat}.
+\item Investigate the correlation between the alcohol variable and the residuals by typing \texttt{correlate alcohol uhat}.
+\item Repeat each of the steps above (starting with the regression in Step 1) using \texttt{ldeaths} and \texttt{lalcohol} as the dependent and independent variable, respectively.
+\end{enumerate}
+
+\newpage
+
+\section*{Questions}
+\label{sec-4}
+
+Complete and submit the following sheet along with your do-file by Monday, October 8. 
+
+\begin{enumerate}
+\item What is the maximum per capita wine consumption in the dataset and for which country is the amount reported?
+\item Based on the scatterplot of deaths against alcohol, what sign do you predict for the regression coefficient $\hat{\beta}_1}$? Do think the assumption that $E(u|alcohol) = 0$ is likely to be true in this case?
+\item In the regression of deaths on alcohol, what estimates do you obtain for $\hat{\beta}_0}$ and $\hat{\beta}_1}$? Interpret each of these numbers in words.
+\item In the regression of deaths on alcohol, what is the value of $R^2$? Interpret this value in words.
+\item Which variable has a higher standard deviation, \texttt{deaths} or \texttt{death\_hat}, and why?
+\item In the regression of \texttt{ldeaths} on \texttt{lalcohol}, what estimates do you obtain for $\hat{\beta}_0}$ and $\hat{\beta}_1}$? Interpret $\hat{\beta}_1}$ in words.
+\end{enumerate}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

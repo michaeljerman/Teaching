@@ -1,0 +1,121 @@
+% Created 2018-08-13 Mon 14:48
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\frenchspacing
+\author{Winter 2019}
+\date{ECON 491}
+\title{Week 2}
+\hypersetup{
+ pdfauthor={Winter 2019},
+ pdftitle={Week 2},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\section*{Weekly Overview}
+\label{sec:org6aeede1}
+Welcome to week 2!
+
+We saw last week that it is sometimes difficult to agree on what inequality is -- reasonable people can disagree on what constitutes more or less inequality! One possible way to overcome this problem is to focus on the normative properties of our various measures of inequality. If we can agree on which normative properties are most important (a big "if"\ldots{}), then we can construct inequality measures that satisfy those properties and rank distributions accordingly. 
+
+This week will focus on two normative methods that can be used to rank distributions in a consistent manner. First we will consider a \emph{normative} approach, wherein distributions are ranked based on a philosophical framework known as \emph{the veil of ignorance}. Secondly, we will consider an \emph{axiomatic} approach, where we express a set of principles that we can use to construct inequality measures that allow us to rank distributions. 
+
+The theoretical results we derive this week heavily depend on \emph{expected utility theory,} which you may have covered in an intermediate microeconomics course. Regardless of whether you have seen expected utility theory before, I urge all of you to review the chapter before watching the video lectures.
+
+\section*{Learning Outcomes}
+\label{sec:org61b0ae2}
+\begin{enumerate}
+\item Calculate and plot generalized Lorenz curves
+\item Calculate the Gini index
+\item Compare distributions based on a normative approach
+\item Identify and interpret the axiomatic properties of inequality indices
+\end{enumerate}
+
+\section*{To-Do Checklist}
+\label{sec:orga6ad649}
+\begin{itemize}
+\item Complete the reading materials
+\begin{itemize}
+\item Learning outcome 3
+\end{itemize}
+\item Watch the video lectures
+\begin{itemize}
+\item Learning outcomes 1,2,3,4
+\end{itemize}
+\item Complete the assignment
+\begin{itemize}
+\item Learning outcomes 1,2,3,4
+\end{itemize}
+\item Contribute to the discussion
+\begin{itemize}
+\item Learning outcome 4
+\end{itemize}
+\end{itemize}
+
+\section*{Readings}
+\label{sec:org5a6db59}
+\begin{itemize}
+\item Expected Utility Theory (30 minutes)
+\begin{itemize}
+\item Frank, Robert. \emph{Microeconomics and Behavior}. McGraw-Hill Higher Education, 2014. ISBN 0077723759.
+\begin{itemize}
+\item Chapter 6, pages 178 to 187 only
+\end{itemize}
+\end{itemize}
+\end{itemize}
+
+\section*{Lectures}
+\label{sec:org9b6e406}
+\begin{itemize}
+\item Comparing distributions part I: Normative approach
+\item Comparing distributions part II: Axiomatic approach
+\item Example: Calculating the Gini index
+\end{itemize}
+
+\section*{Additional Resources}
+\label{sec:orgf349821}
+\begin{itemize}
+\item Comparing indices graphic (?)
+\end{itemize}
+
+\section*{Assignments}
+\label{sec:orgfafdc49}
+\begin{itemize}
+\item Lorenz and Gini (lorenz\(_{\text{gini.pdf}}\))
+\begin{itemize}
+\item 8 points, due Sunday evening at midnight
+\end{itemize}
+\end{itemize}
+
+\section*{Discussions}
+\label{sec:org59dc6df}
+\begin{itemize}
+\item 2 points, due Sunday evening at midnight
+\item Threaded
+\end{itemize}
+\emph{Write a paragraph in which you discuss which of the properties of inequality measures (see lecture I) you think are most important when comparing distributions.}
+
+\section*{Quizzes}
+\label{sec:org92b1276}
+\begin{itemize}
+\item None
+\end{itemize}
+\end{document}

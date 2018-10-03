@@ -1,0 +1,295 @@
+% Created 2018-09-30 Sun 21:17
+% Intended LaTeX compiler: pdflatex
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Fall 2018}
+\title{Normative Theory: Axiomatic Methods}
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\hypersetup{
+ pdfauthor={ECON 491: Economics of Inequality},
+ pdftitle={Normative Theory: Axiomatic Methods},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label={sec:org90a36b6}]{What is inequality?}
+\begin{itemize}
+\item We can use an inequality index to rank distributions
+\item There might be disagreements on what inequality means
+\item Different indices have different properties that we might agree on
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orge1f47ee}]{Positive vs normative}
+\begin{itemize}
+\item Much of economics can be broken down into \emph{normative} vs \emph{positive} analysis
+\item Positive claims can be verified, normative claims reflect values
+\item Positive claim: The Gini index for the US in 2016 was 0.45
+\item Normative claim: The Gini index for the US should be lower
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org2ffd847}]{Normative theory}
+\begin{itemize}
+\item Start with a set of values, then find the implications of those values
+\item Alternatively: Start with result, then see what kind of values we would need to have to make that result hold
+\item What sort of preferences might \emph{rationalize} certain statements about inequality?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgf320211}]{Axiomatic methods}
+\begin{itemize}
+\item It is common to disagree on which distributions have more inequality
+\item A possible solution is to consider a set of normative \emph{values} (axioms) that we think are important
+\item We can (hopefully) construct indices that reflect these values
+\item In general, there is no "best" set of axioms -- reasonable people can disagree!
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgdd59dc3}]{In-class exercise}
+\begin{itemize}
+\item Take a few minutes to reflect on your own personal values about what inequality means to you
+\item Use those values to create a rule that can be used to compare any two distributions of income
+\begin{itemize}
+\item Example rule: Inequality is lower in a distribution where the gap between the richest and poorest person is smaller
+\end{itemize}
+\item Apply your rule to each of the following examples:
+\end{itemize}
+
+\begin{center}
+\begin{tabular}{rll}
+ & Distribution A & Distribution B\\
+\hline
+1. & (2, 5, 9, 20, 30) & (2, 6, 8, 20, 30)\\
+2. & (2, 5, 9, 20, 30) & (2, 6, 9, 19, 30)\\
+3. & (10, 10, 10, 10, 30) & (10, 10, 10, 20, 20)\\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label={sec:org3cc34da}]{Common inequality axioms}
+\begin{itemize}
+\item Pigou-Dalton principle of transfers
+\item Symmetry
+\item Population invariance
+\item Scale invariance
+\item Transfer sensitivity
+\item Subgroup consistency
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}[label={sec:orgdb514b7}]{Pigou-Dalton principle of transfers}
+\begin{itemize}
+\item Suppose we have a distribution \(x\)
+\item We take some income from a relatively wealthy person \(i\) and give it to a relatively poor person \(k\), where \(i>k\)
+\begin{itemize}
+\item This is called a \alert{progressive transfer}
+\end{itemize}
+\item Call the new distribution \(x'\)
+\item The Pigou-Dalton transfer principle says \(I(x) > I(x')\)
+\begin{itemize}
+\item Progressive transfers reduce inequality
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org2dd2e6e}]{Examples}
+Progressive transfers from A to B:
+
+\begin{center}
+\begin{tabular}{ll}
+Distribution A & Distribution B\\
+\hline
+\((2,5,9,20,30)\) & \((2,6,8,20,30)\)\\
+\((2,5,9,20,30)\) & \((3,5,9,20,29)\)\\
+\((2,5,9,20,30)\) & \((2,6,9,20,29)\)\\
+\((10,10,10,10,30)\) & \((10,10,10,20,20)\)\\
+\((2,5,9,20,30)\) & \((2,6,9,19,30)\)\\
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item Column B distributions are formed by a progressive transfer of column A distributions
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgb2255ba}]{How important is the Pigou-Dalton principle of transfers?}
+\begin{itemize}
+\item Amiel and Cowell (2001) perform an experiment where they asked participants to rank these distributions in terms of inequality
+\item 1,153 participants
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgf5097d8}]{Amiel and Cowell (2001)}
+Which distribution is more unequal?
+\begin{center}
+\includegraphics[width=0.5\textwidth]{./img/amielcowell.png}
+\end{center}
+\end{frame}
+
+\begin{frame}[label={sec:org8a638d1}]{Symmetry}
+\begin{itemize}
+\item Permutations of the same distribution have the same inequality
+\item The inequality measure is anonymous: an individual's index doesn't matter (only income matters)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orge74e1fa}]{Population invariance}
+\begin{itemize}
+\item The size of the population shouldn't impact our inequality index
+\item If we make an identical clone of everyone and add them to our distribution, our inequality index will remain unchanged
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org396b3bd}]{Scale invariance}
+\begin{itemize}
+\item The inequality index is not sensitive to scaling of income
+\item If we change the currency that everyone is paid (dollars to euros, for instance), then inequality remains unchanged
+\item With scale invariance, we don't have to worry about inflation or purchasing power of currency
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org13f752c}]{Transfer sensitivity}
+\begin{itemize}
+\item Consider a transfer between two poor people (the relatively richer of the two gives to the relatively poorer)
+\item Now consider the \emph{same} transfer between two rich people
+\begin{itemize}
+\item For the rich people, the transfer accounts for less of a percentage of their income
+\end{itemize}
+\item Transfer sensitivity says an index should reflect this difference
+\item Inequality at the bottom of the distribution is weighted more heavily
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org9c7ea0d}]{Subgroup consistency}
+\begin{itemize}
+\item Partition the distribution into disjoint subgroups
+\item If the inequality in one subgroup goes up and remains the same in all others, then the inequality of the entire population must go up
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org1a6909f}]{Gini coefficient}
+$$I_G(x) = \dfrac{1}{2N^2\mu} \sum_{i=1}^N\sum_{j=1}^N |x_i - x_j|$$
+\begin{itemize}
+\item The Gini index has the following properties:
+\begin{itemize}
+\item Principle of transfers
+\item Symmetry
+\item Population invariance
+\item Scale invariance
+\end{itemize}
+\item The Gini does \emph{not} satisfy:
+\begin{itemize}
+\item Transfer sensitivity
+\item Subgroup consistency
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org98bc61c}]{Quantile ratio}
+\begin{itemize}
+\item The quantile ratio has the following properties:
+\begin{itemize}
+\item Symmetry
+\item Population invariance
+\item Scale invariance
+\end{itemize}
+\item The quantile ratio does \emph{not} satisfy:
+\begin{itemize}
+\item Principle of transfers
+\item Transfer sensitivity
+\item Subgroup consistency
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org53dd028}]{Principle of transfers example}
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+\(x:\) & 2 & 5 & 9 & 20 & 30\\
+\(x':\) & 2 & 4 & 9 & 20 & 31\\
+Percentile: & 20 & 40 & 60 & 80 & 100\\
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item \(I_{80/20}(x) = 20/2 = 10\)
+\item \(I_{80/20}(x') = 20/2 = 10\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgf0a86d3}]{Atkinson measure}
+$$I_A(x, \epsilon) = 1 - \left(\dfrac{1}{N}\sum_{i=1}^N\left(\dfrac{x_i}{\mu}\right)^{1-\epsilon}\right)^{\frac{1}{1-\epsilon}}$$
+
+\begin{itemize}
+\item The Atkinson measure satisfies all 6 of our properties!
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}[label={sec:org3a77cd1}]{Theil Index}
+$$I_T(x) = \dfrac{1}{N}\sum_{i=1}^N\dfrac{x_i}{\mu}\ln\left(\dfrac{x_i}{\mu}\right)$$
+
+\begin{itemize}
+\item The Theil measure also satisfies all 6 of our properties!
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org5ba93f4}]{Index pros and cons}
+\begin{itemize}
+\item Gini:
+\begin{itemize}
+\item Pros: Commonly used, easy to interpret in terms of Lorenz curves
+\item Cons: Does not satisfy transfer sensitivity or subgroup consistency
+\end{itemize}
+\item Quantile ratio:
+\begin{itemize}
+\item Pros: Very easy to calculate, very easy to interpret
+\item Cons: Does not capture much information about the distribution, does not satisfy Pigou-Dalton
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org8df6836}]{Index pros and cons, continued}
+\begin{itemize}
+\item Atkinson:
+\begin{itemize}
+\item Pros: Satisfies all properties, has important normative interpretation (we'll see this later)
+\item Cons: Difficult to interpret, depends on normative parameter
+\end{itemize}
+\item Theil:
+\begin{itemize}
+\item Pros: Satisfies all properties
+\item Cons: Difficult to interpret, can be greater than 1, normative properties not clear
+\end{itemize}
+\end{itemize}
+\end{frame}
+\end{document}

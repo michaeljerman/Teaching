@@ -1,0 +1,170 @@
+% Created 2018-08-20 Mon 14:13
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\frenchspacing
+\author{Winter 2019}
+\date{ECON 491}
+\title{Week 1}
+\hypersetup{
+ pdfauthor={Winter 2019},
+ pdftitle={Week 1},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\section*{Weekly Overview}
+\label{sec:org186f279}
+Welcome to week 1! 
+
+Inequality is something we all think about, but the \emph{meaning} of inequality is often vague. To begin this class, we will think carefully about what we mean when we say "inequality," how we measure inequality, and how we can compare unequal distributions against each other. 
+
+To start, we will define the Lorenz curve, which will serve as the foundation of much of our theoretical investigation into inequality. The Lorenz curve is closely related to the most commonly used inequality metric, the \emph{Gini coefficient}. Using this basic measure, we will begin to analyze cross-country differences in inequality. Finally, we will begin to investigate some of the normative properties of inequality based on our prior beliefs and values.
+
+In this week's discussion, we will see that it can be difficult to agree with each other on what the word "inequality" even means. In the upcoming weeks we will think about this in more detail, but for this week focus on you intuition and prior knowledge on what inequality is.
+
+\section*{Learning Outcomes}
+\label{sec:org4b508a0}
+\begin{enumerate}
+\item Calculate and plot Lorenz curves
+\item Compare inequality across countries using the Gini coefficient
+\item Identify normative differences between different distributions of income
+
+\begin{itemize}
+\item Course-level Learning Outcomes:
+\begin{enumerate}
+\item Explain the differences between distributions using normative theory
+\item Examine the distribution of resources in the United States
+\end{enumerate}
+\end{itemize}
+\end{enumerate}
+
+
+\section*{To-Do Checklist}
+\label{sec:org41f5db5}
+\begin{itemize}
+\item Complete the reading materials (Learning outcome 1, 2, 3)
+\item Watch the videos lectures (Learning outcome 1)
+\item Complete the assignment \emph{Gini Coefficients by Country} (Learning outcome 2)
+\item Contribute to the discussions \emph{Introduce yourself} and \emph{Comparing income distributions} (Learning outcome 3)
+\item Complete the quiz (Learning outcome 1)
+\end{itemize}
+
+\section*{Readings}
+\label{sec:org6efd383}
+
+\begin{itemize}
+\item \href{https://www.theatlantic.com/magazine/archive/2006/09/the-height-of-inequality/305089/}{The Height of Inequality} (15 minutes)
+\begin{itemize}
+\item \url{https://www.theatlantic.com/magazine/archive/2006/09/the-height-of-inequality/305089/}
+\item \emph{It is often difficult to wrap our heads around the way in which income is distributed. This article summarizes a thought experiment called "Pen's Parade" that allows us to think about inequality in a more visceral way by relating the somewhat abstract idea of "income" to that of physical height. This formulation allows us to more easily see the extent to which resources are unequally distributed in modern society.}
+\end{itemize}
+\item \href{http://siteresources.worldbank.org/INTPA/Resources/429966-1259774805724/Poverty\_Inequality\_Handbook\_Ch06.pdf}{Handbook on Poverty and Inequality}, pages 101-110 only (30 minutes)
+\begin{itemize}
+\item \url{http://siteresources.worldbank.org/INTPA/Resources/429966-1259774805724/Poverty\_Inequality\_Handbook\_Ch06.pdf}
+\item \emph{A technical introduction to the Gini coefficient and other commonly used inequality measures. There are many ways to describe a distribution of resources, and each method has relative strengths and weaknesses (that we will explore to a greater extent next week). This chapter uses real-world data to show that inequality measures do not always agree with one another when comparing distributions. \textbf{Note:} There are a few complicated mathematical expressions in this reading. You do \textbf{not} need to memorize or study them closely. Focus instead on the intuition in the text.}
+\end{itemize}
+\end{itemize}
+
+\section*{Lectures}
+\label{sec:org226c10c}
+\begin{itemize}
+\item Lorenz curves 
+\begin{itemize}
+\item Student questions:
+\begin{enumerate}
+\item How do we calculate Lorenz curves?
+\item What is the relationship between the Lorenz curve and the Gini coefficient?
+\end{enumerate}
+\end{itemize}
+\end{itemize}
+
+\section*{Additional Resources}
+\label{sec:org6262792}
+\begin{itemize}
+\item None
+\end{itemize}
+
+\section*{Assignments}
+\label{sec:org78bb848}
+\begin{itemize}
+\item Comparing Inequality Across Countries (\texttt{week1\_assignment.pdf}). 3 points.
+\end{itemize}
+
+\section*{Discussions}
+\label{sec:org2937f34}
+\subsubsection*{1. Introduce yourself}
+\label{sec:org524346e}
+\begin{itemize}
+\item 2 points, due Sunday evening at midnight
+\item \emph{Take a few minutes to introduce yourself. What is your major? Where do you call home? Any interesting hobbies? Etc. Additionally, describe (in 2-3 sentences) your feelings about inequality. For example, is it something that you believe we should try to decrease, or is it something that is overblown in the media?}
+\end{itemize}
+\subsubsection*{2. Comparing income distributions}
+\label{sec:org8ce1c65}
+\begin{itemize}
+\item 2 points, due Sunday evening at midnight. Threaded, post before viewing peer comments
+\item \emph{Consider the following distributions of income for an "economy" with five people:}
+\begin{center}
+\begin{tabular}{r|ccccc}
+  \multicolumn{6}{c}{\textbf{Distribution A}} \\
+  & Obie & Rudy & Michael & Kitty & Llewelyn \\
+  \hline \\[-1em]
+  Income  & 2 & 5 & 9 & 20 & 30 \\
+  \multicolumn{6}{c}{} \\
+  \multicolumn{6}{c}{\textbf{Distribution B}} \\
+  & Obie & Rudy & Michael & Kitty & Llewelyn \\
+  \hline \\[-1em]
+  Income  & 2 & 6 & 8 & 20 & 30 \\[.1em]
+\end{tabular}
+\end{itemize}
+\end{center}
+\begin{enumerate}
+\item Choose the distribution that you believe has \emph{more} inequality, and briefly discuss why you chose that distribution.
+\item Suppose that you had to live in one of these economies, taking over the income of one of the five people. You don't know which person's income you will have, and after you choose a distribution you will be randomly assigned one of the incomes. Which economy (A or B) would you rather live in?
+\item After posting, comment on at least one other person's post, discussing why you agree or disagree with their answer to question 1 and their reasoning.
+\end{enumerate}
+
+\section*{Quizzes}
+\label{sec:orgcb978d9}
+\begin{itemize}
+\item Calculating Lorenz Curves. 3 points, due Sunday evening at midnight. Timed (10 minutes)
+\item \emph{Consider the following distribution of hourly income:}
+\end{itemize}
+\begin{center}
+\begin{tabular}{r|ccccc}
+  & Obie & Rudy & Michael & Kitty & Llewelyn \\
+    \hline \\[-1em]
+    \phantom{share} Income & 2 & 5 & 9 & 20 & 30 \\
+  \end{tabular}
+\end{center}    
+\emph{Calculate the cumulative income share for each person in the distribution.}
+\begin{center}
+\begin{tabular}{r|ccccc}
+  & Obie & Rudy & Michael & Kitty & Llewelyn \\
+    \hline \\[-1em]
+    Cumulative \\ 
+income share & \underline{\phantom{200}} & 
+\underline{\phantom{200}} & 
+\underline{\phantom{200}} & 
+\underline{\phantom{200}} & 
+\underline{\phantom{200}}  \\
+  \end{tabular}
+\end{center}    
+\end{document}

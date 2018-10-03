@@ -1,0 +1,11 @@
+br <- function(y2){
+    (9-2*y2)/4
+}
+
+profit <- function(y1, y2){
+    Y <- y1 + y2
+    r <- (10-2*Y)*y1
+    c <- y1
+    p <- r - c
+    return(p)
+}

@@ -1,0 +1,75 @@
+% Created 2018-02-01 Thu 07:20
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\author{ECON 311}
+\date{\today}
+\title{Midterm Practice Questions}
+\hypersetup{
+ pdfauthor={ECON 311},
+ pdftitle={Midterm Practice Questions},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\begin{enumerate}
+\item Consider an economy that consists of just two goods, butter (\(b\)) and chocolate (\(c\)). The price of butter is \$2.00 per pound and the price of chocolate is \$6.00 per pound. A consumer in the economy has an income of \(m = 30\).
+\begin{enumerate}
+\item Write the equation for the budget line for this consumer.
+\item Rearrange the equation you wrote above to express \(b\) as a function of \(c\), \(b = f(c)\). What is the slope of this function? What is the economic interpretation of this slope?
+\item Plot the budget constraint graph where \(b\) is on the vertical axis and \(c\) is on the horizontal axis. Label the intercepts and identify the budget set.
+\end{enumerate}
+\item \emph{Rudy's Rice Shop} is a store that sells rice. Rudy prices the rice such that the first 10 pounds purchased cost \$2.00 per pound, and \$1.00 for each pound greater than 10. Assume that consumers are deciding between rice \(r\) and a composite good \(c\). Draw the budget line for a consumer with an income of \(m=30\) on a graph where \(c\) is on the vertical axis. Label the slope(s) and intercepts of the budget line.
+\item List the three "rationality" assumptions and the two assumptions necessary for "well-behaved" preferences. Briefly discuss (in no more than a paragraph or two) whether you think each of the assumptions is reasonable.
+\item A consumer has four consumption bundles available to them, labeled \$W, X, Y,\$ and \(Z\). The consumer has the following preferences over these bundles:
+\begin{enumerate}
+\item \(W \succ X\)
+\item \(X \succ Y\)
+\item \(Y \sim Z\)
+\item \(Z \succ W\)
+\end{enumerate}
+
+Are the consumer's preferences rational? Explain.
+\item For each of the following utility functions, find the marginal rate of substitution (MRS).
+\begin{enumerate}
+\item \(u(x_1, x_2) = x_1x_2\)
+\item \(u(x_1, x_2) = x_1^2x_2^3\)
+\item \(u(x_1, x_2) = x_1^{1/3}x_2^{2/3}\)
+\item \(u(x_1, x_2) = \dfrac{x_1}{x_2}\)
+\end{enumerate}
+\item Two consumers, Michael and Llewelyn, have preferences over grapes (\(g\)) and cheese (\(c\)). Michael's utility function is
+$$u_M(g, c) = gc,$$
+and Llewelyn's utility  is 
+$$u_L(g, c) = g^2c^2.$$
+Find the MRS for both Michael and Llewelyn. Do they have the same MRS? Explain.
+
+\item For each of the following consumer problems, (i) solve for the optimal bundle \((x_1,^*, x_2^*)\), and (ii) find the consumer's demand curve \(x_1 = x_1(p_1)\)
+\begin{enumerate}
+\item $$\max_{x_1, x_2} ~~x_1 x_2$$ 
+$$\mbox{subject to} ~~3x_1 + 2x_2\leq 25$$
+\end{enumerate}
+\begin{enumerate}
+\item $$\max_{x_1, x_2} ~~x_1^2 x_2^3$$
+$$\mbox{subject to} ~~2x_1 + x_2\leq 10$$
+\item $$\max_{x_1, x_2} ~~x_1^{1/3} x_2^{2/3}$$ 
+$$\mbox{subject to} ~~1.5x_1 + 5x_2\leq 43$$
+\end{enumerate}
+\item Suppose a consumer has preferences over a good \(x_1\) such that the good is normal when the consumer has an income less than 10, but the good becomes inferior when their income is more than 10. Using a diagram, show a set of indifference curves and optimal bundles that would give rise to this situation, and graphically derive the Engel curve for this consumer.
+\end{enumerate}
+\end{document}

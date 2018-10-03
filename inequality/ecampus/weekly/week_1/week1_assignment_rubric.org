@@ -1,0 +1,24 @@
+#+OPTIONS: toc:nil num:nil
+ 
+#+TITLE: ECON 491
+#+AUTHOR: Winter 2019
+#+DATE: Assignment 1: Comparing inequality across countries (rubric)
+
+#+latex_header: \usepackage{fullpage}
+#+latex_header: \frenchspacing
+
+
+1. (1 point)
+  - 1: Chose a year in the data set
+  - 0: Did not choose a year
+
+2. (1 point)
+  - 1: Correctly identified countries and/or regions with high inequality and low inequality
+  - 0.5: Identified just countries with high inequality or countries with low inequality -or- Identified incorrect countries
+  - 0: Did not identify any countries
+
+3. (1 point)
+  - 1: Correctly identified if inequality has increased or decreased in the United States
+  - 0.5: Incorrectly identified change in inequality
+  - 0: Did not answer question
+ 

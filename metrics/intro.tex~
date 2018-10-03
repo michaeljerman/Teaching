@@ -1,0 +1,245 @@
+% Created 2018-09-20 Thu 15:07
+% Intended LaTeX compiler: pdflatex
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usetheme{Boadilla}
+\author{Course Overview}
+\date{Fall 2018}
+\title{ECON 424: Introduction to Econometrics}
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\hypersetup{
+ pdfauthor={Course Overview},
+ pdftitle={ECON 424: Introduction to Econometrics},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label={sec:org6ad0ce0}]{The purpose of this course}
+\begin{itemize}
+\item Econometrics: Statistical analysis of data
+\item Why analyze data?
+\begin{itemize}
+\item Predict outcomes
+\item Test theories
+\item Analyze policies
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org0556cf1}]{Why study econometric?}
+A brief list of things you'll be able to do by the end of the course\ldots{}
+\end{frame}
+
+\begin{frame}[label={sec:orga86dcfa}]{Example 1}
+\begin{itemize}
+\item Is it worthwhile to obtain a college degree?
+\item You are a high school senior.  You are deciding whether to attend college or invest the tuition money in the stock market.  Suppose you only care about financial returns.  How do you decide?
+\item Compare returns between each investment:
+\begin{itemize}
+\item Stocks:  7-8\% per year
+\item College:  ?
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org43e9a77}]{Example 1, continued}
+\begin{itemize}
+\item Estimate an equation using data and econometric analysis:
+\end{itemize}
+
+\begin{center}
+\begin{tabular}{llrll}
+log(wage) & = & 6.7 & + & 0.23 \texttimes{} college\\
+ &  & (0.02) &  & (0.03)\\
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item College graduates earn 23\% more per year than high school graduates.
+\item How might college and high school graduates differ besides their degree?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgfa659a6}]{Example 1, continued}
+\begin{itemize}
+\item Augment the equation to hold IQ and experience constant
+\end{itemize}
+
+\begin{center}
+\begin{tabular}{llrllllll}
+log(wage) & = & 5.9 & + & 0.19 \texttimes{} college & + & 0.01 \texttimes{} IQ & + & 0.01 \texttimes{} experience\\
+ &  & (0.11) &  & (0.03) &  & (0.001) &  & (0.003)\\
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item Holding IQ and experience constant, college graduates earn 19\% more per year than high school graduates
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org42533cb}]{Example 2}
+\begin{itemize}
+\item Designing an early-warning system for low GPA
+\item You are an OSU academic advisor.  You want to identify struggling students before they fail courses.  You decide to create a statistical model that predicts GPA.
+\item What observable factors predict GPA?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org2f62a7c}]{Example 2, continued}
+\begin{itemize}
+\item Use data on GPA and student characteristics to build a model:
+\end{itemize}
+
+\(GPA = \beta_0 + \beta_1 HSGPA + \beta_2 SAT + \beta_3 hrstudy + \beta_4STEM + \beta_5male\)
+\(\phantom{GPA} + \beta_5hrswork + \beta_7HHincome + \beta_8classyr + error\)
+\end{frame}
+
+\begin{frame}[label={sec:orgc1c9eb8}]{Example 2, continued}
+\begin{itemize}
+\item Then use the model to make predictions.
+\item For instance, what is predicted GPA for this student?
+\begin{itemize}
+\item High school GPA = 3.2
+\item SAT = 1620
+\item Hours study per week = 12
+\item STEM major
+\item Female
+\item Works 10 hours per week
+\item Family income = \$80,000
+\item Sophomore
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org18608d3}]{Syllabus overview}
+\begin{itemize}
+\item This is a \emph{hybrid} class.
+\item Half of the time normally reserved for class meetings is dedicated to online activities.
+\item We will use a “flipped classroom” approach
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org6bc9ab8}]{Syllabus overview, continued}
+Class time is for:
+\begin{itemize}
+\item Explaining difficult concepts and how they fit together
+\item Practicing problems
+\item Asking and answering questions
+\item Completing lab exercises
+\item Taking exams
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org2315b5e}]{Syllabus overview, continued}
+Online activities are for:
+\begin{itemize}
+\item Introducing course concepts (in video, audio, or printed form)
+\item Ensuring comprehension of online content
+\item Practice and diagnostic problems
+\item A reference for reviewing course material and solidifying understanding
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org7fda3c2}]{Why use a hybrid approach?}
+The course material is challenging.  A hybrid structure offers advantages for learning it.
+\begin{enumerate}
+\item More ways to learn
+\begin{itemize}
+\item Book, lecture notes, videos, face-to-face
+\end{itemize}
+\item Practice, practice, practice
+\begin{itemize}
+\item Following a lecture is not enough!
+\end{itemize}
+\item Online material for repetition and review
+\end{enumerate}
+\end{frame}
+
+\begin{frame}[label={sec:orgce4fab7}]{The Weekly Plan}
+\begin{itemize}
+\item Before Monday, 4pm: 
+\begin{itemize}
+\item Watch video lectures attentively
+\item Read textbook material and lecture notes
+\end{itemize}
+\item Monday, 4pm: Meet in class
+\begin{itemize}
+\item Ask questions about material
+\item Practice problems
+\end{itemize}
+\item Before Wednesday, 4pm:
+\begin{itemize}
+\item Complete online homework
+\end{itemize}
+\item Wednesday, 4pm: Lab session
+\begin{itemize}
+\item Begin lab with instructor
+\item Finish lab outside class
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org2e4deeb}]{Course assignments and grades}
+\begin{itemize}
+\item Online homework (weekly, 25\%)
+\item Lab (weekly, 15\%)
+\item Attendance and participation (5\%)
+\item Midterm:  Monday, October 22 (25\%)
+\item Final:  Tuesday, December 4 (30\%)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orge2cc54e}]{How to succeed in this class}
+\begin{itemize}
+\item This course is tough (\emph{everyone} struggles with econometrics the first time they encounter it)
+\item But \emph{everyone} can succeed.
+\item “Natural” math or statistics ability isn’t required. Econometrics knowledge is like a muscle.  Practice, effort and perseverance are essential.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org82e3843}]{How to succeed in this class}
+\begin{itemize}
+\item Put in the time.
+\item Attending class and lab are not enough.
+\item Rule of thumb:  2-3 hours preparation for every class hour
+\begin{itemize}
+\item As a hybrid, “class” includes online activities (∼90 minutes)
+\end{itemize}
+\item Expect to spend about 4 hours each week in class, lab, and online activities.
+\item Expect to spend 2-3 times that amount studying and solving problems
+\item It will help to schedule the time you will spend on this class
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgd0bc04e}]{What to do next}
+\begin{enumerate}
+\item Get access to Mindtap course website and textbook (when available at the bookstore)
+\item Review the "Getting started" material in Canvas
+\item Complete Canvas Week 1 module
+\item Attend discussion session Monday
+\end{enumerate}
+\end{frame}
+\end{document}

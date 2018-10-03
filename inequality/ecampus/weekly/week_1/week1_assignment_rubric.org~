@@ -1,0 +1,22 @@
+#+OPTIONS: toc:nil num:nil
+ 
+#+TITLE: ECON 491
+#+AUTHOR: Winter 2019
+#+DATE: Assignment 1: Comparing inequality across countries
+
+#+latex_header: \usepackage{fullpage}
+#+latex_header: \frenchspacing
+
+* Purpose
+
+In this assignment you will investigate cross-country differences in the Gini index using the World Bank website.
+
+To begin, go the website http://databank.worldbank.org (Links to an external site.)Links to an external site.. Search for "gini index" and select "GINI Index (World Bank Estimate)", which should be the first search result listed.
+
+* Questions
+
+1. If you followed the above instructions, you should be on a web page with a table on the right-hand-side that lists countries and years. Each entry in the table is the Gini index for that country in the given year. You will see that for many of the country/years, there is no Gini index available. Scroll through the table, and choose a year that appears to have data for most of the countries in the data set.
+   
+2. On the left-hand-side of the screen you will see the parameters for the data displayed in the table to the right. Click the arrow next to the "Time" heading to expand that section. Click on the boxes next to the years to unselect all of the years except for the year you chose in the previous question. Click the "Apply Changes" button on the right to save your selection. Finally, click the "Map" button above the table on the right. According to the map, which countries/regions appear to have the highest inequality? Which countries/regions appear to have the lowest inequality?
+  
+3. Click the "Table" button above the map to return to the data table. In the "Time" section on the left, select all available years (the button that looks like a check-box will automatically select all of the years). Next, click the arrow next to the "Country" section on the left, and unselect all countries except for the United States. Click "Apply Changes" to view the data. How has inequality changed in the United States over time, according to the Gini coefficient? Does inequality appear to be getting better or getting worse?

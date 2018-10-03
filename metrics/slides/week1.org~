@@ -1,0 +1,45 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt, t] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: ECON 424: Introduction to Econometrics
+#+AUTHOR: Week 1
+#+DATE: Fall 2018 
+
+* Question 1
+
+We observe that students who attend every lecture earn higher grades than their classmates who miss class. 
+
+- Can we conclude that going to class improves your grade?
+
+* Question 1
+
+We observe that students who attend every lecture earn higher grades than their classmates who miss class. 
+
+- How can we find the causal effect of attendance on grades?
+
+* Question 2
+
+\begin{center}
+\begin{tabular}{r|ccc}
+X & 0 & 1 & 2 \\
+\hline 
+Pr(X) & $\frac{5}{12}$ & $\frac{1}{2}$ & $\frac{1}{12}$ 
+\end{tabular}
+\end{center}
+
+
+
+
+

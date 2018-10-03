@@ -1,0 +1,449 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries Economics 311}{\bfseries Midterm Exam}{\bfseries February 1, 2016}
+\runningheader{\bfseries Economics 311}{\bfseries Midterm Exam}{\bfseries February 1, 2016}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em]
+Write your name in the space provided below. \\[.5em] There are 20 multiple choice questions worth 2 points each and 4 long-answer questions worth 20 points each. You will have until 11:50AM to complete the exam, which translates to a little more than 1 point per minute. It is likely that you will run out of time, so budget accordingly. \\[.5em] You are allowed a non-graphing calculator only. }}}
+\end{center}
+
+\vspace{\stretch{1}}
+
+\centering \makebox[.7\textwidth]{Name:\enspace\hrulefill}
+
+
+\vspace{\stretch{1}}
+
+\centering \makebox[.2\textwidth]{Score:\enspace\hrulefill /120}
+
+\newpage
+
+
+
+\fbox{\parbox{5.5in}{\centering \textbf{PART I: MULTIPLE CHOICE QUESTIONS} \\ Mark the circle that corresponds to the correct answer. There is only 1 correct answer per question. Each question is worth 2 points.}}
+
+\begin{questions}
+	
+	\question[2] Consider the following diagram that represents an agent's optimal choices for two different budget constraints:
+	
+	\begin{center}
+		\includegraphics[]{images/giffen.png}
+	\end{center}
+	
+	Which of the following is true? (choose the \textit{best} answer).
+	
+	\begin{checkboxes}
+		\choice $x$ is a normal good
+		\choice $x$ is an inferior good
+		\choice $x$ is a Giffen good
+		\choice $x$ is normal and a Giffen good
+		\choice $x$ is inferior and a Giffen good
+	\end{checkboxes}
+	
+	\question[2] Suppose the interest rate is $r=0.05$. What is the slope of the intertemporal budget constraint?
+	\begin{checkboxes}
+		\choice $0.05$
+		\choice $-0.05$
+		\choice $1.05$
+		\choice $-1.05$
+		\choice There is not enough information to answer this question
+	\end{checkboxes}
+	
+	\question[2] The marginal rate of substitution (MRS) tells us:
+	
+	\begin{checkboxes}
+		\choice The opportunity cost of trading $x_1$ for $x_2$
+		\choice The additional utility derived from a change in $x_1$ or $x_2$
+		\choice The change in quantity demanded that results from a small change in income $m$
+		\choice The rate at which the agent is willing to trade $x_1$ for $x_2$
+		\choice The maximum amount of $x_1$ and $x_2$ that the agent can afford
+	\end{checkboxes}
+	
+	\question[2] True or false: In the rational choice model, agents form preferences \textit{after} they have observed market prices.
+	
+	\begin{checkboxes}
+		\choice True
+		\choice False
+	\end{checkboxes}
+	
+	
+	\question[2] ``Neither a borrower nor a lender be'' is the advice given to Laertes by his father Polonius (\textit{Hamlet}, act 1 scene 3). Suppose Laertes takes his father's advice and does not borrow or save any money today. Which point on the intertemporal budget constraint will Laertes choose?
+	
+	\begin{center}
+		\includegraphics[]{images/laertes.png}
+	\end{center}
+	
+	\begin{checkboxes}
+		\choice A
+		\choice B
+		\choice C
+		\choice D
+		\choice E
+	\end{checkboxes}
+	
+
+	
+	\question[2] Supply and demand for a good are given by the following equations:
+	\begin{align*}
+		Q^d &= 50 - 5p \\
+		Q^s &= 2p + 8
+	\end{align*}
+	What is the equilibrium quantity bought and sold in this market?
+	
+	\begin{checkboxes}
+		\choice 6
+		\choice 20
+		\choice 10
+		\choice 50
+		\choice 14
+	\end{checkboxes}
+	
+	\newpage
+	
+	\question[2] True of false: If a consumer is consuming exactly two goods and they are always spending all of their money, then both goods \textit{cannot} be inferior.
+	\begin{checkboxes}
+		\choice True
+		\choice False
+	\end{checkboxes}
+	
+	\question[2] Supply and demand for a good are given by the following equations:
+	\begin{align*}
+	Q^d &= 50 - 5p \\
+	Q^s &= 2p + 8
+	\end{align*}
+	The government institutes a price ceiling of $\overline{p} = 3$. What quantity is transacted in the market?
+	
+	\begin{checkboxes}
+		\choice 6
+		\choice 20
+		\choice 10
+		\choice 50
+		\choice 14
+	\end{checkboxes}
+
+	
+	\question[2] Suppose we plot a budget constraint for two goods $x_1$ and $x_2$ in the usual way, with $x_1$ on the horizontal axis and $x_2$ on the vertical axis. What is the slope of the budget constraint?
+	
+	\begin{checkboxes}
+		\choice $-\frac{p_1}{p_2}$
+		\choice $\frac{p_1}{p_2}$
+		\choice $-\frac{p_2}{p_1}$
+		\choice $\frac{p_2}{p_1}$
+		\choice $\frac{m}{p_2}$
+	\end{checkboxes}
+	
+	\question[2] Michael and Rudy each have preferences over cats $c$ and dogs $d$. Michael's preferences are represented by the function $u^M(c,d) = c^2d^2$ and Rudy's preferences are represented by the function $u^R(c,d) = ln(cd)$. Who prefers the bundle $(c,d) = (1,1)$ more?
+	\begin{checkboxes}
+		\choice Michael
+		\choice Rudy
+		\choice Their preference is the same
+		\choice There is not enough information to answer this question.
+	\end{checkboxes}
+	
+	\newpage
+	
+	\question[2] The shaded are below represents an agent's feasible set. 
+	
+		\begin{center}
+			\includegraphics[]{images/rationing.png}
+		\end{center}
+	
+	Which of the following best describes the shape of set?
+	
+	\begin{checkboxes}
+		\choice $x$ is rationed in a way that consumers are unable to purchase quantities greater than $x1$
+		\choice There is a subsidy on $x$
+		\choice There is a tax on $x$
+		\choice The price of $x$ decreases when a quantity greater than $x1$ is purchased (quantity pricing)
+		\choice $x$ and $c$ are substitutes
+	\end{checkboxes}
+	
+	\question[2] Michael's preferences over apples $a$, bananas $b$, and oranges $o$ are given by:
+	
+	\begin{align*}
+		a \succ b \\
+		b \succ o \\
+		o \succ a
+	\end{align*}
+	
+	Which preference assumption does \textit{not} hold?
+	
+	\begin{checkboxes}
+		\choice Convexity
+		\choice Transitivity 
+		\choice Monotonicity
+		\choice Completeness
+		\choice Linearity
+	\end{checkboxes}
+	
+	\newpage
+	
+	\question[2] The following diagram shows three indifference curves for a consumer:
+	
+			\begin{center}
+				\includegraphics[]{images/satiated.png}
+			\end{center}
+	
+	What can we say about this consumer?
+	
+	\begin{checkboxes}
+		\choice Their preferences are monotonic
+		\choice Their preferences are satiated 
+		\choice $x$ and $y$ are perfect complements
+		\choice $x$ and $y$ are perfect substitutes
+		\choice Their preferences are not convex
+	\end{checkboxes}
+	
+	\question[2] The following diagram shows three indifference curves for a consumer:
+	
+	\begin{center}
+		\includegraphics[]{images/nonconves.png}
+	\end{center}
+	
+	What can we say about this consumer's preferences?
+	
+	\begin{checkboxes}
+		\choice They are \textit{not} convex
+		\choice They are satiated 
+		\choice They are well-behaved
+		\choice They are \textit{not} monotonic
+		\choice They are irrational
+	\end{checkboxes}
+	
+	\question[2] The following diagram shows three indifference curves and a budget constraint for a consumer:
+	
+	\begin{center}
+		\includegraphics[]{images/corner.png}
+	\end{center}
+	
+	What amount of $x$ will the agent consume?
+	
+	\begin{checkboxes}
+		\choice 0
+		\choice 1
+		\choice 2
+		\choice 3
+		\choice 4
+	\end{checkboxes}
+	
+	\question[2] Michael's brother Ryan is expecting to make $\$2,200$ next month. If the monthly interest rate is $10\%$, what is Ryan's present value of next month's income?
+	\begin{checkboxes}
+		\choice $\$2,420$
+		\choice $\$2,100$
+		\choice $\$1,980$
+		\CorrectChoice $\$2,000$
+		\choice $\$1,850$
+	\end{checkboxes}
+	
+\newpage
+	
+	\question[2] Consider an agent with preferences represented by the utility function $u(x_1,x_2)$. What is the economic interpretation of the function $u_1(x_1,x_2)$?
+	\begin{checkboxes}
+		\choice The amount utility changes as a result of a change in income
+		\choice The change in utility that results from a small change in the quantity of $x_1$ consumed
+		\choice How much the agent prefers $x_1$ to $x_2$
+		\choice How much the agent prefers $x_1$ to all other goods
+		\choice The amount of good $x_1$ the agent is willing to give up for a unit of good $x_2$
+	\end{checkboxes}
+	
+
+	
+	\question[2] Michael has preferences over baseball $b$ and football $f$ that can be represented by the utility function $u^M(b, f) = b^{1/2}f^{3} + e^{bf}$. Given prices and income, Michael chooses to consume the bundle $(b^*, f^*) = (10,1)$. Ryan also has preferences over baseball and football and has a utility representation of $u^R(b,f) = \ln\left(b^{1/2}f^{3} + e^{bf}\right) = \ln(u^M(b,f))$. If Michael and Ryan have the same income, what is Ryan's optimal level of consumption?
+	\begin{checkboxes}
+		\choice $(\ln(10), \ln(1))$
+		\choice $(10, 1)$
+		\choice $\ln(10, 1)$
+		\choice $(e^{10}, e^1)$
+		\choice There is not enough information to answer this question.
+	\end{checkboxes}
+	
+	\question[2] An agent has preferences over three goods, $x_1$, $x_2$, and $x_3$. The agent has income $M = 77$ and observes prices $p_1 = 3$, $p_2 = 2.5$, and $p_3 = 15$. What is the agent's budget constraint?
+	\begin{checkboxes}
+		\choice $3x_1 + 2.5x_2 = 77$
+		\choice $3x_1 + 2.5x_2 + 15x_3 = 77$
+		\choice $3x_1 + 2.5x_2 = \dfrac{77}{15}$
+		\choice $3x_1 + 15x_3 = 77$
+		\choice $3x_1 + 2.5x_2 = (77)(15)$
+	\end{checkboxes}
+	
+	\question[2]Suppose a consumer always consumes 2 spoons of sugar with each cup of coffee. If the price of sugar is $\$0.10$ per spoonful and the price of coffee is $\$1.00$ per cup and the consumer has $\$6$, how many cups of coffee with they want to purchase?
+	\begin{checkboxes}
+		\choice 2
+		\choice 3
+		\choice 5
+		\choice 6
+		\choice 8
+	\end{checkboxes}
+	
+
+		
+
+	
+	
+	
+\end{questions}
+
+\pagebreak
+
+\fbox{\parbox{5.5in}{\centering \textbf{PART II: LONG ANSWER QUESTIONS} \\ Write the answer to each question in the space provided. Each question is worth 20 points.}}
+
+\begin{questions}
+	
+	\question[20] In the rational choice model we usually assume that preferences are rational and well-behaved. 
+	\begin{parts}
+		\part[5] List and define (in a sentence or two) the two rationality assumptions.
+
+		\vspace{\stretch{1}}
+		
+		\part[5] List and define (in a sentence or two) the two assumptions needed for preferences to be well-behaved. 
+		
+		\vspace{\stretch{1}}
+		
+		\newpage
+		\part[10] Explain why indifference curves cannot cross, assuming that preferences are rational and well-behaved.
+	
+		\vspace{\stretch{1}}
+	\end{parts}
+	
+	\newpage
+	
+	\question[20] On the homework we found the income and substitution effect graphically. In this problem you will replicate the same results mathematically. The consumer is maximizing the utility function 
+	
+	\[ u(x,y) = xy \]
+	
+	\begin{parts}
+		\part[3] Suppose $p_x = 9,~p_y=4,$ and $m=12$. Write down the consumer's constrained optimization problem.
+		
+		\vspace{\stretch{1}}	
+		
+		\part[3] Find the optimality condition for the problem in part (a).
+		
+		\vspace{\stretch{1}}
+		
+		\part[4] Using the optimality condition and the budget constraint, find the optimal quantity of $x$ that the agent consumes. 
+		
+		\vspace{\stretch{1}}
+		
+		\newpage
+		
+		\part[4] Now suppose prices and income change to $p_x = 3,~p_y=4,$ and $m=8$. What is the amount of $x$ that the agent will consume?
+		
+		\vspace{\stretch{1}}
+		
+		\part[3] The substitution effect of the price change is the difference between your answer to part (d) and part (c). If the \textit{total} change in demand is equal to $\frac{4}{3}$, what is the income effect of the price change?
+		
+		\vspace{\stretch{1}}
+		
+		\part[3] Is $x$ normal or inferior? Explain.
+		
+		\vspace{\stretch{1}}
+	
+	\end{parts}
+	
+	\newpage
+	
+	\question[20] In this problem we will derive a consumer's Engel curve. 
+	
+	Suppose an agent has preferences represented by the utility function 
+	
+	\[ u(x_1, x_2) = x_1^{2/3}x_2^{1/3} \]
+	
+	The price of $x_1$ is 8 and the price of $x_2$ is 2. 
+	
+	\begin{parts}
+		\part[3] Find the optimality condition for this problem.
+		
+		\vspace{\stretch{1}}
+		
+		\part[3] Write down the agent's budget constraint using the letter $m$ to denote income.
+		
+		\vspace{\stretch{1}}
+		
+		\part[4] Using the optimality condition and the budget constraint, find the consumer's optimal consumption of $x_1$ as a function of $m$.
+		
+		\vspace{\stretch{2}}
+		
+		\newpage
+		
+		\part[3] Find $x_1'(m)$, the derivative of the optimal choice $x_1$ with respect to $m$. 
+		
+		\vspace{\stretch{1}}
+		
+		\part[4] Is $x_1$ normal or inferior? Explain using your answer to part (d) above.
+		
+		\vspace{\stretch{1}}
+		
+		\part[3] Suppose $m=10$. Find the agent's optimal consumption of $x_2$.
+		
+		\vspace{\stretch{1}}
+		
+		\newpage
+		
+		
+		
+	\end{parts}
+	
+	\newpage
+	
+	\question[20] An agent's demand for good $x_1$ is given by the function
+	\[ x_1(p_1, p_2, m) = p_2m- p_1^2\]
+	where $p_1$ is the price of $x_1$, $p_2$ is the price of a different good $x_2$, and $m$ is income.
+	
+	\begin{parts}
+		\part[5] Is $x_1$ normal or inferior? How do you know?
+		
+		\vspace{\stretch{1}}
+		
+		\part[5] Define a Giffen good. Is $x_1$ a Giffen good? Explain.
+		
+		\vspace{\stretch{1}}
+		
+		\newpage
+		
+		\part[5] Are $x_1$ and $x_2$ complements or substitutes?
+		
+		\vspace{\stretch{1}}
+		
+		\part[5] The price elasticity of $x_1$ is defined as
+		\[ \dfrac{\partial x_1(p_1, p_2, m)}{\partial p_1} \cdot \dfrac{p_1}{x_1} \]
+		Find the price elasticity of $x_1$ if $p_1 = 2$, $p_2 = 1$, and $m=10$.
+		
+		\vspace{\stretch{1}}
+		
+	\end{parts}
+	
+	\end{questions}
+\newpage
+
+\fbox{\parbox{5.5in}{\centering \textbf{EXTRA CREDIT} \\ Up to 5 points available.}}
+
+\vspace{2em}
+
+\begin{questions}
+
+\question A profit-maximizing firm solves the following constrained-optimization problem:
+\begin{align*}
+	\min_{K, L} ~~& 2L + 5K \\
+	\text{subject to} ~~&K^{1/2}L^{1/2} = 50
+\end{align*}
+where $K$ and $L$ are the amount of capital and labor employed by the firm, respectively. Write down the Lagrangian function for this problem, $L(K, L, \lambda)$, and find all three of the partial derivatives.
+
+\end{questions}
+	
+
+	
+
+\end{document}

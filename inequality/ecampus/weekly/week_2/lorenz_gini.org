@@ -1,0 +1,41 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Lorenz Curves and the Gini Coefficient
+#+date: Winter 2018
+#+author: ECON 491
+
+In this assignment you will analyze the distribution of income in a fictitious economy using Lorenz curves and the Gini coefficient. There are five people in the economy: Obie, Rudy, Michael, Kitty, and Llewelyn. Their hourly incomes are as follows:
+
+\begin{center}
+  \begin{tabular}{r|ccccc}
+    \multicolumn{6}{c}{\textbf{Distribution A}} \\
+    & Obie & Michael & Llewelyn & Rudy & Kitty \\
+    \hline \\[-1em]
+    Income  & 8 & 10 & 12 & 30 & 40 \\
+    Percentile & 20 & 40 & 60 & 80 & 100 \\[1em]
+  \end{tabular}
+\end{center}
+
+1. Plot the Lorenz curve for this distribution. 
+2. Calculate the Gini coefficient for this distribution.
+3. Give an example of a /progressive transfer/ of income in this economy. How will the Gini coefficient be affected by this transfer? (You do not need to calculate the Gini coefficient again).
+4. In the lecture titled /Comparing distributions part II/, we saw that the Gini coefficient does not satisfy the property of /transfer sensitivity/. Using an example, show that this property does not hold for the Gini coefficient (use the distribution above as a starting point and consider two progressive transfers of equal size, then calculate the Gini coefficient for each new distribution).
+
+Now consider an alternative distribution of income in this economy:
+\begin{center}
+  \begin{tabular}{r|ccccc}
+    \multicolumn{6}{c}{\textbf{Distribution B}} \\
+    & Obie & Michael & Llewelyn & Rudy & Kitty \\
+    \hline \\[-1em]
+    Income  & 10 & 15 & 30 & 45 & 100 \\
+    Percentile & 20 & 40 & 60 & 80 & 100 \\[1em]
+  \end{tabular}
+\end{center}
+
+5. [@5] Plot the /Lorenz curves/ for both distribution A and distribution B. 
+6. Plot the /Generalized Lorenz curves/ for both distribution A and distribution B. 
+7. Can we use the /Atkinson theorem/ to compare these two distributions? Why or why not?
+8. Can we use the /Shorrocks theorem/ to compare these two distributions? Why or why not?
+
+
+

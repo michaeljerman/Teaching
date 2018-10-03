@@ -1,0 +1,91 @@
+% Created 2018-10-03 Wed 11:38
+\documentclass[presentation]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\usetheme{default}
+\author{ECON 311}
+\date{Solutions}
+\title{Homework 1}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+\begin{enumerate}
+\item Calculate the derivative of each of the following functions:
+\begin{enumerate}
+\item $f(x) = 3x^3$
+\begin{itemize}
+\item \emph{Solution:} $f'(x) = 9x^2$
+\end{itemize}
+\item $u(x) = x^2$
+\begin{itemize}
+\item \emph{Solution:} $u'(x) = 2x$
+\end{itemize}
+\item $f(L) = L$
+\begin{itemize}
+\item \emph{Solution:} $f'(L) = 1$
+\end{itemize}
+\item $y(p) = p^{1/2}$
+\begin{itemize}
+\item \emph{Solution:} $y'(p) = \dfrac{1}{2}p^{-1/2} = \dfrac{1}{\sqrt{p}}$
+\end{itemize}
+\item $g(z) = \frac{1}{3} z^{-2/5}$
+\begin{itemize}
+\item \emph{Solution:} $g'(z) = -\dfrac{2}{15} z^{-7/5}$
+\end{itemize}
+\end{enumerate}
+
+\item Calculate \alert{all} of the partial derivatives for each of the following functions:
+\begin{enumerate}
+\item $f(x,y) = 2x^4y^2$
+\begin{itemize}
+\item \emph{Solution:} $f_x(x,y) = 8x^3y^2$
+\item $f_y(x,y) = 4x^4y$
+\end{itemize}
+\item $u(x_1, x_2) = x_1^{1/3}x_2^{2/3}$
+\begin{itemize}
+\item \emph{Solution:} $u_1(x_1, x_2) = \dfrac{1}{3}x_1^{-2/3}x_2^{2/3} = \dfrac{1}{3}\left(\dfrac{x_2}{x_1}\right)^{2/3}$
+\item $u_2(x_1, x_2) = \dfrac{2}{3}x_1^{1/3}x_2^{-1/3} = \dfrac{2}{3}\left(\dfrac{x_1}{x_2}\right)^{1/3}$
+\end{itemize}
+\item $f(K,L) = K^2L^3$
+\begin{itemize}
+\item \emph{Solution:} $f_K(K,L) = 2KL^3$
+\item $f_L(K,L) = 3K^2L^2$
+\end{itemize}
+\item $z(q,w) = 3q^7 + 2w^{-1}$
+\begin{itemize}
+\item \emph{Solution:} $z_q(q,w) = 21q^6$
+\item $z_w(q,w) = -2w^{-2}$
+\end{itemize}
+\end{enumerate}
+
+\item The amount of coffee that Michael consumes each day (in ounces) is a function of the price $p$. The total quantity that he consumes is $D(p) = 10-2p$ (this is a \emph{demand function}). In words (not math), describe the meaning of the derivative of Michael's demand function.
+\begin{itemize}
+\item \emph{Solution:} The derivative of the demand function is the additional coffee that Michael will consume as a result of the price change. In this case, the derivative is negative (-2), so Michael will consume less coffee as the price increases.
+\end{itemize}
+
+\item The introductory physics course at Oregon State (PH 201) teaches Newtonian physics, first described by Isaac Newton in 1687. However, in the early 20th century Albert Einstein demonstrated that many predictions from Newtonian physics were false, and proposed an alternative theory that has been shown to be a more accurate description of real-world phenomena. Does this mean that Newtonian physics is wrong? Is it unscientific to use Newtonian physics, as in PH 201? Explain.
+\begin{itemize}
+\item \emph{Solution:} Models are collections of assumptions, and all assumptions are false. The false assumptions that define Newtonian physics are acceptable in a wide range of situations. The times when those assumptions are wrong are unlikely to occur in most day-to-day applications of the model. For example, the assumptions underlying Newtonian physics result in erroneous predictions when an object is moving at a velocity close the speed of light. But this isn't important when considering the behavior of objects that we encounter regularly, like automobiles, airplanes, baseballs, etc. Newtonian models are "good enough" to describe the behavior of these things.
+\end{itemize}
+\end{enumerate}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

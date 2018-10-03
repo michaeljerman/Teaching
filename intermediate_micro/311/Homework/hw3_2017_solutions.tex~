@@ -1,0 +1,93 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+\usepackage{multirow}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{}{}{}
+\runningheader{\bfseries Economics 311}{}{\bfseries Homework 3}
+\firstpagefooter{}{Page \thepage\ of \numpages}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\textbf{EC311 \\ Intermediate Microeconomics \\ Homework 3 \\ Due in class Wednesday, November 15\textsuperscript{th}}
+
+
+\bigskip
+
+    \fbox{\parbox{5.5in}{\centering \textit{Complete each of the problems on a separate sheet(s) of paper with your name and date on the top of the front page. The homework will be graded primarily on completeness and effort. Show your work -- answers with no support will be scored zero. I reserve the right to grade only a subset of the problems.} }}
+    
+\end{center}
+
+\begin{questions}
+
+\question A firm has the production function
+\[ f(K, L) = K^2L^{1/3} \]
+Suppose the price of labor is $w=10$, the price of capital is $r=5$, and the price of the output good is $p=1$.
+\begin{parts}
+\part Does the firm have increasing, decreasing, or constant returns to scale?
+\part Write down the ``firm's problem.''
+\part Suppose capital is fixed in the short-run at $\overline{K}=1$. Find the firm's short-run profit maximizing quantity of labor $L$, output $y$, and profits $\pi$. 
+\part What quantity will the firm produce in the long-run? (Hint: You do not need to calculate $L^*$ and $K^*$ to answer this question).
+\end{parts}
+
+
+\question Michael is the owner of a fast-food restaurant in Portland. Each week his restaurant produces cheeseburgers $c$ using workers $L$ (measured in worker-hours per week) and kitchen machines $K$ (toasters, grills, fryers, etc), measured similarly. The number of cheeseburgers that can be produced is constrained by the technology function 
+\[ c = 5 K^{1/3}L^{1/2}. \]
+Michael employs mostly high school students and is able to pay them the minimum wage of $w=\$9.25$ per hour. The rate at which his kitchen equipment depreciates is $r = \$3.00$ per hour, which is his rental rate of capital. Cheeseburgers sell for $\$8.00$ each.
+
+\begin{parts}
+	\part Does the cheeseburger production function exhibit constant, increasing, or decreasing returns to scale?
+	
+	\part Write down the restaurant's long run profit maximization problem.
+	
+	\part Find the optimal values of $K$ and $L$, the hours of capital and labor employed per week.
+	
+	\part How many cheeseburgers are sold each week? What are the restaurant's weekly profits?
+	
+	\part The State of Oregon has instituted a new minimum wage of $\$14.75$ in Portland. Suppose that his new wage rate is adopted immediately. In the short run, Michael's capital stock is fixed at the previous level of capital. How much labor will he now use? How many cheeseburgers are produced? What is the total profit?
+	
+	\part Now suppose that the state decides to implement the minimum wage slowly, over the period of many years (as is actually the case). Now Michael's decision is in the long run, so he is able to choose labor and capital optimally. How much labor will he choose in the long run? How many cheeseburgers are produced? What is the total profit?
+	
+	\part Given you answers above, should the state implement the new minimum wage immediately or phase it in slowly? Explain.
+	
+
+\end{parts}
+
+\newpage
+
+\question For each of the following cost functions, find an expression for:
+\begin{itemize}
+\item[]\begin{enumerate}
+\item[(i)] Variable cost, $c_v(y)$
+\item[(ii)] Fixed cost, $F$
+\item[(iii)] Average cost, $AC(y)$
+\item[(iv)] Average variable cost, $AVC(y)$
+\item[(v)] Average fixed cost, $AFC(y)$
+\item[(vi)] Marginal cost, $MC(y)$
+\end{enumerate}
+\end{itemize}
+
+\vspace{.5cm}
+
+\begin{parts}
+\item $c(y) = y^2 + 1$
+\item $c(y) = 3y^2 + 2y + 5$
+\item $c(y) = 4y^3 + 7y$
+\item $c(y) = 2y + 2$
+
+\end{parts}
+
+
+
+\end{questions}
+
+\end{document}
+

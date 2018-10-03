@@ -1,0 +1,68 @@
+% Created 2018-07-23 Mon 14:12
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\author{ECON 491}
+\date{\today}
+\title{Assignment 1}
+\hypersetup{
+ pdfauthor={ECON 491},
+ pdftitle={Assignment 1},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+In this assignment you will analyze the distribution of income in a fictitious economy using Lorenz curves and the Gini coefficient. There are five people in the economy: Obie, Rudy, Michael, Kitty, and Llewelyn. Their hourly incomes are as follows:
+
+\begin{center}
+  \begin{tabular}{r|ccccc}
+    \multicolumn{6}{c}{\textbf{Distribution A}} \\
+    & Obie & Michael & Llewelyn & Rudy & Kitty \\
+    \hline \\[-1em]
+    Income  & 8 & 10 & 12 & 30 & 40 \\
+    Percentile & 20 & 40 & 60 & 80 & 100 \\[1em]
+  \end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item Plot the Lorenz curve for this distribution.
+\item Calculate the Gini coefficient for this distribution.
+\item Give an example of a \emph{progressive transfer} of income in this economy. How will the Gini coefficient be affected by this transfer?
+\item In the lecture titled \emph{XXXX}, we saw that the Gini coefficient does not satisfy the property of \emph{transfer sensitivity}. Using an example, show that this property does not hold for the Gini coefficient (use the distribution above as a starting point and consider two progressive transfers of equal size, then calculate the Gini coefficient for each new distribution).
+\end{enumerate}
+
+Now consider an alternative distribution of income in this economy:
+\begin{center}
+  \begin{tabular}{r|ccccc}
+    \multicolumn{6}{c}{\textbf{Distribution B}} \\
+    & Obie & Michael & Llewelyn & Rudy & Kitty \\
+    \hline \\[-1em]
+    Income  & 10 & 15 & 30 & 45 & 100 \\
+    Percentile & 20 & 40 & 60 & 80 & 100 \\[1em]
+  \end{tabular}
+\end{center}
+
+\begin{enumerate}
+\setcounter{enumi}{4}
+\item Plot the \emph{Lorenz curves} for both distribution A and distribution B.
+\item Plot the \emph{Generalized Lorenz curves} for both distribution A and distribution B.
+\item Can we use the \emph{Atkinson theorem} to compare these two distributions? Why or why not?
+\item Can we use the \emph{Shorrocks theorem} to compare these two distributions? Why or why not?
+\end{enumerate}
+\end{document}

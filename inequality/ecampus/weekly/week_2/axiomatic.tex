@@ -1,0 +1,179 @@
+% Created 2018-08-10 Fri 14:07
+% Intended LaTeX compiler: pdflatex
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Week 2}
+\title{Comparing Distributions II: Axiomatic Approach}
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\hypersetup{
+ pdfauthor={ECON 491: Economics of Inequality},
+ pdftitle={Comparing Distributions II: Axiomatic Approach},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label={sec:orgb5cc990}]{}
+\alert{Notation}
+\begin{itemize}
+\item Suppose there are \(N\) people in the economy (for the US, \(N\approx 242,000,000\))
+\item Each person is (arbitrarily) assigned an index number \(i\) between 1 and \(N\)
+\item The income of person \(i\) is \(x_i\)
+\item Our income distribution is then a \alert{vector}
+\end{itemize}
+$$ x = (x_1, x_2, x_3, ..., x_N) $$
+\end{frame}
+
+\begin{frame}[label={sec:org2020a43}]{}
+\alert{Example}
+
+\begin{center}
+\begin{tabular}{rrrrr}
+Obie & Rudy & Michael & Kitty & Llewelyn\\
+\hline
+2 & 5 & 9 & 20 & 30\\
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item Income distribution:
+\end{itemize}
+$$ x = (2,5,9,20,30) $$
+\end{frame}
+
+\begin{frame}[label={sec:orgd28f320}]{}
+\alert{Inequality Indices}
+\begin{itemize}
+\item An inequality index is a function that maps from a vector (distribution) to a real number
+\end{itemize}
+$$ I = I(x) $$
+\begin{itemize}
+\item In other words, it's just a number!
+\item Allows us to rank distributions
+\item Higher numbers mean more inequality
+\item \(I=0\) means \(x_1 = x_2 = x_3 = ... = x_N\) (perfect equality)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgcab0bb8}]{}
+\alert{Index properties}
+\begin{itemize}
+\item It is common to disagree on which distributions have more inequality
+\item A possible solution is to consider a set of \emph{axioms} (normative values) that we think are important
+\begin{itemize}
+\item We can (hopefully) construct indices that reflect these values
+\item In general, there is no "best" set of values --- reasonable people can disagree!
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgdeb02b1}]{}
+\alert{Pigou-Dalton Principle of Transfers}
+\begin{itemize}
+\item Suppose we have a distribution \(x\)
+\item We take some income from a relatively wealthy person \(i\) and give it to a relatively poor person \(k\), where \(i>k\)
+\begin{itemize}
+\item This is called a \emph{progressive transfer}
+\end{itemize}
+\item Call the new distribution \(x'\)
+\item The Pigou-Dalton transfer principle says \$ I(x) > I(x') \$
+\item Inequality is higher before the transfer
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgfc21884}]{}
+\alert{Example}
+\begin{center}
+\begin{tabular}{lllllll}
+\(~x\) & \(=\) & \((2\), & \(~5\), & \(~9\), & \(~20\), & \(30)\)\\
+\(~\) &  &  &  &  &  & \\
+\(~\) &  &  &  &  &  & \\
+\(~\) &  &  &  &  &  & \\
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{l}
+\(~\)\\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label={sec:org6a8a5b1}]{}
+\alert{Example}
+\begin{center}
+\begin{tabular}{lllllll}
+\(~x\) & \(=\) & \((2\), & \(~5\), & \(~9\), & \(~20\), & \(30)\)\\
+ &  &  & \alert{+1} & \alert{-1} &  & \\
+\(~\) &  &  &  &  &  & \\
+\(~\) &  &  &  &  &  & \\
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{l}
+\(~\)\\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label={sec:org3659c4b}]{}
+\alert{Example}
+\begin{center}
+\begin{tabular}{lllllll}
+\(~x\) & \(=\) & \((2\), & \(~5\), & \(~9\), & \(~20\), & \(30)\)\\
+ &  &  & \alert{+1} & \alert{-1} &  & \\
+ &  &  & \(~\downarrow\) & \(~\downarrow\) &  & \\
+\(x'\) & \(=\) & \((2\), & \(~6\), & \(~8\), & \(~20\), & \(~30)\)\\
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{l}
+\(~\)\\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label={sec:org6887a99}]{}
+\alert{Example}
+\begin{center}
+\begin{tabular}{lllllll}
+\(~x\) & \(=\) & \((2\), & \(~5\), & \(~9\), & \(~20\), & \(30)\)\\
+ &  &  & \alert{+1} & \alert{-1} &  & \\
+ &  &  & \(~\downarrow\) & \(~\downarrow\) &  & \\
+\(x'\) & \(=\) & \((2\), & \(~6\), & \(~8\), & \(~20\), & \(~30)\)\\
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{l}
+Pigou-Dalton \(\Rightarrow~I(x) > I(x')\)\\
+\end{tabular}
+\end{center}
+\end{frame}
+\end{document}

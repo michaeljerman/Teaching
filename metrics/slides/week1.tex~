@@ -1,0 +1,114 @@
+% Created 2018-09-24 Mon 14:14
+% Intended LaTeX compiler: pdflatex
+\documentclass[10pt, t]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usetheme{Boadilla}
+\author{Week 1}
+\date{Fall 2018}
+\title{ECON 424: Introduction to Econometrics}
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\hypersetup{
+ pdfauthor={Week 1},
+ pdftitle={ECON 424: Introduction to Econometrics},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label={sec:org3938ba6}]{Question 1}
+We observe that students who attend every lecture earn higher grades than their classmates who miss class. 
+
+\begin{itemize}
+\item Can we conclude that going to class improves your grade?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org8f57b80}]{Question 1}
+We observe that students who attend every lecture earn higher grades than their classmates who miss class. 
+
+\begin{itemize}
+\item How can we find the causal effect of attendance on grades?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org906d604}]{Question 2}
+\begin{center}
+\begin{tabular}{r|ccc}
+X & 0 & 1 & 2 \\
+\hline 
+Pr(X) & $\frac{5}{12}$ & $\frac{1}{2}$ & $\frac{1}{12}$ 
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item (a) Find \(E(X)\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgba02f0a}]{Question 2}
+\begin{center}
+\begin{tabular}{r|ccc}
+X & 0 & 1 & 2 \\
+\hline 
+Pr(X) & $\frac{5}{12}$ & $\frac{1}{2}$ & $\frac{1}{12}$ 
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item (b) Find \(V(X)\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org2c3ec0f}]{Question 2}
+\begin{center}
+\begin{tabular}{r|ccc}
+X & 0 & 1 & 2 \\
+\hline 
+Pr(X) & $\frac{5}{12}$ & $\frac{1}{2}$ & $\frac{1}{12}$ 
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item (c) Find \(Pr(X\leq 1)\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org858060e}]{Question 3}
+The probability that Mr. Smith will sell his yacht at a profit of \$3,000 is \(\frac{1}{5}\), the probability that he will sell it at a profit of \$1,500 is \(\frac{3}{10}\), and the probability that he will break even is \(\frac{7}{20}\), and the probability that he will lose \$1,500 is \(\frac{3}{20}\). What is his expected profit?
+\end{frame}
+
+\begin{frame}[label={sec:org64a04db}]{Question 4}
+\begin{center}
+\begin{tabular}{c|cc}
+& \multicolumn{2}{c}{X} \\
+Y & -1 & 1 \\
+\hline \\[.2em]
+-1 & $\frac{1}{8}$ & $\frac{2}{5}$ \\[.2em]
+0 & 0 & $\frac{1}{4}$ \\[.2em]
+1 & $\frac{1}{8}$ & 0
+\end{tabular}
+\end{center}
+\end{frame}
+\end{document}

@@ -1,0 +1,83 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+\usepackage{multirow}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{}{}{}
+\runningheader{\bfseries Economics 311}{}{\bfseries Homework 4}
+\firstpagefooter{}{Page \thepage\ of \numpages}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\textbf{EC311 \\ Intermediate Microeconomics \\ Homework 4 \\ Due in class Wednesday, November 29\textsuperscript{th}}
+
+
+\bigskip
+
+    \fbox{\parbox{5.5in}{\centering \textit{Complete each of the problems on a separate sheet(s) of paper with your name and date on the top of the front page. The homework will be graded primarily on completeness and effort. Show your work -- answers with no support will be scored zero.} }}
+    
+\end{center}
+
+\begin{questions}
+\question Michael is hosting Thanksgiving dinner at his house this year. Based on the number of guests he expects to have, he must cook 20 pounds of food. In order to make that much food, he must employ various productive factors. In particular, he can bribe his family and friends to help out for $L$ hours and utilize his kitchen appliances (oven and stove) for $A$ hours (turkey and pie are cooked in the oven, while side dishes require more labor input to create). Labor and appliance hours create food according to the production function
+\[ F = 3A^{1/2}L^{1/2}, \] 
+where $F$ is the total amount of food produced (in pounds). 
+
+In order to induce family and friends to cook, he must pay them in the form of one beverage per hour (\$2.00 per hour). Appliance time requires electricity, and for each hour that an appliance is utilized it increases his electric bill by \$1.00. 
+\begin{parts}
+\part Write down Michael's cost function in terms of labor $L$ and appliance time $A$. 
+\part Find the cost-minimizing combination of labor $L$ and appliance time $A$ that Michael should utilize in order to produce $F=20$ pounds of food. 
+\part How much will it cost for Michael to produce 20 pounds of food?
+\part Now suppose Michael is uncertain about how many guests will show up at his house, and therefore doesn't know how much food to prepare. Solve Michael's cost minimization problem for some unknown quantity of food $F$. 
+\part Find Michael's cost function $c(F)$. If Michael's total budget is \$40, what is the most amount of food he can cook?
+\end{parts}
+
+
+
+\question Suppose a firm has the (short run) cost function 
+\[ c(y) = y^2 + 2y + 9. \]
+\begin{parts}
+\part Suppose the firm is in a perfectly competitive market.
+\begin{subparts}
+\subpart Derive the firm's average variable cost curve, average total cost curve, and marginal cost curve. Plot these functions on a graph and highlight the firm's short-run supply curve. (You can use a graphing calculator or Google to plot the AVC and MC curves, then copy them down and highlight the supply curve.)
+\subpart Suppose the market is at the long-run equilibrium price. What quantity does the firm produce? What is the long-run equilibrium price in this market? (\textit{Hint: Recall that $\frac{9}{y} = 9y^{-1}$}).
+\subpart Now suppose that there is a sudden increase in demand that raises the market price to $p=10$. How much does the firm produce at this price? what are the firm's profits?
+\subpart Use a diagram to explain what will happen to the long run equilibrium price and profits if the demand curve remains at this new level.
+\end{subparts}
+
+\part Now suppose the firm is a monopolist. Market demand is 
+\[ D(p) = 50 - 3p \]
+\begin{subparts}
+\subpart Find the inverse demand function $p(y) = D^{-1}(y)$.
+\subpart Find the expression for the firm's total revenue function $r(y)$. 
+\subpart Find $r'(y)$ and $c'(y)$. What is the firm's profit maximization condition?
+\subpart Find the profit maximizing quantity and price. What are the firm's profits?
+\end{subparts}
+
+\end{parts}
+
+\question (\textbf{Optional: 15 points extra credit possible}) Two firms are engaged in Cournot competition. Their best response functions are given by
+\begin{align*}
+y_1(y_2) &= 10 - \frac{y_2}{3} \\
+y_2(y_1) &= 15 - \frac{y_1}{2}
+\end{align*}
+\begin{parts}
+\part Suppose firm 1 is producing 10 units of output ($y_1 = 10$). If firm 2 is profit maximizing, what level of output should the choose?
+\part What is the Nash equilibrium quantity for each firm?
+\part Suppose both firms are producing at their Nash equilibrium quantities. If firm 1 were to unilaterally decide to increase production, what would happen to their profits? Why?
+\end{parts}
+
+
+
+\end{questions}
+
+\end{document}
+

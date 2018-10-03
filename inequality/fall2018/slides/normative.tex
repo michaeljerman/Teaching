@@ -1,0 +1,321 @@
+% Created 2018-10-03 Wed 07:24
+% Intended LaTeX compiler: pdflatex
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Fall 2018}
+\title{Normative Theory}
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\hypersetup{
+ pdfauthor={ECON 491: Economics of Inequality},
+ pdftitle={Normative Theory},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label={sec:org475a94b}]{Economic agents}
+\begin{itemize}
+\item We assume people derive utility from their consumption of goods and services
+\item The more goods and services people are able to choose from, the better off they are
+\item Additional income increases the choice set, more goods and services available to consume
+\item Income creates \emph{indirect} utility
+\item \(u(x_i)\) is the indirect utility derived from an income of \(x_i\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org5716872}]{Utility and social well-being}
+\begin{itemize}
+\item Idea: Since utility measures well-being, can we use it to compare income distributions?
+\item Can the utility of individuals within the income distribution help inform which distributions are preferable?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org1929adb}]{Diminishing marginal utility of income}
+\begin{itemize}
+\item Our enjoyment of additional income gets lower as our income gets higher
+\item I'd be extremely happy if someone gave me \$100 -- Mark Zuckerberg probably wouldn't care very much
+\item We should weigh lower incomes more heavily than higher incomes
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgd00ba13}]{Utilitarianism}
+\begin{itemize}
+\item The optimal distribution of income may be achieved by maximizing aggregate utility
+\item Same as equating marginal utility for each person
+\item Each additional unit of income will go to the person who will "enjoy" it the most
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org287e087}]{Problems}
+\begin{itemize}
+\item Utility functions are not unique (ECON 311). Which do we choose?
+\item People can have vastly different marginal utilities of income
+\item Sen: Consider a person who experiences a physical disability. They will derive less utility from a given level of income, since they have fewer opportunities to spend that money
+\item Compare that person to a "pleasure-wizard" who derives large satisfaction from small increases in income
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org44134aa}]{Social welfare}
+\begin{itemize}
+\item Utility only measures well being from your own income
+\item People care about the income of other people
+\item We can capture this with a \emph{social welfare function}
+\item A SWF is like a utility function for society as a whole
+\item Rather than think of the utility derived from one income, we think of the total utility that is gained from everyone at all points in the distribution
+\end{itemize}
+
+$$W(x) = W(x_1, x_2, ... , x_N)$$
+\end{frame}
+
+\begin{frame}[label={sec:orgda2c119}]{Rawlsian SWF interpretation}
+\begin{itemize}
+\item John Rawls (1971): Think about distributions from behind a "veil of ignorance"
+\item Before you are born, you get to choose which society you live in
+\item You have an equal chance of being born anywhere within that society
+\item Societies with high inequality mean that there is a higher risk of being poor
+\item The SWF is therefore just a measure of \emph{risk-aversion} -- how much of a gamble are you willing to take?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org35ae06c}]{Von-Neumann-Morgenstern Utility}
+\begin{itemize}
+\item People have preferences over outcomes that occur probabilistically
+\item With certain assumptions on preferences (similar to 311 rationality assumptions), we can order preferences over risk
+\end{itemize}
+
+$$U(x, p) = p_1u(x_1) + p_2u(x_2) + ... + p_Nu(x_N)$$
+\end{frame}
+
+\begin{frame}[label={sec:orgca927a2}]{Risk aversion}
+\begin{itemize}
+\item Agents are \emph{risk averse} if they are willing to take an expected loss to avoid uncertainty
+\item This occurs whenever agents have diminishing marginal utility of income
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org926255d}]{CRRA Utility}
+\begin{itemize}
+\item If an agent's risk aversion is constant for any level of income, then we say that they have \alert{constant relative risk aversion}
+\item Utility can be represented as
+\end{itemize}
+
+$$u(y) = \frac{y^{1-\epsilon}}{1-\epsilon}$$
+
+\begin{itemize}
+\item \(\epsilon\) is the amount of risk aversion
+\item This is the \emph{same} \(\epsilon\) from the Atkinson measure!
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org044ca43}]{Atkinson measure, revisited}
+$$I_A(x, \epsilon) = 1 - \left(\dfrac{1}{N}\sum_{i=1}^N\left(\dfrac{x_i}{\mu}\right)^{1-\epsilon}\right)^{\frac{1}{1-\epsilon}}$$
+
+\begin{itemize}
+\item A person with CRRA utility (given \(\epsilon\)) will always prefer a distribution with a lower Atkinson index!
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orga4c733c}]{Inequality aversion}
+Another way to interpret \(\epsilon\):
+\begin{itemize}
+\item Imagine we are going to transfer \$100 from a rich person to a poor person
+\item We put the money (coins) in a bucket to bring to the poor person
+\item The bucket has a hole, and the money slowly falls out in transit
+\item How much money are we prepared to lose before we decide not to go through with the transfer?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orge2cabb9}]{Leaky bucket interpretation}
+Distribution A 
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+\(x:\) & 2 & 5 & 9 & 20 & 30\\
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item Take 10 from E to give to A, but we lose \(\delta\times 10\) along the way:
+\end{itemize}
+
+Distribution B 
+\begin{center}
+\begin{tabular}{llrrrl}
+ & A & B & C & D & E\\
+\hline
+\(x':\) & \(2+(10-\delta\times 10)\) & 5 & 9 & 20 & \(30-10\)\\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label={sec:orgace83a2}]{Leaky bucket interpretation}
+\begin{itemize}
+\item \(\delta = 0\): Person A gets all of the transfer
+\item \(\delta = 1\): Person A gets none of the transfer
+\item What is the highest value of \(\delta\) that we are willing to have?
+\item \(\delta\) is our measure of \emph{inequality aversion}
+\begin{itemize}
+\item \(\epsilon = \frac{1}{2\delta}\)
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org0c03a9f}]{}
+\begin{center}
+\includegraphics[width=.9\linewidth]{./img/atkinson1970.png}
+\end{center}
+
+Data from 1970! Much different today. 
+\end{frame}
+
+\begin{frame}[label={sec:org5dc182a}]{}
+\begin{center}
+\includegraphics[width=.9\linewidth]{./img/atkinson1970_1.png}
+\end{center}
+\end{frame}
+
+\begin{frame}[label={sec:orgffa73d4}]{Social choice theory}
+\begin{itemize}
+\item Level of risk aversion matters for how we rank distributions
+\item How can we agree on which aversion parameter to use as a society?
+\item Do we even agree that we have CRRA?
+\item Arrow's Impossibility Theorem: Under certain (general) conditions, it's impossible to find a "best" social welfare function!
+\item Can we say anything about more general utility specifications?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgac1cd97}]{Lorenz domination}
+\begin{itemize}
+\item A distribution \(x\) is said to \emph{Lorenz dominate} distribution \(x'\) if the Lorenz curve for \(x\) is above \(x'\)
+\item Example: 
+\begin{itemize}
+\item \(x=(5,7,10,19,25)\)
+\item \(x' = (2,5,9,20,30)\)
+\end{itemize}
+\end{itemize}
+
+\begin{center}
+\includegraphics[width=.65\textwidth]{./img/lorenz2.png}
+\end{center}
+
+\begin{itemize}
+\item \(x~ \text{Lorenz dominates} ~ x'\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org4d3881a}]{Atkinson theorem}
+\begin{itemize}
+\item Suppose \(x\) and \(x'\) are two distributions with the same mean. Any risk-averse person (diminishing marginal utility of income) will \emph{always} prefer a society with distribution \(x\) if \(x\) Lorenz dominates \(x'\).
+\item A SWF that weighs the incomes of poorer people more heavily than richer people will be greater under \(x\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org62ba096}]{Example}
+Distribution A
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+\(x:\) & 2 & 5 & 9 & 20 & 30\\
+Cumulative income: & 2 & 7 & 16 & 36 & 66\\
+Cumulative share: & 0.03 & 0.11 & 0.24 & 0.54 & 1\\
+\end{tabular}
+\end{center}
+
+Distribution B
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+\(x':\) & 20 & 50 & 90 & 200 & 300\\
+Cumulative income: & 20 & 70 & 160 & 360 & 660\\
+Cumulative share: & 0.03 & 0.11 & 0.24 & 0.54 & 1\\
+\(~\) &  &  &  &  & \\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label={sec:orgdb5081c}]{Generalized Lorenz curves}
+\begin{itemize}
+\item The Atkinson theorem doesn't hold if the mean is not the same
+\item What happens if average income doubles, but inequality is slightly worse?
+\item We can instead use \emph{generalized Lorenz curves}, which are formed by multiplying the cumulative share by the mean
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org7c07706}]{Generalized Lorenz example}
+Distribution A (mean = 13.2)
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+\(x:\) & 2 & 5 & 9 & 20 & 30\\
+Cumulative income: & 2 & 7 & 16 & 36 & 66\\
+Cumulative share: & 0.03 & 0.11 & 0.24 & 0.54 & 1\\
+Cum. share \(\times\) mean: & 0.4 & 1.4 & 3.2 & 7.2 & 13.2\\
+\end{tabular}
+\end{center}
+
+Distribution B (mean = 132)
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+\(x':\) & 20 & 50 & 90 & 200 & 300\\
+Cumulative income: & 20 & 70 & 160 & 360 & 660\\
+Cumulative share: & 0.03 & 0.11 & 0.24 & 0.54 & 1\\
+Cum. share \(\times\) mean: & 4 & 14 & 32 & 72 & 132\\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label={sec:orge7893f2}]{Generalized Lorenz curves}
+$$x=(2,5,9,20,30)$$
+$$x' = (20,50,90,200,300)$$
+
+\begin{center}
+\includegraphics[width=.65\textwidth]{./img/generalizedLorenz.png}
+\end{center}
+\end{frame}
+
+\begin{frame}[label={sec:orgaeb2a05}]{Shorrocks Theorem}
+\begin{itemize}
+\item Suppose \(x\) and \(x'\) are two distributions. Any risk averse person (diminishing marginal utility of income) will always prefer a society with distribution \(x\) if the generalized Lorenz curve for \(x\) dominates that of \(x'\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org11ae4c1}]{Generalized Lorenz curves in the real world}
+\begin{itemize}
+\item We can't compare distributions with the Shorrocks theorem if generalized Lorenz curves intersect
+\item Generalized Lorenz domination is not something we observe with great frequency in the real world
+\item In practice we must make more strict normative assumptions (i.e. level of risk aversion)
+\end{itemize}
+\end{frame}
+\end{document}

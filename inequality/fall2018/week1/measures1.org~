@@ -1,0 +1,48 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: Measuring Inequality
+#+AUTHOR: ECON 491: Economics of Inequality
+#+DATE: Fall 2018 
+
+* What is inequality?
+- We can use an inequality index to rank distributions
+- There might be disagreements on what inequality means
+- Different indices have different properties that we might agree on
+
+* Notation
+- Suppose there are $N$ people in the economy (for the US, $N\approx 242,000,000$)
+- Each person is (arbitrarily) assigned an index number $i$ between 1 and $N$
+- The income of person $i$ is $x_i$
+- Our income distribution is then a *vector*
+$$x = (x_1, x_2, x_3, ..., x_N)$$
+
+* Example
+| A | B | C |  D |  E |
+|---+---+---+----+----|
+| 2 | 5 | 9 | 20 | 30 |
+
+- Income distribution:
+$$x = (2,5,9,20,30)$$
+
+* The Lorenz Curve
+- A way to graphically represent an income distribution
+- Plot the percentage of the population against their cumulative income share
+- How to calculate:
+  - Calculate the cumulative income for each $x_i$ ($i = 1,2,...,N$)
+  - Divide this by the total income (this give the cumulative income share)
+  - Plot against $x_i$'s percentile	  
+	  
+

@@ -1,0 +1,21 @@
+library(tidyverse)
+
+p <- ggplot(data.frame(x1=c(0,10,20), x2=c(30,10,0))) +
+    geom_line(aes(x=x1, y=x2)) +
+    geom_vline(xintercept=0, size=1.5) +
+    geom_hline(yintercept=0, size=1.5) +
+    annotate("text", x=c(5, 15), y=c(20,5),
+             label=c("slope = -2", "slope = -1"),
+             hjust=0, vjust=0) +
+    labs(x=expression(x[1]), y=expression(x[2]))
+ggsave("hw1q2.png", p, height=4, width=4)
+
+p2 <- ggplot(data.frame(x1=c(0,5), x2=c(15,0))) +
+    geom_line(aes(x=x1, y=x2)) +
+    geom_vline(xintercept=0, size=1.5) +
+    geom_hline(yintercept=0, size=1.5) +
+    annotate("text", x=2.5, y=7.5,
+             label="slope = -3",
+             hjust=0, vjust=0) +
+    labs(x=expression(c), y=expression(b))
+ggsave("hw1q1.png", p2, height=4, width=4)

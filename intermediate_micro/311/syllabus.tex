@@ -1,0 +1,269 @@
+\documentclass[12pt]{article}
+
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{times}
+\usepackage[backend=bibtex, natbib=true, style=authoryear]{biblatex}
+\addbibresource{templatebib.bib}
+\usepackage{url}
+\usepackage{float}
+\usepackage[nottoc, notlof]{tocbibind}
+\usepackage{graphicx}
+\usepackage{ctable}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{threeparttable}
+%\usepackage{subfigure}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumerate}
+\usepackage{setspace}
+\usepackage{epigraph}
+\usepackage{appendix}
+\usepackage{etoolbox}
+\usepackage{bm} %use \boldsymbol{} for greek bold
+\usepackage{mathrsfs} %$\mathscr{L}$ or B for script letters
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+\usepackage{chngcntr}
+\usepackage{framed}
+
+\newcommand{\diff}{\mbox{Diff}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathcal{P}}
+\newcommand{\e}{\varepsilon}
+\newcommand{\av}{\mbox{Av}}
+\renewcommand{\l}{\lim_{n\rightarrow\infty}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bS}{\mathbf{\Sigma}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bM}{\mathbf{M}}
+\renewcommand{\wp}{\succeq}
+\renewcommand{\sp}{\succ}
+\newcommand{\wlp}{\preceq}
+\newcommand{\slp}{\prec}
+\newcommand{\ind}{\sim}
+\newcommand{\B}{\mathscr{B}}
+\renewcommand{\L}{\mathscr{L}}
+\newcommand{\der}[2]{\ensuremath{\dfrac{\partial #1}{\partial 
+#2}}}
+\renewcommand{\a}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\anum}[1]{\begin{align}#1\end{align}}
+
+
+
+%\bibpunct{(}{)}{;}{a}{,}{,}
+
+
+\frenchspacing
+
+%\doublespace
+
+% \setcounter{secnumdepth}{0}
+
+% \renewcommand*\thechapter{\Roman{chapter}}
+% \renewcommand*\thepart{\Roman{part}}
+% %\renewcommand*\thesection{\arabic{section}.}
+% \renewcommand*\thesubsection{\Alph{subsection}.}
+% \renewcommand*\thesubsubsection{\roman{subsubsection}}
+% \renewcommand*\theparagraph{\thesubsubsection}
+% \renewcommand*\thesubparagraph{\thesubsubsection}
+% %\renewcommand*\subsection{\thesection.}
+% %\renewcommand*\subsubsection{\thesubsection.}
+% %\renewcommand*\paragraph{\thesubsubsection.}
+% %\renewcommand*\subparagraph{\theparagraph.}
+
+% \setcounter{tocdepth}{1}
+% 
+
+
+% \usepackage{titlesec}
+% \titleformat{\chapter}[display]{\normalfont\centering\bfseries}{\MakeUppercase{\chaptertitlename}~\MakeUppercase{\thechapter}}{12pt}{\MakeUppercase}
+% \titleformat{\section}[display]{\normalfont\centering\bfseries}{\thesection}{}{}
+% \titleformat{\subsection}[display]{\normalfont\bfseries}{\thesubsection}{}{}
+
+\usepackage[parfill]{parskip}
+
+\begin{document}
+
+\begin{center}
+\textbf{\textsc{Economics 311 \\ Intermediate Microeconomic Theory \\ University of Oregon\\ Fall 2017}}
+\end{center}
+
+\bigskip
+\bigskip
+
+\hrule
+\begin{center} \textbf{Instructor:} Michael Jerman \end{center}
+\begin{minipage}[t]{.49\textwidth}
+\begin{tabular}{lr}
+    \multicolumn{2}{l}{\underline{Contact Information:}} \\
+    Office & PLC 430 \\
+    Email & mjerman@uoregon.edu 
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{.49\textwidth}
+\hfill
+\begin{tabular}{lr}
+    \multicolumn{2}{l}{\underline{Office Hours:}} \\
+    Wednesday & 1-2pm \\
+    Friday & 9-10am
+\end{tabular}
+\end{minipage}
+\hrule
+
+\paragraph{Course Description:} The objective of this course is to provide an overview of the most important concepts of microeconomics. The material in this course serves as the foundation for many fields in economics, including labor, health, education, industrial organization, trade, environmental economics, and even macro.
+
+We start by studying consumer theory, gaining an understanding of how consumers’ preferences and budgets lead to their consumption choices and the derivation of individual and market demand curves. We then study producer theory and will learn how available technologies lead to cost functions and supply curves. Having gained an understanding of both the demand and the supply sides of economies, we proceed by studying the interactions of consumers and firms in different types of markets. 
+
+\paragraph{Prerequisites:} The prerequisites for this course are EC 201 (introduction to microeconomics) and MATH 111 (college algebra). In addition, this course will make heavy use of tools from calculus, such as differentiation and constrained optimization. As such, it is strongly recommended that you take MATH 241 or MATH 251 before enrolling in this class. 
+
+\paragraph{Textbook:} The text for this class is \textit{Intermediate Microeconomics: A Modern Approach}, by Hal Varian (9th edition, ISBN: 0393123979). New and used versions are available from the Duckstore. Previous editions and international editions are good substitutes, and are quite inexpensive on the internet. 
+
+\paragraph{Canvas:} All announcements, assignments, and grades will be will be posted on Canvas (canvas.uoregon.edu). This is the official website for the course, and you will be responsible for any and all information that is posted there. Therefore if you have any difficulties accessing Canvas it is imperative that you resolve them as quickly as possible by contacting the UO Libraries Computer Help Desk at (541) 346-1807.
+
+\paragraph{Attendance:} Your grade will not formally depend on your attendance during the lectures, but you will be responsible for everything that is discussed in class. As a general rule you should NOT expect, slides, notes, or other materials to be made available outside of class.
+
+\paragraph{Homework:} There will be approximately four written homework assignments due in class periodically throughout the quarter. Homework will be posted on Canvas no later than one week before it is due. No late homeworks will be accepted. You are encouraged to work in groups, but each person must submit their own assignment. The homework will be graded primarily on completeness and will cover material that you should expect to see on the exams.
+
+\paragraph{Exams:} The one hour, fifty minute midterm examination is scheduled for Wednesday, October 25. The comprehensive final examination is scheduled for Wednseday, December 6th at 2:45pm. A non-graphing calculator is permitted for each exam. 
+
+No makeup exams will be given. If the midterm is missed due to a \textit{documented} emergency the weight of the exam will be placed on final. An documented emergency that causes you to miss the final will result in an incomplete for the course. Missing either exam for a reason other than a documented emergency will result in a score of zero.
+
+\paragraph{Grades:} Your grade will be calculated based on the following weights:
+
+\begin{center}
+\begin{tabular}{rl}
+    Homework: & 30\% \\
+    Midterm: & 30\% \\
+    Final: & 40\%
+\end{tabular}
+\end{center}
+
+The \textit{minimum} letter grade that you will receive based on your weighted total of points earned is given below:
+
+\begin{center}
+\begin{tabular}{cccccccccccc}
+    A+ & A & A- & B+ & B & B- & C+ & C & C- & D+ & D & D- \\
+    97 & 93 & 90 & 87 & 83 & 80 & 77 & 73 & 70 & 67 & 63 & 60
+\end{tabular}
+\end{center}
+
+\paragraph{Academic Integrity:} You are expected to adhere to the university's Student Conduct Code, which is available at the following website:
+
+\begin{center}\footnotesize{https://policies.uoregon.edu/vol-3-administration-student-affairs/ch-1-conduct/student-conduct-code}\end{center}
+
+This code defines cheating as ``any act of deception by which a student misrepresents or misleadingly demonstrates that the student has mastered information on an academic exercise that the student has not mastered.'' At a minimum, cheating will result in an grade of ``F'' for the course. 
+
+\paragraph{Disabilities:} Please notify me as soon as possible regarding any disability-related barriers to participation. Specific testing accommodations must be arranged at least one week prior to the midterm or final examinations. You are also encouraged to contact the Accessible Education Center (formerly Disability Services) in 164 Oregon Hall at (541) 346-1155 or uoaec@uoregon.edu.
+
+\paragraph{Student Athletes:} Accommodations based on conflicts with athletic schedules must be arranged at least one week prior to the date of conflict. 
+
+\paragraph{Statement on Gender-Based Violence:} I strongly support the University Senate Task Force to Address Sexual Violence and Survivor Support, which has encouraged all instructors to include the following language on their syllabi: 
+
+\begin{quote}
+The UO is committed to providing an environment free of all forms of discrimination
+and sexual harassment, including sexual assault, domestic and dating violence and
+gender-based stalking. If you (or someone you know) has experienced or experiences
+gender-based violence (intimate partner violence, attempted or completed sexual
+assault, harassment, coercion, stalking, etc.), know that you are not alone. UO has staff
+members trained to support survivors in navigating campus life, accessing health and
+counseling services, providing academic and housing accommodations, helping with
+legal protective orders, and more.
+
+\textbf{Please be aware that all UO employees are required reporters.} This means that if you
+tell me about a situation, I may have to report the information to my supervisor or the
+Office of Affirmative Action and Equal Opportunity. Although I have to report the
+situation, you will still have options about how your case will be handled, including
+whether or not you wish to pursue a formal complaint. Our goal is to make sure you are
+aware of the range of options available to you and have access to the resources you
+need.
+
+If you wish to speak to someone confidentially, you can call 541-346-SAFE, UO’s 24-
+hour hotline, to be connected to a confidential counselor to discuss your options. You
+can also visit the SAFE website at safe.uoregon.edu.
+\end{quote}
+
+Below is a short list of other community resources that may be helpful:
+\begin{itemize}
+    \item UO Women's Center, McArthur Court. (541) 346-4095. womenctr@uoregon.edu.
+    \item Lane County Sexual Assault Support Services, 591 West 19th Avenue. 24 hour crisis and support line: (541) 343-7277. sass-lane.org.
+    \item UO Counseling and Testing Center. counseling.uoregon.edu.
+    \item UO Lesbian, Gay, Bisexual, Transgender
+Education \& Support Services Program,
+164 Oregon Hall. lgbt.uoregon.edu.
+\end{itemize}
+
+\bigskip
+
+\hrule
+
+\bigskip
+
+\begin{center}
+	
+\textbf{Tentative Schedule} \\ \textit{Homework due dates are tentative}
+
+
+\begin{tabular}{|r|c|c|}
+	\hline
+	& Monday & Wednesday \\
+	\hline
+	\multirow{3}{*}{Week 1} & 9/25 & 9/27 \\
+		& Math Review & Budget Constraints \\
+		& & Chapter 2 \\
+	\hline
+	\multirow{3}{*}{Week 2} & 10/2 & 10/4 \\
+		& Preferences & Utility \\
+		& Chapter 3 & Chapter 4 \\
+	\hline
+	\multirow{3}{*}{Week 3} & 10/9 & 10/11 \\
+		& Choice & Demand \\
+		& Chapter 5 & Chapters 6 \\
+        & \textbf{Homework 1 Due?} & \\
+	\hline
+	\multirow{4}{*}{Week 4} & 10/16 & 10/18 \\
+		& Income \& Substitution Effects & Intertemporal Choice \\
+		& Chapter 8 & Chapter 10 \\
+	\hline
+	\multirow{3}{*}{Week 5} & 10/23 & 10/25 \\
+		& Catchup and Review & \textbf{Midterm Exam} \\
+		& \textbf{Homework 2 Due?} & \\
+
+	\hline
+	\multirow{3}{*}{Week 6} & 10/30 & 11/1 \\
+		& Technology & Profit Maximization \\
+		& Chapter 19 & Chapter 20 \\
+	\hline
+	\multirow{3}{*}{Week 7} & 11/6 & 11/8 \\
+		& Cost Minimization & Cost Curves \\
+		& Chapters 21 &  Chapter 22\\
+	\hline
+	\multirow{3}{*}{Week 8} & 11/13 & 11/15 \\
+		& Firm Supply & Perfect Competition \\
+		& Chapters 23 & Chapter 24 \\
+		&  \textbf{Homework 3 Due?}&  \\
+	\hline
+	\multirow{3}{*}{Week 9} & 11/20 & 11/22 \\
+		& Monopoly & Monopoly Behavior \\
+		& Chapter 25 & Chapter 26 \\
+	\hline
+	\multirow{3}{*}{Week 10} & 11/27 & 11/29 \\
+		& Oligopoly & Review \\
+		& Chapter 28 & \textbf{Homework 4 Due} \\
+	\hline
+	\multicolumn{3}{|c|}{\textbf{Final Exam: Wednesday 12/6 at 2:45pm}}\\
+	\hline
+		
+\end{tabular}
+	
+\end{center}
+
+
+%\printbibliography[title={\normalsize References}]
+\end{document}

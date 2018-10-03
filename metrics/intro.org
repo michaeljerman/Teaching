@@ -1,0 +1,148 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: ECON 424: Introduction to Econometrics
+#+AUTHOR: Course Overview
+#+DATE: Fall 2018 
+
+* The purpose of this course
+- Econometrics: Statistical analysis of data
+- Why analyze data?
+  - Predict outcomes
+  - Test theories
+  - Analyze policies
+
+* Why study econometric?
+
+A brief list of things you'll be able to do by the end of the course...
+
+* Example 1
+- Is it worthwhile to obtain a college degree?
+- You are a high school senior.  You are deciding whether to attend college or invest the tuition money in the stock market.  Suppose you only care about financial returns.  How do you decide?
+- Compare returns between each investment:
+  - Stocks:  7-8% per year
+  - College:  ?
+
+* Example 1, continued
+- Estimate an equation using data and econometric analysis:
+
+| log(wage) | = |    6.7 | + | 0.23 \times college |
+|           |   | (0.02) |   | (0.03)             |
+
+- College graduates earn 23% more per year than high school graduates.
+- How might college and high school graduates differ besides their degree?
+
+* Example 1, continued
+- Augment the equation to hold IQ and experience constant
+
+| log(wage) | = |    5.9 | + | 0.19 \times col | + | 0.01 \times IQ | + | 0.01 \times exp |
+|           |   | (0.11) |   | (0.03)          |   | (0.001)        |   | (0.003)         |
+
+- Holding IQ and experience constant, college graduates earn 19% more per year than high school graduates
+
+* Example 2
+
+- Designing an early-warning system for low GPA
+- You are an OSU academic advisor.  You want to identify struggling students before they fail courses.  You decide to create a statistical model that predicts GPA.
+- What observable factors predict GPA?
+
+* Example 2, continued 
+
+- Use data on GPA and student characteristics to build a model:
+
+$GPA = \beta_0 + \beta_1 HSGPA + \beta_2 SAT + \beta_3 hrstudy + \beta_4STEM + \beta_5male$
+$\phantom{GPA} + \beta_5hrswork + \beta_7HHincome + \beta_8classyr + error$
+
+* Example 2, continued
+
+- Then use the model to make predictions.
+- For instance, what is predicted GPA for this student?
+  - High school GPA = 3.2
+  - SAT = 1620
+  - Hours study per week = 12
+  - STEM major
+  - Female
+  - Works 10 hours per week
+  - Family income = $80,000
+  - Sophomore
+
+* Syllabus overview
+
+- This is a /hybrid/ class.
+- Half of the time normally reserved for class meetings is dedicated to online activities.
+- We will use a “flipped classroom” approach
+
+* Syllabus overview, continued
+Class time is for:
+- Explaining difficult concepts and how they fit together
+- Practicing problems
+- Asking and answering questions
+- Completing lab exercises
+- Taking exams
+
+* Syllabus overview, continued
+Online activities are for:
+- Introducing course concepts (in video, audio, or printed form)
+- Ensuring comprehension of online content
+- Practice and diagnostic problems
+- A reference for reviewing course material and solidifying understanding
+
+* Why use a hybrid approach?
+The course material is challenging.  A hybrid structure offers advantages for learning it.
+1. More ways to learn
+ - Book, lecture notes, videos, face-to-face
+2. Practice, practice, practice
+  - Following a lecture is not enough!
+3. Online material for repetition and review
+
+* The Weekly Plan
+- Before Monday, 4pm: 
+  - Watch video lectures attentively
+  - Read textbook material and lecture notes
+- Monday, 4pm: Meet in class
+  - Ask questions about material
+  - Practice problems
+- Before Wednesday, 4pm:
+  - Complete online homework
+- Wednesday, 4pm: Lab session
+  - Begin lab with instructor
+  - Finish lab outside class
+
+* Course assignments and grades
+- Online homework (weekly, 25%)
+- Lab (weekly, 15%)
+- Attendance and participation (5%)
+- Midterm:  Monday, October 22 (25%)
+- Final:  Tuesday, December 4 (30%)
+
+* How to succeed in this class
+- This course is tough (/everyone/ struggles with econometrics the first time they encounter it)
+- But /everyone/ can succeed.
+- “Natural” math or statistics ability isn’t required. Econometrics knowledge is like a muscle.  Practice, effort and perseverance are essential.
+
+* How to succeed in this class
+- Put in the time.
+- Attending class and lab are not enough.
+- Rule of thumb:  2-3 hours preparation for every class hour
+  - As a hybrid, “class” includes online activities (∼90 minutes)
+- Expect to spend about 4 hours each week in class, lab, and online activities.
+- Expect to spend 2-3 times that amount studying and solving problems
+- It will help to schedule the time you will spend on this class
+
+* What to do next
+1. Get access to Mindtap course website and textbook (when available at the bookstore)
+2. Review the "Getting started" material in Canvas 
+3. Complete Canvas Week 1 module
+4. Attend discussion session Monday
