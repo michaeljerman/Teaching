@@ -1,0 +1,65 @@
+#+OPTIONS: toc:nil num:nil
+ 
+#+TITLE: Week 6
+#+AUTHOR: Winter 2019
+#+DATE: ECON 491
+
+#+latex_header: \usepackage{fullpage}
+#+latex_header: \frenchspacing
+
+* Weekly Overview
+Welcome to week 6!
+
+The labor market consequences of trade and automation are concerning for many. This week we will investigate the economic literature surrounding these topics. We begin by exploring the role that education plays in skill acquisition and wages, paying special attention to early childhood and college education, specifically. We will then think about how trade and automation interact with the distribution of skills, and think about the winners and losers from globalization and technology. 
+
+In the discussion for this week, you will reflect on your own experiences with education. Since everyone here is a college student, we will take the opportunity to reflect on the experiences of the people in our lives and communities that have chosen not to pursue a college education. Is there anything we can do as a society to encourage more people to attend college? Should we be encouraging more people to attend college?
+
+* Learning Outcomes
+1. Understand and describe human capital acquisition and the role of college education in explaining inequality
+2. Assess the consequences of trade and technology on the distribution of wages in the United States
+
+* To-Do Checklist
+- Complete the reading materials
+  - Learning outcomes 1,2
+- Listen to the podcast(s)
+  - Learning outcome 2
+- Watch the video lectures
+  - Learning outcomes 1,2 
+- Contribute to the discussion
+  - Learning outcomes 1,2
+- Complete the quiz
+  - Learning outcomes 1,2
+
+* Readings
+- Autor (2015)
+  - Advances in technology and artificial intelligence have disrupted labor markets for decades, and will continue to do so in the future. But widespread, persistent unemployment has not been observed. Why is this? Is this likely to be true in the future as well? Autor provides answers to these questions, as well as investigating the labor market consequences of technology and automation. A central finding is the "hollowing out" of the middle of the skill distribution, resulting in a polarized labor market with many workers in low-skill and high-skill jobs, but few in the middle. 
+
+- Avery (2012)
+  - The magnitude of student loans have been a hot topic among politicians and the media, and is of particular interest to many of us in this class (myself included!). Are students paying too much for college? Is student loan debt becoming unmanageable for most people? This Journal of Economic Perspectives article addresses many of the issues surrounding student loans, including the role of the increasing college wage-premium in the affordability of higher education.
+
+- Rodrik (2017)
+  - The North American Free Trade Agreement (NAFTA) reduced many trade barriers between the United States, Mexico, and Canada. Since its inception, the agreement has had numerous critics, including President Trump, who made repealing NAFTA a central part of his campaign. In this short blog post, economist Dani Rodrik summarizes some of the academic literature that addresses the agreement, and highlights the parts of the population that have been made worse off by it. 
+
+- (Optional) Autor, Dorn, Hanson (2016)
+  - In your Principles of Microeconomics course (ECON 201), you learned about the basic Ricardian model of comparative advantage, which shows that trade benefits all countries who participate. While some workers have been known to lose their jobs as a result of trade, these disruptions were considered small, temporary, and offset by the large gains to other workers. This paper by Autor, Dorn, and Hanson investigates the local consequences of trade and globalization, and overturned many of the assumptions that economists had made about the negative consequences of trade. This paper is one of the most important and famous in all of economics in the last decade.
+
+* Lectures
+- Human capital and SBTC
+- Trade, Ricardo, and the China Shock
+* Additional Resources
+- Freakonomics podcast: Does Early Education Come Way Too Late?
+- (Optional) Econtalk podcast: David Autor 
+
+* Assignments
+- None
+
+* Discussions
+- 5 points, due Sunday evening at midnight
+- Threaded
+- /For discussion this week, answer the following questions based on this week's material:/
+  - /Think of the people that you know who have not (or are not) going to college. Do you think they should? Is the cost worth it for them? Are there any barriers to them attending college that could be eliminated? If so, how?/
+
+* Quizzes
+- Time quiz (\texttt{week6\_quiz.pdf})
+  - 5 points
+  - Due Sunday at midnight

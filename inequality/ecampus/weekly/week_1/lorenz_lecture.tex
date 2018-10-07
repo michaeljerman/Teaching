@@ -1,21 +1,23 @@
-% Created 2018-10-02 Tue 13:48
+% Created 2018-08-10 Fri 13:45
+% Intended LaTeX compiler: pdflatex
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{fixltx2e}
 \usepackage{graphicx}
+\usepackage{grffile}
 \usepackage{longtable}
-\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
-\usepackage{marvosym}
-\usepackage{wasysym}
 \usepackage{amssymb}
+\usepackage{capt-of}
 \usepackage{hyperref}
-\tolerance=1000
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Week 1}
+\title{Lorenz Curves}
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -24,41 +26,43 @@
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
-\usetheme{Boadilla}
-\author{ECON 491: Economics of Inequality}
-\date{Week 1}
-\title{Lorenz Curves}
 \hypersetup{
-  pdfkeywords={},
-  pdfsubject={},
-  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+ pdfauthor={ECON 491: Economics of Inequality},
+ pdftitle={Lorenz Curves},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
 \begin{document}
 
 \maketitle
 
-\begin{frame}[label=sec-1]{Discussing Inequality}
+\begin{frame}[label={sec:org6b0fd08}]{}
+\alert{Discussing Inequality}
 \begin{itemize}
 \item We often refer to inequality in terms of \emph{income shares}
 \begin{itemize}
 \item "The top 1\% of the population earns 20.2\% of total income"
 \item "The bottom 50\% of the population earns 12.5\% of total income"
 \end{itemize}
-\item The \emph{Lorenz curve} is a way to visually interpret the idea of income shares
+\item The \emph{Lorenz curve} is a way to visually interpret the idea of incomes shares
 \end{itemize}
 \end{frame}
 
 
-\begin{frame}[label=sec-2]{Lorenz Curve}
+\begin{frame}[label={sec:org02a0d3a}]{Lorenz Curve}
 \begin{center}
 \includegraphics[width=.70\textwidth]{../img/lorenzGini1.png}
 \end{center}
 \end{frame}
 
 
-\begin{frame}[label=sec-3]{Cumulative Income}
+\begin{frame}[label={sec:org40c6d2f}]{}
+\alert{Cumulative Income}
+
 \begin{center}
 \begin{tabular}{llllll}
- & A & B & C & D & E\\
+ & Obie & Rudy & Michael & Kitty & Llewelyn\\
 \hline
 Income: & 2 & 5 & 9 & 20 & 30\\
 \phantom{Percentile:} & \phantom{20 } & \phantom{40 } & \phantom{60 } & \phantom{80 } & \phantom{100 }\\
@@ -68,10 +72,12 @@ Income: & 2 & 5 & 9 & 20 & 30\\
 \end{center}
 \end{frame}
 
-\begin{frame}[label=sec-4]{Cumulative Income}
+\begin{frame}[label={sec:org702e3a4}]{}
+\alert{Cumulative Income}
+
 \begin{center}
 \begin{tabular}{llllll}
- & A & B & C & D & E\\
+ & Obie & Rudy & Michael & Kitty & Llewelyn\\
 \hline
 Income: & 2 & 5 & 9 & 20 & 30\\
 Percentile: & 20 & 40 & 60 & 80 & 100\\
@@ -81,10 +87,12 @@ Percentile: & 20 & 40 & 60 & 80 & 100\\
 \end{center}
 \end{frame}
 
-\begin{frame}[label=sec-5]{Cumulative Income}
+\begin{frame}[label={sec:org6776c34}]{}
+\alert{Cumulative Income}
+
 \begin{center}
 \begin{tabular}{lrrrrr}
- & A & B & C & D & E\\
+ & Obie & Rudy & Michael & Kitty & Llewelyn\\
 \hline
 Income: & 2 & 5 & 9 & 20 & 30\\
 Percentile: & 20 & 40 & 60 & 80 & 100\\
@@ -94,10 +102,12 @@ Cumulative Income: & 2 & 7 & 16 & 36 & 66\\
 \end{center}
 \end{frame}
 
-\begin{frame}[label=sec-6]{Cumulative Income}
+\begin{frame}[label={sec:org08ce232}]{}
+\alert{Cumulative Income}
+
 \begin{center}
 \begin{tabular}{lrrrrr}
- & A & B & C & D & E\\
+ & Obie & Rudy & Michael & Kitty & Llewelyn\\
 \hline
 Income: & 2 & 5 & 9 & 20 & 30\\
 Percentile: & 20 & 40 & 60 & 80 & 100\\
@@ -107,13 +117,15 @@ Income Share: & 0.03 & 0.11 & 0.24 & 0.55 & 1.00\\
 \end{center}
 \end{frame}
 
-\begin{frame}[label=sec-7]{The Lorenz Curve}
+\begin{frame}[label={sec:orgb263dcd}]{}
+\alert{The Lorenz Curve}
 \begin{center}
 \includegraphics[width=.70\textwidth]{../img/lorenz1.png}
 \end{center}
 \end{frame}
 
-\begin{frame}[label=sec-8]{Lorenz Curve Properties}
+\begin{frame}[label={sec:org640393a}]{}
+\alert{Lorenz Curve Properties}
 \begin{itemize}
 \item Lorenz curves plot the cumulative income shares for each percentile of the population
 \item When there is perfect equality, the Lorenz curve is a straight line
@@ -122,35 +134,37 @@ Income Share: & 0.03 & 0.11 & 0.24 & 0.55 & 1.00\\
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label=sec-9]{}
+\begin{frame}[label={sec:org29f179b}]{}
 \begin{center}
 \includegraphics[width=.75\textwidth]{../img/lorenzGini1.png}
 \end{center}
 \end{frame}
 
-\begin{frame}[label=sec-10]{}
+\begin{frame}[label={sec:org0e979e8}]{}
 \begin{center}
 \includegraphics[width=.75\textwidth]{../img/lorenzGini2.png}
 \end{center}
 \end{frame}
 
-\begin{frame}[label=sec-11]{}
+\begin{frame}[label={sec:org3d96710}]{}
 \begin{center}
 \includegraphics[width=.75\textwidth]{../img/lorenzGini3.png}
 \end{center}
 \end{frame}
 
-\begin{frame}[label=sec-12]{Gini Index}
+\begin{frame}[label={sec:org5afb37d}]{}
+\alert{Gini Index}
 \begin{itemize}
-\item The area $A/(A+B)$
+\item The area \(A/(A+B)\)
 \item A number that describes inequality
 \item Equals 0 when there is perfect equality
-\item Equals 1 when there is perfect inequality
+\item Equals 1 when there is perfect /in/equality
 \item Larger numbers correspond to greater inequality
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label=sec-13]{Summing Up}
+\begin{frame}[label={sec:org0d04a5d}]{}
+\alert{Summing Up}
 \begin{itemize}
 \item The Lorenz curve is a way to visualize and summarize the distribution of resources
 \item There is a geometric relationship between the Lorenz curve and the Gini index
@@ -161,5 +175,4 @@ Income Share: & 0.03 & 0.11 & 0.24 & 0.55 & 1.00\\
 \end{itemize}
 \end{itemize}
 \end{frame}
-% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}
