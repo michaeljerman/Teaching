@@ -1,0 +1,64 @@
+#+OPTIONS: toc:nil num:nil
+ 
+#+TITLE: Week 5
+#+AUTHOR: Winter 2019
+#+DATE: ECON 491
+
+#+latex_header: \usepackage{fullpage}
+#+latex_header: \frenchspacing
+
+* Weekly Overview
+Welcome to week 5!
+
+In 2014, the economist Thomas Piketty of the Paris School of Economics published an English translation of his book titled /Capital in the Twenty-First Century/. The book explores the past, present, and future of income inequality in the United States and western Europe, drawing upon decades of Piketty's research and grounded in standard economic theory. The book quickly became an international phenomenon, reaching number one on the /New York Times's/ best-seller list and spawning endless discussions among the media and politicians. 
+
+This week we will investigate the main findings, predictions, and critiques of this world-famous book. To understand the economics behind Piketty's findings and predictions, we will study the /Solow-Swan growth model/, which serves as the foundation of Piketty's theoretical arguments and is fundamental to the study of economic growth (a topic that we will return to in the coming weeks). We will then turn to Piketty's "fundamental laws of capitalism" and their implications for the future of inequality. Finally, we will read and summarize articles from prominent economists that criticise certain aspects of Piketty's arguments. 
+* Learning Outcomes
+1. Analyze and evaluate Piketty's "fundamental laws of capitalism"
+2. Explore the Solow-Swan growth model, and evaluate the model in terms of Piketty's arguements
+3. Critique elements of Piketty's analysis of inequality
+
+* To-Do Checklist
+- Watch the video lectures
+  - Learning outcome 1,2
+- Complete the reading materials
+  - Learning outcome 1
+- Complete the assignment
+  - Learning outcome 3
+- Contribute to the discussion
+  - Learning outcome 2,3
+
+* Readings
+- [[http://science.sciencemag.org/content/344/6186/838.full][Piketty and Saez, Science]]
+  - Piketty's /Capital in the 21st Century/ is over 500 pages, so unfortunately we won't be able to read it in the limited time that we have in this course. But Piketty's magnum opus is a culmination of previous research that is presented in shorter, easier to digest formats (some of which we've seen already). This paper (with Piketty's frequent coauthor) from the journal /Science/ gives a brief overview of many of the main arguments from Piketty's work, and is aimed at a general audience. 
+- [[https://newrepublic.com/article/117429/capital-twenty-first-century-thomas-piketty-reviewed][Solow reviews Piketty]], and [[https://www.nybooks.com/articles/2014/05/08/thomas-piketty-new-gilded-age/][Krugman reviews Piketty]]
+  - These readings are reviews of Piketty's book from two prominent, Nobel-prize winning economists. Both reviews highlight the main arguments of Piketty's work. These reviews emphasize the future of inequality, calling attention to the possibility of "political capture" (rent-seeking behavior) and the possible emergence of a "patrimonial capital" class. 
+
+* Lectures
+- Solow model
+- Piketty's Fundamental laws of capitalism
+
+* Additional Resources
+- None
+
+* Assignments
+- 7 points, due Sunday evening at midnight
+- The following papers offer critiques of specific parts of Piketty's arguments. Your assignment this week is to read and summarize both papers, using the skills we learned in week 3. 
+  - Acemoglu and Robinson (2015)
+    - https://economics.mit.edu/files/11348
+  - Krussel and Smith (2015)
+    - http://www.econ.yale.edu//smith/piketty1.pdf
+
+- Your summary should include answers to the following questions:
+  1. Which of Piketty's arguments is this paper critiquing?
+  2. What is the methodology used? (Is the paper empirical or theoretical? If it's empirical, what is the source of data? What statistical tools are used?)
+  3. What are the main findings of the paper?
+  4. Do you think that the the critique invalidates Piketty's arguments and findings?
+
+* Discussions
+- 3 points, due Sunday evening at midnight
+- Threaded, view comments after posting
+/One of Piketty's central arguments is that rising inequality will give rise to a system of "patrimonial capital", where a class of super-rich individuals will earn high incomes exclusively from capital and be able to provide enough capital to their children for them to do the same, creating a class of non-working wealthy elites that persists across generations. For this week's discussion, reflect on your own experiences with patrimonial capital in the community you are most familiar with. Who are the elites in your community? How do they earn their income? Do their children to work for a living? Finally, tell us whether or not you think the existence of these people in your community pose a problem for everyone else. Do they have disproportional political or economic power? Are they a threat to social cohesion?/
+
+* Quizzes
+- None
