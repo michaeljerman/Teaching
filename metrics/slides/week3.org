@@ -1,0 +1,191 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt, t] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: ECON 424: Introduction to Econometrics
+#+AUTHOR: Week 3
+#+DATE: Fall 2018 
+
+* Question 1
+In ordinary least squares (OLS) regression, what assumptions do we make about the unobserved/error term $u$?
+
+* Question 2
+When estimating elasticity, what mathematical operation do you perform on the dependent and independent variables?
+
+* Question 3
+What is the difference between a regression coefficient $\beta$ and the goodness-of-fit measure $R^2$?
+
+* Question 4
+If as $X$ decreases, $Y$ also decreases, what sign would you expect on the $\beta$ coefficient in a linear regression of $Y$ on $X$? What about the correlation coefficient $\rho$?
+
+* Question 5
+(Wooldridge, Problem 3.3) The following model is a simplified version of the multiple regression model used by Biddle and Hamermesh (1990) to study the tradeoff between time spent sleeping and working and to look at other factors affecting sleep: 
+$$sleep = \beta_0 + \beta_1 totwrk + \beta_2 educ + \beta_3 age + u$$
+where $sleep$ and $totwrk$ (total work) are measured in minutes per week and $educ$ and $age$ are measured in years.
+
+A: If adults trade off sleep for work, what is the sign of $\beta_1$?
+
+* Question 5
+(Wooldridge, Problem 3.3) The following model is a simplified version of the multiple regression model used by Biddle and Hamermesh (1990) to study the tradeoff between time spent sleeping and working and to look at other factors affecting sleep: 
+$$sleep = \beta_0 + \beta_1 totwrk + \beta_2 educ + \beta_3 age + u$$
+where $sleep$ and $totwrk$ (total work) are measured in minutes per week and $educ$ and $age$ are measured in years.
+
+B: What signs do you think $\beta_2$ and $\beta_3$ will have?
+
+* Question 5
+(Wooldridge, Problem 3.3) The following model is a simplified version of the multiple regression model used by Biddle and Hamermesh (1990) to study the tradeoff between time spent sleeping and working and to look at other factors affecting sleep: 
+$$sleep = \beta_0 + \beta_1 totwrk + \beta_2 educ + \beta_3 age + u$$
+where $sleep$ and $totwrk$ (total work) are measured in minutes per week and $educ$ and $age$ are measured in years.
+
+C: The estimated equation is:
+$$\widehat{sleep} = 3,638.25 + 0.148totwork - 11.13educ+2.20age$$
+If someone works five more hours per week, by how man minutes is $sleep$ predicted to fall? 
+
+* Question 5
+(Wooldridge, Problem 3.3) The following model is a simplified version of the multiple regression model used by Biddle and Hamermesh (1990) to study the tradeoff between time spent sleeping and working and to look at other factors affecting sleep: 
+$$sleep = \beta_0 + \beta_1 totwrk + \beta_2 educ + \beta_3 age + u$$
+where $sleep$ and $totwrk$ (total work) are measured in minutes per week and $educ$ and $age$ are measured in years.
+
+D: Discuss the sign and magnitude of the estimated coefficient on educ.
+
+* Question 5
+(Wooldridge, Problem 3.3) The following model is a simplified version of the multiple regression model used by Biddle and Hamermesh (1990) to study the tradeoff between time spent sleeping and working and to look at other factors affecting sleep: 
+$$sleep = \beta_0 + \beta_1 totwrk + \beta_2 educ + \beta_3 age + u$$
+where $sleep$ and $totwrk$ (total work) are measured in minutes per week and $educ$ and $age$ are measured in years.
+
+E: Would you say that $totwrk$, $educ$ and $age$ explain much of the variation in $sleep$? What other factors might affect the time spent sleeping? Are these likely to be correlated with $totwrk$?
+
+* Question 6
+(Wooldrdige, Problem 3.5) In a study relating college grade point average to time
+spent in various activities, you distribute a survey to several students. The students are asked how many hours they spend each week in four activities: studying, sleeping, working and leisure. Any activity is put into one of the four categories, so that for each student, the sum of hours in the four activities must be 168.
+
+A: In the model
+$$GPA = \beta_0 + \beta_1 study + \beta_2 sleep + \beta_3 work + \beta_4 leisure + u$$
+does it make sense to hold $sleep$, $work$, and $leisure$ fixed, while changing $study$?
+
+* Question 6
+(Wooldrdige, Problem 3.5) In a study relating college grade point average to time
+spent in various activities, you distribute a survey to several students. The students are asked how many hours they spend each week in four activities: studying, sleeping, working and leisure. Any activity is put into one of the four categories, so that for each student, the sum of hours in the four activities must be 168.
+
+B: Explain why this model violates Assumption MLR.3 (no perfect multicolinearity).
+
+* Question 7 
+(Wooldridge, Problem 3.7) Which of the following can cause OLS estimators to be
+biased? 
+1. heteroskedasticity
+2. omitting an important variable
+3. a sample correlation coefficient of .95 between two independent variables both included in the model
+
+* Question 8
+(Wooldridge, Problem 3.9) The following equation describes the median housing price
+in a community in terms of amount of pollution (nox for nitrous oxide) and the average number of rooms in houses in the community (rooms):
+$$log(price) = \beta_0 + \beta_1 log(nox) + \beta_2 rooms + u$$
+
+A: What are the probable signs of $\beta_1$ and $\beta_2$? What is the interpretation of $\beta_1$? Explain.
+
+* Question 8
+(Wooldridge, Problem 3.9) The following equation describes the median housing price
+in a community in terms of amount of pollution (nox for nitrous oxide) and the average number of rooms in houses in the community (rooms):
+$$log(price) = \beta_0 + \beta_1 log(nox) + \beta_2 rooms + u$$
+
+B: Why might $nox$ (or more precisely, $log(nox)$) and $rooms$ be negatively correlated? If this is the case, does the simple regression of $log(price)$ on $log(nox)$ produce an upward or downward biased estimator of $\beta_1$?
+
+* Question 8
+(Wooldridge, Problem 3.9) The following equation describes the median housing price
+in a community in terms of amount of pollution (nox for nitrous oxide) and the average number of rooms in houses in the community (rooms):
+$$log(price) = \beta_0 + \beta_1 log(nox) + \beta_2 rooms + u$$
+
+C: The following equations were estimated:
+$$\widehat{log(price)} = 11.71 - 1.042 log(nox)$$
+$$widehat{log(price)} = 9.23 - 0.718 log(nox) + 0.306rooms$$
+
+Is the relationship between the simple and multiple regression estimates of the
+elasticity of price with respect to nox what you would have predicted, given your
+answer to part B? Does this mean that $-0.718$ is definitely closer to the true
+elasticity than $-1.043$?
+
+* Question 9
+The log of CEO compensation in the year 1999 was modeled as a linear function of profits, tenure, and log of assets, yielding the following output:
+
+[[./week3.png]]
+
+A: What are the outcome and explanatory variables?
+
+* Question 9
+The log of CEO compensation in the year 1999 was modeled as a linear function of profits, tenure, and log of assets, yielding the following output:
+
+[[./week3.png]]
+
+B: Write an equation for the line of best fit and define all terms.
+
+* Question 9
+The log of CEO compensation in the year 1999 was modeled as a linear function of profits, tenure, and log of assets, yielding the following output:
+
+[[./week3.png]]
+
+C: What percent in the variation in $log(compensation)$ is explained by the line of
+best fit?
+
+* Question 9
+The log of CEO compensation in the year 1999 was modeled as a linear function of profits, tenure, and log of assets, yielding the following output:
+
+[[./week3.png]]
+
+D: What term from economics does the coefficient on $log(assets)$ correspond to?
+Interpret the effect of this term.
+
+* Question 9
+The log of CEO compensation in the year 1999 was modeled as a linear function of profits, tenure, and log of assets, yielding the following output:
+
+[[./week3.png]]
+
+E. In statistical terms, state the null and alternative hypothesis for the $p-value$ associated with profits. (Hint: p-value is denoted by $Pr(>|t|)$ where $t$ is the test statistic. This gives a two-sided alternative.)
+
+* Question 9
+The log of CEO compensation in the year 1999 was modeled as a linear function of profits, tenure, and log of assets, yielding the following output:
+
+[[./week3.png]]
+
+F: What is the predicted compensation for a 51 year old CEO with 0 years of tenure
+of a company with $22,071 of profit and $237,545 of assets?
+* Question 9
+The log of CEO compensation in the year 1999 was modeled as a linear function of profits, tenure, and log of assets, yielding the following output:
+
+[[./week3.png]]
+
+G: In what situation could the estimates of the coefficients be biased?
+
+* Question 9
+The log of CEO compensation in the year 1999 was modeled as a linear function of profits, tenure, and log of assets, yielding the following output:
+
+[[./week3.png]]
+
+H: Is there evidence of a relationship between age and total compensation? Why or
+why not?
+
+* Question 9
+The log of CEO compensation in the year 1999 was modeled as a linear function of profits, tenure, and log of assets, yielding the following output:
+
+[[./week3.png]]
+
+I: Is this a good model?
+
+
+* Question 10
+In which of the following cases do we break the “no perfect collinearity” requirement for unbiasedness? Assume $X_1$ and $X_2$ are uncorrelated. Choose all that apply.
+1. $Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2$
+2. $Y = \beta_0 + \beta_2 X_1 + \beta_2 (2 \cdot X_1 )$
+3. $Y = \beta_0 + \beta_2 X_1 + \beta_2 (X_1)^2$
+4. $Y = \beta_0 + \beta_2 X_1 + \beta_2 X_2 + \beta_3 (X_1 + X_2)$
+
