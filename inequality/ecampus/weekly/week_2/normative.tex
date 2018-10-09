@@ -1,0 +1,295 @@
+% Created 2018-10-09 Tue 10:02
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Week 2}
+\title{Comparing Distributions I: Normative Approach}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Positive vs normative}
+\begin{itemize}
+\item Much of economics can be broken down into \emph{normative} vs \emph{positive} analysis
+\item Positive claims can be verified, normative claims reflect values
+\item Positive claim: The Gini index for the US in 2016 was 0.45
+\item Normative claim: The Gini index for the US should be lower
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-2]{Normative theory}
+\begin{itemize}
+\item People have normative beliefs about inequality
+\item Are there preferences that rationalize those beliefs?
+\item Given certain preferences, what claims can we make about inequality?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{Notation}
+\begin{itemize}
+\item Suppose there are $N$ people in the economy (for the US, $N\approx 242,000,000$)
+\item Each person is (arbitrarily) assigned an index number $i$ between 1 and $N$
+\item The income of person $i$ is $x_i$
+\item Our income distribution is then a \alert{vector}
+\end{itemize}
+$$x = (x_1, x_2, x_3, ..., x_N)$$
+\end{frame}
+
+
+\begin{frame}[label=sec-4]{Utility and social well-being}
+\begin{itemize}
+\item In economics, utility is used as a measure of well-being
+\item Can we use it to compare income distributions?
+\item Can the utility of individuals within the income distribution help inform which distributions are preferable?
+\item Problem: Utility functions can't be compared across individuals
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-5]{Social welfare}
+\begin{itemize}
+\item Utility only measures well being from your own income
+\item People care about the income of other people
+\item We can capture this with a \emph{social welfare function}
+\item A SWF is like a utility function for society as a whole
+\item Rather than think of the utility derived from one income, we think of the total utility that is gained from everyone at all points in the distribution
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-6]{Rawlsian SWF interpretation}
+\begin{itemize}
+\item John Rawls (1971): Think about distributions from behind a "veil of ignorance"
+\item Before you are born, you get to choose which society you live in
+\item You have an equal chance of being born anywhere within that society
+\item Societies with high inequality mean that there is a higher risk of being poor
+\item The SWF is therefore just a measure of \emph{risk-aversion} -- how much of a gamble are you willing to take?
+\item We can use von-Neumann-Morgenstern utility to account for this risk aversion
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-7]{Risk aversion and marginal utility}
+\begin{itemize}
+\item Agents are \emph{risk averse} if they are willing to take an expected loss to avoid uncertainty
+\item This occurs whenever agents have \emph{diminishing marginal utility of income}
+\begin{itemize}
+\item Additional income is less beneficial when you already have a lot of income
+\item \$100 is a lot of money for me, but not for a rich person!
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{CRRA Utility}
+\begin{itemize}
+\item If an agent's risk aversion is constant for any level of income, then we say that they have \emph{constant relative risk aversion}
+\item Utility can be represented as
+\end{itemize}
+
+$$u(y) = \frac{y^{1-\epsilon}}{1-\epsilon}$$
+
+\begin{itemize}
+\item $\epsilon$ is the amount of risk aversion
+\item This is the \emph{same} $\epsilon$ from the Atkinson index
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-9]{Atkinson measure}
+$$I_A(x, \epsilon) = 1 - \left(\dfrac{1}{N}\sum_{i=1}^N\left(\dfrac{x_i}{\mu}\right)^{1-\epsilon}\right)^{\frac{1}{1-\epsilon}}$$
+
+\begin{itemize}
+\item A person with CRRA utility (given $\epsilon$) will always prefer a distribution with a lower Atkinson index!
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-10]{Inequality aversion}
+Another way to interpret $\epsilon$:
+\begin{itemize}
+\item Imagine we are going to transfer \$100 from a rich person to a poor person
+\item We put the money (coins) in a bucket to bring to the poor person
+\item The bucket has a hole, and the money slowly falls out in transit
+\item How much money are we prepared to lose before we decide not to go through with the transfer?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Leaky bucket interpretation}
+Distribution A 
+\begin{center}
+\begin{tabular}{rrrrr}
+A & B & C & D & E\\
+\hline
+2 & 5 & 9 & 20 & 30\\
+\end{tabular}
+\end{center}
+
+\begin{itemize}
+\item Take 10 from E to give to A, but we lose $\delta\times 10$ along the way:
+\end{itemize}
+
+Distribution B 
+\begin{center}
+\begin{tabular}{lrrrl}
+A & B & C & D & E\\
+\hline
+$2+(10-\delta\times 10)$ & 5 & 9 & 20 & $30-10$\\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label=sec-12]{Leaky bucket interpretation}
+\begin{itemize}
+\item $\delta = 0$: Person A gets all of the transfer
+\item $\delta = 1$: Person A gets none of the transfer
+\item What is the highest value of $\delta$ that we are willing to have?
+\item $\delta$ is our measure of \emph{inequality aversion}
+\begin{itemize}
+\item $\epsilon = \frac{1}{2\delta}$
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-13]{Social choice theory}
+\begin{itemize}
+\item Level of risk aversion matters for how we rank distributions
+\item How can we agree on which aversion parameter to use as a society?
+\item Do we even agree that we have CRRA?
+\item Can we say anything about more general utility specifications?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-14]{Lorenz domination}
+\begin{itemize}
+\item A distribution $x$ is said to \emph{Lorenz dominate} distribution $x'$ if the Lorenz curve for $x$ is above $x'$
+\item Example: 
+\begin{itemize}
+\item $x=(5,7,10,19,25)$
+\item $x' = (2,5,9,20,30)$
+\end{itemize}
+\end{itemize}
+
+\begin{center}
+\includegraphics[width=.65\textwidth]{../img/lorenz2.png}
+\end{center}
+
+\begin{itemize}
+\item $x~ \text{Lorenz dominates} ~ x'$
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Atkinson theorem}
+\begin{itemize}
+\item Suppose $x$ and $x'$ are two distributions with the same mean. Any risk-averse person (diminishing marginal utility of income) will \emph{always} prefer a society with distribution $x$ if $x$ Lorenz dominates $x'$.
+\item A SWF that weighs the incomes of poorer people more heavily than richer people will be greater under $x$
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Example}
+Distribution A
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+$x:$ & 2 & 5 & 9 & 20 & 30\\
+Cumulative income: & 2 & 7 & 16 & 36 & 66\\
+Cumulative share: & 0.03 & 0.11 & 0.24 & 0.54 & 1\\
+\end{tabular}
+\end{center}
+
+Distribution B
+
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+$x':$ & 20 & 50 & 90 & 200 & 300\\
+Cumulative income: & 20 & 70 & 160 & 360 & 660\\
+Cumulative share: & 0.03 & 0.11 & 0.24 & 0.54 & 1\\
+$~$ &  &  &  &  & \\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label=sec-17]{Generalized Lorenz curves}
+\begin{itemize}
+\item The Atkinson theorem doesn't hold if the mean is not the same
+\item What happens if average income doubles, but inequality is slightly worse?
+\item We can instead use \emph{generalized Lorenz curves}, which are formed by multiplying the cumulative share by the mean
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-18]{Generalized Lorenz example}
+Distribution A (mean = 13.2)
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+$x:$ & 2 & 5 & 9 & 20 & 30\\
+Cumulative income: & 2 & 7 & 16 & 36 & 66\\
+Cumulative share: & 0.03 & 0.11 & 0.24 & 0.54 & 1\\
+Cum. share $\times$ mean: & 0.4 & 1.4 & 3.2 & 7.2 & 13.2\\
+\end{tabular}
+\end{center}
+
+Distribution B (mean = 132)
+\begin{center}
+\begin{tabular}{lrrrrr}
+ & A & B & C & D & E\\
+\hline
+$x':$ & 20 & 50 & 90 & 200 & 300\\
+Cumulative income: & 20 & 70 & 160 & 360 & 660\\
+Cumulative share: & 0.03 & 0.11 & 0.24 & 0.54 & 1\\
+Cum. share $\times$ mean: & 4 & 14 & 32 & 72 & 132\\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label=sec-19]{Generalized Lorenz curves}
+$$x=(2,5,9,20,30)$$
+$$x' = (20,50,90,200,300)$$
+
+\begin{center}
+\includegraphics[width=.65\textwidth]{../img/generalizedLorenz.png}
+\end{center}
+\end{frame}
+
+\begin{frame}[label=sec-20]{Shorrocks Theorem}
+\begin{itemize}
+\item Suppose $x$ and $x'$ are two distributions. Any risk averse person (diminishing marginal utility of income) will always prefer a society with distribution $x$ if the generalized Lorenz curve for $x$ dominates that of $x'$
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-21]{Generalized Lorenz curves in the real world}
+\begin{itemize}
+\item We can't compare distributions with the Shorrocks theorem if generalized Lorenz curves intersect
+\item Generalized Lorenz domination is not something we observe with great frequency in the real world
+\item In practice we must make more strict normative assumptions (i.e. level of risk aversion)
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

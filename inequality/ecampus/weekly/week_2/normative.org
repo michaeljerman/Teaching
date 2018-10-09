@@ -17,11 +17,22 @@
 #+AUTHOR: ECON 491: Economics of Inequality
 #+DATE: Week 2
 
+* Positive vs normative
+- Much of economics can be broken down into /normative/ vs /positive/ analysis
+- Positive claims can be verified, normative claims reflect values
+- Positive claim: The Gini index for the US in 2016 was 0.45
+- Normative claim: The Gini index for the US should be lower
+
+* Normative theory
+- People have normative beliefs about inequality 
+- Are there preferences that rationalize those beliefs?
+- Given certain preferences, what claims can we make about inequality?
+
 * Notation
 - Suppose there are $N$ people in the economy (for the US, $N\approx 242,000,000$)
 - Each person is (arbitrarily) assigned an index number $i$ between 1 and $N$
 - The income of person $i$ is $x_i$
-- Our income distribution is then a /vector/
+- Our income distribution is then a *vector*
 $$x = (x_1, x_2, x_3, ..., x_N)$$
 
 
