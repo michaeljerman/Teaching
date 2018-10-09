@@ -1,0 +1,99 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: Comparing Distributions II: Axiomatic Approach
+#+AUTHOR: ECON 491: Economics of Inequality
+#+DATE: Week 2
+
+* 
+*Notation*
+- Suppose there are $N$ people in the economy (for the US, $N\approx 242,000,000$)
+- Each person is (arbitrarily) assigned an index number $i$ between 1 and $N$
+- The income of person $i$ is $x_i$
+- Our income distribution is then a *vector*
+$$ x = (x_1, x_2, x_3, ..., x_N) $$
+
+* 
+*Example*
+
+| Obie | Rudy | Michael | Kitty | Llewelyn |
+|------+------+---------+-------+----------|
+|    2 |    5 |       9 |    20 |       30 |
+
+- Income distribution:
+$$ x = (2,5,9,20,30) $$
+
+* 
+*Inequality Indices*
+- An inequality index is a function that maps from a vector (distribution) to a real number
+$$ I = I(x) $$
+- In other words, it's just a number!
+- Allows us to rank distributions
+- Higher numbers mean more inequality
+- $I=0$ means $x_1 = x_2 = x_3 = ... = x_N$ (perfect equality)
+
+* 
+*Index properties*
+- It is common to disagree on which distributions have more inequality
+- A possible solution is to consider a set of /axioms/ (normative values) that we think are important
+  - We can (hopefully) construct indices that reflect these values 
+  - In general, there is no "best" set of values --- reasonable people can disagree!
+
+* 
+*Pigou-Dalton Principle of Transfers*
+- Suppose we have a distribution $x$
+- We take some income from a relatively wealthy person $i$ and give it to a relatively poor person $k$, where $i>k$
+  - This is called a /progressive transfer/
+- Call the new distribution $x'$
+- The Pigou-Dalton transfer principle says $ I(x) > I(x') $
+- Inequality is higher before the transfer
+
+* 
+*Example*
+| $~x$ | $=$ | $(2$, | $~5$, | $~9$, | $~20$, | $30)$ |
+| $~$  |     |       |       |       |        |       |
+| $~$  |     |       |       |       |        |       |
+| $~$  |     |       |       |       |        |       |
+	  
+| $~$ |
+	  
+* 
+*Example*
+| $~x$ | $=$ | $(2$, | $~5$,  | $~9$,  | $~20$, | $30)$  |
+|      |     |       | *+1*   | *-1*   |        |        |
+| $~$  |     |       |        |        |        |        |
+| $~$  |     |       |        |        |        |        |
+
+| $~$ |
+
+* 	
+*Example*
+| $~x$ | $=$ | $(2$, | $~5$,         | $~9$,         | $~20$, | $30)$  |
+|      |     |       | *+1*          | *-1*          |        |        |
+|      |     |       | $~\downarrow$ | $~\downarrow$ |        |        |
+| $x'$ | $=$ | $(2$, | $~6$,         | $~8$,         | $~20$, | $~30)$ |
+
+| $~$ |
+
+* 
+*Example*
+| $~x$ | $=$ | $(2$, | $~5$,         | $~9$,         | $~20$, | $30)$  |
+|      |     |       | *+1*          | *-1*          |        |        |
+|      |     |       | $~\downarrow$ | $~\downarrow$ |        |        |
+| $x'$ | $=$ | $(2$, | $~6$,         | $~8$,         | $~20$, | $~30)$ |
+
+| Pigou-Dalton $\Rightarrow~I(x) > I(x')$ |
+
+
