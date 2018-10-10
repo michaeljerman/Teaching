@@ -28,6 +28,8 @@
 - Positive claim: The Gini index for the US in 2016 was 0.45
 - Normative claim: The Gini index for the US should be lower
 
+
+
 * Normative theory
 - Start with a set of values, then find the implications of those values 
 - Alternatively: Start with result, then see what kind of values we would need to have to make that result hold

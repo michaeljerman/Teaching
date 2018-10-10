@@ -179,8 +179,8 @@ The log of CEO compensation in the year 1999 was modeled as a linear function of
 
 [[./week3.png]]
 
-I: Is this a good model?
-
+I: Is this a good model
+?
 
 * Question 10
 In which of the following cases do we break the “no perfect collinearity” requirement for unbiasedness? Assume $X_1$ and $X_2$ are uncorrelated. Choose all that apply.
