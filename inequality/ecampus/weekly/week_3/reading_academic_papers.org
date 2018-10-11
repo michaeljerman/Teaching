@@ -19,7 +19,7 @@
 
 * Academic research
 - Research papers are published in peer-reviewed journals
-- Author's submit papers to journals
+- Authors submit papers to journals
 - Anonymous "referees" (experts) review the paper, offer feedback to the author, and ultimately decide if the paper should be published
 - Published papers that have passed the peer review process are generally considered to be robust and reliable
 
