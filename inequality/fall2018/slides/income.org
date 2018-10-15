@@ -1,0 +1,74 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: What is Income?
+#+AUTHOR: ECON 491: Economics of Inequality
+#+DATE: Fall 2018 
+
+* Income vs Wealth
+- Income is a flow variable 
+  - It is measured in units per time
+  - Ex: Dollars per hour, thousands of dollars per year
+- Wealth is a stock variable
+  - It exists independently of time
+  - Ex: How much money is in your savings account? What is the value of all the stocks you own? How much do you ow on your house?
+
+* Income in theory
+- ECON 311: 
+  - Agents gain utility from consuming goods and services
+  - Income allows consumers to consumer greater quantities
+  - Income affects well-being indirectly
+- Perhaps we want our data to match this theoretical idea of income
+  - Or do we?
+
+* Piketty and Saez (2003)
+- "Market" income
+  - Wages, dividends, profits, etc
+- Problems:
+  - Market income doesn't always shift the budget line
+    - Taxes, transfers, etc
+  - Other forms of income /do/ shift the budget line
+    - Transfer payments, employer insurance contributions, benefits, net wealth changes
+- Some argue that we need a more "comprehensive" definition of income, which affects measured inequality
+
+* Cross-section vs Lifetime income
+- People generally earn more as they age
+- Some inequality is expected simply because of age diversity
+- It's possible that higher incomes take longer (more education) to achieve
+- People might be poorer when they are young, but richer when older
+
+* Income units
+- Income is usually split between all members of a household/family
+- Many people have zero income, but are able to earn utility from consumption
+  - Children, home production workers, retirees 
+- There are economies of scale within a household
+- Family sizes have changed, may have an impact on measured inequality
+
+* Inflation
+- Comparing income across time requires inflation adjustments
+- Which deflator to use?
+- Basket-based deflators assume a constant basket for all consumers
+  - Rich and poor buy different things 
+
+* Quality improvements and surplus
+- People low in the income distribution today have many things that were not available to the richest people in the world 20 years ago
+  - Wikipedia, facebook, iphones, videogames, etc
+  - These things are very cheap (or even free)
+- We can consume much more without spending as much (more consumer surplus for most)
+- The value of leisure time has increased (Netflix + XBox > stick and hoop)
+- Marginal utility of income may be much lower today than in the past
+  - Increases in income inequality do not necessarily imply increases in well-being inequality
+
+
