@@ -1,0 +1,133 @@
+% Created 2018-10-15 Mon 10:52
+\documentclass[10pt, t]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{Week 4}
+\date{Fall 2018}
+\title{ECON 424: Introduction to Econometrics}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Question 1}
+When does omitted variable bias occur?
+\end{frame}
+
+\begin{frame}[label=sec-2]{Question 2}
+What is biased when omitted variable bias occurs? What does that mean?
+\end{frame}
+
+\begin{frame}[label=sec-3]{Question 3}
+In finite samples, what assumption about the distribution of the error term do we need to make in order to perform a hypothesis test?
+\end{frame}
+
+\begin{frame}[label=sec-4]{Question 4}
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+\begin{itemize}
+\item $\hat{\beta}_1 = -293.531$
+\item $\hat{\beta}_0 = 2053.434$
+\item $se(\hat{\beta}_1) = 107.81$
+\end{itemize}
+(a) Write the regression equation and define all the terms.
+\end{frame}
+
+\begin{frame}[label=sec-5]{Question 4}
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+\begin{itemize}
+\item $\hat{\beta}_1 = -293.531$
+\item $\hat{\beta}_0 = 2053.434$
+\item $se(\hat{\beta}_1) = 107.81$
+\end{itemize}
+(b) Interpret the intercept and slope
+\end{frame}
+
+\begin{frame}[label=sec-6]{Question 4}
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+\begin{itemize}
+\item $\hat{\beta}_1 = -293.531$
+\item $\hat{\beta}_0 = 2053.434$
+\item $se(\hat{\beta}_1) = 107.81$
+\end{itemize}
+(c) Calculate a 95\% confidence interval for the coefficient $\beta_1$ and interpret this interval.
+\end{frame}
+
+\begin{frame}[label=sec-7]{Question 4}
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+\begin{itemize}
+\item $\hat{\beta}_1 = -293.531$
+\item $\hat{\beta}_0 = 2053.434$
+\item $se(\hat{\beta}_1) = 107.81$
+\end{itemize}
+(d) Give the null and alternative hypotheses in statistical notation and in terms that an English major would understand.
+\end{frame}
+
+\begin{frame}[label=sec-8]{Question 4}
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+\begin{itemize}
+\item $\hat{\beta}_1 = -293.531$
+\item $\hat{\beta}_0 = 2053.434$
+\item $se(\hat{\beta}_1) = 107.81$
+\end{itemize}
+(e) Calculate the test statistic
+\end{frame}
+
+\begin{frame}[label=sec-9]{Question 4}
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+\begin{itemize}
+\item $\hat{\beta}_1 = -293.531$
+\item $\hat{\beta}_0 = 2053.434$
+\item $se(\hat{\beta}_1) = 107.81$
+\end{itemize}
+(f) Suppose the p-value is 0.11. Give your conclusion at the 5\% significance level.
+\end{frame}
+
+\begin{frame}[label=sec-10]{Question 4}
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+\begin{itemize}
+\item $\hat{\beta}_1 = -293.531$
+\item $\hat{\beta}_0 = 2053.434$
+\item $se(\hat{\beta}_1) = 107.81$
+\end{itemize}
+(g) How is the p-value related to a confidence interval?
+\end{frame}
+
+\begin{frame}[label=sec-11]{Question 4}
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+\begin{itemize}
+\item $\hat{\beta}_1 = -293.531$
+\item $\hat{\beta}_0 = 2053.434$
+\item $se(\hat{\beta}_1) = 107.81$
+\end{itemize}
+(h) Consider the interpretation of the F statistic, as reported with all regression
+output in Stata, in the context of simple linear regression. What would you
+expect the results of the F test to be?
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

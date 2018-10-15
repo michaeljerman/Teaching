@@ -1,0 +1,149 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt, t] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: ECON 424: Introduction to Econometrics
+#+AUTHOR: Week 4
+#+DATE: Fall 2018 
+
+* Question 1
+When does omitted variable bias occur?
+
+* Question 2
+What is biased when omitted variable bias occurs? What does that mean?
+
+* Question 3
+In finite samples, what assumption about the distribution of the error term do we need to make in order to perform a hypothesis test?
+
+* Question 4
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+- $\hat{\beta}_1 = -293.531$
+- $\hat{\beta}_0 = 2053.434$
+- $se(\hat{\beta}_1) = 107.81$
+(a) Write the regression equation and define all the terms.
+
+* Question 4
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+- $\hat{\beta}_1 = -293.531$
+- $\hat{\beta}_0 = 2053.434$
+- $se(\hat{\beta}_1) = 107.81$
+(b) Interpret the intercept and slope
+
+* Question 4
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+- $\hat{\beta}_1 = -293.531$
+- $\hat{\beta}_0 = 2053.434$
+- $se(\hat{\beta}_1) = 107.81$
+(c) Calculate a 95% confidence interval for the coefficient $\beta_1$ and interpret this interval.
+
+* Question 4
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+- $\hat{\beta}_1 = -293.531$
+- $\hat{\beta}_0 = 2053.434$
+- $se(\hat{\beta}_1) = 107.81$
+(d) Give the null and alternative hypotheses in statistical notation and in terms that an English major would understand.
+
+* Question 4
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+- $\hat{\beta}_1 = -293.531$
+- $\hat{\beta}_0 = 2053.434$
+- $se(\hat{\beta}_1) = 107.81$
+(e) Calculate the test statistic
+
+* Question 4
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+- $\hat{\beta}_1 = -293.531$
+- $\hat{\beta}_0 = 2053.434$
+- $se(\hat{\beta}_1) = 107.81$
+(f) Suppose the p-value is 0.11. Give your conclusion at the 5% significance level.
+
+* Question 4
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+- $\hat{\beta}_1 = -293.531$
+- $\hat{\beta}_0 = 2053.434$
+- $se(\hat{\beta}_1) = 107.81$
+(g) How is the p-value related to a confidence interval?
+
+* Question 4
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+- $\hat{\beta}_1 = -293.531$
+- $\hat{\beta}_0 = 2053.434$
+- $se(\hat{\beta}_1) = 107.81$
+(h) Consider the interpretation of the F statistic, as reported with all regression
+output in Stata, in the context of simple linear regression. What would you
+expect the results of the F test to be?
+
+* Question 5
+You a performing a hypothesis test with a 10% significance level, one independent
+variable and a constant, and a sample size of 12. Give the critical values and shade the rejection region corresponding for each set of hypotheses in the figure.
+
+* Question 5
+You a performing a hypothesis test with a 10% significance level, one independent variable and a constant, and a sample size of 12. Give the critical values and shade the rejection region corresponding for each set of hypotheses in the figure.
+
+(b) Question 5 continued. You calculate a test statistic of -1.6. In which situations do you reject the null hypothesis?
+
+* Question 6
+Researchers wanted to determine the predictors of the average SAT scores for the 50 US states. They include median household income of the test takers in hundreds of dollars, average number of years of formal study, and total public expenditures on secondary schools in hundreds of dollars per student. Interpret the results of the t-tests and the F-test.
+
+[[./week4.png]]
+
+* Question 7
+The variable $rdintens$ is expenditures on research and development (R&D) as a percentage of sales. Sales are measured in millions of dollars. The variable $profmarg$ is profits as a percentage of sales. Using the data in RDCHEM.dta for 32 firms in the chemical industry, the following equation is estimated:
+
+[[./week4_1.png]]
+
+(a) Interpret the coefficient on $\log(sales)$. In particular, if $sales$ increases by 10%, what is the estimated percentage point change in $rdintens$? Is this an economically large effect?
+
+* Question 7
+The variable $rdintens$ is expenditures on research and development (R&D) as a percentage of sales. Sales are measured in millions of dollars. The variable $profmarg$ is profits as a percentage of sales. Using the data in RDCHEM.dta for 32 firms in the chemical industry, the following equation is estimated:
+
+[[./week4_1.png]]
+
+(b) Test the hypothesis that R&D intensity does not change with sales against the
+alternative that it does increase with sales. Do the test at the 5% and 10% levels.
+
+* Question 7
+The variable $rdintens$ is expenditures on research and development (R&D) as a percentage of sales. Sales are measured in millions of dollars. The variable $profmarg$ is profits as a percentage of sales. Using the data in RDCHEM.dta for 32 firms in the chemical industry, the following equation is estimated:
+
+[[./week4_1.png]]
+
+(c) Interpret the coefficient on $profmarg$. Is it economically large?
+
+* Question 7
+The variable $rdintens$ is expenditures on research and development (R&D) as a percentage of sales. Sales are measured in millions of dollars. The variable $profmarg$ is profits as a percentage of sales. Using the data in RDCHEM.dta for 32 firms in the chemical industry, the following equation is estimated:
+
+[[./week4_1.png]]
+
+(d) Does $profmarg$ have a statistically significant effect on $rdintens$?
+
+* Question 8
+Consider the estimated equation from Example 4.3 which can be used to study the effect of skipping class on college GPA:
+
+[[./week4_2.png]]
+
+(a) Using the standard normal approximation, find the 95% confidence interval for $\beta_{HSGPA}$. 
+
+* Question 8
+Consider the estimated equation from Example 4.3 which can be used to study the effect of skipping class on college GPA:
+
+[[./week4_2.png]]
+
+(b) Can you reject the hypothesis $H_0: \beta_{HSGPA} = 0.4$ against the two-sided alternative at the 5% level?
+
+* Question 8
+Consider the estimated equation from Example 4.3 which can be used to study the effect of skipping class on college GPA:
+
+[[./week4_2.png]]
+
+(c) Can you reject the hypothesis $H_0: \beta_{HSGPA} = 1$ against the two-sided alternative at the 5% level?
