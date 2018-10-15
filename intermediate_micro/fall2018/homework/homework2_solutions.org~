@@ -1,0 +1,32 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 2
+#+date: Due in Class Monday, 10/8
+#+author: ECON 311
+
+*Instructions:* Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+1. Describe in words what is meant by the phrase "marginal rate of substitution."
+2. Consider the following graph of a consumer's budget set:
+   #+begin_center
+   #+attr_latex: :width .4\textwidth
+   [[./images/rationing.png]]
+   #+end_center
+   Explain what might cause the budget set to be shaped this way.
+1. [@3] Consider an economy that consists of just two goods, butter ($b$) and chocolate ($c$). The price of butter is $2.00 per pound and the price of chocolate is $6.00 per pound. A consumer in the economy has an income of $m = 30$.
+   1. Write the equation for the budget line for this consumer.
+   2. Rearrange the equation you wrote above to express $b$ as a function of $c$, $b = f(c)$. What is the slope of this function? What is the economic interpretation of this slope?
+   3. Plot the budget constraint graph where $b$ is on the vertical axis and $c$ is on the horizontal axis. Label the intercepts and identify the budget set. 
+2. /Rudy's Rice Shop/ is a store that sells rice. Rudy prices the rice such that the first 10 pounds purchased cost $2.00 per pound, and $1.00 for each pound greater than 10. Assume that consumers are deciding between rice $r$ and a composite good $c$. Draw the budget line for a consumer with an income of $m=30$ on a graph where $c$ is on the vertical axis. Label the slope(s) and intercepts of the budget line.
+3. The government is considering imposing a tax on beer. The tax can be either a /ad valorem/ tax, where a percentage of the sales price is collected by the government, or a /quantity/ tax, which imposes a flat rate on each quantity of beer sold. Michael, a consumer of beer, has a weekly budget of $40 that he spends on a combination of beer and a composite good (which has a price of 1). The price of beer in Eugene (where Michael lives) is $4 per pint.
+   1. Plot Michael's budget line for the situation in which there is no tax. Put the composite good on the vertical axis and beer on the horizontal axis. Label all intercepts and the slope of the budget line.
+   2. Suppose now the government imposes an /ad valorem/ tax of 2% on beer. The price that Michael pays for each pint of beer is therefore $1.02\times 4$. On the same graph, plot Michael's budget line for this case.
+   3. Suppose instead that the government chooses a quantity tax of $0.50 per pint of beer, making the price per beer that Michael consumes is $4 + 0.50$. Plot Michael's budget line for this case on the same graph. 
+   4. Which tax would Michael prefer? Why?
+4. List the three "rationality" assumptions and the two assumptions necessary for "well-behaved" preferences. Briefly discuss (in no more than a paragraph or two) whether you think each of the assumptions is reasonable.
+5. A consumer has four consumption bundles available to them, labeled $W$, $X$, $Y$ and $Z$. The consumer has the following preferences over these bundles:
+   1. $W \succ X$
+   2. $X \succ Y$
+   3. $Y \sim Z$
+   4. $Z \succ W$
+   Are the consumer's preferences rational? Explain.
