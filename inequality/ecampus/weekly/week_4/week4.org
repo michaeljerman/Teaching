@@ -39,8 +39,8 @@ This week we will also begin to investigate other forms of economic inequality b
 /These two articles argue from opposite sides. Bivens and Mishel present evidence that top incomes consist primarily of economic rents, while Kaplan and Rauh argue instead that top incomes represent a market return to talent. In our discussion this week, you will have the opportunity to argue for or against one of these positions, using what you learn from these papers./
 
 * Lectures
-- Wealth and income
-- Economic rents
+- [[https://www.khanacademy.org/economics-finance-domain/macroeconomics/macroeconomics-income-inequality/piketty-capital/v/wealth-vs-income][Wealth and income]]
+- [[https://www.tutor2u.net/economics/reference/transfer-earnings-and-economic-rent-1][Economic rents]]
 
 * Additional Resources
 - None

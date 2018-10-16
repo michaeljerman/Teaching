@@ -38,7 +38,7 @@ Beginning this week, many of our readings will be in the form published journal 
 /In this paper, the authors argue that the "market income" measured by Piketty and Saez do a poor job of describing the economic well-being of people in the economy. By starting with an income measure similar to that used by Piketty and Saez, they "crosswalk" to a more comprehensive measure of income, and highlight the effect on measured inequality that occurs at each step of the crosswalk./
 - [[https://gabriel-zucman.eu/files/PSZ2017.pdf][Piketty, Saez, Zucman (2017)]]
 /Armour et al highlight some important conceptual difficulties of defining income at a micro level. At a macroeconomic level, however, we have a very robust measure of national income: Gross domestic product. In this paper, Piketty, Saez, and Zucman start at this national measure of income and use micro-level data to distribute this robust measure of income across the population, taking a "top-down" approach to income rather than the "bottom-up" approach used in prior research./
-- [[http://www.nber.org/papers/w23371][Guevenen et al (2017)]]
+- [[http://www.nber.org/papers/w23371][Guvenen et al (2017)]]
 /The previous papers measure inequality in the "cross-section" by taking a snapshot of the distribution of income at each point in time. However, people's income changes dramatically throughout their lives. For instance, a 25 year old medical student may have a small income at this age, but we expect that same person to be among richest in society when they are middle-aged. Does it make sense, therefore, to consider this person low-income at age 25? Furthermore, it's possible that much of the stagnation of middle and low income people that we observe in the cross-section might be explained by low-wage young people who will go on to earn much more later in life. Guevenen et al address this issue by calculating income over an individuals entire working life./
 
 * Lectures
@@ -52,7 +52,7 @@ Beginning this week, many of our readings will be in the form published journal 
 * Assignments
 - Lifetime vs cross-sectional income (lifetime.pdf)
   - 3 points, due Sunday evening at midnight
-
+    
 * Discussions
 - 7 points, due Sunday evening at midnight
 - Threaded

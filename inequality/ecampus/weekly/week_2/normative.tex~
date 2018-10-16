@@ -1,4 +1,4 @@
-% Created 2018-10-09 Tue 10:02
+% Created 2018-10-16 Tue 10:06
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -27,7 +27,7 @@
 \usetheme{Boadilla}
 \author{ECON 491: Economics of Inequality}
 \date{Week 2}
-\title{Comparing Distributions I: Normative Approach}
+\title{Comparing Distributions: Normative Approach}
 \hypersetup{
   pdfkeywords={},
   pdfsubject={},
@@ -193,7 +193,7 @@ $2+(10-\delta\times 10)$ & 5 & 9 & 20 & $30-10$\\
 \end{itemize}
 
 \begin{center}
-\includegraphics[width=.65\textwidth]{../img/lorenz2.png}
+\includegraphics[width=.55\textwidth]{../img/lorenz2.png}
 \end{center}
 
 \begin{itemize}

@@ -13,7 +13,7 @@
 #+beamer_header: \setbeamertemplate{footline}{} 
 #+beamer_header: \setbeamertemplate{enumerate items}[default] 
 
-#+TITLE: Comparing Distributions I: Normative Approach
+#+TITLE: Normative Comparisons
 #+AUTHOR: ECON 491: Economics of Inequality
 #+DATE: Week 2
 
@@ -117,7 +117,7 @@ Distribution B
   - $x' = (2,5,9,20,30)$
 
 #+begin_center	  
-#+attr_latex: :width .65\textwidth
+#+attr_latex: :width .55\textwidth
 [[../img/lorenz2.png]]
 #+end_center
 
