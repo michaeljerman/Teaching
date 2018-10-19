@@ -7,48 +7,60 @@
 #+latex_header: \usepackage{fullpage}
 #+latex_header: \frenchspacing
 
-* TODO Weekly Overview
-Welcome to week 3!
+* Weekly Overview
+Welcome to week 8!
 
-Now that we have a solid theoretical background on inequality, we can begin to analyze the data and describe broad trends in income inequality in the United States (we will look at other forms of inequality and inequality in other countries in the coming weeks). However, we will quickly see that there remain some considerable conceptual problems that must be overcome before we describe income inequality.
+A large portion of inequality in the United States can be explained by differences across groups based on observable characteristics, such as race and gender. This week we will analyze these disparities based on economic theory and empirical evidence. 
 
-Beginning this week, many of our readings will be in the form published journal articles. Since these articles tend to be extremely dense and jargon-filled, we will start this week by developing some strategies to efficiently read academic papers to ascertain their scope, methods, and contributions. In the discussion for this week, you will practice this skill by choosing one of the readings for this week and summarizing it for your classmates. 
+We will primarily be interested with the /causal/ effect of race and gender on labor market outcomes. Are employers prejudiced against certain groups? If so, how can we know for sure? How important is employer prejudice when explaining aggregate differences? Are there other factors or sources of discrimination that matter?
 
-* TODO Learning Outcomes
-1. Understand and discuss the methods, findings, and scope of published economic papers
-2. Assess the relative strengths and weaknesses of different definitions of income and sources of data when measuring inequality
-3. Describe the state and evolution of income inequality in the United States
+To answer these questions we will have to think carefully about the differences between correlation and causation. As economists, we rarely have the luxury of conducting controlled, laboratory experiments on our subjects as is common in other sciences. What strategies can we utilize to overcome this problem and explain causal relationships in the real world? What are the limitations of these approaches?
 
-* TODO To-Do Checklist
+
+* Learning Outcomes
+1. Describe the difference between causality and correlation
+2. Analyze identification strategies in empirical research
+3. Compare and contrast alternative explanations for observed gender and wage gaps in labor markets
+
+* To-Do Checklist
 - Complete the reading materials
-  - Learning outcomes 2,3
+  - Learning outcomes 3
 - Watch the video lectures
-  - Learning outcomes 1,2 
+  - Learning outcomes 1,3 
 - Complete the assignment
-  - Learning outcomes 2
+  - Learning outcomes 1,2
 - Contribute to the discussion
   - Learning outcomes 1,2,3
 - (Optional) Listen to the podcast
-  - Learning outcomes 1,2,3 
+  - Learning outcomes 2,3 
 
-* TODO Readings
+* Readings
 - Goldin (2014)
-- Heckman JEP
+  - goldin_aeapress_2014_1.pdf
+  - /Claudia Goldin is one of the leading experts on gender inequality. In this review paper, she summarizes current research on gender inequality and highlights a few explanations for the gender gap in earnings./
+- Heckman (1998)
+  - heckman.pdf
+  - /Nobel prize winner James Heckman is famous for his work on labor markets and discrimination. In this article he argues that the evidence we have concerning discrimination from so-called "audit" studies indicates that employer prejudice--though it exists--is not a significant determinant of racial inequality. Instead, Heckman argues that racial disparities are primarily driven by prejudice and discrimination in "pre-market" outcomes, such as neighborhoods and education./
 * Lectures
 - Correlation and causation (Khan Academy)
   - [[https://www.khanacademy.org/math/probability/scatterplots-a1/creating-interpreting-scatterplots/v/correlation-and-causality]]
-- Difference in differences
+- Identification
 - Discrimination in theory
 
-* TODO Additional Resources
-- Discrimination podcasts
+* Additional Resources
+- Freakonomics: The true story of the gender pay gap
+  - http://freakonomics.com/podcast/the-true-story-of-the-gender-pay-gap-a-new-freakonomics-radio-podcast/
+- Freakonomics: What can Uber teach us about the gender pay gap?
+  - http://freakonomics.com/podcast/what-can-uber-teach-us-about-the-gender-pay-gap/
 
-* TODO Assignments
-- Identification exercises
-- Read a paper, discuss identification
+* Assignments
+- Identification (identification.pdf)
+  - 5 points, due Sunday at midnight
 
 * Discussions
-- None
+- 5 points, due Sunday at midnight, post before viewing comments
+- /Based on this week's readings and your own experience, post a comment about the relative importance of labor market prejudice in explaining gender and racial wage gaps. Do you agree with Heckman and Goldin that prejudiced employers do not contribute substantially to wage gaps? What other sources of prejudice and discrimination have you encountered that might explain the vast differences in outcomes that we observe?/
+- /After posting your thoughts, comment on a classmate's post. Do you agree with their interpretation of the academic literature? Have you had experiences similar to the ones they report?/
   
 * Quizzes
 - None

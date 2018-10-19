@@ -7,47 +7,50 @@
 #+latex_header: \usepackage{fullpage}
 #+latex_header: \frenchspacing
 
-* TODO Weekly Overview
-Welcome to week 3!
+* Weekly Overview
+Welcome to week 9!
 
-Now that we have a solid theoretical background on inequality, we can begin to analyze the data and describe broad trends in income inequality in the United States (we will look at other forms of inequality and inequality in other countries in the coming weeks). However, we will quickly see that there remain some considerable conceptual problems that must be overcome before we describe income inequality.
+In previous weeks we discussed the impact that economic growth may have on inequality, either through the divergence of capital income and labor income (as emphasized by Piketty) or through technological change that benefits higher-educated workers more than low-educated workers. In this week we analyze the relationship between inequality and growth from the opposite perspective: How does inequality impact growth? 
 
-Beginning this week, many of our readings will be in the form published journal articles. Since these articles tend to be extremely dense and jargon-filled, we will start this week by developing some strategies to efficiently read academic papers to ascertain their scope, methods, and contributions. In the discussion for this week, you will practice this skill by choosing one of the readings for this week and summarizing it for your classmates. 
+We begin this week with a broad summary of global inequality from the website ourworldindata.org, where we will see that increasing inequality within countries is largely offset by decreasing inequality between countries. As low-income countries get richer relative to high income countries, global inequality has decreased. But how will increasing inequality within countries affect this trend in the future? To answer, we will turn our attention to theoretical models of growth, starting with a simple extension of the Solow model and moving on to more sophisticated, modern growth models that are built to explain inequality.
 
-* TODO Learning Outcomes
-1. Understand and discuss the methods, findings, and scope of published economic papers
-2. Assess the relative strengths and weaknesses of different definitions of income and sources of data when measuring inequality
-3. Describe the state and evolution of income inequality in the United States
+* Learning Outcomes
+1. Describe the historical evolution of global inequality, including the relative importance of within country vs between country inequality
+2. Analyze the theoretical evidence concerning the effects of inequality on growth
+3. Assess the empirical evidence concerning the existence of poverty traps
 
-* TODO To-Do Checklist
+* To-Do Checklist
 - Complete the reading materials
-  - Learning outcomes 2,3
-- Watch the video lectures
-  - Learning outcomes 1,2 
-- Complete the assignment
-  - Learning outcomes 2
-- Contribute to the discussion
   - Learning outcomes 1,2,3
-- (Optional) Listen to the podcast
-  - Learning outcomes 1,2,3 
+- Complete the timed quiz
+  - Learning outcomes 1,2,3
 
-* TODO Readings
-- Inequality and new growth theory
-- Do poverty traps exist?
+* Readings
 - Our world in data
-- Weil textbook chapter
+  - https://ourworldindata.org/global-economic-inequality
+  - /A broad empirical overview of global inequality./
+- Weil, chapter 13
+  - pp 380-396
+  - /A chapter from a growth economics textbook, discussing the theoretical and empirical relationships between inequality and growth./
+- Kraay and McKenzie (2014)
+  - poverty_traps.pdf
+  - /The basic Solow growth model predicts that all countries will converge to a common steady-state level of income, which is not something we commonly observe in the data. Within the Solow model, it is possible to describe multiple steady-states in terms of what we call "poverty traps," a situation where poor countries are unable to reach the level of income of rich countries due to limitations in their production process. Kraay and McKenzie describe a basic poverty trap model, then review the existing evidence regarding their existence in the real world./
+- Aghion, Caroli, Garcia-Penalosa (1999)
+  - inequality_growth.pdf
+  - /A summary of the theoretical relationship between inequality and economic growth, with an emphasis on modern economic growth theory./
 
-* TODO Lectures
-- Poverty traps (lightboard)
+* Lectures
+- None
 
 * Additional Resources
 - None
 
-* TODO Assignments
-- WID.world
+* Assignments
+- None
 
-* TODO Discussions
-- Rising tide?
+* Discussions
+- None
   
 * Quizzes
-- None
+- Timed quiz (week_9_quiz.pdf)
+- 10 points, due Sunday at midnight
