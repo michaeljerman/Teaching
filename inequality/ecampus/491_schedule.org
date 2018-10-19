@@ -1,0 +1,134 @@
+#+OPTIONS: toc:nil 
+ 
+#+TITLE: ECON 491
+#+AUTHOR: Tentative Schedule
+#+DATE: Winter, 2018 
+
+
+* Introduction
+- Lectures
+  - Intro, Pen's parade
+  - Lorenz curves, Gini coefficient
+  - Expected Utility Theory
+- Readings
+  - [[http://siteresources.worldbank.org/INTPA/Resources/429966-1259774805724/Poverty_Inequality_Handbook_Ch06.pdf][World Bank Inequality]]
+- Assignments/discussion
+  - Discussion - Comparing distributions
+  - Discussion - Introduction
+
+
+* Inequality measures and normative theory
+- Lectures
+  - Atkinson and Shorrocks Theorems
+  - Inequality indices
+  - Comparing indices graphic?
+- Readings
+  - None
+- Assignments/discussion
+  - Assignment - Calculate inequality indices
+  - Discussion - Properties of inequality measures
+
+* Income Inequality in the United States
+- lectures
+  - How to read an academic paper
+  - Piketty and Saez example
+  - What is income?
+- Readings
+  - [[https://eml.berkeley.edu/~saez/pikettyqje.pdf][Piketty and Saez (2003)]]
+  - [[http://www.nber.org/papers/w19110][Armour et al]]
+  - [[http://www.nber.org/papers/w23371][Guevenen et al]]
+  - [[https://gabriel-zucman.eu/files/PSZ2017.pdf][Piketty, Saez, Zucman (2017)]]
+- Assignments/discussion
+  - Exercise - Cross-section vs lifetime income 
+  - Assignment - Summarize a paper
+  - Discussion - Which income is most appropriate?
+
+* Wealth inequality and the top 1%
+- Lectures
+  - Wealth and income inequality
+  - Top 1%: Market vs rents
+- Readings
+  - [[https://www.aeaweb.org/articles?id=10.1257/jep.27.3.35][Kaplan and Rauh (2013)]]
+  - [[https://www.aeaweb.org/articles?id=10.1257/jep.27.3.57][Bivens and Mishel (2013)]]
+  - [[http://www.nber.org/papers/w22704?utm_campaign=ntw&utm_medium=email&utm_source=ntw][Wolff (2016)]]
+- Assignments/discussion
+  - Discussion - Top 1%
+  - Assignment - Timed quiz
+
+* Piketty's Capital
+- Lectures
+  - Solow model
+  - Fundamental laws of capitalism and patrimonial capital
+- Readings
+  - [[http://science.sciencemag.org/content/344/6186/838.full][Piketty and Saez, Science]]
+  - [[https://newrepublic.com/article/117429/capital-twenty-first-century-thomas-piketty-reviewed][Solow]]
+  - [[https://www.nybooks.com/articles/2014/05/08/thomas-piketty-new-gilded-age/][Krugman]]
+- Assignments/discussion
+  - Assignment - Summarize a "critique" paper
+    - AJR or Krussel/Smith
+  - Discussion - Patrimonial capital
+
+* Labor Market Polarization and trade
+- Lectures
+  - Human capital acquisition, SBTC
+  - Trade, Ricardo and ADH 
+- Readings
+  - [[https://economics.mit.edu/files/11563][Autor, Jobs]]
+  - Autor, Dorn, Hanson (2016)
+  - [[http://rodrik.typepad.com/dani_rodriks_weblog/2017/01/what-did-nafta-really-do.html][Rodrik on NAFTA]]
+- Assignments/discussion
+  - Discussion - Why doesn't everyone get educated?
+  - Timed quiz
+
+* Mobility, mortality (equality of opportunity)
+- Lectures
+  - Intergenerational mobility
+  - Mortality
+- Readings
+  - Equality of opportunity project
+  - Chetty podcast
+- Assignments/discussion
+  - Exercise - Summarize an EOP paper
+  - Discussion - Environment and schooling
+  
+* Race and Gender
+- Lectures
+  - Surveys, audits, and identification
+  - Discrimination
+- Readings
+  - [[https://scholar.harvard.edu/files/goldin/files/goldin_aeapress_2014_1.pdf][Goldin]]
+  - [[https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.12.2.101][Heckman]]
+  - Hanson ban the box
+- Assignments
+  - Exercise - Treatment effects and identification
+  - Discussion - Occupational choice
+
+* Growth and international inequality
+- Lectures
+  - Growth and inequality
+  - Poverty traps
+- Readings
+  - [[https://www.aeaweb.org/articles?id=10.1257/jel.37.4.1615][Inequality and new growth theories]]
+  - [[https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.28.3.127][Do poverty traps exist?]]
+  - Our world in data
+- Assignments
+  - Exercise - WID.world
+  - Discussion - The rising tide
+
+* Policy
+- Lectures
+  - UBI and NIT
+  - Minimum wage
+- Readings
+  - [[https://blogs.worldbank.org/impactevaluations/fact-checking-universal-basic-income-can-we-transfer-our-way-out-poverty][World Bank: fact checking UBI]]
+  - [[https://equitablegrowth.org/taxing-the-rich-more-evidence-from-the-2013-federal-tax-increase/][equitablegrowth: taxing the rich ]]
+  - [[https://www.theatlantic.com/business/archive/2016/09/the-free-time-paradox-in-america/499826/][atlantic: free-time paradox]]
+  - Freakonomics pod: early childhood
+- Assignments
+  - Exercise - Summarize Card/Krueger
+  - Discussion - Preferences and redistribution
+
+
+* Misc :noexport:
+- Identification (treatment effects lecture)
+

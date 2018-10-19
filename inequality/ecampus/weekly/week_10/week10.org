@@ -1,6 +1,6 @@
 #+OPTIONS: toc:nil num:nil
  
-#+TITLE: Week 3
+#+TITLE: Week 10
 #+AUTHOR: Winter 2019
 #+DATE: ECON 491
 

@@ -1,6 +1,6 @@
 #+OPTIONS: toc:nil num:nil
  
-#+TITLE: Week 3
+#+TITLE: Week 9
 #+AUTHOR: Winter 2019
 #+DATE: ECON 491
 
@@ -32,31 +32,22 @@ Beginning this week, many of our readings will be in the form published journal 
   - Learning outcomes 1,2,3 
 
 * TODO Readings
-- [[https://eml.berkeley.edu/~saez/pikettyqje.pdf][Piketty and Saez (2003)]]
-/While this week's lecture "Reading an academic paper" covers this article in depth, some of you may find it useful to skim this article before viewing the lecture./
-- [[http://www.nber.org/papers/w19110][Armour et al (2013)]]
-/In this paper, the authors argue that the "market income" measured by Piketty and Saez do a poor job of describing the economic well-being of people in the economy. By starting with an income measure similar to that used by Piketty and Saez, they "crosswalk" to a more comprehensive measure of income, and highlight the effect on measured inequality that occurs at each step of the crosswalk./
-- [[https://gabriel-zucman.eu/files/PSZ2017.pdf][Piketty, Saez, Zucman (2017)]]
-/Armour et al highlight some important conceptual difficulties of defining income at a micro level. At a macroeconomic level, however, we have a very robust measure of national income: Gross domestic product. In this paper, Piketty, Saez, and Zucman start at this national measure of income and use micro-level data to distribute this robust measure of income across the population, taking a "top-down" approach to income rather than the "bottom-up" approach used in prior research./
-- [[http://www.nber.org/papers/w23371][Guevenen et al (2017)]]
-/The previous papers measure inequality in the "cross-section" by taking a snapshot of the distribution of income at each point in time. However, people's income changes dramatically throughout their lives. For instance, a 25 year old medical student may have a small income at this age, but we expect that same person to be among richest in society when they are middle-aged. Does it make sense, therefore, to consider this person low-income at age 25? Furthermore, it's possible that much of the stagnation of middle and low income people that we observe in the cross-section might be explained by low-wage young people who will go on to earn much more later in life. Guevenen et al address this issue by calculating income over an individuals entire working life./
+- Inequality and new growth theory
+- Do poverty traps exist?
+- Our world in data
+- Weil textbook chapter
 
 * TODO Lectures
-- How to read an academic paper
-- Reading an academic paper: Piketty and Saez (2003)
-- What is income?
+- Poverty traps (lightboard)
 
-* TODO Additional Resources
-- [[http://www.econtalk.org/gabriel-zucman-on-inequality-growth-and-distributional-national-accounts/][Gabriel Zucman on Econtalk podcast]]
+* Additional Resources
+- None
 
 * TODO Assignments
-- Lifetime vs cross-sectional income (lifetime.pdf)
-  - 3 points, due Sunday evening at midnight
+- WID.world
 
 * TODO Discussions
-- 7 points, due Sunday evening at midnight
-- Threaded
-/Select one of the papers from this week's reading list. Using the prompts below and the lecture from this week as a guide, post your summary of the paper. When you have finished, offer feedback on someone a classmate's summary. Do you disagree with any aspect of their summary? Did one of you classmates emphasize a different aspect of the paper than you did? Let them know!/
+- Rising tide?
   
-* TODO Quizzes
+* Quizzes
 - None
