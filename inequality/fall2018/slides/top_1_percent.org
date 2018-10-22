@@ -93,6 +93,62 @@
 - This might be due to education being more expensive, or education more rewarded in US markets
 * 
 [[./img/kaplan_fig8.png]]
+
+* Bivens and Mishel (2013)
+- "The Pay of Corporate Executives and Financial Professionals as Evidence of Rents in Top 1 Percent Incomes"
+
+* Composition of the top one percent
+- Rise in top one percent incomes primarily due to executives and finance
+  - This allows us to focus on these two professions to explain causes of top one percent income gains
+- CEO pay has risen twice as fast as stock prices
+  - CEO pay is not perfectly related to the value of the company
+
+* Executive pay
+- Increase in CEO pay comes from stock options and bonuses
+- Market should reward relative performance of firms
+  - Pay often benchmarked to peers
+  - Stock option pay largely determined by luck (aggregate market forces)
+  - CEOs not prevented from hedging stock options
+  - CEOs in USA paid much more than foreign counterparts
+
+* Finance pay
+- Increasing pay corresponds to periods of deregulation of financial markets
+  - Consolidation and concentration of financial firms not due to economies of scale
+- Government bailouts during recession act as implicit insurance against failure
+- Managers can /hide/ risk instead of eliminating it
+  - Riskiness of new financial products can be difficult to understand
+- Top manager pay diverged rapidly from shareholder returns
+
+* Other industries
+- Lawyers are paid to redistribute earnings from productive activity
+  - You can't engage in rent seeking without lawyers
+- Doctors paid much more in America than other countries
+- Disproportionate number of college graduates enter finance in America
+- Other industries must raise wages to compete with high-rent industries
+
+# * Kaplan and Rauh, revisited
+# [[./bivens_fig2.png]]
+
+* Taxes and rents
+- Rise in top incomes corresponds to decreases in top marginal tax rates
+  - 70% in 1970 to 28% in 1986
+- Shifting rents is "cheaper" than in the past, social constraints less binding
+
+* Costs and executive pay
+- If top pay due to rents rather than increased value, pay must be redistributed from somewhere else in the firm
+- CEO pay rises correspond to decreasing real minimum wage, lower unionization rates
+- Globalization decreases bargaining power of local workers
+
+* Rents vs skill
+Why does this debate matter?
+- Skill creates value for the economy as a whole
+  - Redistribution decreases incentives for skilled executives, harms everyone
+- Rents are payments beyond what is necessary to keep people working
+  - Redistribution won't affect composition of executives 
+
+
+
+
 * Bonica et al (2013)
 - "Why Hasn't Democracy Slowed Rising Inequality?"
 - Anecdotally, people seem to care as much (or more) about inequality today as in the past
