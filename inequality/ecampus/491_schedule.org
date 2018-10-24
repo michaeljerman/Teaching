@@ -16,7 +16,6 @@
   - Discussion - Comparing distributions
   - Discussion - Introduction
 
-
 * Inequality measures and normative theory
 - Lectures
   - Atkinson and Shorrocks Theorems
