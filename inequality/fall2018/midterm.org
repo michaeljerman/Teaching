@@ -2,7 +2,7 @@
 #+options: toc:nil num:nil 
 #+title: Midterm Exam
 #+date: Due Monday, 10/29 at 8:00am
-#+author: ECON 311
+#+author: ECON 491
 
 *Instructions:* Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers either on paper in class or through Canvas (your answers may be either typed or hand-written). There are four question, worth 25 points each (for a total of 100 points). Each (sub)question can be sufficiently answered in one or two paragraphs. 
 

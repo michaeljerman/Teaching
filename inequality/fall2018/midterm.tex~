@@ -1,4 +1,4 @@
-% Created 2018-10-24 Wed 11:00
+% Created 2018-10-24 Wed 11:03
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -27,7 +27,7 @@
 \begin{document}
 
 \maketitle
-\textbf{Instructions:} Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers either on paper in class or through Canvas (your answers may be either typed or hand-written). Each question is worth 25 points, for a total of 100 points.
+\textbf{Instructions:} Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers either on paper in class or through Canvas (your answers may be either typed or hand-written). There are four question, worth 25 points each (for a total of 100 points). Each (sub)question can be sufficiently answered in one or two paragraphs. 
 
 \begin{enumerate}
 \item \textbf{Calculating inequality.} Consider an economy with 10 people, with hourly incomes given by the following table:
@@ -48,9 +48,9 @@ Income & 3 & 7 & 10 & 14 & 17 & 26 & 45 & 97 & 178 & 249\\
 \item The Gini index for this economy is 0.61. After making the progressive transfer you described above, would you expect the Gini index to increase or decrease? Explain. (\emph{Note: you do not need to calculate the Gini to answer this question})
 \end{enumerate}
 
-\item The Atkinson theorem tells us that people with diminishing marginal utility of income will always prefer a distribution with less inequality, \emph{all else equal.} Describe a situation in which an agent with the same diminishing marginal utility of income might prefer a distribution with greater inequality. In other words, what would have to change in order for this person to tolerate greater inequality? Explain.
+\item \textbf{Normative Theory.} The Atkinson theorem tells us that people with diminishing marginal utility of income will always prefer a distribution with less inequality, \emph{all else equal.} Describe a situation in which an agent with the same diminishing marginal utility of income might prefer a distribution with greater inequality. In other words, what would have to change in order for this person to tolerate greater inequality? Explain.
 
-\item In the 1940s, the economist Simon Kuznets described an "inverse-U" relationship between economic development and growth. He proposed that economies would initially have low inequality, followed by a period of increasing inequality as the country develops, then finally inequality would fall after a certain level of development is reached. Does the "Kuznets hypothesis" appear to hold in the United States? You answer should include references to academic research that we have discussed in class.
+\item \textbf{Inequality in the United States.} In the 1940s, the economist Simon Kuznets described an "inverse-U" relationship between economic development and growth. He proposed that economies would initially have low inequality, followed by a period of increasing inequality as the country develops, then finally inequality would fall after a certain level of development is reached. Does the "Kuznets hypothesis" appear to hold in the United States? You answer should include references to academic research that we have discussed in class.
 \end{enumerate}
 
 \newpage 
