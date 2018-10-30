@@ -57,10 +57,11 @@
 * Piketty's Capital
 - Lectures
   - Solow model (MR university?)
+  - Solow results
   - Piketty's laws
-  - r - g
+  - Piketty LSE lecture
 - Readings
-  - [[http://science.sciencemag.org/content/344/6186/838.full][Piketty and Saez, Science]]
+  - [[http://science.sciencemag.org/content/344/6186/838.full][Piketty and Saez, Science]] (optional)
   - [[https://newrepublic.com/article/117429/capital-twenty-first-century-thomas-piketty-reviewed][Solow]]
   - [[https://www.nybooks.com/articles/2014/05/08/thomas-piketty-new-gilded-age/][Krugman]]
 - Assignments/discussion
@@ -70,13 +71,15 @@
 
 * Labor Market Polarization and trade
 - Lectures
-  - Human capital acquisition, SBTC
-  - Trade, Ricardo and ADH 
+  - Autor TED
 - Readings
   - [[https://economics.mit.edu/files/11563][Autor, Jobs]]
   - Autor, Dorn, Hanson (2016)
   - [[http://rodrik.typepad.com/dani_rodriks_weblog/2017/01/what-did-nafta-really-do.html][Rodrik on NAFTA]]
+- Other 
+  - Autor, EconTalk
 - Assignments/discussion
+  - Summarize ADH
   - Discussion - Why doesn't everyone get educated?
   - Timed quiz
 
@@ -94,11 +97,16 @@
 * Race and Gender
 - Lectures
   - Surveys, audits, and identification
-  - Discrimination
+  - Duke videos
+    - https://modu.ssri.duke.edu/module/introduction-causal-inference/confounders
+  - Freakonomics true story of gender pay gap
 - Readings
   - [[https://scholar.harvard.edu/files/goldin/files/goldin_aeapress_2014_1.pdf][Goldin]]
   - [[https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.12.2.101][Heckman]]
-  - Hanson ban the box
+  - Lang ebook (discrimination theory)
+  - Hanson ban the box (assignment)
+  - Bertrand/Mullainathan (assignment)
+  - Goldin orchestra (assignment)
 - Assignments
   - Exercise - Treatment effects and identification
   - Discussion - Occupational choice
