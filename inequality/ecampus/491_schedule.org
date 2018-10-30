@@ -56,8 +56,9 @@
 
 * Piketty's Capital
 - Lectures
-  - Solow model
-  - Fundamental laws of capitalism and patrimonial capital
+  - Solow model (MR university?)
+  - Piketty's laws
+  - r - g
 - Readings
   - [[http://science.sciencemag.org/content/344/6186/838.full][Piketty and Saez, Science]]
   - [[https://newrepublic.com/article/117429/capital-twenty-first-century-thomas-piketty-reviewed][Solow]]
