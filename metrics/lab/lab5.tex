@@ -1,0 +1,128 @@
+% Created 2018-10-31 Wed 10: \\34
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\author{ECON 424}
+\date{\today}
+\title{Lab 5: Functional Forms}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+Goals for this lab:
+\begin{itemize}
+\item Investigate the properties of the OLS estimator as the sample size grows.
+\item Learn how to interpret coefficients in regressions with quadratic terms
+\item Learn how to interpret coefficients in regressions with interaction terms
+\end{itemize}
+
+\section*{OLS Properties and Sample Size}
+\label{sec-1}
+In the first part of this lab, we will simulate data and investigate the properties of the OLS estimator as the sample size grows. Using simulated data to investigate the properties of an estimator is called a Monte Carlo study.
+\begin{enumerate}
+\item Open Stata and open a new do-file.
+\item We will create a simulated dataset using Stata’s random number generators. First, set the seed of the random number generator by typing: \\ \texttt{set seed 1234}.\\ Although any seed other than “1234” will work, it is important that we all set the seed to the same number so that we get the same results.
+\item Tell Stata you want to create a dataset with $n = 10,000$ observations by typing: \\ \texttt{set obs 10000}
+\item We are going to generate data that follows the population regression: \\
+\[Y = \beta_0 + \beta_1 X + u\]
+where, unlike the usual case, we know the values of $\beta_0$ , $\beta_1$ and $u$. To do this, first set the values of $\beta_0 = 0$ and $\beta_1 = 1$ by typing: \\ \texttt{scalar define beta0=0} \\ \texttt{scalar define beta1=1}
+\item Next, generate the variables $X$ and $u$ as draws from the standard normal distribution by typing: \\ \texttt{generate x=rnormal()} \\ \texttt{generate u=rnormal()}
+\item Simulate the outcome according to the regression model by typing: \\ \texttt{generate y = beta0 + beta1*x + u}
+\item Now we will pretend that we do not know the values of $\beta_0$, $\beta_1$ and $u$ (because we usually don’t) and observe how the OLS estimator $\hat{\beta}_1$ behaves as the sample size changes. Pay attention to the value of $\hat{\beta}_1$ and $se( \hat{\beta}_1 )$ as $n$ changes. First, run the regression of $y$ on $x$ using only the first 10 observations of the dataset by typing: \\ \texttt{regress y x in 1/10}. \\ Note the value of $\hat{\beta}_1$ and $se( \hat{\beta}_1 )$.
+\item Repeat the regression, this time using the first 100 observations in the dataset, by typing: \\ \texttt{regress y x in 1/100}. \\ Again, note the value of $\hat{\beta}_1$ and $se( \hat{\beta}_1 )$.
+\item Repeat the regression 3 more times, this time using the first 1,000, 2,000, and then all 10,000 observations by the appropriate modifications of the code above. Again, note the values of $\hat{\beta}_1$ and $se( \hat{\beta}_1 )$ after each regression.
+\end{enumerate}
+
+\section*{Quadratic and interaction terms}
+\label{sec-2}
+\subsection*{Setup}
+\label{sec-2-1}
+\begin{enumerate}
+\item Clear the previous data by typing \texttt{clear}
+\item Open the dataset \texttt{SLEEP75.dta}
+\item Examine the data by typing \texttt{describe} and \texttt{summarize}.
+\end{enumerate}
+\subsection*{Using and interpreting quadratic terms}
+\label{sec-2-2}
+Let’s examine the effect of education and experience on wages by allowing experience to enter quadratically.
+\begin{enumerate}
+\item Run the following regression: \\
+\[log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + u\]
+To do so, first create the $exper^2$ variable by typing: \\ \texttt{generate expersq=exper*exper}. Then, run the regression with the command: \\ \texttt{regress lhrwage educ exper expersq}
+\item Save the coefficients on exper and exper 2 by typing: \\ \texttt{scalar define bhatexper= \_b[exper]} and \texttt{scalar define bhatexpersq=\_b[expersq]}
+\item Recall from lecture that the marginal effect of experience on (log) wages in this regression is: \\
+\[\dfrac{\Delta log(wage)}{\Delta educ} = \hat{\beta}_2+ 2\hat{\beta}_3 exper\]
+In Stata, the corresponding command for this calculation after you have saved the coefficients is: \\ \texttt{display bhatexper + 2*bhatexpersq*x}, where $x$ is a number representing years of experience. Using this command, calculate the marginal effect of experience at 7, 8, and 9 years of experience.
+\item Recall from lecture that the turning point at which the marginal effect of experience on (log) wages changes sign is: \\
+\[\dfrac{-\hat{\beta}_2}{2\hat{\beta}_3} = exper^*\]
+Find the value of $exper^*$ for the regression you’ve just run by typing: \\ \texttt{display -bhatexper/(2*bhatexpersq)}
+\end{enumerate}
+
+\subsection*{Using and interpreting interaction terms}
+\label{sec-2-3}
+This dataset includes measures of time allocation, such as the variable sleep, which measures minutes of nightly sleep per week. Let’s see if the effect of education on earnings varies according to the amount of sleep one gets.
+\begin{enumerate}
+\item Convert sleep to hours per week by creating a new variable as: \\ \texttt{generate slphrs=sleep/60}
+\item We wish to augment the original model to include hours of sleep per week and its interaction with education: 
+\[log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + \beta_4 slphrs + \beta_5 educ * slphrs + u\]
+To do this, first create the interaction term as: \\ \texttt{generate edslp=educ*slphrs} \\ Then run the regression above.
+\item Save the coefficients on educ and edslp by typing: \\ \texttt{scalar define bhateduc= \_b[educ]} \\ \texttt{scalar define bhatedslp= \_b[edslp]}
+\item Recall from lecture that when the interaction term is included in the regression, the marginal effect of education on (log) wages is: \\
+\[\dfrac{\Delta log(wage)}{\Delta educ} = \hat{\beta}_1 + \hat{\beta}_5 slphrs\]
+In Stata, the corresponding command for this calculation after you have saved the coefficients is: \\ \texttt{display bhateduc + bhatedslp*x} \\ where $x$ is a number representing hours of sleep per week. Using this command, calculate the marginal effect of education at 42, 49, and 56 hours of sleep per week (corresponding to 6, 7, and 8 hours of sleep per night).
+\end{enumerate}
+
+
+
+\section*{Problems}
+\label{sec-3}
+\begin{itemize}
+\item Complete and submit the following problems along with your do-file and log file by Monday, 11/5.
+\item Complete the following table using the results of your simulation (use 2 digits after the decimal point for each result):
+\end{itemize}
+\begin{center}
+  \begin{tabular}{|l|c|c|c|}
+    \hline
+$n$ & $\hat{\beta}_{\text{1}}$ & $se(\hat{\beta}_{\text{1}})$ & $t_{\hat{\beta}_1}$\\
+\hline
+10 &  &  & \\
+\hline
+100 &  &  & \\
+\hline
+1,000 &  &  & \\
+\hline
+2,000 &  &  & \\
+\hline
+10,000 &  &  & \\
+\hline
+\end{tabular}
+\end{center}
+\begin{enumerate}
+\item Based on your simulation results, how does the sample size n affect the accuracy of your estimator $\hat{\beta}_1$? What statistical property of OLS does this demonstrate?
+\item Based on your simulation results, how does the sample size n affect the precision (i.e., the size of the standard error) of your estimator $\hat{\beta}_1$? What statistical property of OLS does this demonstrate?
+\item In regression (2), do wages exhibit diminishing returns to experience? How do you know?
+\item What are the returns to experience at 10 and 11 years of experience?
+\item After how many years does the return to experience turn from positive to negative?
+\item In regression (5), consider two workers who have identical education but different amounts of sleep. For which worker is the return to education predicted to be greater, the one with more sleep or less sleep? How do you know?
+\item In regression (5), do the wage returns to education depend significantly on a worker’s amount of sleep? In other words, do workers with the same amount of education but different amounts of sleep have a statistically significantly different return to education?
+\end{enumerate}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

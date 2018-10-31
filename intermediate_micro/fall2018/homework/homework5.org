@@ -1,0 +1,24 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 5
+#+date: Due in Class Monday, 11/5
+#+author: ECON 311
+
+*Instructions:* Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+Michael's demand for tea is given by the function
+
+$$x_t(p_t , m) = \dfrac{100}{mp_t}$$ 
+where $x_t$ is the quantity of tea demanded, $p_t$ is the price of tea, and $m$ is his income.
+1. Suppose Michael's income is $10 and the price of tea is $1. How much tea will Michael consume?
+
+2. Suppose the price of tea increases to $5. How much tea will Michael consume at this new price?
+
+3. Using the equation $\Delta m = x_t \Delta p_t$, calculate the amount of income $m'$ that Michael would need to continue to purchase the same quantity of tea before and after the price change.
+
+4. Using your answers above, calculate Michael's compensated demand for tea after the price change.
+
+5. Calculate the income and substitution effects for Michael.
+
+6. Is tea a normal or inferior good for Michael? Justify your answer.
+
