@@ -1,23 +1,21 @@
-% Created 2018-11-06 Tue 06:12
-% Intended LaTeX compiler: pdflatex
+% Created 2018-11-06 Tue 08:09
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usetheme{Boadilla}
-\author{ECON 491: Economics of Inequality}
-\date{Week 7}
-\title{Identification}
+\tolerance=1000
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -26,18 +24,19 @@
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Week 7}
+\title{Identification}
 \hypersetup{
- pdfauthor={ECON 491: Economics of Inequality},
- pdftitle={Identification},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
-\begin{frame}[label={sec:orgd2a53dc}]{}
+\begin{frame}[label=sec-1]{}
 \alert{Correlation and causation}
 \begin{itemize}
 \item We often want to describe causal relationships that exist in the world
@@ -52,32 +51,32 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org7d8f2bd}]{}
+\begin{frame}[label=sec-2]{}
 \alert{Potential outcomes framework}
 \begin{itemize}
 \item Suppose we are interested in the effect of neighborhood on wages
 \begin{itemize}
-\item Assume neighborhoods are either "rich" (\(r\)) or "poor" (\(p\))
+\item Assume neighborhoods are either "rich" ($r$) or "poor" ($p$)
 \end{itemize}
 \item We want to estimate:
 $$W_i^r - W_i^p$$
-\item \(W_i^r\) are the wages of person \(i\) if they are from a rich neighborhood, \(W_i^p\) are the wages of the \emph{same person} if they are from a poor neighborhood
-\item We can't observe both \(W_i^r\) and \(W_i^p\) for the same person, so we instead hope to calculate what we \emph{expect} this difference to be:
+\item $W_i^r$ are the wages of person $i$ if they are from a rich neighborhood, $W_i^p$ are the wages of the \emph{same person} if they are from a poor neighborhood
+\item We can't observe both $W_i^r$ and $W_i^p$ for the same person, so we instead hope to calculate what we \emph{expect} this difference to be:
 $$E[W_i^r - W_i^p]$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org7e71560}]{}
+\begin{frame}[label=sec-3]{}
 \alert{What we observe}
 \begin{itemize}
 \item We can go out in the real world and collect data on wages and neighborhood characteristics
 \item We can calculate average (expected) earnings of people in rich neighborhoods and average (expected) earnings of people in poor neighborhoods
 $$D = E[W_i^r|r] - E[W_i^p|p]$$
-\item We only observe wages for people from rich neighborhoods conditional on them being from a rich neighborhood (\(E[W_i^r|r]\))
+\item We only observe wages for people from rich neighborhoods conditional on them being from a rich neighborhood ($E[W_i^r|r]$)
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org086fe0e}]{}
+\begin{frame}[label=sec-4]{}
 \begin{align*}
 D &= E[W_i^r|r] - E[W_i^p|p] \phantom{-E[W_i^p|p] + E[W_i^p|p]} \\
 D &= E[W_i^r|r] - E[W_i^p|p] -E[W_i^p|r] + E[W_i^p|r] \\
@@ -86,36 +85,36 @@ D &= \text{(treatment effect)} + \text{(selection bias)}
 \end{align*}
 
 \begin{itemize}
-\item Note that \(E[W_i^p|r]\) is an \emph{unobserved counterfactual}
+\item Note that $E[W_i^p|r]$ is an \emph{unobserved counterfactual}
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orga0f8d05}]{}
+\begin{frame}[label=sec-5]{}
 \alert{Selection bias}
 \begin{itemize}
-\item \((E[W_i^p|r] - E[W_i^p|p])\) is the selection bias
+\item $(E[W_i^p|r] - E[W_i^p|p])$ is the selection bias
 \item Selection bias is the difference in \emph{potential} wages between people from rich and poor neighborhoods
 \item People from poor neighborhoods might share unobserved characteristics that might cause wages to be different regardless of their neighborhood
 \begin{itemize}
-\item Neighborhood selection is \emph{non random}
+\item Neighborhood selection is \emph{non-random}
 \end{itemize}
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org7c1d944}]{}
+\begin{frame}[label=sec-6]{}
 \alert{Identification}
 \begin{itemize}
-\item We estimate \(D = E[W_i^r|r] - E[W_i^p|p]\)
+\item We estimate $D = E[W_i^r|r] - E[W_i^p|p]$
 \item This is an estimate of the \emph{causal effect of neighborhood} if and only if there is no selection bias
 \begin{itemize}
-\item \(E[W_i^p|r] - E[W_i^p|p] = 0\)
+\item $E[W_i^p|r] - E[W_i^p|p] = 0$
 \end{itemize}
 \item We can't test if this is true -- we need to make assumptions
 \item Assumptions about unobserved counterfactuals are called \emph{identification assumptions}
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org8556355}]{}
+\begin{frame}[label=sec-7]{}
 \alert{Randomization}
 \begin{itemize}
 \item Scientists never get to observe counterfactuals
@@ -129,7 +128,7 @@ D &= \text{(treatment effect)} + \text{(selection bias)}
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org4c2b22e}]{}
+\begin{frame}[label=sec-8]{}
 \alert{Treatment and control}
 \begin{itemize}
 \item Often there is no random variation that we can exploit to obtain causal estimates
@@ -138,7 +137,7 @@ D &= \text{(treatment effect)} + \text{(selection bias)}
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orge7809d7}]{}
+\begin{frame}[label=sec-9]{}
 \alert{Example}
 \begin{itemize}
 \item Suppose a billionaire philanthropist from a poor neighborhood donates a large sum of money to their former community
@@ -150,7 +149,7 @@ D &= \text{(treatment effect)} + \text{(selection bias)}
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org7fa5dba}]{}
+\begin{frame}[label=sec-10]{}
 \alert{Differences-in-differences}
 
 \bigskip 
@@ -177,4 +176,5 @@ D &= \text{(treatment effect)} + \text{(selection bias)}
 \item Assumption: Change in treated neighborhood would have been the same as control neighborhood (\$2) if the donation had not occurred
 \end{itemize}
 \end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}
