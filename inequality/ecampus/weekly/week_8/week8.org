@@ -41,6 +41,7 @@ To answer these questions we will have to think carefully about the differences 
 - Heckman (1998)
   - heckman.pdf
   - /Nobel prize winner James Heckman is famous for his work on labor markets and discrimination. In this article he argues that the evidence we have concerning discrimination from so-called "audit" studies indicates that employer prejudice--though it exists--is not a significant determinant of racial inequality. Instead, Heckman argues that racial disparities are primarily driven by prejudice and discrimination in "pre-market" outcomes, such as neighborhoods and education./
+
 * Lectures
 - Correlation and causation (Khan Academy)
   - [[https://www.khanacademy.org/math/probability/scatterplots-a1/creating-interpreting-scatterplots/v/correlation-and-causality]]

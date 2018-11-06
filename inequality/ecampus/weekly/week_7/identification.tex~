@@ -1,0 +1,180 @@
+% Created 2018-11-06 Tue 06:08
+% Intended LaTeX compiler: pdflatex
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Week 7}
+\title{Identification}
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\hypersetup{
+ pdfauthor={ECON 491: Economics of Inequality},
+ pdftitle={Identification},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label={sec:org54b5fa7}]{}
+\alert{Correlation and causation}
+\begin{itemize}
+\item We often want to describe causal relationships that exist in the world
+\begin{itemize}
+\item How does neighborhood affect educational attainment?
+\item How does gender affect wages?
+\end{itemize}
+\item How can we use data or design experiments to uncover causality?
+\begin{itemize}
+\item In economics, we rarely have the luxury of running experiments in a laboratory
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgf1d866d}]{}
+\alert{Potential outcomes framework}
+\begin{itemize}
+\item Suppose we are interested in the effect of neighborhood on wages
+\begin{itemize}
+\item Assume neighborhoods are either "rich" (\(r\)) or "poor" (\(p\))
+\end{itemize}
+\item We want to estimate:
+$$W_i^r - W_i^p$$
+\item \(W_i^r\) are the wages of person \(i\) if they are from a rich neighborhood, \(W_i^p\) are the wages of the \emph{same person} if they are from a poor neighborhood
+\item We can't observe both \(W_i^r\) and \(W_i^p\) for the same person, so we instead hope to calculate what we \emph{expect} this difference to be:
+$$E[W_i^r - W_i^p]$$
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgf422651}]{}
+\alert{What we observe}
+\begin{itemize}
+\item We can go out in the real world and collect data on wages and neighborhood characteristics
+\item We can calculate average (expected) earnings of people in rich neighborhoods and average (expected) earnings of people in poor neighborhoods
+$$D = E[W_i^r|r] - E[W_i^p|p]$$
+\item We only observe wages for people from rich neighborhoods conditional on them being from a rich neighborhood (\(E[W_i^r|r]\))
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgcc0c9bd}]{}
+\begin{align*}
+D &= E[W_i^r|r] - E[W_i^p|p] \phantom{-E[W_i^p|p] + E[W_i^p|p]} \\
+D &= E[W_i^r|r] - E[W_i^p|p] -E[W_i^p|r] + E[W_i^p|r] \\
+D &= (E[W_i^r|r] -E[W_i^p|r]) + (E[W_i^p|r] - E[W_i^p|p]) \\
+D &= \text{(treatment effect)} + \text{(selection bias)}
+\end{align*}
+
+\begin{itemize}
+\item Note that \(E[W_i^p|r]\) is an \emph{unobserved counterfactual}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgd7f06df}]{}
+\alert{Selection bias}
+\begin{itemize}
+\item \((E[W_i^p|r] - E[W_i^p|p])\) is the selection bias
+\item Selection bias is the difference in \emph{potential} wages between people from rich and poor neighborhoods
+\item People from poor neighborhoods might share unobserved characteristics that might cause wages to be different regardless of their neighborhood
+\begin{itemize}
+\item Neighborhood selection is \emph{non random}
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org6f0f084}]{}
+\alert{Identification}
+\begin{itemize}
+\item We estimate \(D = E[W_i^r|r] - E[W_i^p|p]\)
+\item This is an estimate of the \emph{causal effect of neighborhood} if and only if there is no selection bias
+\begin{itemize}
+\item \(E[W_i^p|r] - E[W_i^p|p] = 0\)
+\end{itemize}
+\item We can't test if this is true -- we need to make assumptions
+\item Assumptions about unobserved counterfactuals are called \emph{identification assumptions}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:org9206f93}]{}
+\alert{Randomization}
+\begin{itemize}
+\item Scientists never get to observe counterfactuals
+\item Instead it's common to randomize people into "treatment" and "control" groups
+\item Randomization ensures that there is no expected difference between the treated and untreated groups if they are not treated
+\item In social science we often have to look for "natural experiments"
+\begin{itemize}
+\item Real-world situations where people (or groups) are sorted into different "treatment" environments in a way that appears random
+\end{itemize}
+\item We have to be concerned for our causal estimates if we think people can manipulate the group they are in (identification threats)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgae7f933}]{}
+\alert{Treatment and control}
+\begin{itemize}
+\item Often there is no random variation that we can exploit to obtain causal estimates
+\item We might be able to identify causal effects if we can observe a valid \emph{control group}
+\item Control groups are similar to our treatment groups, and we assume that our treatment group would continue to resemble our control group \emph{if they were not treated} (the counterfactual)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgaa4e101}]{}
+\alert{Example}
+\begin{itemize}
+\item Suppose a billionaire philanthropist from a poor neighborhood donates a large sum of money to their former community
+\item Neighborhood changes from "poor" to "rich"
+\item We'd like to compare the wages of people from the neighborhood after this transformation to the wages of people before the transformation
+\item Identification threat: The national economy is booming at the same time, \emph{all} communities are getting richer simultaneously
+\item We can compare our neighborhood to a similar neighborhood that did \emph{not} receive a large donation
+\item Identification assumption: The two neighborhoods would have been similar after the donation \emph{if} the donation had not happened
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label={sec:orgcec803c}]{}
+\alert{Differences-in-differences}
+
+\bigskip 
+
+\begin{center}
+\begin{tabular}{r|cc}
+& Neighborhood 1  & Neighborhood 2 \\
+& (Treatment) & (Control) \\
+\hline
+ Before donation & $10 & $12 \\
+ After donation & 15 & 14 
+\end{tabular}
+\end{center}
+
+\bigskip
+
+\begin{itemize}
+\item Change in treated neighborhood: \$15-\$10 = \$5
+\item Change in control neighborhood: \$14-\$12 = \$2
+\item Difference-in-difference: \$5-\$2 = \$3
+\begin{itemize}
+\item Estimated effect of changing from a poor neighborhood to a rich neighborhood is \$3 per hour
+\end{itemize}
+\item Assumption: Change in treated neighborhood would have been the same as control neighborhood (\$2) if the donation had not occurred
+\end{itemize}
+\end{frame}
+\end{document}
