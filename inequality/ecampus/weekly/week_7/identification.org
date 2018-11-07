@@ -57,7 +57,7 @@ D &= \text{(treatment effect)} + \text{(selection bias)}
 - $(E[W_i^p|r] - E[W_i^p|p])$ is the selection bias
 - Selection bias is the difference in /potential/ wages between people from rich and poor neighborhoods
 - People from poor neighborhoods might share unobserved characteristics that might cause wages to be different regardless of their neighborhood
-  - Neighborhood selection is /non random/
+  - Neighborhood selection is /non-random/
 
 * 
 *Identification*
