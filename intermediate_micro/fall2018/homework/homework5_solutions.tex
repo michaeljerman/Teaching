@@ -1,0 +1,66 @@
+% Created 2018-11-13 Tue 13:15
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\author{ECON 311}
+\date{Solutions}
+\title{Homework 5}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+Michael's demand for tea is given by the function
+
+$$x_t(p_t , m) = \dfrac{100}{mp_t}$$ 
+where $x_t$ is the quantity of tea demanded, $p_t$ is the price of tea, and $m$ is his income.
+\begin{enumerate}
+\item Suppose Michael's income is \$10 and the price of tea is \$1. How much tea will Michael consume?
+\begin{itemize}
+\item \emph{Solution:} $\dfrac{100}{10\cdot 1} = 10$
+\end{itemize}
+
+\item Suppose the price of tea increases to \$5. How much tea will Michael consume at this new price?
+\begin{itemize}
+\item \emph{Solution:} $\dfrac{100}{10\cdot 5} = 2$
+\end{itemize}
+
+\item Using the equation $\Delta m = x_t \Delta p_t$, calculate the amount of income $m'$ that Michael would need to continue to purchase the same quantity of tea before and after the price change.
+\begin{itemize}
+\item \emph{Solution:} $\Delta m = 10\cdot (5-1) = 10\cdot 4 = 40$, so $m' = 10 + 40 = 50$
+\end{itemize}
+
+\item Using your answers above, calculate Michael's compensated demand for tea after the price change.
+\begin{itemize}
+\item \emph{Solution:} $x_t^c = x_t(5, 50) = \dfrac{100}{5\cdot 50} = \dfrac{2}{5}$
+\end{itemize}
+
+\item Calculate the income and substitution effects for Michael.
+\begin{itemize}
+\item \emph{Solution:} $\Delta x_t^s = x_t^c - x_t^* = \dfrac{2}{5} - 10 = -\dfrac{48}{5}$, and $\Delta x_t^m = x_t' - x_t^c = 2 - \dfrac{2}{5} = \dfrac{8}{5}$.
+\end{itemize}
+
+\item Is tea a normal or inferior good for Michael? Justify your answer.
+\begin{itemize}
+\item \emph{Solution:} Inferior. The sign of the income and substitution effects are opposite. Also, we can observe that an increase in income will decrease consumption of tea.
+\end{itemize}
+\end{enumerate}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

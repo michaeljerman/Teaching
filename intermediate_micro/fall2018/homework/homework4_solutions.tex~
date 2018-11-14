@@ -1,0 +1,74 @@
+% Created 2018-11-13 Tue 13:07
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\author{ECON 311}
+\date{Solutions}
+\title{Homework 4}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+Suppose an agent has preferences represented by the utility function $u(x_1, x_2) = x_1^5 x_2^2$. In the current market, the price of good 1 is 8 and the price of good 2 is 2. The consumer has an income of 20.
+
+\begin{enumerate}
+\item Calculate this consumer's demand curve for good 1.
+\begin{itemize}
+\item \emph{Solution:}
+\end{itemize}
+\begin{align*}
+\text{Two equations must hold:}& \\
+p_1x_1 + 2x_2 &= 20 \\
+\dfrac{5x_2}{2x_1} &= \dfrac{p_1}{2} \\
+\text{solving the second equation for } x_2& \\
+x_2 &= \dfrac{p_1x_1}{5} \\
+\text{Plug into budget line equation:}& \\
+p_1 x_1 + 2\dfrac{p_1x_1}{5} &= 20 \\
+\dfrac{7}{5} p_1x_1 &= 20 \\
+x_1(p_1) &= \dfrac{100}{7p_1}
+\end{align*}
+\item Calculate this consumer's Engel curve.
+\begin{itemize}
+\item \emph{Solution:}
+\end{itemize}
+\begin{align*}
+\text{Two equations must hold:}& \\
+8x_1 + 2x_2 &= m \\
+\dfrac{5x_2}{2x_1} &= \dfrac{8}{2} \\
+\text{solving the second equation for } x_2& \\
+x_2 &= \dfrac{8x_1}{5} \\
+\text{Plug into budget line equation:}& \\
+8 x_1 + 2\dfrac{8x_1}{5} &= m \\
+\dfrac{21}{5} x_1 &= m \\
+x_1(m) &= \dfrac{5m}{21}
+\end{align*}
+
+\item Is good 1 a Giffen good? How do you know?
+\begin{itemize}
+\item \emph{Solution:} No. As price increases, $x_1$ decreases.
+\end{itemize}
+\item Is good 2 an inferior good? How do you know?
+\begin{itemize}
+\item \emph{Solution:} No. As income increases, $x_1$ increases.
+\end{itemize}
+\end{enumerate}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

@@ -1,0 +1,26 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 3
+#+date: Due in Class Monday, 10/15
+#+author: ECON 311
+
+*Instructions:* Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+1. Consider an agent with preferences represented by the utility function $u(x_1,x_2)$. What is the /economic/ interpretation of $\frac{\partial u(x_1,x_2)}{\partial x_1} = u_1(x_1, x_2)$?
+   - /Solution:/ This is the marginal utility of good 1. In other words, it is the additional utility that the consumer obtains when increasing their consumption of good 1 by a small amount (1 unit).
+
+2. Michael and Ryan each have preferences over cats $c$ and dogs $d$. Michael's preferences are represented by the function $u_M(c,d) = c^2d^2$ and Ryan's preferences are represented by the function $u_R(c,d) = ln(cd)$. Who prefers the bundle $(c,d) = (1,1)$ more? Explain.
+   - /Solution:/ Utility is ordinal, which means that our functions rank alternative bundles. We have no sense of "how much" a person likes a certain bundle, so we are unable to compare utility across people. We can't know who prefers this bundle more.
+
+3. Michael has preferences over baseball $b$ and football $f$ that can be represented by the utility function $u^M(b, f) = b^{1/2}f^{3} + e^{bf}$. Given prices and income, Michael chooses to consume the bundle $(b^*, f^*) = (10,1)$. Ryan also has preferences over baseball and football and has a utility representation of $u^R(b,f) = \left(b^{1/2}f^{3} + e^{bf}\right)^3 = (u^M(b,f))^3$. If Michael and Ryan have the same income, what is Ryan's optimal level of consumption?
+   - /Solution:/ Ryan will choose the same amount as Michael, (10, 1). This is because their utility functions rank bundles identically to one another.
+
+4. Calculate the MRS for each of the following utility functions:
+  1. $u(x_1,x_2) = x_1x_2$
+    - /Solution:/ $\dfrac{x_2}{x_1}$
+  2. $u(x_1,x_2) = x_1^2x_2^3$
+    - /Solution:/ $\dfrac{2x_2}{3x_1}$
+  3. $u(x_1,x_2) = x_1^{1/3}x_2^{2/3}$
+    - /Solution:/ $\dfrac{(1/3)x_2}{(2/3)x_1}=\dfrac{x_2}{2x_1}$
+  4. $u(x_1,x_2) = x_1^{1/2}x_2^{1/2}$
+    - /Solution:/ $\dfrac{x_2}{x_1}$
