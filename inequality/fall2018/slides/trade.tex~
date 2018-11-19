@@ -1,0 +1,149 @@
+% Created 2018-11-19 Mon 07:12
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Fall 2018}
+\title{Trade}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{International trade}
+\begin{itemize}
+\item \emph{Law of comparative advantage}: Nations benefit from trade by specializing in production of goods with lowest relative costs
+\item Comparative advantages always exist (by definition), so nations always benefit from trade (in the aggregate)
+\item Gains and losses from trade are unevenly distributed, may impact inequality
+\item Middle-skill jobs may have been outsourced, contributing to labor-market polarization
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-2]{Stolper-Samuelson theorem}
+\begin{itemize}
+\item As the price of a good rises in international markets, the returns to the factor used most intensively in the production of that good will increase
+\item Labor market in America has become polarized, largely low-skill and high-skill labor
+\item Price increase in low-skill products with decrease inequality, price increase in high-skill products will increase inequality
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{Example}
+\begin{itemize}
+\item Suppose a low-income country enters the global market and exports goods
+\item Abundance of low-skill workers means they export low-skill products
+\item Increase in supply $\rightarrow$ decrease in global price
+\item Returns to low-skill workers in the US declines (Stolper-Samuelson)
+\item Returns to low-skill workers in low income countries increases
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-4]{Empirical evidence}
+\begin{itemize}
+\item Trade liberalization has contributed to rise in skill premium in the US
+\item Effects are generally small, most of the rise comes from somewhere else
+\item Theory does \alert{not} hold in developing countries, which have also seen increased wage polarization
+\item SBTC seems to do a better job of explaining broad patterns
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-5]{Trade costs and technology}
+\begin{itemize}
+\item Skilled workers are more productive because they are better able to use sophisticated technology
+\item Much of this technology (computers) is imported from overseas
+\item Cheaper imports allow firms to buy more computers, makes skilled workers more productive
+\item Contributes to increase in skill-premium
+\item This impacts all countries similarly
+\item Cheap technology and SBTC overwhelm the Stolper-Samuelson effects
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-6]{Winners and losers}
+\begin{itemize}
+\item Trade and globalization have small effects on inequality
+\item Generally, everyone is made better off by trade (some more so than others)
+\item Who are the losers from trade? How do they lose?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-7]{The China Shock}
+\begin{itemize}
+\item Historically, imports from low-wage countries have been small
+\item Since 2000, low-income share of imports has doubled, almost entirely due to increased imports from China
+\item Many of the imports require "routine" labor (manufacturing, for instance)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{}
+\includegraphics[width=.9\linewidth]{./img/adh_fig1.png}
+\end{frame}
+
+\begin{frame}[label=sec-9]{\href{https://seii.mit.edu/wp-content/uploads/2013/11/Autor-Dorn-Hanson-The-China-Syndrome-Local-Labor-Market-Effects-of-Import-Competition-in-the-United-States-American-Economic-Revi.pdf}{Autor, Dorn, Hanson (2013)}}
+\begin{itemize}
+\item For each "commuting zone" in the US, compute the "trade exposure," -- the percentage of local industries that produce goods that are also exported by China
+\item Compare the outcomes in these zones before and after Chinese imports increased (2001, when China joins WTO)
+\item Does trade exposure explain differences in employment, wages, etc?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-10]{Effects of China shock}
+\begin{itemize}
+\item Increased Chinese imports does not affect migration out of exposed areas (recall "Moving to Opportunity" and the Icelandic volcano)
+\item China shock has significant and large effects on unemployment in exposed areas
+\item Unemployment effects larger for non-college educated workers
+\item Unemployed manufacturing workers shift into other industries, decreasing wages for others in the area
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Wages}
+\includegraphics[width=.9\linewidth]{./img/adh_tab6.png}
+\end{frame}
+
+\begin{frame}[label=sec-12]{Mobility}
+\includegraphics[width=.9\linewidth]{./img/adh_tab4.png}
+\end{frame}
+
+\begin{frame}[label=sec-13]{Employment}
+\includegraphics[width=.9\linewidth]{./img/adh_tab5.png}
+\end{frame}
+
+\begin{frame}[label=sec-14]{Employment substitution}
+\includegraphics[width=.9\linewidth]{./img/adh_tab7.png}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Mobility and labor shocks}
+\begin{itemize}
+\item We saw that moving can have large benefits for workers, but mostly for younger people and their children
+\item But even when jobs disappear, people don't move very frequently
+\item Negative shocks can be long-lasting
+\item Low intergenerational mobility means these shocks can persist for decades
+\item Policy?
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

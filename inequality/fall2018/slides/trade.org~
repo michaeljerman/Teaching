@@ -1,0 +1,206 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: Mortality 
+#+AUTHOR: ECON 491: Economics of Inequality
+#+DATE: Fall 2018 
+
+* What are the consequences of inequality?
+- Philosophical debates on inequality are hard to resolve
+- Can instead focus on outcomes
+- Does inequality make people worse off in an objective way?
+
+* Chetty et al (2016)
+- /The Association Between Income and Life Expectancy
+	  in the United States, 2001-2014/
+
+* Life expectancy
+- Calculate the mortality rates for the cross section of every age
+- Use the mortality rates to calculate life expectancy at any given age
+- Alternatively, calculate the percentage of people who survive to a given age
+- Compare that to the distribution of income at each age
+	  
+* 
+#+ATTR_LATEX: :height .75\textheight
+[[./img/chetty_fig1a.png]]
+
+* 
+[[./img/chetty_fig1b.png]]
+
+* 
+[[./img/chetty_fig2.png]]
+
+* Life expectancy and income
+- Men in the top 1% live 14.6 years longer than men in the lowest 1%
+- Women in the top 1% live 10.1 years longer than women in the lowest 1%
+- Gap between men and women lower at high incomes
+- How has this changed over time?
+
+* 
+[[./img/chetty_fig3a.png]]
+
+* 
+[[./img/chetty_fig3b.png]]
+
+* 
+[[./img/chetty_fig3c.png]]
+
+* 
+[[./img/chetty_fig3d.png]]
+
+* Change in life expectancy
+- Life expectancy across most income groups growing
+- Growing slowly for people low in the distribution, higher for the wealthy
+- Poorest 5% do not appear to be living longer at all
+
+* 
+[[./img/chetty_fig5a.png]]
+
+* 
+[[./img/chetty_fig5b.png]]
+
+* 
+[[./img/chetty_fig5c.png]]
+
+* 
+[[./img/chetty_fig5d.png]]
+
+* Geography and mortality
+- There are large geographic variations in mortality rates
+- Low-income people die more frequently in the rust belt, midwest, south, and southeast
+- High-income people in coastal areas living longest
+
+* Causes
+- Geographical variation allows to compare other geographical outcomes
+- Calculate correlation between life expectancy in bottom quartiles and local characteristics
+- Use top quartile and bottom quartile (top 25%, lowest 25%)
+
+* 
+Bottom quartile 
+
+[[./img/chetty_cor1.png]]
+
+Top quartile 
+
+[[./img/chetty_cor1b.png]]
+
+* 
+Bottom quartile
+
+[[./img/chetty_cor2.png]]
+
+Top quartile 
+
+[[./img/chetty_cor2b.png]]
+
+*  
+Bottom quartile
+
+[[./img/chetty_cor3.png]]
+
+Top quartile 
+
+[[./img/chetty_cor3b.png]]
+
+* 
+Bottom quartile 
+
+[[./img/chetty_cor4.png]]
+
+Top quartile
+
+[[./img/chetty_cor4b.png]]
+
+* 
+Bottom quartile
+
+[[./img/chetty_cor5.png]]
+
+Top quartile
+
+[[./img/chetty_cor5b.png]]
+
+* 
+Bottom quartile
+
+[[./img/chetty_cor6.png]]
+
+ Top quartile
+
+[[./img/chetty_cor6b.png]]
+
+* Mechanisms
+- We've only described correlations, not causation
+- Public policy (smoking bans, public services, etc)
+- Peer effects---wealthier, healthier neighbors may induce healthy behavior
+- Compositional/sorting
+
+* Case and Deaton (2015, 2017)
+- /Rising morbidity and mortality in midlife among white non-Hispanic Americans in the 21st century/ (2015)
+- /Mortality and morbidity in the 21st century/ (2017)
+- Look at mortality by race and gender instead of income
+
+
+* All-cause mortality, ages 45-54
+#+attr_latex: :height .9\textheight
+[[./img/case_deaton1.jpg]]
+
+* 
+#+attr_latex: :height .9\textheight
+[[./img/case_deaton2.jpg]]
+
+* 
+#+attr_latex: :height .9\textheight
+[[./img/case_deaton4.jpg]]
+
+* Mid-life mortality
+- Deaths due to drug and alcohol poisoning, suicide, and liver disease are increasing for all age groups of non-Hispanic white men
+- For middle-age, it has increased enough to reduce overall life expectancy
+
+* 
+#+attr_latex: :height .9\textheight
+[[./img/case_deaton_fig1.1.png]]
+
+* 
+[[./img/case_deaton_fig18.png]]
+
+* 
+[[./img/case_deaton_fig19.png]]
+
+* 	
+[[./img/case_deaton_fig110.png]]
+
+* 
+[[./img/case_deaton_fig111.png]]
+
+* Causes
+- Income highly correlated with mortality
+- Cannot explain everything, income for whites shows similar patterns as other groups
+- Case and Deaton suggest "cumulative deprivation" (fewer prospects in life)
+
+* 
+[[./img/case_deaton_fig21.png]]
+
+* 
+[[./img/case_deaton_fig23.png]]
+
+* Summary
+- Income is highly correlated with life expectancy
+- Increasing inequality increases the gap in mortality between rich and poor
+- For some groups (non-Hispanic white men) life expectancy is decreasing
+- The same people who are losing jobs to trade and automation?
+- What are the political consequences?
+
+
