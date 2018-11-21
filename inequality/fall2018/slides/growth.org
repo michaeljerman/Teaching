@@ -1,0 +1,226 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: Growth and Global Inequality
+#+AUTHOR: ECON 491: Economics of Inequality
+#+DATE: Fall 2018 
+
+* How does growth affect inequality?
+- Does inequality go up or down as countries get richer?
+- Kuznets: Inequality goes up, then goes down
+* 
+[[./img/ginigdp.png]]
+
+Source: World Bank 
+* Growth and inequality
+- In the cross section it does not appear the wealthier countries have lower inequality
+- We would like know how inequality evolves as countries develop
+- We don't have great data on this!
+- Piketty, Saez, Zucman (and others): World Wealth and Income Database
+* 
+[[./img/wid_developing.jpg]]
+* 
+[[./img/wid_developed.jpg]]
+* Growth and inequality
+- Growth doesn't appear to make top incomes diverge among developing countries
+- What about low income? Are people "left behind" by development?
+- We can look at poverty rates
+* 
+[[./img/deaton_poverty.png]]
+
+Source: Deaton (2013) 
+* 
+[[./img/ourworld_poverty.png]]
+* 
+[[https://ourworldindata.org/grapher/share-of-the-population-living-in-extreme-poverty?tab=map&year=1981]]
+* 
+[[./img/total-population-living-in-extreme-poverty-by-world-region.png]]
+* Poverty
+- Poverty has fallen dramatically at a global level
+- Poverty reductions in China and India (35% of global population) are important cause
+- Poverty in sub-Saharan Africa has not changed much
+* Between-country inequality
+- Global inequality has been falling
+- Within-country inequality has been (relatively) constant
+- Between country inequality must be falling
+- Poor countries must be growing faster than rich countries
+* Exponential growth
+"Rule of 70"
+- Imagine income grows at an exponential rate g% per year
+- Income will double in 70/g years
+- USA: g=2.5% $\rightarrow$ average income doubles every 28 years (the average person has twice as much income as their parents at the same age)
+- China: g=7% $\rightarrow$ average income doubles every 10 years
+- Lucas (1988): "Once one starts to think about [economic growth], it is hard to think about anything else."
+* 
+[[./img/acemoglu_converge.png]]
+* Solow growth model
+- Workers consume part of their income, save the rest
+- Savings are capital investments for firms (banks loan out savings)
+- Capital is productive, makes workers more efficient $\rightarrow$ wages increase
+- Workers save more, causing capital to increase, etc...
+- Diminishing marginal returns to capital: Eventually additional capital will not have much of an effect on productivity, growth levels off
+- "Steady state:" Capital and income grow at a constant rate, determined by technological growth
+* 
+[[./img/1870.jpg]]
+* Convergence
+- Technology is easily transferable, so steady state growth should be the same in every country
+- Countries with below steady-steady state capital should grow faster than countries at steady state
+- Poor countries should grow faster than rich countries
+* 
+[[./img/acemoglu_density.png]]
+* Conditional convergence
+- Countries that are similar to each other tend to converge in income
+- What are those similarities?
+- Politics, education, institutions, technology, etc
+* 
+[[./img/acemoglu_condconverge.png]]
+* Poverty traps
+- Suppose capital has diminishing marginal returns when it is abundant, increasing marginal returns when it is scarce 
+- Simple machines/tools less marginally productive than advanced machines/tools
+- This can give rise to /multiple steady-states/
+- Countries can get "stuck" at lower steady-state, unable to get to higher income level
+
+* Proximate causes
+- In the simple model, steady states determined by technology, productivity, savings
+- What determines these things?
+- Are there other things that matter?
+
+* Human capital
+- So far we've only considered physical capital ($K$)
+- The ability to efficiently use capital and technology a function of worker ability or skills (human capital)
+- Countries with more human capital (education) have a higher steady state, will grow faster than countries with lower human capital from the same initial level of wealth
+ 
+* Other possibilities
+- Rule of law
+- Openness to trade
+- Democracy
+- Fertility rate
+- Government spending
+- Health 
+
+* 
+#+attr_latex: :height 0.75\textheight
+[[./img/barro_school.png]]
+
+* 
+#+attr_latex: :height 0.75\textheight
+[[./img/barro_life.png]]
+
+* 
+#+attr_latex: :height 0.75\textheight
+[[./img/barro_fertility.png]]
+
+* 
+#+attr_latex: :height 0.75\textheight
+[[./img/barro_law.png]]
+
+* 
+#+attr_latex: :height 0.75\textheight
+[[./img/barro_democracy.png]]
+
+* Fundamental causes of growth
+- Many factors that correlate strongly with growth seem to be related
+- There are likely some underlying factors that are causing everything
+- If human capital creates growth, why don't all countries improve human capital? (Fertility, health outcomes, etc.)
+- North and Thomas (1973):
+#+BEGIN_QUOTE
+The factors we have listed ... are not causes of growth, /they are growth/
+#+END_QUOTE
+
+* Fundamental causes?
+1. Luck
+2. Geography
+3. Culture
+4. Institutions
+
+* Luck
+- Poverty trap model: Steady state income depends on initial level of capital
+- What determines initial capital?
+- Some countries may be lucky or unlucky
+- Natural disasters can push countries to a low steady-state path early in development process
+
+* Arguments against luck
+- It seems unlikely that the vast differences between the United States and Nigeria can be explained only by small, random occurrences
+
+- Are we stuck with randomness?
+  - If yes, then there's nothing we can do about growth!
+  - If no, then why don't poor countries do something about it?
+
+* Geography
+- Jared Diamond: /Guns, Germs, and Steel/ (1997)
+- Some climates more conducive to agriculture
+- Tropical diseases
+- Natural resources
+- Strong correlation between latitude and wealth
+
+* 
+[[./img/acemoglu_geo.png]]
+
+* Arguments against geography
+- Countries diverge after industrialization, not during agricultural times
+- Low agricultural prospects should create comparative advantage in industry
+- Diseases are caused by wealth: Richer countries can afford to eliminate disease (black plague in Europe, malaria in US South)
+
+* Culture
+- Max Weber: /The Protestant Ethic and the Spirit of Capitalism/ (1905)
+- Protestantism values hard work and capital
+- Some cultures more trusting, harder working than others (?)
+
+* Arguments against culture?
+- What is "culture"? How do we measure it?
+- How do we account for similar cultures with vastly different growth/wealth? (North and South Korea, Nogales Sonora, Nogales Arizona)
+
+* Institutions
+- New-institutional economics (Acemoglu, Johnson, Robinson: /Why Nations Fail/ (2012))
+- Douglass North (1990): "Institutions are the rules of the game in a society or, more formally, are the humanly devised constraints that shape human interaction."
+- Institutions explain many facts that other explanations struggle with
+- Extreme example: North and South Korea
+
+* 
+[[./img/acemoglu_korea.png]]
+
+* Reversal of fortunes
+- Many European colonies that were rich in 1500 are poor today
+- Many that were poor in 1500 are rich today
+- Opposite is true among non-colonies
+- Difficult to explain by geography, luck, or culture
+
+
+* 
+Colonies
+
+[[./img/acemoglu_reversal.png]]
+
+* 
+[[./img/acemoglu_reversal2.png]]
+
+* The reversal and institutions
+- Institutions can explain the reversal of fortune among former colonies
+- Colonies that are rich today have "better" institutions than colonies that are poor today
+	
+* 
+[[./img/acemoglu_exprop.png]]
+
+* Colonies and institutions
+- All colonies had an institutional change when thy were colonized
+- Some colonies got "better" institutions than others
+- What decides if a colony got better institutions?
+  - Note: "Better" in terms of economic growth only!
+
+* 
+[[./img/acemoglu_mort.png]]
+
+* 
+[[./img/acemoglu_mortgdp.png]]

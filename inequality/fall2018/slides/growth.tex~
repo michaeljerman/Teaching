@@ -1,0 +1,342 @@
+% Created 2018-11-21 Wed 07:26
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Fall 2018}
+\title{Growth and Global Inequality}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{How does growth affect inequality?}
+\begin{itemize}
+\item Does inequality go up or down as countries get richer?
+\item Kuznets: Inequality goes up, then goes down
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-2]{}
+\includegraphics[width=.9\linewidth]{./img/ginigdp.png}
+
+Source: World Bank 
+\end{frame}
+\begin{frame}[label=sec-3]{Growth and inequality}
+\begin{itemize}
+\item In the cross section it does not appear the wealthier countries have lower inequality
+\item We would like know how inequality evolves as countries develop
+\item We don't have great data on this!
+\item Piketty, Saez, Zucman (and others): World Wealth and Income Database
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-4]{}
+\includegraphics[width=.9\linewidth]{./img/wid_developing.jpg}
+\end{frame}
+\begin{frame}[label=sec-5]{}
+\includegraphics[width=.9\linewidth]{./img/wid_developed.jpg}
+\end{frame}
+\begin{frame}[label=sec-6]{Growth and inequality}
+\begin{itemize}
+\item Growth doesn't appear to make top incomes diverge among developing countries
+\item What about low income? Are people "left behind" by development?
+\item We can look at poverty rates
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-7]{}
+\includegraphics[width=.9\linewidth]{./img/deaton_poverty.png}
+
+Source: Deaton (2013) 
+\end{frame}
+\begin{frame}[label=sec-8]{}
+\includegraphics[width=.9\linewidth]{./img/ourworld_poverty.png}
+\end{frame}
+\begin{frame}[label=sec-9]{}
+\url{https://ourworldindata.org/grapher/share-of-the-population-living-in-extreme-poverty?tab=map&year=1981}
+\end{frame}
+\begin{frame}[label=sec-10]{}
+\includegraphics[width=.9\linewidth]{./img/total-population-living-in-extreme-poverty-by-world-region.png}
+\end{frame}
+\begin{frame}[label=sec-11]{Poverty}
+\begin{itemize}
+\item Poverty has fallen dramatically at a global level
+\item Poverty reductions in China and India (35\% of global population) are important cause
+\item Poverty in sub-Saharan Africa has not changed much
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-12]{Between-country inequality}
+\begin{itemize}
+\item Global inequality has been falling
+\item Within-country inequality has been (relatively) constant
+\item Between country inequality must be falling
+\item Poor countries must be growing faster than rich countries
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-13]{Exponential growth}
+"Rule of 70"
+\begin{itemize}
+\item Imagine income grows at an exponential rate g\% per year
+\item Income will double in 70/g years
+\item USA: g=2.5\% $\rightarrow$ average income doubles every 28 years (the average person has twice as much income as their parents at the same age)
+\item China: g=7\% $\rightarrow$ average income doubles every 10 years
+\item Lucas (1988): "Once one starts to think about [economic growth], it is hard to think about anything else."
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-14]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_converge.png}
+\end{frame}
+\begin{frame}[label=sec-15]{Solow growth model}
+\begin{itemize}
+\item Workers consume part of their income, save the rest
+\item Savings are capital investments for firms (banks loan out savings)
+\item Capital is productive, makes workers more efficient $\rightarrow$ wages increase
+\item Workers save more, causing capital to increase, etc\ldots{}
+\item Diminishing marginal returns to capital: Eventually additional capital will not have much of an effect on productivity, growth levels off
+\item "Steady state:" Capital and income grow at a constant rate, determined by technological growth
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-16]{}
+\includegraphics[width=.9\linewidth]{./img/1870.jpg}
+\end{frame}
+\begin{frame}[label=sec-17]{Convergence}
+\begin{itemize}
+\item Technology is easily transferable, so steady state growth should be the same in every country
+\item Countries with below steady-steady state capital should grow faster than countries at steady state
+\item Poor countries should grow faster than rich countries
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-18]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_density.png}
+\end{frame}
+\begin{frame}[label=sec-19]{Conditional convergence}
+\begin{itemize}
+\item Countries that are similar to each other tend to converge in income
+\item What are those similarities?
+\item Politics, education, institutions, technology, etc
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-20]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_condconverge.png}
+\end{frame}
+\begin{frame}[label=sec-21]{Poverty traps}
+\begin{itemize}
+\item Suppose capital has diminishing marginal returns when it is abundant, increasing marginal returns when it is scarce
+\item Simple machines/tools less marginally productive than advanced machines/tools
+\item This can give rise to \emph{multiple steady-states}
+\item Countries can get "stuck" at lower steady-state, unable to get to higher income level
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-22]{Proximate causes}
+\begin{itemize}
+\item In the simple model, steady states determined by technology, productivity, savings
+\item What determines these things?
+\item Are there other things that matter?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-23]{Human capital}
+\begin{itemize}
+\item So far we've only considered physical capital ($K$)
+\item The ability to efficiently use capital and technology a function of worker ability or skills (human capital)
+\item Countries with more human capital (education) have a higher steady state, will grow faster than countries with lower human capital from the same initial level of wealth
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-24]{Other possibilities}
+\begin{itemize}
+\item Rule of law
+\item Openness to trade
+\item Democracy
+\item Fertility rate
+\item Government spending
+\item Health
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-25]{}
+\includegraphics[height=0.75\textheight]{./img/barro_school.png}
+\end{frame}
+
+\begin{frame}[label=sec-26]{}
+\includegraphics[height=0.75\textheight]{./img/barro_life.png}
+\end{frame}
+
+\begin{frame}[label=sec-27]{}
+\includegraphics[height=0.75\textheight]{./img/barro_fertility.png}
+\end{frame}
+
+\begin{frame}[label=sec-28]{}
+\includegraphics[height=0.75\textheight]{./img/barro_law.png}
+\end{frame}
+
+\begin{frame}[label=sec-29]{}
+\includegraphics[height=0.75\textheight]{./img/barro_democracy.png}
+\end{frame}
+
+\begin{frame}[label=sec-30]{Fundamental causes of growth}
+\begin{itemize}
+\item Many factors that correlate strongly with growth seem to be related
+\item There are likely some underlying factors that are causing everything
+\item If human capital creates growth, why don't all countries improve human capital? (Fertility, health outcomes, etc.)
+\item North and Thomas (1973):
+\end{itemize}
+\begin{quote}
+The factors we have listed \ldots{} are not causes of growth, \emph{they are growth}
+\end{quote}
+\end{frame}
+
+\begin{frame}[label=sec-31]{Fundamental causes?}
+\begin{enumerate}
+\item Luck
+\item Geography
+\item Culture
+\item Institutions
+\end{enumerate}
+\end{frame}
+
+\begin{frame}[label=sec-32]{Luck}
+\begin{itemize}
+\item Poverty trap model: Steady state income depends on initial level of capital
+\item What determines initial capital?
+\item Some countries may be lucky or unlucky
+\item Natural disasters can push countries to a low steady-state path early in development process
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-33]{Arguments against luck}
+\begin{itemize}
+\item It seems unlikely that the vast differences between the United States and Nigeria can be explained only by small, random occurrences
+
+\item Are we stuck with randomness?
+\begin{itemize}
+\item If yes, then there's nothing we can do about growth!
+\item If no, then why don't poor countries do something about it?
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-34]{Geography}
+\begin{itemize}
+\item Jared Diamond: \emph{Guns, Germs, and Steel} (1997)
+\item Some climates more conducive to agriculture
+\item Tropical diseases
+\item Natural resources
+\item Strong correlation between latitude and wealth
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-35]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_geo.png}
+\end{frame}
+
+\begin{frame}[label=sec-36]{Arguments against geography}
+\begin{itemize}
+\item Countries diverge after industrialization, not during agricultural times
+\item Low agricultural prospects should create comparative advantage in industry
+\item Diseases are caused by wealth: Richer countries can afford to eliminate disease (black plague in Europe, malaria in US South)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-37]{Culture}
+\begin{itemize}
+\item Max Weber: \emph{The Protestant Ethic and the Spirit of Capitalism} (1905)
+\item Protestantism values hard work and capital
+\item Some cultures more trusting, harder working than others (?)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-38]{Arguments against culture?}
+\begin{itemize}
+\item What is "culture"? How do we measure it?
+\item How do we account for similar cultures with vastly different growth/wealth? (North and South Korea, Nogales Sonora, Nogales Arizona)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-39]{Institutions}
+\begin{itemize}
+\item New-institutional economics (Acemoglu, Johnson, Robinson: \emph{Why Nations Fail} (2012))
+\item Douglass North (1990): "Institutions are the rules of the game in a society or, more formally, are the humanly devised constraints that shape human interaction."
+\item Institutions explain many facts that other explanations struggle with
+\item Extreme example: North and South Korea
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-40]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_korea.png}
+\end{frame}
+
+\begin{frame}[label=sec-41]{Reversal of fortunes}
+\begin{itemize}
+\item Many European colonies that were rich in 1500 are poor today
+\item Many that were poor in 1500 are rich today
+\item Opposite is true among non-colonies
+\item Difficult to explain by geography, luck, or culture
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}[label=sec-42]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_reversal.png}
+\end{frame}
+
+\begin{frame}[label=sec-43]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_reversal2.png}
+\end{frame}
+
+\begin{frame}[label=sec-44]{The reversal and institutions}
+\begin{itemize}
+\item Institutions can explain the reversal of fortune among former colonies
+\item Colonies that are rich today have "better" institutions than colonies that are poor today
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-45]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_exprop.png}
+\end{frame}
+
+\begin{frame}[label=sec-46]{Colonies and institutions}
+\begin{itemize}
+\item All colonies had an institutional change when thy were colonized
+\item Some colonies got "better" institutions than others
+\item What decides if a colony got better institutions?
+\begin{itemize}
+\item Note: "Better" in terms of economic growth only!
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-47]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_mort.png}
+\end{frame}
+
+\begin{frame}[label=sec-48]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_mortgdp.png}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
