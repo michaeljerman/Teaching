@@ -1,0 +1,187 @@
+% Created 2018-11-21 Wed 11:22
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\author{ECON 424}
+\date{\today}
+\title{Lab 7: Heteroskedasticity}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+
+\section{Goals for this lab:}
+\label{sec-1}
+\begin{itemize}
+\item Calculate and compare conventional and heteroskedasticity-robust standard errors
+\item Perform tests for heteroskedasticity
+\end{itemize}
+
+\section{Setup}
+\label{sec-2}
+\begin{enumerate}
+\item Open the dataset \texttt{HPRICE3.dta}. This is a dataset of houses sold in North Andover, MA in 1978 and 1981.
+\item Examine the data by typing describe and summarize.
+\end{enumerate}
+
+\section{Conventional vs. Heteroskedasticity-robust Standard Errors}
+\label{sec-3}
+We will estimate the following model to predict house prices:
+
+$$log(price) = \beta_0 + \beta_1 log(area) + \beta_2 rooms + \beta_3 baths + \beta_4 age + \beta_5 age^2 + u ~~~ (1)$$
+
+We will compare the standard errors of regression coefficients under the assumptions of homoskedasticity and heteroskedasticity.
+
+\subsection{}
+\label{sec-3-1}
+Begin by examining the scatterplot of log(price) and log(area) for evidence of heteroskedasticity. To do this, type:
+
+\texttt{twoway (scatter lprice larea) (lfit lprice larea)}
+\subsection{}
+\label{sec-3-2}
+Repeat the step above but replace log(area) with the other explanatory variables in the model: rooms, baths, and age.
+
+\subsection{}
+\label{sec-3-3}
+Stata’s default is to estimate conventional standard errors, i.e., standard errors under the assumption of homoskedasticity. Estimate the regression model above with conventional standard errors:
+
+\texttt{regress lprice larea rooms baths age agesq}
+
+\subsection{}
+\label{sec-3-4}
+To re-estimate the model with heteroskedasticity-robust standard errors, type "\texttt{, robust}" after the regression command:
+
+\texttt{regress lprice larea rooms baths age agesq, robust}
+
+\section{Testing for Heteroskedasticity}
+\label{sec-4}
+In this section we will test for heteroskedasticity using the model above. 
+
+\subsection{}
+\label{sec-4-1}
+The first test for heteroskedasticity we will conduct is the Breusch-Pagan (BP) test. To conduct the test, follow these steps:
+\subsubsection{}
+\label{sec-4-1-1}
+Estimate the regression model (1) (for this step it does not matter if you use conventional or robust standard errors).
+\subsubsection{}
+\label{sec-4-1-2}
+Get the regression residuals by typing:
+
+\texttt{predict uhat, residuals}
+
+\subsubsection{}
+\label{sec-4-1-3}
+Generate a new variable called uhatsq that represents the squared residuals. Use the generate command for this.
+
+\subsubsection{}
+\label{sec-4-1-4}
+Regress the squared residuals on all of the explanatory variables included in model (1).
+\subsubsection{}
+\label{sec-4-1-5}
+The null hypothesis of the BP test is that the squared residuals are not significantly related to the explanatory variables, indicating homoskedasticity. To conduct the BP test, conduct an F test for the joint significance of all the explanatory variables in the regression above by typing:
+
+\texttt{test larea rooms baths age agesq}
+
+\subsubsection{}
+\label{sec-4-1-6}
+Use the p-value of the F-statistic from the step above to make your conclusion (notice that this p-value also appears above the regression output as the overall significance level of the regression).
+
+\subsection{}
+\label{sec-4-2}
+Next we will conduct the White test for heteroskedasticity. To conduct the test, follow these steps:
+
+\subsubsection{}
+\label{sec-4-2-1}
+Drop the previous regression residuals by typing:
+
+\texttt{drop uhat uhatsq}
+\subsubsection{}
+\label{sec-4-2-2}
+Estimate the regression model (1) (for this step it does not matter if you use conventional or robust standard errors).
+\subsubsection{}
+\label{sec-4-2-3}
+Get the regression residuals by typing:
+\texttt{predict uhat, residuals}
+
+\subsubsection{}
+\label{sec-4-2-4}
+Generate a new variable called uhatsq that represents the squared residuals. Use the \texttt{generate} command for this.
+
+\subsubsection{}
+\label{sec-4-2-5}
+Get the regression fitted values by typing:
+\texttt{predict yhat, xb}
+\subsubsection{}
+\label{sec-4-2-6}
+Generate a new variable called yhatsq that represents the squared fitted values. Use the generate command for this.
+
+\subsubsection{}
+\label{sec-4-2-7}
+Regress the squared residuals on the fitted values and their squares.
+\subsubsection{}
+\label{sec-4-2-8}
+The null hypothesis of the White test is that the squared residuals are not significantly related to the the fitted values and their squares, indicating homoskedasticity. To conduct the White test, conduct an F test for the joint significance of the fitted values and their squares in the regression above by typing:
+
+\texttt{test yhat yhatsq}
+
+\subsubsection{}
+\label{sec-4-2-9}
+Use the p-value of the F -statistic from the step above to make your conclusion (notice that this p-value also appears above the regression output as the overall significance level of the regression).
+
+\section{Problems}
+\label{sec-5}
+Complete and submit the following sheet along with your do-file by the deadline:
+\begin{enumerate}
+\item Based on your scatterplots, which of the explanatory variables log(area), rooms, baths, age do you think exhibits the strongest visual evidence of heteroskedastic errors?
+\item Complete the following table based on your estimates of the model under conventional and heteroskedasticity-robust standard errors (use 3 digits after the decimal point; 2 for t-statistics):
+\end{enumerate}
+
+\begin{center}
+\begin{tabular}{|c|c|c|c|c|c|}
+\cline{3-6}
+\multicolumn{2}{c|}{} & \multicolumn{2}{|c|}{standard error} & \multicolumn{2}{|c|}{t-statistic} \\
+\hline
+variable & coefficient & conventional & robust & conventional & robust  \\
+\hline
+log(area) & & & & &\\
+\hline
+rooms & & & & & \\
+\hline
+baths  & & & & &\\
+\hline
+age  & & & & &\\ 
+\hline
+agesq  & & & & &\\
+\hline
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\setcounter{enumi}{2}
+\item Consider a two-sided test of the null hypothesis $H_0 : \beta= 0$ at the 5\% significance level for each coefficient. For which coefficients (if any) would your conclusion about $H_0$ change depending on whether you use conventional or heteroskedasticity-robust standard errors?
+\item State the null and alternative hypotheses of the Breusch-Pagan test in terms of the coefficients in the regression of the squared residuals on the explanatory variables in the model.
+\item What is the p-value of the F-statistic of the Breusch-Pagan test you conducted? At the 10\% significance level, what do you conclude?
+\item State the null and alternative hypotheses of the White test in terms of the coefficients in the regression of the squared residuals on the explanatory variables in the model.
+\item What is the p-value of the F -statistic of the White test you conducted? At the 10\% significance level, what do you conclude?
+\end{enumerate}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

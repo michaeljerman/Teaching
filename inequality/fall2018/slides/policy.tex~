@@ -1,0 +1,382 @@
+% Created 2018-11-26 Mon 07:39
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 491: Economics of Inequality}
+\date{Fall 2018}
+\title{Policy}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Minimum wage}
+\begin{itemize}
+\item A lower limit on wages (price floor)
+\item Becoming more popular politically
+\item Proponents say it is necessary for low-wage workers to get by
+\item Opponents say it creates unemployment
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-2]{Competitive labor markets}
+\begin{itemize}
+\item Many firms
+\item Many workers
+\item Perfect information
+\item Equilibrium wages:
+\begin{itemize}
+\item Every worker who is willing to work at the market wage can get a job
+\item Every firm that wants to hire at the market wage can find workers
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{Price floors in competitive markets}
+\begin{itemize}
+\item If the price (wage rate) is set higher than the market wage:
+\begin{itemize}
+\item There will be a \alert{surplus} in the market
+\item In labor markets, this means there are more workers willing to work at a the given wage than there are jobs
+\item This defines unemployment
+\end{itemize}
+\item \emph{Minimum wage creates unemployment in competitive markets}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-4]{Monopsony markets}
+\begin{itemize}
+\item Monopoly: single seller
+\item Monopsony: single buyer
+\item A monopsony labor market has a single buyer of labor (single employer)
+\item Monopsonists have the power to set wages---they don't have to "take" the market wage as given
+\item A firm with wage-setting ability is said to have "monopsony power"
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-5]{Minimum wage in monopsonistic markets}
+\begin{itemize}
+\item Workers generally have upward-sloping labor supply curves (willing to work more as wages increase)
+\item Quantity of labor supplied increases as wages increase
+\item Firms are choosing wages and quantity \emph{simultaneously}
+\item With minimum wage:
+\begin{itemize}
+\item Wages are constant, like a competitive labor market
+\item Firms will hire \alert{more} workers
+\end{itemize}
+\item \emph{Minimum wage decreases unemployment in monosponistic markets}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-6]{Identifying causal effects}
+\begin{itemize}
+\item It is difficult to measure the employment effects of minimum wage
+\item Places that have high minimum wage are different from places that have low minimum wage (other policy, worker education, employment opportunities, etc)
+\item One approach is to find the effects of changes in minimum wage on employment relative to some control group
+\item How do we define the control group?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-7]{Card and Krueger (1994)}
+\begin{itemize}
+\item The first "modern" empirical exploration into minimum wage
+\item Studied 1992 increase in minimum wage in New Jersey
+\item Conducted an employment survey of fast-food restaurants 2 months before the minimum wage change and 7 months after
+\item Also surveyed restaurants in eastern Pennsylvania to serve as the control group
+\item This is known as a "difference-in-differences" approach--both groups might change, so we look at the \alert{relative} change between the two groups (New Jersey and Pennsylvania)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{Card and Krueger results}
+\begin{itemize}
+\item Consistently find that minimum wage change in New Jersey \emph{increased} employment
+\item New Jersey restaurants had greater employment growth over the time period than did their Pennsylvania counterparts
+\item Employment growth largest among restaurants that paid the least
+\item Surprising result at the time!
+\item Consistent with monopsonistic market power
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-9]{Criticisms}
+\begin{itemize}
+\item Measuring minimum wage
+\begin{itemize}
+\item Firms may respond to minimum wages by changing the types of workers they hire, substitute to higher-skill workers
+\end{itemize}
+\item Adjustment time
+\begin{itemize}
+\item Firms may take months or years to adjust to minimum wage, changing technology, training other workers, etc
+\end{itemize}
+\item Parallel trends
+\begin{itemize}
+\item Wage and employment growth in Pennsylvania was different from New Jersey before the minimum wage, perhaps not a good control
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-10]{Subsequent research}
+\begin{itemize}
+\item No consensus!
+\item Wide range of estimates depend on how employment is measured, types of industry, types of workers, etc
+\item Neumark and Wascher (2006) review 108 studies, find increased unemployment in nearly 2/3 (85\% of most "credible" studies)
+\item Effects seem to be concentrated among least skilled workers (often teenagers)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Seattle minimum wage "experiment"}
+\begin{itemize}
+\item Starting April 1st, 2015, Seattle starting rising minimum wage rapidly (will eventually be \$18/hr)
+\item UW formed the \emph{Seattle Minimum Wage Study Team} (since disbanded?)
+\item Preliminary findings:
+\begin{itemize}
+\item Wages for low-wage workers increased
+\item Hours for low-wage workers decreased
+\item Effects offset on average---low wage workers no better off after the minimum wage change
+\item Results very preliminary!
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-12]{Krueger, NYT op-ed}
+\begin{quote}
+I am confident that a federal minimum wage that rises to around \$12 an hour over the next five years or so would not have a meaningful negative effect on United States employment.
+\end{quote}
+
+\begin{quote}
+But \$15 an hour is beyond international experience, and could well be counterproductive. Although some high-wage cities and states could probably absorb a \$15-an-hour minimum wage with little or no job loss, it is far from clear that the same could be said for every state, city and town in the United States.
+\end{quote}
+\end{frame}
+
+\begin{frame}[label=sec-13]{Minimum wage and inequality}
+\begin{itemize}
+\item Suppose a minimum wage increases wages and increases unemployment
+\item What does this mean for inequality?
+\item Consider:
+\end{itemize}
+$$x = (2, 5, 9, 20, 30)$$
+$$x' = (0, 10, 10, 20, 30)$$
+\begin{itemize}
+\item It depends!
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-14]{Tax and transfer policy}
+\begin{itemize}
+\item First fundamental theorem of welfare economics: Market outcomes are Pareto efficient
+\item Second fundamental theorem of welfare economics: Any Pareto efficient outcome can be achieved by a competitive market through transfers
+\item Most efficient way to redistribute is through cash transfers
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Redistribution and growth}
+\begin{itemize}
+\item Growth is very important to well being in the long run (rule of 70)
+\item Workers are productive---more people working means higher growth
+\item If transfers make some people less willing to work, will decrease long run well being for everyone
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Marginal tax rates}
+\begin{itemize}
+\item Income taxes are levied based on \emph{marginal} earnings
+\end{itemize}
+
+\begin{center}
+\begin{tabular}{lll}
+Rate & Taxable income bracket & Tax owed\\
+\hline
+10\% & 0 to 9,525 & 10\% of taxable income\\
+12\% & 9,526 to 38,700 & 952.50 plus 12\% of the amount over 9,525\\
+22\% & 38,701 to 82,500 & 4,453.50 plus 22\% of the amount over 38,700\\
+24\% & 82,501 to 157,500 & 14,089.50 plus 24\% of the amount over 82,500\\
+32\% & 157,501 to 200,000 & 32,089.50 plus 32\% of the amount over 157,500\\
+35\% & 200,001 to 500,000 & 45,689.50 plus 35\% of the amount over 200,000\\
+37\% & 500,001 or more & 150,689.50 plus 37\% of the amount over 500,000\\
+\end{tabular}
+\end{center}
+\end{frame}
+
+
+
+
+\begin{frame}[label=sec-17]{Effective marginal taxation}
+\begin{itemize}
+\item In addition to paying taxes, people receive credits, deductions, transfers, and benefits
+\item As income increases, these benefits tend to decrease
+\item This effectively makes taxes less progressive
+\item In extreme cases, marginal tax rates can be greater than 100\% (making 1 more dollar means you have less total income)
+\item This can disincentivize low-income earners from seeking new jobs, working longer, etc
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-18]{Effective marginal taxes}
+\includegraphics[width=.9\linewidth]{./img/marginaltaxes.png}
+\end{frame}
+
+\begin{frame}[label=sec-19]{UBI, NIT, EITC, ETC\ldots{}.}
+\begin{itemize}
+\item There are a variety of transfer programs (real and proposed)
+\item We can think of them in terms of marginal taxes, where taxes can be negative (subsidies)
+\item Ed Dolan (Cato Institute) identifies 4 properties a redistribution program should have:
+\begin{enumerate}
+\item It should be effective in reducing inequality
+\item People who receive redistribution should be deserving of it
+\item It shouldn't affect work incentives (growth concerns)
+\item It should be administratively easy to implement
+\end{enumerate}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-20]{Simple "top-up"}
+\begin{itemize}
+\item Everyone below a certain threshold of income gets an additional amount to get them to that threshold
+\item This ensures everybody receives a specific, basic level of income
+\item Paid for by progressive marginal taxes of everyone above the threshold
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-21]{Top-up}
+\includegraphics[height=.75\textheight]{./img/dolan1.png}
+\end{frame}
+
+\begin{frame}[label=sec-22]{Problems with the top-up}
+\begin{itemize}
+\item Workers below or near the threshold will have very little incentive to work
+\item Since benefits reduce by 100\% at the threshold, lots of incentives to hide additional income
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-23]{Negative income tax (NIT)}
+\begin{itemize}
+\item Advocated by Milton Friedman
+\item Similar to earned income tax credit (EITC) in US
+\item Taper payments gradually as income rises
+\item Incentives for work remain at all income levels
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-24]{NIT}
+\includegraphics[width=.9\linewidth]{./img/dolan2.png}
+\end{frame}
+
+\begin{frame}[label=sec-25]{Problems with NIT}
+\begin{itemize}
+\item More expensive, benefits accrue to those well above threshold
+\item People would still want to under-report income
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-26]{Universal Basic Income}
+\begin{itemize}
+\item Give \emph{everyone} the money equivalent to the threshold amount
+\item Tax market income to fund the transfer
+\item Easy to implement, since everyone gets the same amount
+\item Smaller work disincentives than other programs
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-27]{UBI}
+\includegraphics[width=.9\linewidth]{./img/dolan3.png}
+\end{frame}
+
+\begin{frame}[label=sec-28]{Problems}
+\begin{itemize}
+\item Expensive!
+\item Giving everyone \$20,000 would cost 10\% of GDP
+\item Or a complete overhaul of the current tax system (politically impossible)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-29]{Global UBI}
+\begin{itemize}
+\item Suppose we give \$0.75 per day to everyone in the world (poverty line: \$1.90 per day)
+\item This would \$2 trillion
+\item Much more than the aggregate aid spending worldwide
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-30]{Market-based solutions}
+American Enterprise Institute (2017) proposes 8 market-based approaches to reducing inequality:
+\begin{enumerate}
+\item Reducing rent-seeking in the form of professional protections
+\begin{itemize}
+\item Example: Doctors in America earn twice as much as doctors in other wealthy countries, but health outcomes are no better
+\end{itemize}
+\item Facilitate health travel
+\begin{itemize}
+\item Much of the income gains for low-income workers is in the form of health expenditures
+\item Rapidly rising costs means that they aren't getting much more health services in exchange
+\item Making it easier for people to travel for healthcare might reduce health expenditures, allow income to be spent elsewhere
+\end{itemize}
+\end{enumerate}
+\end{frame}
+
+\begin{frame}[label=sec-31]{Market-based solutions}
+\begin{enumerate}
+\setcounter{enumi}{2}
+\item Allow medicare expenses to be paid overseas
+\begin{itemize}
+\item Save money for Federal government
+\item Force US providers to compete with foreign providers in Medicare markets
+\end{itemize}
+\item Reform patent system for prescription drugs
+\begin{itemize}
+\item Generic drugs are usually 80-90\% cheaper than name-brand, large savings are possible
+\end{itemize}
+\item Replace corporate income tax with government shares
+\begin{itemize}
+\item Corporate income tax is highly distortionary and easy to avoid
+\item Instead, grant the government a fixed proportion of non-voting shares
+\item Eliminates distortion, which (hopefully) increases employment
+\end{itemize}
+\end{enumerate}
+\end{frame}
+
+\begin{frame}[label=sec-32]{Market-based solutions}
+\begin{enumerate}
+\setcounter{enumi}{5}
+\item Replace patents with tax credits
+\begin{itemize}
+\item Similar to prescription drug proposal
+\item Copyrights difficult to enforce, courts are overwhelmed
+\item Incentivize innovation with tax credits instead
+\end{itemize}
+\item Replace unemployment insurance with work-sharing
+\begin{itemize}
+\item Unemployment insurance encourages firms to fire workers rather than reduce hours
+\item Reducing hours keeps people engaged with the workforce, reduces long-term unemployment
+\end{itemize}
+\item Vacant property tax
+\begin{itemize}
+\item Encourages landlords to lower rents until housing is no longer vacant
+\end{itemize}
+\end{enumerate}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
