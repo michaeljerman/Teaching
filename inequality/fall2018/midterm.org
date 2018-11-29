@@ -1,35 +1,27 @@
 #+latex_header: \usepackage{fullpage} 
 #+options: toc:nil num:nil 
-#+title: Midterm Exam
-#+date: Due Monday, 10/29 at 8:00am
+#+title: Final Exam
+#+date: Due Tuesday, 12/4 at 2:00PM
 #+author: ECON 491
 
 *Instructions:* Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers either on paper in class or through Canvas (your answers may be either typed or hand-written). There are four question, worth 25 points each (for a total of 100 points). Each (sub)question can be sufficiently answered in one or two paragraphs. 
 
-1. *Calculating inequality.* Consider an economy with 10 people, with hourly incomes given by the following table:
+1. *Normative Theory* 
+  1. The Atkinson theorem tells us that people with diminishing marginal utility of income will always prefer a distribution with less inequality, /all else equal./ Describe a situation in which an agent with the same diminishing marginal utility of income might prefer a distribution with greater inequality. In other words, what would have to change in order for this person to tolerate greater inequality? Explain.
+  2. Describe two weaknesses of using the Gini index to compare income distributions.
 
-  | Person   |  A |  B |  C |  D |  E |  F |  G |  H |   I |   J |
-  |----------+----+----+----+----+----+----+----+----+-----+-----|
-  | Quantile | 10 | 20 | 30 | 40 | 50 | 60 | 70 | 80 |  90 | 100 |
-  | Income   |  3 |  7 | 10 | 14 | 17 | 26 | 45 | 97 | 178 | 249 |
+2. *Growth and Poverty Traps* 
+  1. The basic Solow model predicts that all countries will converge to the same steady-state level of income. Is this something we observe in the real world? Are there regions that seem to grow more slowly or quickly than other regions?
+  2. What is meant by the phrase "poverty trap?" How do poverty traps relate to your answer to part (a) above?
+  3. Read the article "Do Poverty Traps Exist? Assessing the Evidence" by Aart Kraay and David McKenzie (you can find the article using google or at the url [[https://www.aeaweb.org/articles?id=10.1257/jep.28.3.127]]). What types of poverty traps do we observe in the real world?
+  4. Is there any evidence that the poverty traps described by Kraay and Mckenzie exist in the United States? Explain, referencing results and papers that we covered in class.
 
-  1. Plot the Lorenz curve for this distribution.
-  2. Plot the generalized Lorenz curve for this distribution.
-  3. Give an example of a progressive transfer in this economy.
-  4. The Gini index for this economy is 0.61. After making the progressive transfer you described above, would you expect the Gini index to increase or decrease? Explain. (/Note: you do not need to calculate the Gini to answer this question/)
+3. *Piketty's Capital*
+  1. What is meant by the phrase "patrimonial capital?" What is the relationship between patrimonial capital and inequality?
+  2. According to Piketty, why does the condition $r>g$ imply that inequality will increase?
+  3. Briefly summarize one of the critiques of Piketty's analysis that we saw in class.
 
-2. *Normative Theory.* The Atkinson theorem tells us that people with diminishing marginal utility of income will always prefer a distribution with less inequality, /all else equal./ Describe a situation in which an agent with the same diminishing marginal utility of income might prefer a distribution with greater inequality. In other words, what would have to change in order for this person to tolerate greater inequality? Explain.
-
-3. *Inequality in the United States.* In the 1940s, the economist Simon Kuznets described an "inverse-U" relationship between economic development and growth. He proposed that economies would initially have low inequality, followed by a period of increasing inequality as the country develops, then finally inequality would fall after a certain level of development is reached. Does the "Kuznets hypothesis" appear to hold in the United States? You answer should include references to academic research that we have discussed in class.
-
-\newpage 
-
-4. [@4] *What is income?*
-  1. Explain the difference between /lifetime income/ and /cross-sectional income/.
-  2. Why is it important to consider lifetime income when calculating inequality?
-  3. In 2015, Senator (and possible presidential candidate) Elizabeth Warren said the following:
-  #+begin_quote
-  "/Since 1980, guess how much of the growth in income over the last 32 years -- how much of the growth in income did the 90 percent get? Zero. None. Nothing. In fact, it is worse than that. The average family not in the top 10 percent makes less money today than they were making a generation ago./"
-  #+end_quote
-
-  Is she correct? Making reference to academic research covered in class, how would you respond to Senator Warren's claim?
+4. *SBTC*
+  1. What is meant by the phrase "skill biased technological change?"
+  2. How has skill biased technological change contributed to rising inequality?
+  3. What kinds of policy would you advocate in order to lessen inequality created by skill biased technological change?

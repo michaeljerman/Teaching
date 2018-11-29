@@ -1,73 +1,63 @@
-% Created 2018-10-24 Wed 11:03
-\documentclass[11pt]{article}
+% Created 2018-11-29 Thu 15:37
+% Intended LaTeX compiler: pdflatex
+\documentclass[presentation]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage{fixltx2e}
 \usepackage{graphicx}
+\usepackage{grffile}
 \usepackage{longtable}
-\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
-\usepackage{marvosym}
-\usepackage{wasysym}
 \usepackage{amssymb}
+\usepackage{capt-of}
 \usepackage{hyperref}
-\tolerance=1000
 \usepackage{fullpage}
-\author{ECON 311}
-\date{Due Monday, 10/29 at 8:00am}
-\title{Midterm Exam}
+\usetheme{default}
+\author{ECON 491}
+\date{Due Tuesday, 12/4 at 2:00PM}
+\title{Final Exam}
 \hypersetup{
-  pdfkeywords={},
-  pdfsubject={},
-  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+ pdfauthor={ECON 491},
+ pdftitle={Final Exam},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.1 (Org mode 9.1.9)}, 
+ pdflang={English}}
 \begin{document}
 
 \maketitle
-\textbf{Instructions:} Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers either on paper in class or through Canvas (your answers may be either typed or hand-written). There are four question, worth 25 points each (for a total of 100 points). Each (sub)question can be sufficiently answered in one or two paragraphs. 
+\alert{Instructions:} Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers either on paper in class or through Canvas (your answers may be either typed or hand-written). There are four question, worth 25 points each (for a total of 100 points). Each (sub)question can be sufficiently answered in one or two paragraphs. 
 
 \begin{enumerate}
-\item \textbf{Calculating inequality.} Consider an economy with 10 people, with hourly incomes given by the following table:
-
-\begin{center}
-\begin{tabular}{lrrrrrrrrrr}
-Person & A & B & C & D & E & F & G & H & I & J\\
-\hline
-Quantile & 10 & 20 & 30 & 40 & 50 & 60 & 70 & 80 & 90 & 100\\
-Income & 3 & 7 & 10 & 14 & 17 & 26 & 45 & 97 & 178 & 249\\
-\end{tabular}
-\end{center}
-
+\item \alert{Normative Theory} 
 \begin{enumerate}
-\item Plot the Lorenz curve for this distribution.
-\item Plot the generalized Lorenz curve for this distribution.
-\item Give an example of a progressive transfer in this economy.
-\item The Gini index for this economy is 0.61. After making the progressive transfer you described above, would you expect the Gini index to increase or decrease? Explain. (\emph{Note: you do not need to calculate the Gini to answer this question})
+\item The Atkinson theorem tells us that people with diminishing marginal utility of income will always prefer a distribution with less inequality, \emph{all else equal.} Describe a situation in which an agent with the same diminishing marginal utility of income might prefer a distribution with greater inequality. In other words, what would have to change in order for this person to tolerate greater inequality? Explain.
+\item Describe two weaknesses of using the Gini index to compare income distributions.
 \end{enumerate}
 
-\item \textbf{Normative Theory.} The Atkinson theorem tells us that people with diminishing marginal utility of income will always prefer a distribution with less inequality, \emph{all else equal.} Describe a situation in which an agent with the same diminishing marginal utility of income might prefer a distribution with greater inequality. In other words, what would have to change in order for this person to tolerate greater inequality? Explain.
-
-\item \textbf{Inequality in the United States.} In the 1940s, the economist Simon Kuznets described an "inverse-U" relationship between economic development and growth. He proposed that economies would initially have low inequality, followed by a period of increasing inequality as the country develops, then finally inequality would fall after a certain level of development is reached. Does the "Kuznets hypothesis" appear to hold in the United States? You answer should include references to academic research that we have discussed in class.
-\end{enumerate}
-
-\newpage 
-
+\item \alert{Growth and Poverty Traps} 
 \begin{enumerate}
-\setcounter{enumi}{3}
-\item \textbf{What is income?}
-\begin{enumerate}
-\item Explain the difference between \emph{lifetime income} and \emph{cross-sectional income}.
-\item Why is it important to consider lifetime income when calculating inequality?
-\item In 2015, Senator (and possible presidential candidate) Elizabeth Warren said the following:
+\item The basic Solow model predicts that all countries will converge to the same steady-state level of income. Is this something we observe in the real world? Are there regions that seem to grow more slowly or quickly than other regions?
+\item What is meant by the phrase "poverty trap?" How do poverty traps relate to your answer to part (a) above?
+\item Read the article "Do Poverty Traps Exist? Assessing the Evidence" by Aart Kraay and David McKenzie (you can find the article using google or at the url \url{https://www.aeaweb.org/articles?id=10.1257/jep.28.3.127}). What types of poverty traps do we observe in the real world?
+\item Is there any evidence that the poverty traps described by Kraay and Mckenzie exist in the United States? Explain, referencing results and papers that we covered in class.
 \end{enumerate}
-\begin{quote}
-"\emph{Since 1980, guess how much of the growth in income over the last 32 years -- how much of the growth in income did the 90 percent get? Zero. None. Nothing. In fact, it is worse than that. The average family not in the top 10 percent makes less money today than they were making a generation ago.}"
-\end{quote}
 
-Is she correct? Making reference to academic research covered in class, how would you respond to Senator Warren's claim?
+\item \alert{Piketty's Capital}
+\begin{enumerate}
+\item What is meant by the phrase "patrimonial capital?" What is the relationship between patrimonial capital and inequality?
+\item According to Piketty, why does the condition \(r>g\) imply that inequality will increase?
+\item Briefly summarize one of the critiques of Piketty's analysis that we saw in class.
 \end{enumerate}
-% Emacs 25.2.2 (Org mode 8.2.10)
+
+\item \alert{SBTC}
+\begin{enumerate}
+\item What is meant by the phrase "skill biased technological change?"
+\item How has skill biased technological change contributed to rising inequality?
+\item What kinds of policy would you advocate in order to lessen inequality created by skill biased technological change?
+\end{enumerate}
+\end{enumerate}
 \end{document}
