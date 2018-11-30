@@ -1,0 +1,191 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+\usepackage{multirow}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{}{}{}
+\runningheader{\bfseries Economics 311}{}{\bfseries Homework 4}
+\firstpagefooter{}{Page \thepage\ of \numpages}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+\printanswers
+
+\begin{document}
+
+\begin{center}
+\textbf{ECON 311 \\ Intermediate Microeconomics \\ Homework 6 and 7 Solutions}
+
+
+\end{center}
+
+\begin{questions}
+
+
+
+\question Suppose a firm has the (short run) cost function 
+\[ c(y) = y^2 + 2y + 9. \]
+\begin{parts}
+\part Suppose the firm is in a perfectly competitive market.
+\begin{subparts}
+  \subpart Derive the firm's average variable cost curve, average total cost curve, and marginal cost curve. Plot these functions on a graph and highlight the firm's short-run supply curve. (You can use a graphing calculator or Google to plot the AVC and MC curves, then copy them down and highlight the supply curve.)
+  \begin{solution}
+    
+    \begin{align*}
+      VC(y) &= y^2 + 2y \\
+      AVC(y) &= \dfrac{y^2 + 2y}{y} = y + 2 \\
+      ATC(y) &= \dfrac{y^2 + 2y + 9}{y} = y + 2 + \dfrac{9}{y} \\
+      MC(y) &= c'(y) = 2y + 2
+    \end{align*}
+    \begin{center}
+      \includegraphics{hw4_2}
+      \end{center}
+    \end{solution}
+    \subpart Suppose the market is at the long-run equilibrium price. What quantity does the firm produce? What is the long-run equilibrium price in this market? (\textit{Hint: Recall that $\frac{9}{y} = 9y^{-1}$}).
+    \begin{solution}
+     The long-run equilibrium price occurs at the minimum of the ATC curve. We therefore take the derivative of the ATC and set it equal to zero, then solve for $y$:
+      \begin{align*}
+        ATC(y) &= y + 2 + \frac{9}{y} \\
+        ATC(y) &= y + 2 + 9y^{-1} \\
+        ATC'(y) &= 1 - 9y^{-2} \\
+        ATC'(y) &= 1 - \frac{9}{y^2}
+      \end{align*}
+      Setting equal to zero:
+      \begin{align*}
+        1 - \frac{9}{y^2} = 0 \\
+        1 &= \frac{9}{y^2} \\
+        y^2 &= 9\\
+        y &= 3
+      \end{align*}
+      When $y=3$, the price is equal to $MC(3) = 2(3) + 2 = 8$.
+      \end{solution}
+      \subpart Now suppose that there is a sudden increase in demand that raises the market price to $p=10$. How much does the firm produce at this price? what are the firm's profits?
+
+      \begin{solution}
+        The profit maximizing firm always chooses output where $MR=MC$. Since the firm is in a competitive market, $P=MR$. So they choose quantity such that
+        \begin{align*}
+          P &= MC(y) \\
+          10 &= 2y + 2 \\
+          8 &= 2y \\
+          y &= 4
+        \end{align*}
+
+        Their profits are
+        \begin{align*}
+          \pi &= py - c(y) \\
+              &= 10*4 - (4^2 + 2(4) + 9) \\
+              &= 40 - (16 + 8 + 9) \\
+              &= 40 - 33 \\
+              &= 7
+                \end{align*}
+        \end{solution}
+        \subpart What will happen to the long run equilibrium price and profits if the demand curve remains at this new level?
+       \begin{solution}
+        At the current demand, all of the firms are earning positive profits. Therefore, more firms will enter and move the aggregate supply curve to the right. This will decrease the market price, and eventually none of the firms will be making any profits.
+      \end{solution}
+      
+\end{subparts}
+
+\part Now suppose the firm is a monopolist. Market demand is 
+\[ D(p) = 50 - 3p \]
+\begin{subparts}
+  \subpart Find the inverse demand function $p(y) = D^{-1}(y)$.
+  \begin{solution}
+    
+    \begin{align*}
+      y &= 50 - 3p \\
+      3p &= 50 - y \\
+      p &= \frac{50}{3} - \frac{y}{3} \\
+      &= p(y)
+    \end{align*}
+    \end{solution}
+    \subpart Find the expression for the firm's total revenue function $r(y)$.
+    \begin{solution}
+      
+      \begin{align*}
+        r(y) &= p(y)y \\
+             &= \left(\frac{50}{3} - \frac{y}{3}\right)y \\
+        &= \frac{50y}{3} - \frac{y^2}{3}
+      \end{align*}
+      \end{solution}
+      \subpart Find $r'(y)$ and $c'(y)$. What is the firm's profit maximization condition?
+      \begin{solution}
+        
+        \begin{align*}
+          r'(y) &= \frac{50}{3} - \frac{2y}{3} \\
+          c'(y) &= 2y + 2
+        \end{align*}
+        The profit-maximizing firm chooses quantity such that $r'(y) = c'(y)$.
+        \end{solution}
+        \subpart Find the profit maximizing quantity and price. What are the firm's profits?
+        \begin{solution}
+          
+          \begin{align*}
+            r'(y) &= c'(y) \\
+            \frac{50}{3} - \frac{2y}{3} &= 2y + 2 \\
+            \frac{8y}{3} &= \frac{44}{3} \\
+            y &= \frac{11}{2} \\
+            &= 5.5
+          \end{align*}
+          The price is
+          \begin{align*}
+            p(y) &= \frac{50}{3} - \frac{5.5}{3} \\
+                 &= 14.83
+          \end{align*}
+          Profits are
+          \begin{align*}
+            \pi &= py - c(y) \\
+                &= 14.83(5.5) - (5.5^2 + 2(5.5) + 9) \\
+                &= 31.32
+                  \end{align*}
+              \end{solution}
+              
+\end{subparts}
+
+\end{parts}
+
+\question Two firms are engaged in Cournot competition. Their best response functions are given by
+\begin{align*}
+y_1(y_2) &= 10 - \frac{y_2}{3} \\
+y_2(y_1) &= 15 - \frac{y_1}{2}
+\end{align*}
+\begin{parts}
+  \part Suppose firm 1 is producing 10 units of output ($y_1 = 10$). If firm 2 is profit maximizing, what level of output should the choose?
+  \begin{solution}
+    
+    \begin{align*}
+      y_2(10) &= 15 - \frac{10}{2} \\
+      &= 10
+    \end{align*}
+    \end{solution}
+    \part What is the Nash equilibrium quantity for each firm?
+    \begin{solution}
+      
+      \begin{align*}
+        y_1 &= 10 - \frac{y_2}{3} \\
+        y_1 &= 10 - \frac{15 - \frac{y_1}{2}}{3} \\
+        3y_1 &= 30 - 15 - \frac{y_1}{2} \\
+        3y_1 &= 15 + \frac{y_1}{2} \\        
+        6y_1 &= 30 + y_1 \\
+        5y_1 &= 30 \\
+        y_1 &= 6 \\[.2em]
+        y_2 &= 15 - \frac{6}{2} \\
+            &= 15 - 3 \\
+            &= 12
+      \end{align*}
+      \end{solution}
+      \part Suppose both firms are producing at their Nash equilibrium quantities. If firm 1 were to unilaterally decide to increase production, what would happen to their profits? Why?
+      \begin{solution}
+        The best response function tells us the profit maximizing quantity, \textit{given} the production from the other firm. At the NE, both firms are choosing a best response quantity, and are therefore profit maximizing given each-other's decisions. Deviating from the best response quantity means that the firm is no longer profit maximizing. Ergo, their profits must decrease.
+      \end{solution}
+\end{parts}
+
+
+
+\end{questions}
+
+\end{document}
+
