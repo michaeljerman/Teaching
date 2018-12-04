@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2018/Arch Linux) (preloaded format=pdflatex 2018.11.4)  4 DEC 2018 08:16
+This is pdfTeX, Version 3.14159265-2.6-1.40.19 (TeX Live 2018/Arch Linux) (preloaded format=pdflatex 2018.11.4)  4 DEC 2018 08:25
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -191,9 +191,6 @@ Package: mathrsfs 1996/01/01 Math RSFS package v1.0 (jk)
 \Urlmuskip=\muskip11
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 ) (./final.aux
-
-LaTeX Warning: Label `question@9' multiply defined.
-
 
 LaTeX Warning: Label `question@1' multiply defined.
 
@@ -436,10 +433,10 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 3341 strings out of 492642
- 45587 string characters out of 6135566
- 129620 words of memory out of 5000000
- 7204 multiletter control sequences out of 15000+600000
+ 3336 strings out of 492642
+ 45488 string characters out of 6135566
+ 129633 words of memory out of 5000000
+ 7199 multiletter control sequences out of 15000+600000
  5243 words of font info for 21 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  41i,9n,25p,492b,447s stack positions out of 5000i,500n,10000p,200000b,80000s
@@ -450,7 +447,7 @@ c/amsfonts/cm/cmmi7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/c
 mr10.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmr7.pfb></usr/s
 hare/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/share/texmf-dis
 t/fonts/type1/public/amsfonts/cm/cmti10.pfb>
-Output written on final.pdf (13 pages, 575725 bytes).
+Output written on final.pdf (13 pages, 575802 bytes).
 PDF statistics:
  82 PDF objects out of 1000 (max. 8388607)
  55 compressed objects within 1 object stream
