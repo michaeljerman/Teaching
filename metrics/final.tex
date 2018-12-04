@@ -1,0 +1,299 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries Economics 424}{\bfseries Final Exam}{\bfseries December 4, 2018}
+\runningheader{\bfseries Economics 424}{\bfseries Final Exam}{\bfseries December 4, 2018}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em]
+Write your name in the space provided below. \\[.5em] There are 10 multiple choice questions worth 3 points each and a section of long-answer question worth a total of 90 points. \\[.5em] You will have until 8:00PM to complete the exam, which translates to 1 point per minute. It is likely that you will run out of time, so budget accordingly. }}}
+\end{center}
+
+\vspace{\stretch{1}}
+
+\centering \makebox[.7\textwidth]{Name:\enspace\hrulefill}
+
+
+\vspace{\stretch{1}}
+
+\centering \makebox[.2\textwidth]{Score:\enspace\hrulefill /120}
+
+\newpage
+
+\vspace{\stretch{1}}
+\begin{center}
+  Critical Values of the $t$ Distribution \\
+  \includegraphics[scale=.55]{ttable.png}
+\end{center}
+\vspace{\stretch{1}}
+
+\newpage
+
+
+\fbox{\parbox{5.5in}{\centering \textbf{PART I: MULTIPLE CHOICE QUESTIONS} \\ Mark the circle that corresponds to the correct answer. There is only 1 correct answer per question. Each question is worth 3 points.}}
+
+\begin{questions}
+
+  \vspace{\stretch{1}}
+  
+  \question[3] You are a park manager with a team of employees who clean a city’s parks.  You collect data on the amount of trash collected by your employees based on the number of hours they work in a day.  Let $trash$ measure trash collected (in pounds) and hours measure labor  hours.   Which  of  the  following  models  would  allow  for diminishing  marginal returns to trash collection as a function of labor hours?
+  \begin{checkboxes}
+    \choice $trash = \beta_0 + \beta_1 hours + u$
+    \choice $hours = \beta_0 + \beta_1 trash + u$
+    \choice $trash = \beta_0 + \beta_1 hours + \beta_2 hours^2 + u$
+    \choice $hours = \beta_0 + \beta_1 trash + \beta_2 trash^2 + u$
+  \end{checkboxes}
+
+  \vspace{\stretch{1}}
+
+    \question[2] Consider the regression model $Y = \beta_0 + \beta_1X + u$. Suppose the sample covariance between $X$ and $Y$ is 3 and the sample variance of $X$ is 6. In an OLS regression of $Y$ on $X$, what will be the sign of the estimated coefficient $\hat{\beta}_1$?
+    \begin{checkboxes}
+      \choice zero
+      \choice positive
+      \choice negative
+      \choice there is not enough information to answer this question
+  \end{checkboxes}
+
+  \vspace{\stretch{1}}
+
+  
+    \question[2] Continue with the model from the previous question. What will be the OLS estimate of $\hat{\beta}_1$?
+    \begin{checkboxes}
+      \choice $2$
+      \choice $-2$
+      \choice $1/2$
+      \choice $-1/2$
+  \end{checkboxes}
+
+  \vspace{\stretch{1}}
+
+      \question[2] Suppose you regress $Y$ on $X_1$ and obtain an $R^2$ of $0.2$. Then you regress $Y$ on $X_1$ and $X_2$ and obtain an $R^2$ of $0.3$. What can you conclude about the statistical significance
+of $\beta_2$, the coefficient on $X_2$?
+    \begin{checkboxes}
+      \choice $\beta_2$ is statistically significantly different from zero at the 1\% level
+      \choice $\beta_2$ is not statistically significantly different from zero
+      \choice $\beta_2$ is statistically significantly different from zero at the 5\% level
+      \choice there is not enough information to answer this question
+    \end{checkboxes}
+
+    \vspace{\stretch{1}}
+
+    \question[2] Suppose you have the following data on the population mean and variance of wages for college dropouts and college graduates:
+
+    \begin{center}
+      \begin{tabular}{r|cc}
+        \hline
+      & \multicolumn{2}{c}{wages} \\
+      & mean & varaince \\
+      \hline
+      College dropout & \$33,000 & \$64,000 \\
+      College graduate & \$50,000 & \$144,000$ \\
+      \hline
+    \end{tabular}
+    \end{center}
+    
+    You code the data so that $schooling$ measures years of completed schooling ($12-15$ for a college dropout, and 16 for a college graduate). If you were to run a regression of wages on years of completed schooling using this data, what sign would you obtain on the regression coefficient?
+    \begin{checkboxes}
+      \choice negative
+      \choice positive
+      \choice zero
+      \choice there is not enough information to answer this question
+    \end{checkboxes}
+    
+    \newpage
+
+    \vspace{\stretch{1}}
+    
+    \question[2] Continue with the table from the previous question. Denote the regression error term as $u$. In the assumption MLR5 that $V(u|schooling)=\sigma^2$ (homoskedasticiy) satisfied?
+    \begin{checkboxes}
+      \choice yes
+      \choice no
+      \choice there is not enough information to answer this question
+    \end{checkboxes}
+
+    \vspace{\stretch{1}}
+
+    \question[2] Suppose you use an estimator other than OLS called
+    $\tilde{\beta}$. You derive the following formula for its expected
+    value:
+    \[ \tilde{\beta} = \beta+4 \]
+    What can you conclude about the properties of $\tilde{\beta}$?
+    \begin{checkboxes}
+      \choice $\tilde{\beta}$ is biased for $\beta$.
+      \choice $\tilde{\beta}$ is unbiased for $\beta$.
+      \choice $\tilde{\beta}$ is efficient.
+      \choice $\tilde{\beta}$ is BLUE.
+    \end{checkboxes}
+
+    \vspace{\stretch{1}}
+
+    \question[2] In finite samples, hypothesis testing using conventional standard errors will be invalid if which assumption is violated?
+    \begin{checkboxes}
+      \choice (a) homoskedasticity
+      \choice (b) normally distributed error terms
+      \choice (c) neither (a) nor (b) is necessary
+      \choice (d) both (a) and (b)
+    \end{checkboxes}
+
+    \vspace{\stretch{1}}
+
+    \question[2] Suppose you want to test the null hypothesis that a regression coefficient $\beta$ equals 2. Which formula would you use to calculate the $t$-statistic associated with this test?
+    \begin{checkboxes}
+      \choice $t=\frac{\hat{\beta}_2-2}{se(\hat{\beta}_2-2)}$
+      \choice $t=\frac{\hat{\beta}_2}{V(\hat{\beta}_2)}$
+      \choice $t=\frac{\hat{\beta}_2}{se(\hat{\beta}_2)}$
+      \choice $t=\frac{\hat{\beta}_2-2}{se(\hat{\beta}_2)}$
+    \end{checkboxes}
+
+
+    \vspace{\stretch{1}}
+    
+        \question[2] Consider the model $Y = \beta_0 + \beta_1X_1 + \beta_2X_2 + u$. How would you test whether $\beta_1$ and $\beta_2$ are jointly statistically significantly different from 0?
+        \begin{checkboxes}
+          \choice You would run a t test on the sum $\beta_1 + \beta_2$.
+          \choice You would run a t test on the difference $\beta_1 − \beta_2$.
+          \choice You would run an F test on $\beta_1$ and $\beta_2$ jointly.
+          \choice You can't conduct this test.
+    \end{checkboxes}
+
+        \vspace{\stretch{1}}
+
+
+\end{questions}
+
+\pagebreak
+
+\fbox{\parbox{5.5in}{\centering \textbf{PART II: LONG ANSWER QUESTIONS} \\ Write the answer to each question in the space provided. }}
+
+\begin{questions}
+	
+
+  \question[25] You work for a company that wants to evaluate the effectiveness of
+its advertising budget. The company sells its product in multiple cities, indexed by
+$i$. Your goal is to explain the extent to which advertising expenditures translate into sales in each city.
+        \begin{parts}
+          \part Consider the following two equations relating sales to advertising:
+
+          \begin{align}
+            sales_i &= \beta_0 + \beta_1 ads_i \\
+            sales_i &= \beta_0 + \beta_1 ads_i + u_i
+          \end{align}
+
+          \begin{subparts}
+            \subpart[4] Name the dependent variables and the independent variables in these models
+
+            \vspace{\stretch{1}}
+
+            \subpart[4] Explain the role of the term $u_i$ in the second equation. Why is this term necessary in an econometrics model?
+
+            \vspace{\stretch{1}}
+
+            \end{subparts}
+
+          \newpage
+
+          \part You choose the model $sales_i &= \beta_0 + \beta_1 ads_i + u_i$:
+        
+          \begin{subparts}
+            \subpart[4] Interpret $\hat{\beta}_0$ in words.
+
+            \vspace{\stretch{1}}
+
+            \subpart[5] Interpret $\hat{\beta}_1$ in words.
+
+            \vspace{\stretch{1}}
+
+            \newpage
+
+            \subpart[4] Name two characteristics of cities that might be in $u$. Explain your answer.
+
+            \vspace{\stretch{1}}
+
+            \subpart[4]  For one of the characteristics you named, do you expect the condition $E(u|ads) = 0$ to hold? Explain your answer.
+
+          \vspace{\stretch{1}}
+
+          \end{subparts}
+
+          \end{parts}
+
+          \newpage
+
+
+
+          
+          \question[35] You are a university instructor interested in explaining the determinants of student performance on your most recent final exam. Using data from your class, you estimate the following model:
+
+          \[ final = \beta_0 + \beta_1hwrte + u \]
+         where $final$ is final exam score (0-100) and $hwrte$ is the rate at which a student submitted homework assignments (from 0-100\%). You obtain the following results: 
+
+        \begin{center}
+          \includegraphics[scale=.75]{fig1.png}
+        \end{center}
+
+        \begin{parts}
+          \part[5]  Interpret the coefficient on $hwrte$. By how much is a student’s final exam score predicted to change if they increase their homework submission rate by 10 percentage points?
+
+          \vspace{\stretch{1}}
+
+          \newpage
+
+          \part[5] Is the coefficient on hwrte statistically significantly different from zero at the 5\% level? Explain how you reached your conclusion.
+
+          \vspace{\stretch{1}}
+
+          \part[5] Do you think your estimate of $\beta_1$ accurately measures the causal effect of submitting homework on final exam score? Why or why not?
+
+          \vspace{\stretch{1}}
+
+          \newpage
+
+          You decide to augment the model to include a student’s grade point average
+prior to taking your course, denoted $priGPA$:
+\[ final = \beta_0 + \beta_1hwrte + \beta_2priGPA + u \]
+You obtain the following results:
+
+        \begin{center}
+          \includegraphics[scale=.75]{fig2.png}
+        \end{center}
+
+        \part[5]  Suppose you wished to test whether, conditional on $hwrte$, the association between prior GPA and final exam score is statistically significantly different from 5 at the 5\% significance level. State the null and alternative hypotheses for this test (use a two-sided alternative).
+
+        \vspace{\stretch{1}}
+
+        \part[5] Based on your results, what can you conclude about this test?
+
+        \vspace{\stretch{1}}
+
+        \newpage
+
+        \part Compare the coefficient on hwrte between the first model you estimated and the second.
+
+        \begin{subparts}
+          \subpart[5] Comment on the change in the magnitude of the coefficient.
+
+          \vspace{\stretch{1}}
+
+          \subpart[5] What does the change in coefficients suggest about the correlation between $hwrte$ and $priGPA$?
+
+          \vspace{\stretch{1}}
+
+        \end{subparts}
+        \end{parts}
+        
+\end{questions}
+
+	
+
+\end{document}
