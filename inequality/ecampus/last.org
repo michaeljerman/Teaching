@@ -1,0 +1,36 @@
+* General
+- Course overview video
+- Picture (favelas?)
+
+
+* DONE Week 4
+CLOSED: [2018-12-14 Fri 10:30]
+- [[https://www.khanacademy.org/economics-finance-domain/macroeconomics/macroeconomics-income-inequality/piketty-capital/v/wealth-vs-income][Wealth and income]]
+- [[https://www.tutor2u.net/economics/reference/transfer-earnings-and-economic-rent-1][Economic rents]]
+
+* TODO Week 5
+** TODO Piketty's 2nd law video (mj)
+** DONE Piketty's laws (Khan)
+CLOSED: [2018-12-14 Fri 10:39]
+
+* TODO Week 6
+- Autor TED talk
+- Autor EconTalk required
+- Move Freak early ed to week 10
+
+* Week 7
+- Gatsby curve?
+
+* Week 8
+- Reading links
+- Remove correlation vs causation
+- Duke identification lectures
+
+* Week 9
+- Reading links
+- Quiz on reading
+- Weil text chapter
+
+* Week 10
+- Blog on UBI, NIT
+
