@@ -1,7 +1,16 @@
 * General
 - Course overview video
 - Picture (favelas?)
+  - email [[https://www.tucavieira.com.br/bio-contato-1]]
+** Syllabus
+- [[https://ecampus.oregonstate.edu/faculty/manual/syllabus.htm]]
 
+** Discussions before material  
+** Final assignment:
+- Presentation on paper?
+- [[www.screencast-o-matic.com]]
+- 3-5 minutes
+** Rubric
 
 * DONE Week 4
 CLOSED: [2018-12-14 Fri 10:30]
