@@ -1,0 +1,70 @@
+#+OPTIONS: toc:nil num:nil
+ 
+#+TITLE: Week 7
+#+AUTHOR: Winter 2019
+#+DATE: ECON 491
+
+#+latex_header: \usepackage{fullpage}
+#+latex_header: \frenchspacing
+
+* Weekly Overview
+Welcome to week 7!
+
+This week we will analyze empirical research from the [[https://opportunityinsights.org/][Opportunity Insights]] project, which is a collection of researchers who study social and economic mobility in the United States. These researchers have found that /intergenerational mobility/--the likelihood that a child earns more in their lifetime than their parents--has been decreasing over the last few decades. This decline is particularly concerning in the context of the increase in inequality that we studied in previous weeks, as it suggests that the widening gap between the rich and poor will likely persist across generations, as well as being indicative of deep, systemic frictions that may be preventing people who are born poor from ever becoming rich.
+
+The papers that we will read this week attempt to uncover the reason for this decline by studying a variety of factors, including inequality, mortality, geography, and geographic mobility (moving to a new neighborhood). In order to critically analyze this research, we will need to think carefully about the difference between correlation and causation, and how researchers attempt to identify causality in the data. 
+
+* Learning Outcomes
+1. Describe the empirical relationships between: 
+  1. Inequality and intergenerational mobility
+  2. Income and mortality
+  3. Income and geography
+2. Differentiate correlation from causation
+3. Evaluate the validity of identification strategies used in empirical research
+
+* To-Do Checklist
+- Complete the reading materials
+  - Learning outcomes 1,2,3
+- Watch the video lectures
+  - Learning outcomes 1,2
+- Complete the assignment
+  - Learning outcomes 1,2,3
+- Contribute to the discussion
+  - Learning outcomes 1,2,3
+- (Optional) Listen to the podcast
+  - Learning outcomes 1,2
+
+
+* Readings
+- Chetty et al (2016)  
+  - [[https://jamanetwork.com/journals/jama/fullarticle/2513561?guestAccessKey=4023ce75-d0fb-44de-bb6c-8a10a30a6173]]
+- Chetty, Hendren, Katz (2016)
+  - [[https://opportunityinsights.org/wp-content/uploads/2018/03/mto_paper.pdf]]
+- Opportunity Insights papers: [[https://opportunityinsights.org/paper/]]
+
+* Lectures
+- Correlation vs Causation (Khan Academy)
+  - https://www.khanacademy.org/math/probability/scatterplots-a1/creating-interpreting-scatterplots/v/correlation-and-causality
+- Identification
+- Great Gatsby Curve
+
+* Additional Resources
+- Chetty on Freakonomics podcast
+  - http://freakonomics.com/podcast/american-dream-really-dead/
+
+* Assignments
+- 7 points, due Sunday at midnight
+- The assignment this week is to read and summarize the two required readings, as well as a third paper of your choice from the [[https://opportunityinsights.org/paper/][Opportunity Insights]] website. Your summary for each paper should include the answers to the following questions:
+  1. What is the purpose of the article?
+  2. How does this paper contribute to existing research?
+  2. Does the paper describe correlation or causal relationships between variables? If the paper provides causal estimates, how is causality identified?
+  3. What are the main findings of the paper?
+  4. What are the limitations of the results? How can these limitations be overcome in future research?
+
+* Discussions
+- 3 points, due Sunday at midnight, threaded
+- Must post before viewing replies
+  - /In this weeks material we learned about identifying causal relationships in the data, as well as the empirical correlation between inequality and intergenerational mobility (known as the "Great Gatsby curve"). For the discussion this week, think of a source of data or an experiment that you could run that would allow you to determine if inequality is causally related to mobility. After you have posted, provide feedback to one of your classmates. Does their identification strategy make sense? Is it feasible? If not, what suggestions could you give that might improve their ability to identify causality?/
+  
+* Quizzes
+- None
