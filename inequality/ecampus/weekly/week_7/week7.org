@@ -34,6 +34,7 @@ The papers that we will read this week attempt to uncover the reason for this de
 - (Optional) Listen to the podcast
   - Learning outcomes 1,2
 
+
 * Readings
 - Chetty et al (2016)  
   - [[https://jamanetwork.com/journals/jama/fullarticle/2513561?guestAccessKey=4023ce75-d0fb-44de-bb6c-8a10a30a6173]]
