@@ -1,0 +1,223 @@
+\documentclass[12pt]{article}
+
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{times}
+\usepackage[backend=bibtex, natbib=true, style=authoryear]{biblatex}
+\usepackage{url}
+\usepackage{float}
+\usepackage[nottoc, notlof]{tocbibind}
+\usepackage{graphicx}
+\usepackage{ctable}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{threeparttable}
+%\usepackage{subfigure}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumerate}
+\usepackage{setspace}
+\usepackage{epigraph}
+\usepackage{appendix}
+\usepackage{etoolbox}
+\usepackage{bm} %use \boldsymbol{} for greek bold
+\usepackage{mathrsfs} %$\mathscr{L}$ or B for script letters
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+\usepackage{chngcntr}
+\usepackage{framed}
+
+\newcommand{\diff}{\mbox{Diff}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathcal{P}}
+\newcommand{\e}{\varepsilon}
+\newcommand{\av}{\mbox{Av}}
+\renewcommand{\l}{\lim_{n\rightarrow\infty}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bS}{\mathbf{\Sigma}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bM}{\mathbf{M}}
+\renewcommand{\wp}{\succeq}
+\renewcommand{\sp}{\succ}
+\newcommand{\wlp}{\preceq}
+\newcommand{\slp}{\prec}
+\newcommand{\ind}{\sim}
+\newcommand{\B}{\mathscr{B}}
+\renewcommand{\L}{\mathscr{L}}
+\newcommand{\der}[2]{\ensuremath{\dfrac{\partial #1}{\partial 
+#2}}}
+\renewcommand{\a}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\anum}[1]{\begin{align}#1\end{align}}
+
+
+
+%\bibpunct{(}{)}{;}{a}{,}{,}
+
+
+\frenchspacing
+
+%\doublespace
+
+% \setcounter{secnumdepth}{0}
+
+% \renewcommand*\thechapter{\Roman{chapter}}
+% \renewcommand*\thepart{\Roman{part}}
+% %\renewcommand*\thesection{\arabic{section}.}
+% \renewcommand*\thesubsection{\Alph{subsection}.}
+% \renewcommand*\thesubsubsection{\roman{subsubsection}}
+% \renewcommand*\theparagraph{\thesubsubsection}
+% \renewcommand*\thesubparagraph{\thesubsubsection}
+% %\renewcommand*\subsection{\thesection.}
+% %\renewcommand*\subsubsection{\thesubsection.}
+% %\renewcommand*\paragraph{\thesubsubsection.}
+% %\renewcommand*\subparagraph{\theparagraph.}
+
+% \setcounter{tocdepth}{1}
+% 
+
+
+% \usepackage{titlesec}
+% \titleformat{\chapter}[display]{\normalfont\centering\bfseries}{\MakeUppercase{\chaptertitlename}~\MakeUppercase{\thechapter}}{12pt}{\MakeUppercase}
+% \titleformat{\section}[display]{\normalfont\centering\bfseries}{\thesection}{}{}
+% \titleformat{\subsection}[display]{\normalfont\bfseries}{\thesubsection}{}{}
+
+\usepackage[parfill]{parskip}
+
+\begin{document}
+
+%% \includegraphics[scale=0.4]{ecampus_logo}
+
+\begin{center}
+  \textbf{\textsc{Economics of Discrimination \\ ECON 383 \\ TR 12:00--1:50PM \\ Kidder Hall 350 \\4 Credits}}
+\end{center}
+
+\bigskip
+
+\hrule
+
+\bigskip
+
+\begin{center}\textbf{Instructor:} \\[0.5em] Michael Jerman \\
+michael.jerman@oregonstate.edu \\ 342 Bexell Hall \end{center}
+
+\begin{center}\textbf{Office Hours:} \\[0.5em] Tuesday: 10:30--11:30\\
+Thursday: 10:30--11:30 \\ Or by appointment \end{center}
+
+\bigskip
+
+\hrule
+
+\paragraph{Course Description:} An economic analysis of discrimination, focusing on labor market inequities for women and minorities. Historical and current trends in pay, education, and employment disparities, economic explanations for such disparities, and econometric evidence for wage and employment discrimination.
+
+\paragraph*{Course Summary:} This class analyzes historical and current trends by gender and race regarding wages, occupational patterns, and unemployment rates using the tools of economics. We will discuss the explanations offered by economists and examine the writings of well-known authors with differing views. We will survey
+and critically evaluate the empirical evidence and analyze public policies that may be utilized to combat discrimination.
+
+\paragraph{OSU Baccalaureate Core Difference, Power, and Discrimination: } Students in Difference, Power and Discrimination courses shall:
+\begin{enumerate}
+\item Explain how difference is socially constructed
+\item Using historical and contemporary examples, describe how perceived differences, combined with unequal distribution of power across economic, social, and political institutions, result in discrimination
+\item Analyze ways in which the interactions of social categories, such as race, ethnicity, social class, gender, religion, sexual orientation, disability, and age, are related to difference, power, and discrimination in the United States.
+\end{enumerate}
+
+
+\paragraph{Learning Outcomes:} By the end of this course, you should be able to:
+\begin{enumerate}
+\item Report historical and current trends by gender and race regarding pay, occupational
+patterns, labor force participation, and unemployment rates.
+\item Evaluate the strengths and weaknesses of alternative economic explanations for gender
+  and racial disparities in the labor market.
+\item Assess the reliability of different types of empirical evidence.
+\item Synthesize and weigh the evidence as a whole.
+\item Analyze alternative public policies in light of the evidence.
+\end{enumerate}
+
+
+\paragraph{Prerequisites:} The prerequisite for this course are ECON 201.
+
+\paragraph{Canvas:} All announcements, assignments, and grades will be will be posted on Canvas (canvas.oregonstate.edu). This is the official website for the course, and you will be responsible for any and all information that is posted there. Therefore if you have any difficulties accessing Canvas it is imperative that you resolve them as quickly as possible by contacting the Canvas support at canvas@oregonstate.edu.
+
+\paragraph{Textbook:} There is no required textbook for this course. Readings will be posted on Canvas.
+
+\paragraph{Attendance:} Your grade will not formally depend on your attendance during the lectures, but you will be responsible for everything that is discussed in class. As a general rule you should NOT expect, slides, notes, or other materials to be made available outside of class.
+
+\paragraph{Quizzes:} There will be weekly quizzes that will be assigned and submitted on Canvas. The quizzes will be posted on Thursday evenings, and are due before the first class of the week (Tuesday, 12:00PM). No late quizzes will be accepted. You are encouraged to work in together in groups, but each person must submit their own quizzes. 
+
+\paragraph{Exams:} The one hour, fifty minute midterm examination is scheduled for Thursday, January 31. The comprehensive final examination is scheduled for Friday, March 22 at 9:30AM. A non-graphing calculator is permitted for each exam. 
+
+No makeup exams will be given. If the midterm is missed due to a \textit{documented} emergency the weight of the exam will be placed on final. An documented emergency that causes you to miss the final will result in an incomplete for the course. Missing either exam for a reason other than a documented emergency will result in a score of zero.
+
+\paragraph{Grades:} Your grade will be calculated based on the following weights:
+
+\begin{center}
+\begin{tabular}{rl}
+    Quizzes: & 30\% \\
+    Midterm: & 30\% \\
+    Final: & 40\%
+\end{tabular}
+\end{center}
+
+The \textit{minimum} letter grade that you will receive based on your weighted total of points earned is given below:
+
+\begin{center}
+\begin{tabular}{ccccccccccc}
+    A & A- & B+ & B & B- & C+ & C & C- & D+ & D & D- \\
+    93 & 90 & 87 & 83 & 80 & 77 & 73 & 70 & 67 & 63 & 60
+\end{tabular}
+\end{center}
+
+
+\paragraph*{Statement Regarding Students with Disabilities:}
+Accommodations for students with disabilities are determined and approved by Disability Access Services (DAS). If you, as a student, believe you are eligible for accommodations but have not obtained approval, please contact DAS immediately at 541-737-4098 or at http://ds.oregonstate.edu. DAS notifies students and faculty members of approved academic accommodations and coordinates implementation of those accommodations. While not required, students and faculty members are encouraged to discuss details of the implementation of individual accommodations.
+
+\paragraph*{Expectations for Student Conduct:} Student conduct is governed by the university’s policies, as explained in the Student Conduct Code. Students are expected to conduct themselves in the course (e.g., on discussion boards, email postings) in compliance with the university's regulations regarding civility.
+
+\paragraph*{Academic Integrity:}
+Students are expected to comply with all regulations pertaining to academic honesty. For further information, visit Student Conduct and Community Standards, or contact the office of Student Conduct and Mediation at 541-737-3656.
+
+
+
+
+	
+  \textbf{Schedule} There is considerable flexibility in terms of the schedule of topics. The course topics may change in response to current events and interest from course participants. You are encouraged to contact me if there are any articles, current events, or topics that you would like to address in this course.
+
+  A rough, preliminary schedule is:
+
+  \begin{center}
+\begin{tabular}{|l|l|}
+  \hline
+  Weeks 1-2 & Theory \\
+  \hline
+  Week 3 & Reading Academic Articles  \\
+  \hline
+  Weeks 3-4 & Immigration and Economic Growth \\
+  \hline
+  \multicolumn{2}{|c|}{\textbf{Midterm: Thursday, January 31}}\\
+  \hline
+  Weeks 5-7 & Race Discrimination \\
+  \hline
+    Weeks 8-10 & Gender Discrimination \\
+  \hline
+  \multicolumn{2}{|c|}{\textbf{Final Exam: Friday, March 22 at 9:30AM}}\\
+  \hline
+\end{tabular}
+	
+\end{center}
+
+
+
+
+
+
+
+
+
+     
+
+
+
+\end{document}
+

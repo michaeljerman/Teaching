@@ -1,0 +1,216 @@
+\documentclass[12pt]{article}
+
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{times}
+\usepackage[backend=bibtex, natbib=true, style=authoryear]{biblatex}
+\usepackage{url}
+\usepackage{float}
+\usepackage[nottoc, notlof]{tocbibind}
+\usepackage{graphicx}
+\usepackage{ctable}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{threeparttable}
+%\usepackage{subfigure}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumerate}
+\usepackage{setspace}
+\usepackage{epigraph}
+\usepackage{appendix}
+\usepackage{etoolbox}
+\usepackage{bm} %use \boldsymbol{} for greek bold
+\usepackage{mathrsfs} %$\mathscr{L}$ or B for script letters
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+\usepackage{chngcntr}
+\usepackage{framed}
+
+\newcommand{\diff}{\mbox{Diff}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathcal{P}}
+\newcommand{\e}{\varepsilon}
+\newcommand{\av}{\mbox{Av}}
+\renewcommand{\l}{\lim_{n\rightarrow\infty}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bS}{\mathbf{\Sigma}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bM}{\mathbf{M}}
+\renewcommand{\wp}{\succeq}
+\renewcommand{\sp}{\succ}
+\newcommand{\wlp}{\preceq}
+\newcommand{\slp}{\prec}
+\newcommand{\ind}{\sim}
+\newcommand{\B}{\mathscr{B}}
+\renewcommand{\L}{\mathscr{L}}
+\newcommand{\der}[2]{\ensuremath{\dfrac{\partial #1}{\partial 
+#2}}}
+\renewcommand{\a}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\anum}[1]{\begin{align}#1\end{align}}
+
+
+
+%\bibpunct{(}{)}{;}{a}{,}{,}
+
+
+\frenchspacing
+
+%\doublespace
+
+% \setcounter{secnumdepth}{0}
+
+% \renewcommand*\thechapter{\Roman{chapter}}
+% \renewcommand*\thepart{\Roman{part}}
+% %\renewcommand*\thesection{\arabic{section}.}
+% \renewcommand*\thesubsection{\Alph{subsection}.}
+% \renewcommand*\thesubsubsection{\roman{subsubsection}}
+% \renewcommand*\theparagraph{\thesubsubsection}
+% \renewcommand*\thesubparagraph{\thesubsubsection}
+% %\renewcommand*\subsection{\thesection.}
+% %\renewcommand*\subsubsection{\thesubsection.}
+% %\renewcommand*\paragraph{\thesubsubsection.}
+% %\renewcommand*\subparagraph{\theparagraph.}
+
+% \setcounter{tocdepth}{1}
+% 
+
+
+% \usepackage{titlesec}
+% \titleformat{\chapter}[display]{\normalfont\centering\bfseries}{\MakeUppercase{\chaptertitlename}~\MakeUppercase{\thechapter}}{12pt}{\MakeUppercase}
+% \titleformat{\section}[display]{\normalfont\centering\bfseries}{\thesection}{}{}
+% \titleformat{\subsection}[display]{\normalfont\bfseries}{\thesubsection}{}{}
+
+\usepackage[parfill]{parskip}
+
+\begin{document}
+
+%% \includegraphics[scale=0.4]{ecampus_logo}
+
+\begin{center}
+  \textbf{\textsc{Intermediate Microeconomics \\ ECON 311 \\ 4 Credits}}
+\end{center}
+
+\bigskip
+
+\hrule
+
+\bigskip
+
+\begin{center}\textbf{Instructor:} \\[0.5em] Michael Jerman \\
+michael.jerman@oregonstate.edu \\ 342 Bexell Hall \end{center}
+
+\begin{center}\textbf{Office Hours:} \\[0.5em] Tuesday: 10:30--11:30\\
+Thursday: 10:30--11:30 \\ Or by appointment \end{center}
+
+\bigskip
+
+\hrule
+
+\paragraph{Course Catalog Description:} An examination of demand theory, production and cost theory, game theory, behavioral economics, competitive and imperfectly competitive markets, and general equilibrium and welfare economics.
+
+\paragraph{Course Content:} The objective of this course is to provide an overview of the most important concepts of microeconomics. The material in this course serves as the foundation for many fields in economics, including labor, health, education, industrial organization, trade, environmental economics, and even macro.
+
+We start by studying consumer theory, gaining an understanding of how consumers’ preferences and budgets lead to their consumption choices and the derivation of individual and market demand curves. We then study producer theory and will learn how available technologies lead to cost functions and supply curves. Having gained an understanding of both the demand and the supply sides of economies, we proceed by studying the interactions of consumers and firms in different types of markets.
+
+\paragraph{Learning Outcomes:} Students will gain proficiency in basic microeconomic concepts and a proficiency in microeconomic analysis. This builds on the basic microeconomic concepts and requires the ability to examine models of agents’ decisions, including consumer utility maximization and firm profit maximization, using mathematical tools.
+
+
+\paragraph{Prerequisites:} The prerequisites for this course are ECON 201 or ECON 201H (introduction to microeconomics).
+
+\paragraph{Textbook:} There is no required textbook for this course, though it is strongly recommended that you obtain an intermediate microeconomics textbook for reference during this class and your future economics coursework. A non-exclusive list of recommended textbooks follows:
+\begin{itemize}
+\item Varian, Hal: \textit{Intermediate Microeconomics: A Modern Approach}
+\item Frank, Robert: \textit{Microeconomics and Behavior}
+\item Pindyck and Rubinfeld: \textit{Microeconomics}
+\item Goolsbee, Levitt, and Svyerson: \textit{Microeconomics}
+\item Varian, Hal: \textit{Intermediate Microeconomics with Calculus} (Advanced)
+\item Nicholson and Snyder: \textit{Microeconomic Theory: Basic Principles and Extensions} (Advanced)
+\end{itemize}
+Older editions of most of these texts can be found online for low cost, and free pdf versions of some can be found using Google.
+
+\paragraph{Canvas:} All announcements, assignments, and grades will be will be posted on Canvas (canvas.oregonstate.edu). This is the official website for the course, and you will be responsible for any and all information that is posted there. If you experience any errors or problems, contact 24-7 Canvas Support through the Help link within Canvas. If you experience computer difficulties, need help downloading a browser or plug-in, or need assistance logging into a course, contact the IS Service Desk for assistance. You can call (541) 737-8787 or visit the IS Service Desk online. 
+
+
+\paragraph{Attendance:} Your grade will not formally depend on your attendance during the lectures, but you will be responsible for everything that is discussed in class. As a general rule you should NOT expect, slides, notes, or other materials to be made available outside of class.
+
+\paragraph{Homework:} There will be weekly homework assignments throughout the term. Each assignment will be due at the beginning of class each Tuesday. The homework will be graded primarily on completion and effort. No late assignments will be accepted. You are encouraged to work together in groups, but each person must submit their own assignment. Homework is graded primarily on effort and completion. Many of the exam questions will be \textit{very} similar to homework questions.
+
+\paragraph{Exams:} There will be two midterm examinations and one comprehensive final examination. The midterms will be held in class on Thursday, January 31 and Thursday, February 28 (weeks 4 and 8). The final exam is \textbf{tentatively} scheduled for Monday, March 18 at 9:30AM (\textit{note that this date and time may be subject to change}). A non-graphing calculator is permitted for each exam. 
+
+No makeup exams will be given. If a midterm is missed due to a \textit{documented} emergency, the weight of that exam will be placed on final. An documented emergency that causes you to miss the final will result in an incomplete for the course. Missing any exam for a reason other than a documented emergency will result in a score of zero.
+
+\paragraph{Grades:} Your grade will be calculated based on the following weights:
+
+\begin{center}
+\begin{tabular}{rl}
+  Homework: & 30\% \\
+  Midterm 1: & 20\% \\
+  Midterm 1: & 20\% \\  
+  Final: & 30\%
+\end{tabular}
+\end{center}
+
+The \textit{minimum} letter grade that you will receive based on your weighted total of points earned is given below:
+
+\begin{center}
+\begin{tabular}{ccccccccccc}
+    A & A- & B+ & B & B- & C+ & C & C- & D+ & D & D- \\
+    93 & 90 & 87 & 83 & 80 & 77 & 73 & 70 & 67 & 63 & 60
+\end{tabular}
+\end{center}
+
+
+\paragraph*{Statement Regarding Students with Disabilities:}
+Accommodations for students with disabilities are determined and approved by Disability Access Services (DAS). If you, as a student, believe you are eligible for accommodations but have not obtained approval, please contact DAS immediately at 541-737-4098 or at http://ds.oregonstate.edu. DAS notifies students and faculty members of approved academic accommodations and coordinates implementation of those accommodations. While not required, students and faculty members are encouraged to discuss details of the implementation of individual accommodations.
+
+\paragraph*{Expectations for Student Conduct:} Student conduct is governed by the university’s policies, as explained in the Student Conduct Code. Students are expected to conduct themselves in the course (e.g., on discussion boards, email postings) in compliance with the university's regulations regarding civility.
+
+\paragraph*{Academic Integrity:}
+Students are expected to comply with all regulations pertaining to academic honesty. For further information, visit Student Conduct and Community Standards, or contact the office of Student Conduct and Mediation at 541-737-3656.
+
+
+\newpage
+
+\begin{center}
+
+  
+\textbf{Tentative Schedule}
+
+\begin{tabular}{|r|c|c|}
+  \hline & Tuesday & Thursday \\ \hline \multirow{2}{*}{Week 1} & Math
+  Review & Budget Constraints \\ & & Chapter 2 \\ \hline
+  \multirow{2}{*}{Week 2} & Preferences & Utility \\ & Chapter 3 &
+  Chapter 4 \\ \hline \multirow{2}{*}{Week 3} & Choice & Demand \\ &
+  Chapter 5 & Chapter 6 \\ \hline \multirow{1}{*}{Week 4} & Catch-up
+  and Review & \textbf{Midterm 1} \\ \hline \multirow{2}{*}{Week 5} &
+  Income \& Substitution & Intertemporal Choice \\ & Chapter 8 &
+  Chapter 10 \\ \hline \multirow{2}{*}{Week 6} & Technology & Profit
+  Maximization \\ & Chapter 19 & Chapter 20 \\ \hline
+  \multirow{2}{*}{Week 7} & Cost Minimization & Cost Curves \\ &
+  Chapters 21 & Chapter 22\\ \hline \multirow{1}{*}{Week 8} & Catch-up
+  and review & \textbf{Midterm 2} \\ \hline \multirow{3}{*}{Week 9} &
+  Monopoly & Oligopoly \\ & Chapter 25 & Chapter 26 \\ \hline
+  \multirow{2}{*}{Week 10} & Firm Supply & Perfect Competition \\ &
+  Chapters 23 & Chapter 24 \\ \hline
+
+
+		
+\end{tabular}
+	
+\end{center}
+
+
+
+
+
+     
+
+
+
+\end{document}
+
