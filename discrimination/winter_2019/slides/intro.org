@@ -1,0 +1,100 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: Introduction
+#+AUTHOR: ECON 383: Economics of Discrimination
+#+DATE: Winter 2019
+
+* What is discrimination?
+We often observe different outcomes for different groups. Why?
+1. People may be prejudiced against certain groups
+2. People may have incomplete information about groups
+3. Different groups may have different opportunities
+
+* Discrimination vs prejudice
+Discrimination:
+- "Treating people differently on the basis of their membership in a class" (Lang, 2007)
+Prejudice:
+- "Dislike, distaste, or misperception based on innate characteristics" (ibid)
+
+* Example
+- Two people apply for the same job. The applicants are identical in every way except one is a member of class "A" and the other is a member of class "B"
+- The manager (class "A") chooses hires the class "A" applicant
+- Is there discrimination? Prejudice?
+
+* Example
+- We observe that most firms in an industry hire type "A" workers over type "B" workers when both are available
+- Is there discrimination? Prejudice?	  
+
+* Example
+- Type B workers are statistically more likely to quit their jobs after 1 year. Knowing this, firms prefer to hire type A workers.
+- Is there discrimination? Prejudice?	  
+
+* Uncovering discrimination
+- It can often be very difficult to determine if discrimination (or prejudice) has occurred
+- Sometimes the same outcomes can be created by different behaviors and attitudes
+	  
+* Segregation
+- People may /sort/ into different neighborhoods, jobs
+  - Type A people may live and work near other type A people
+  - Possible (but perhaps not likely) to have segregation without discrimination
+
+* Discrimination and prejudice in economics
+- The discipline of economics has a long and complicated relationship with discrimination and prejudice
+- Foundations in moral philosophy classical liberalism ("all **men** are created equal")
+- White men are overly represented in the field
+
+* The "Dismal Science"
+Thomas Carlyle, 1849:
+#+begin_quote
+ "Not a 'gay science', I should say, like some we have heard of; no, a dreary, desolate and, indeed, quite abject and distressing one; what we might call, by way of eminence, the dismal science...[economists] find the secret of this Universe in 'supply and demand', and reducing the duty of human governors to that of letting men alone."
+#+end_quote
+- Unlike economists of the time, Carlyle believed "idle Black man in the West Indies [should be] compelled to work as he was fit, and to do the Maker's will who had constructed him"
+	  
+* American Economic Association, 1896
+#+begin_quote
+ "There lie at the root of all social difficulties or problems, racial traits and tendencies which make for good or ill in the fate of nations as well as of individuals."
+#+end_quote
+
+* Economics today
+Noah Smith, 2014, /Economics is a Dismal Science for Women/ 
+#+begin_quote
+"It's time for economics to acknowledge that it has a sexism problem and to fix it. The American Economic Association, and other powers that be within the profession, need to start working to make the field more welcoming to women"
+#+end_quote
+
+* Wu, 2017
+- Analyzed posts from an internet forum popular with economists
+- Used machine learning tools to classify posts as "male" or "female" based on the subject of the comment
+- Rank the words that are most commonly associated with comments about men and comments about women
+
+* Warning 
+
+*The next side contains sensitive content*
+
+* Wu, 2017
+#+attr_latex: :width .5\textwidth
+[[./img/ejmr2.png]]
+
+* George Borjas, Harvard:
+#+begin_quote
+"I personally find the forum refreshing. There’s still hope for mankind when many of the posts written by a bunch of over-educated young social scientists illustrate a throwing off of the shackles of political correctness and reflect mundane concerns that more normal human beings share: prestige, sex, money, landing a job, sex, professional misconduct, gossip, sex, and putting down "reg monkeys," a subspecies of economists that cares little about conceptual issues and lives simply to run regressions."
+#+end_quote
+
+* This class
+- We will use the tools and methods of economics to uncover the existence, causes, and consequences of discrimination
+- We must acknowledge that some of the tools and methods were developed by deeply flawed individuals
+- We will pay careful attention to the /assumptions/ and /limitations/ of the our methods
+- It is important that we do not draw conclusions that are not supported by the data 
+

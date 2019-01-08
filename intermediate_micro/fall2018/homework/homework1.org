@@ -1,7 +1,7 @@
 #+latex_header: \usepackage{fullpage} 
 #+options: toc:nil num:nil 
 #+title: Homework 1
-#+date: Due in Class Monday, 10/1
+#+date: Due in Class Tuesday, 1/15
 #+author: ECON 311
 
 *Instructions:* Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
