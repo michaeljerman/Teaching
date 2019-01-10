@@ -1,0 +1,255 @@
+% Created 2019-01-10 Thu 07:52
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 383: Economics of Discrimination}
+\date{Winter 2019}
+\title{Employer Prejudice in Theory}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Wage gaps}
+\begin{itemize}
+\item We observe large wage gaps between many groups in the economy (gender, race, etc)
+\item Many possible explanations
+\item Today: Can employer prejudice explain wage gaps?
+\item We will investigate this \emph{theoretically}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-2]{Theoretical vs empirical analysis}
+\begin{itemize}
+\item Broadly classify all economics research as \emph{theoretical} or \emph{empirical}
+\item Theory is \emph{deductive}: start with a set of observations and assumptions, develop the logical implications of them (a model)
+\item Empirical analysis is \emph{inductive}: describe the world and make predictions based on what is observed now or what has been observed in the past
+\item Theory can be \emph{tested} with empirical analysis -- it can be "falsified" if empirical observations (data) contradict the theoretical model
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{What is a model?}
+\begin{itemize}
+\item Theory is based on models
+\item A model is a simplification of reality
+\item A collection of assumptions and the logical implications of those assumptions
+\item The predictive or explanatory power of a model is only as good as the assumptions
+\item Using a model requires a tradeoff between tractability and realism (simpler models are easier to work with, less accurate)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-4]{Why theory?}
+\begin{enumerate}
+\item Theory allows us to interpret empirical results (all empirical methods are based on \emph{some} theory)
+\item Analyze the implications of certain behaviors and beliefs
+\item Predict how policy will affect society
+\end{enumerate}
+\end{frame}
+
+\begin{frame}[label=sec-5]{Economic theory}
+\begin{itemize}
+\item Most economic theory is based on \emph{optimization}
+\item Consumers are trying the \emph{maximize} their well-being (utility)
+\item Businesses are trying to \emph{maximize} profits and \emph{minimize} costs
+\item \emph{Equilibrium} occurs when everyone is simultaneously achieving their (constrained) optimum (i.e. nobody wants to behave differently given their circumstances)
+\begin{itemize}
+\item Equilibrium is where the model "ends up" after time
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-6]{Terminology}
+\begin{itemize}
+\item Individuals in the models are called \emph{agents}
+\item Companies (businesses) are called \emph{firms}
+\item Firms use \emph{factors} (labor, capital) to produce \emph{output} (goods and services)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-7]{Production}
+\begin{itemize}
+\item Firms produce output by employing factors in accordance with a \emph{production function}
+\item The production function determines how much output can be produced with a given combination of factors
+\item For simplicity, assume one factor (labor)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{Diminishing MPL}
+\begin{itemize}
+\item Each additional worker is called "marginal labor"
+\item The additional output that each new worker can produce (the marginal product) decreases as the number of workers increases (limited space, tools, etc)
+\item The \emph{marginal product of labor} (MPL) decreases as labor increases
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-9]{Profit maximization}
+\begin{itemize}
+\item Firms are profit maximizers
+\item Choose the amount of labor to employ that maximizes profits
+\item Firms employ labor until the value of the marginal product of labor is equal to the wage rate
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-10]{Profit max, cont}
+\begin{itemize}
+\item Firm is deciding whether or not to hire an additional worker
+\item If they hire them, must pay a wage of $w$
+\item The worker can produce an additional MPL units of output
+\item Firm can sell that output and receive pMPL additional revenue
+\item When should the firm hire the worker?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Profit max, cont}
+\begin{itemize}
+\item Firm will hire the worker when $pMPL > w$
+\item If the additional revenue is greater than the additional costs, then profits will increase
+\item profits = revenue - cost
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-12]{Profit max, cont}
+\begin{itemize}
+\item Now, firm is deciding whether or not to fire a worker (downsize)
+\item If they fire them, save $w$ in wages
+\item The worker can produce an additional MPL units of output
+\item Firm can sell that output and receive pMPL additional revenue
+\item When should the firm fire the worker?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-13]{Profit max, cont}
+\begin{itemize}
+\item Firm will fire the worker when $pMPL < w$
+\item If the additional revenue is less than the additional cost
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-14]{Profit max, cont}
+\begin{itemize}
+\item The profit maximizing firm employs labor at the point where
+$$pMPL = w$$
+\item If $pMPL \neq w$, the firm could increase profits by changing labor, which means they are not profit maximizing!
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Factor markets}
+\begin{itemize}
+\item For now, assume the labor market is competitive (not a good assumption!)
+\item Many workers (same productivities), large number of firms competing for those workers
+\item The decision of each individual firm does not affect labor market outcomes (wages and employment)
+\item Each firm takes the wage rate as given -- they can employ everyone they want at the market wage rate, but nobody will work for less than the market wage rate
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Profits and prejudice}
+\begin{itemize}
+\item There's no room for prejudice if firms are profit maximizing!
+\item The productivity of workers is the only characteristic that matters for profits
+\item But different classes can have different productivities
+\item There can be discrimination without firm prejudice
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-17]{Becker model}
+\begin{itemize}
+\item Gary Becker, \emph{The Economics of Discrimination}, 1957
+\item Among the first economists to apply economic theory to "non-economic" situations (crime, family, etc)
+\item What if firms care about profits \emph{and} worker characteristics (nepotism or prejudice)?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-18]{Employer discrimination}
+\begin{itemize}
+\item Suppose there are two classes of workers, A and B
+\item Workers have the same productivities
+\item Some firms dislike type B workers, would rather not hire them
+\item Becker: firms behave \emph{as if} type B workers are more costly than their wage rate
+\begin{itemize}
+\item There is a dollar amount that captures the firm's distaste for B workers ("I'll only hire a B worker if they are \$5 cheaper than an A worker")
+\item Call this amount the \emph{prejudice coefficient} (PC)
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-19]{Hiring decisions}
+Firms will employ only type B workers if:
+$$w_A > w_B + PC$$
+\end{frame}
+
+\begin{frame}[label=sec-20]{Hiring decisions, cont}
+Firms will hire only type A workers if:
+$$w_A < w_b + PC$$
+\end{frame}
+
+\begin{frame}[label=sec-21]{Unprejudiced firms}
+\begin{itemize}
+\item If $PC = 0$, firms will simply hire the cheapest labor available
+\item If $w_B < w_A$, only type B workers will be hired
+\item Firms will be segregated
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-22]{Prejudice and profits}
+\begin{itemize}
+\item Firms with $PC>0$ will underemploy labor relative to the profit-maximizing level
+\item Prejudiced firms have lower profits than non-prejudiced firms
+\item In this model, \emph{prejudice does not pay!}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-23]{Competitive markets}
+\begin{itemize}
+\item When markets are \emph{competitive}, firms may enter and exit whenever they choose
+\item If there are positive profits, firms enter the market
+\item More firms = more supply, profits decrease
+\item Long-run (economic) profits are zero in competitive markets
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-24]{Discrimination in competitive markets}
+\begin{itemize}
+\item Prejudiced firms have lower profits than non-prejudiced firms
+\item Competition induces non-prejudiced firms to enter industry (high profits)
+\item Profits of prejudiced firms decrease below zero
+\item Long run: prejudiced firms are driven out of the market
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-25]{Rent seeking}
+\begin{itemize}
+\item Suppose prejudiced firms know that non-prejudiced firms will enter the market
+\item They have an incentive to make the market less competitive
+\item They can create \emph{barriers to entry} and make \emph{economic rents}
+\item Make it more costly for non-prejudiced firms to hire B workers
+\item Easier to do if politicians and policy makers also have prejudice!
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
