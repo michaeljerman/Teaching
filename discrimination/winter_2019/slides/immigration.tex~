@@ -1,0 +1,270 @@
+% Created 2019-01-15 Tue 11:08
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 383: Economics of Discrimination}
+\date{Winter 2019}
+\title{Immigration}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+
+\begin{frame}[label=sec-1]{Rich and poor countries}
+\begin{itemize}
+\item Institutional differences seem to drive most of the difference in national wealth
+\item Culture, history, genes, etc do not seem to be very important
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-2]{Immigrants and economics}
+\begin{itemize}
+\item 2 questions:
+\begin{enumerate}
+\item What are the economic outcomes for immigrants after they arrive?
+\item How are the economic outcomes of local workers affected by the arrival of immigrants?
+\end{enumerate}
+\item These questions are \alert{empirical}--they can be answered with data
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-3]{Empirical economics}
+\begin{itemize}
+\item In contrast with pure theory, empirical (or quantitative) methods use data and statistics to answer questions and describe the world
+\item Two forms of empirical results:
+\begin{enumerate}
+\item Descriptive analysis
+\item Causal analysis
+\end{enumerate}
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-4]{Descriptive analysis}
+\begin{itemize}
+\item Simple comparison of statistics (means, medians, variances, etc)
+\item Examples: 
+\begin{enumerate}
+\item The average American is 5 feet, 7 inches tall
+\item The median household income in the United States is \$59,000
+\end{enumerate}
+\item Descriptive statistics are \emph{just math}
+\item If the measurements are correct, and the math is correct, then descriptive statistics are correct
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-5]{Descriptive statistics of US immigrants}
+\begin{itemize}
+\item 14.6\% of US population are immigrants (1.9\% arrived before age 11)
+\item 27.5\% from Mexico, 20.5\% from Asia, 9.1\% from Caribbean
+\item On average, immigrants have less education than US born citizens (1.7 years)
+\item Immigrants \emph{more likely} to have an advanced degree (masters or above)
+\item Immigrants have more labor-force pariticipation, higher unemployment
+\item Immigrants earn less on average than US born workers
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-6]{\#BuildTheWall?}
+\begin{itemize}
+\item Immigration is a \emph{choice}, we should expect to attract workers from low income countries
+\item People are unlikely to immigrate if they expect their wages (and their children's wages) will be higher in their home country
+\item Compositionally decreaes average income (and increases inequality)
+\item Does not imply that US born workers are \emph{necessarily} worse off! (A \emph{causal} claim)
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-7]{Illegal immigration is low today}
+\includegraphics[width=0.75\textwidth]{./img/pew_illegal.jpg}
+\end{frame}
+\begin{frame}[label=sec-8]{Most immigrants are a fiscal benefit}
+\includegraphics[width=0.75\textwidth]{./img/pew_fiscal.jpg}
+\end{frame}
+\begin{frame}[label=sec-9]{2nd generation}
+\begin{itemize}
+\item Differences between immigrant's children and US born (non-immigrant) children are mostly insignificant
+\item Children of immigrants achieve slightly more schooling, more likely to be in professional fields, less likely to live in poverty
+\item No wage gap or employment gap
+\item Economically, children of immigrants indistinguishable from local population
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-10]{2nd generation}
+\includegraphics[width=0.25\textwidth]{./img/pew_2nd.png}
+\end{frame}
+\begin{frame}[label=sec-11]{Crime}
+\begin{itemize}
+\item Immigrants less likely to commit crime than native population
+\begin{itemize}
+\item Immigration compositionally \emph{decreases} crime rates
+\end{itemize}
+\item 1.6\% of immigrant males 18-39 are incarcerated, vs 3.3\% of native-born
+\item 10.7\% of native-born men 18-39 without a high school degree incarcerated
+\begin{itemize}
+\item 2.8\% Mexican immigrants
+\item 1.7\% Guatemalan and Salvadoran immigrants
+\end{itemize}
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-12]{Causal analysis}
+\begin{itemize}
+\item Most economic analysis tries to uncover \emph{causality}
+\item If we change variable X, what happens to Y?
+\item Causal claims require \emph{theory}
+\item In practice, theory takes the form of \emph{identification assumptions}
+\item If we estimate a causal effect, an identification assumption tells us what needs to be true for the estimate to be accurate
+\item It's often useful to think in terms of a \emph{counterfactual} (unobserved)
+\begin{itemize}
+\item What would have happened had the event not occurred?
+\end{itemize}
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-13]{Correlation and spurious results}
+\begin{itemize}
+\item Correlations are purely descriptive
+\item Interpreting causality from correlations requires identifying assumptions
+\item Incorrect identifying assumptions can lead to false conclusions (bias)
+\item Bad assumptions can also show causality among completely unrelated phenomena (spurious relationships)
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-14]{Examples}
+\begin{itemize}
+\item Omitted variable bias
+\begin{itemize}
+\item People who attend class more get better grades. Therefore, attending class causes better grades (\emph{motivation} determines attendance and grades)
+\end{itemize}
+\item Reverse causality
+\begin{itemize}
+\item Areas with more police officers tend to have more crime. Therefore, police cause crime (crime likely causes police)
+\end{itemize}
+\item Selection bias
+\begin{itemize}
+\item People who attend job-training workshops get higher wages. Therefore job training increases wages (people who choose to attend are more motivated to find better work)
+\end{itemize}
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-15]{Example}
+\begin{itemize}
+\item Imagine you are tasked with testing the effectiveness of a new drug (pain killer)
+\item How do you decide whether or not it is effective?
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-16]{Randomization}
+\begin{itemize}
+\item Gold standard of empirical analysis is "randomized control trial" (RCT)
+\item Identifying assumption: Those who are given the drug (treatment group) would have the same results as the control group \emph{if they hadn't taken the drug}
+\item If selection into treatment is truly random, then this assumption is true \emph{on average}
+\item If people are allowed to choose treatment, then those who choose the drug are on average \emph{different} than those who do not choose to take the drug
+\begin{itemize}
+\item Identifying assumption likely false!
+\end{itemize}
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-17]{Quasi-experimental research design}
+\begin{itemize}
+\item RCT's common in development economics, game theory, behavioral economics
+\item Difficult in other settings
+\item Instead use "quasi-experimental" data
+\item Look for changes (policy or otherwise) that are \emph{as if} they are random
+\item We want settings where agents are unable to manipulate their treatment assignment
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-18]{Card (1990)}
+\begin{quote}
+"The locational choices of immigrants and natives presumably depend on the expected labor market opportunities. Immigrants tend to move to cities where the growth in demand for labor can accommodate their supply\ldots{}These considerations illustrate the difficulty of using the correlation across cities between wages and immigrant densities to measure the effect of immigration on labor market opportunities for natives
+\end{quote}
+\begin{itemize}
+\item Immigrant locational choice is \emph{non-random}
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-19]{Mariel Boatlift}
+\begin{itemize}
+\item April 20, 1980: Fidel Castro announces that any Cuban citizen may emigrate to the US from Mariel, Cuba
+\item May-September, 1980: 125,000 Cuban immigrants land in Miami
+\item Increased the Miami labor force by 7\%
+\item Claim: Influx of immigrants to Miami is "quasi-random," not due to labor market conditions in Miami
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-20]{Mariel characteristics}
+\begin{itemize}
+\item Compared to average Cuban worker in Miami, Muriel workers:
+\begin{itemize}
+\item had less education than average Cuban in Miami
+\item had less work experience
+\item were younger
+\item were more likely to work as laborers or in services
+\end{itemize}
+\item Primarily low-skill workers, competing with other low-skill workers
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-21]{Causal estimates}
+\begin{itemize}
+\item Compare average wages of low-skill workers in Miami before 1980 to wages after 1980
+\item Attribute any change in wages to the unexpected change in number of immigrants
+\item Identification assumption: Average wages of low-skilled workers in Miami would \emph{not} have changed if Mariel Boatlift never occurred
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-22]{}
+\includegraphics[width=.9\linewidth]{./img/card_fig5.png}
+\end{frame}
+\begin{frame}[label=sec-23]{Identification threat}
+\begin{itemize}
+\item Recall that Card is assuming Miami wages would remain the same if no immigration happened
+\item What happens if Miami wages would have increased instead?
+\item Can't observe the counterfactual
+\item Compare to other "similar" cities as a control
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-24]{}
+\includegraphics[width=0.75\textwidth]{./img/card_fig3.png}
+\end{frame}
+\begin{frame}[label=sec-25]{Surprising result}
+\begin{itemize}
+\item Economic theory suggests that an increase in the supply of workers should decrease wages
+\item Surprisingly, this is not what happened in Miami
+\item Unemployment doesn't seem to be affected either
+\item Result is robust to various considerations
+\begin{itemize}
+\item Even Cubans already in Miami didn't see a decrease in wages!
+\end{itemize}
+\item Other studies have since shown very similar outcomes
+\item What could be causing this?
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-26]{Task specialization}
+\begin{itemize}
+\item Immigrants and locals have different skills (language)
+\item Local workers have comparative advantages in communication-based tasks
+\item Immigrants have comparative advantage in manual labor tasks
+\item Before immigration, local workers do both tasks
+\item Immigration allows for specialization
+\item Increased efficiency $\rightarrow$ Pareto improvements (everyone does better)
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-27]{Peri and Sparber (2009)}
+\includegraphics[width=0.75\textwidth]{./img/peri_tab1.png}
+\end{frame}
+\begin{frame}[label=sec-28]{Peri and Sparber (2009)}
+\includegraphics[width=0.75\textwidth]{./img/peri_fig2.png}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

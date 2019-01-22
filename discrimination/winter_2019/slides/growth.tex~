@@ -1,0 +1,270 @@
+% Created 2019-01-22 Tue 10:42
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 383: Economics of Discrimination}
+\date{Winter 2019}
+\title{Why are Some Countries Rich?}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+
+\begin{frame}[label=sec-1]{}
+\begin{quote}
+"Why are we having all these people from shithole countries come here?"
+\end{quote}
+-- Donald Trump, January 11, 2018
+\end{frame}
+
+\begin{frame}[label=sec-2]{The economics of "shitholes"}
+\begin{enumerate}
+\item Why are some countries richer than others?
+\item What are the economic consequences of allowing immigration from poor countries?
+
+\item We have a general idea of the answer to (2)
+\item Answer to (1) matters for (2)
+\end{enumerate}
+\end{frame}
+
+
+\begin{frame}[label=sec-3]{Growth economics}
+\begin{itemize}
+\item \emph{Economic growth} determines whether countries are rich or poor
+\item Growth is the change in (aggregate or average) income over time
+\item Rich countries aren't created rich, they grew into what they are
+\item Why were they able to grow? Why can't all countries grow?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-4]{The rule of 72}
+\begin{itemize}
+\item Growth rates are exponential, small changes can have significant consequences
+\item Suppose average income grows at a rate $g\%$ per year
+\item Income will double every $\frac{72}{g}$ years
+\item Examples:
+\begin{itemize}
+\item US: $g=1.6$. Time to double: 45 years
+\item China: $g=6.7$. Time to double: 10.7 years
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-5]{Solow growth model}
+\begin{itemize}
+\item Workers consume part of their income, save the rest
+\item Savings are capital investments for firms (banks loan out savings)
+\item Capital is productive, makes workers more efficient $\rightarrow$ wages increase
+\item Workers save more, causing capital to increase, etc\ldots{}
+\item Diminishing marginal returns to capital: Eventually additional capital will not have much of an effect on productivity, growth levels off
+\item "Steady state:" Capital and income grow at a constant rate, determined by technological growth
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-6]{}
+\includegraphics[width=.9\linewidth]{./img/1870.jpg}
+\end{frame}
+
+\begin{frame}[label=sec-7]{Convergence}
+\begin{itemize}
+\item Technology is easily transferable, so steady state growth should be the same in every country
+\item Countries with below steady-steady state capital should grow faster than countries at steady state
+\item Poor countries should grow faster than rich countries
+\item Countries should eventually converge to the same level of income
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_condconverge.png}
+\end{frame}
+
+\begin{frame}[label=sec-9]{}
+\includegraphics[width=.9\linewidth]{./img/acemoglu_density.png}
+\end{frame}
+
+
+
+\begin{frame}[label=sec-10]{Proximate causes}
+Many things are correlated with growth:
+\begin{itemize}
+\item Population growth
+\item Capital accumulation
+\item Human capital (education)
+\item Health
+\end{itemize}
+Do these things cause growth, or does growth cause them?
+\end{frame}
+
+\begin{frame}[label=sec-11]{Fundamental causes}
+\begin{itemize}
+\item Growth economists try to understand the \emph{fundamental} causes of growth
+\item Fundamentals are the \emph{causal} determinants of growth
+\item Some ideas: 
+\begin{itemize}
+\item Genetics
+\item History
+\item Culture
+\item Geography
+\item Institutions
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-12]{}
+\includegraphics[width=.9\linewidth]{./img/growthecon1.png}
+\end{frame}
+
+\begin{frame}[label=sec-13]{}
+\includegraphics[width=.9\linewidth]{./img/growthecon2.png}
+\end{frame}
+
+
+\begin{frame}[label=sec-14]{Acemoglu, Johnson, Robinson (AJR)}
+\begin{itemize}
+\item The most important source of growth is institutions
+\item Douglass North: Institutions are "the humanly devised constraints that structure political and social interaction"
+\item The set of marketplace rules, enforcement, redistribution, etc that determine how economic agents interact
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Examples}
+\begin{itemize}
+\item North and South Korea
+\item East and West Germany
+\item Nogales, Sonora and Nogales, Arizona
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Measuring institutions}
+Protection from government expropriation:
+
+\begin{quote}
+"Government expropriation is not the only institutional feature that matters. Our view is that there is a 'cluster of institutions,' including constraints on government expropriation, independent judiciary, property rights enforcement, and institutions providing equal access to education and ensuring civil liberties, that are important to encourage investment and growth. Expropriation risk is related to all these institutional features."
+\end{quote}
+\begin{itemize}
+\item In essence: How likely is it that the government will take your property?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-17]{}
+\includegraphics[width=0.75\textwidth]{./img/ajr_figure2.png}
+\end{frame}
+
+\begin{frame}[label=sec-18]{How do we know that institutions matter?}
+\begin{itemize}
+\item Institutions could be caused by growth (reverse causation)
+\begin{itemize}
+\item Richer countries may demand more accountable, fair government
+\end{itemize}
+\item Growth and institutions might both be caused by another factor
+\begin{itemize}
+\item Cultural or genetic qualities might determine innovation (growth) and style of government (institutions)
+\end{itemize}
+\item Identification: Need to find an "exogenous change" in institutions that allow us to measure effects
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-19]{Persistence}
+\begin{itemize}
+\item Growth is remarkably persistent across time
+\item There seems to be very little that can be done to affect long-run growth rates
+\item As a result, countries that were poor in the past tend to be poor today
+\item Are there exceptions? What can we learn from them?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-20]{Persistence}
+\includegraphics[width=.9\linewidth]{./img/growthecon3.png}
+\end{frame}
+
+\begin{frame}[label=sec-21]{The reversal}
+\includegraphics[width=.9\linewidth]{./img/ajr_r_figure1.png}
+\end{frame}
+
+\begin{frame}[label=sec-22]{Reversal examples}
+\begin{itemize}
+\item Poor areas in 1500:
+\begin{itemize}
+\item US and Canada
+\item Australia and New Zealand
+\end{itemize}
+\item Rich areas in 1500
+\begin{itemize}
+\item Sub-Saharan Africa (Songhai Empire)
+\item Central and South America (Aztec, Inca)
+\item India (Mughal Empire)
+\end{itemize}
+\item Rich in both time periods: 
+\begin{itemize}
+\item Western Europe
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-23]{The theory}
+\begin{itemize}
+\item Institutions are persistent. Historical institutions strongly predict current institutions
+\item European colonialists created institutions in the countries they colonized
+\item Some countries got "inclusive" institutions, others got "extractive" institutions
+\item Institutional structure determined by whether colonists wanted to settle a region (US) or extract resources and leave (Central and South America)
+\item Colonists wanted to stay in places where they didn't die (disease, hostile indigenous people, good soil, etc)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-24]{Causality}
+\begin{itemize}
+\item Early European settlers arrive in a location
+\item News of the conditions reaches their homeland
+\item \alert{Hospitable place} = more settlers move
+\begin{itemize}
+\item Settlers create institutions that give political rights to citizens
+\end{itemize}
+\item \alert{Inhospitable place} = nobody moves
+\begin{itemize}
+\item Colonialists attempt to extract as many resources from the area as possible before going home
+\item Set up institutions that strongly favor elites, "exploit" non-elites
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-25]{}
+\includegraphics[width=0.75\textwidth]{./img/ajr_figure3.png}
+\end{frame}
+
+\begin{frame}[label=sec-26]{Current institutions}
+\begin{itemize}
+\item Largely determined by settler institutions
+\item Extractive colonialists = extractive institutions today
+\item "Inclusive" colonialists = inclusive institutions today
+\item Colonial institutions caused growth -- no other factors statistically significant
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
