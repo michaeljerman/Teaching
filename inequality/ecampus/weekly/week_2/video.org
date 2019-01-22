@@ -1,0 +1,9 @@
+Hello everyone, and welcome to week 2!
+
+This week we're going to start diving in to the theory of inequality, which is something we started thinking about last week. In the discussion I asked you to compare two simple distributions, and most of you decided that the best way to do this was to calculate a Gini coefficient or plot a Lorenz curve (which, by the way, was above and beyond what was necessary for that exercise, but I really like the ambition and initiative that I'm seeing from you all). But if we take a step back, the "economy" that we were thinking about only had five people, and yet most of us have difficulty determining what inequality is without relying on math even when we're thinking about an extremly simplified situation! 
+
+This week we're going to think deeply about the math and philosophy behind some commonly used inequaliy measures, including the Gini. As we saw in the discussion, reasonable people might disagree on what inequality actually is, and it turns out that reasonable inequaliy measures might disagree as well! Ultimately it's going to be up to us as human beings to determine what inequality is and how to measure it.
+
+A couple of assignments for you this week. The written assignment will have you calculate a Gini index by hand so we can get a better idea of the math behind it and what it's actually measuring, and then you'll answer some questions about the normative theory of inequality that we'll discuss in the lectures this week. After that, we'll have a brief discussion where you reflect on the normative implications of inequality measures and share what you personally think are the most important properties of inequality measures.
+
+You all are off to a great start, and I'm learning a lot from you already. As always, feel free to contact me with any questions or comments. Thanks!
