@@ -1,4 +1,4 @@
-% Created 2019-01-24 Thu 10:30
+% Created 2019-01-24 Thu 10:40
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -170,6 +170,54 @@ What are some ideas for future research?
 \item How might the weaknesses of the authors' arguments be addressed?
 \item What questions remain open after reading the paper?
 \item How can these questions be answered?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Example}
+\begin{itemize}
+\item Bertrand and Mullainathan (AER, 2004)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-12]{What is the main research question?}
+\begin{itemize}
+\item Are firms more likely to hire applicants with "white-sounding names" than "black-sounding names"?
+\item More generally, does racial prejudice exist in the labor market?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-13]{What methodology is used?}
+\begin{itemize}
+\item Empirical paper
+\item Real-world experiment
+\item Create fake resumes and send them to potential employers
+\item Randomly assign each resume a name that is either "white" or "black"
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-14]{Methods, continued}
+\begin{itemize}
+\item Find jobs from newspaper advertisements in Boston and Chicago
+\item Send 4 resumes to each job: high skill/low skill and black/white
+\item Record which jobs respond to resume to set up interview
+\item The identification assumption is that black/white resumes would have the same call-back rates if not for the names
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Potential limitations}
+\begin{itemize}
+\item Not identifying hiring rates, simply interviews
+\item Discrimination may occur \emph{after} interview (or may be less likely to occur after interview)
+\item "Most black" names and "most white" names are (by definition) not representative of the \emph{average} black or white applicant
+\item It's unclear \emph{why} employers are discriminating (statistical discrimination?)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Future research}
+\begin{itemize}
+\item Randomize gender
+\item Use trained actors to interview
+\item Consider the effects of policy changes on callbacks/job offers
 \end{itemize}
 \end{frame}
 % Emacs 25.2.2 (Org mode 8.2.10)
