@@ -1,0 +1,414 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries Economics 311}{\bfseries Practice Questions}{}
+\runningheader{\bfseries Economics 311}{\bfseries Practice Questions}{}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+\printanswers
+
+\begin{document}
+
+
+
+\begin{questions}
+
+\vspace{\stretch{1}}
+
+% \question[2] Suppose a consumer's demand for a good when the price is equal to $p_1$ and income is $m$ is $x_1^*$. Now suppose the price of the good increases to $p_1'$, but income simultaneously increases to $m'$ so that the original quantity $x^*$ is still affordable. How will the consumer's demand for $x_1$ change?
+% 	\begin{checkboxes}
+% 		\choice $x_1(p_1, m) < x_1(p_1', m')$
+% 		\choice $x_1(p_1, m) > x_1(p_1', m')$
+% 		\choice $x_1(p_1, m) = x_1(p_1', m')$
+% 		\choice It will depend on if $x_1$ and $x_2$ are complements or substitutes
+% 		\choice It will depend on if $x_1$ is normal or inferior
+% 	\end{checkboxes}
+
+
+	
+	% \question[3] Consider the following diagram that represents an agent's optimal choices for two different budget constraints:
+	
+	% \begin{center}
+	% 	\includegraphics[]{images/giffen.png}
+	% \end{center}
+	
+	% Which of the following is true? (choose the \textit{best} answer).
+	
+	% \begin{checkboxes}
+	% 	\choice $x$ is a normal good
+	% 	\choice $x$ is an inferior good
+	% 	\choice $x$ is a Giffen good
+	% 	\choice $x$ is normal and a Giffen good
+	% 	\choice $x$ is inferior and a Giffen good
+	% \end{checkboxes}
+	
+\question Describe what is meant by the phrase \textit{the marginal rate of substitution} in english (not using math)
+\begin{solution}
+  The rate at which the agent is willing to trade $x_1$ for $x_2$
+\end{solution}
+	
+\question True of false: If a consumer is consuming exactly two goods and they are always spending all of their money, then both goods \textit{cannot} be inferior.
+\begin{solution}
+  True.
+\end{solution}
+
+\question Suppose we plot a budget line for two goods $x_1$ and $x_2$ in the usual way, with $x_1$ on the horizontal axis and $x_2$ on the vertical axis. What is the slope of the budget line?
+\begin{solution}
+  $\frac{p_1}{p_2}$
+\end{solution}
+
+\question Suppose there are two goods, $c_1$ and $c_2$, where $c_1$ represents the total consumption of a composite good this year, while $c_2$ is the total amount of the composite good consumed next year. If an agent consumes less of $c_1$, they can instead consume more $c_2$. Agents can invest their savings in $c_1$ and earn interest $r$, which allows them to consume $(1+r)c_2$ more next year for every unit of $c_1$ they give up this year. If we plot the budget line for this consumer with $c_2$ on the vertical axis, what is the slope of this line?
+\begin{solution}
+  $-(1+r)$
+\end{solution}
+        
+\question Michael and Llewelyn each have preferences over cats $c$ and dogs $d$. Michael's preferences are represented by the function $u^M(c,d) = c^2d^2$ and Llewelyn's preferences are represented by the function $u^L(c,d) = ln(cd)$. Who prefers the bundle $(c,d) = (1,1)$ more?
+\begin{solution}
+  Since utility functions arbitrarily assign numbers to indifference curves, we are unable to compare utility across people. Therefore, we cannot say who prefers the bundle more.
+\end{solution}
+
+\question The shaded are below represents a consumer's budget set. 
+	
+		\begin{center}
+			\includegraphics[]{images/rationing.png}
+		\end{center}
+	
+Describe a real-world situation that might give rise to a budget set shaped this way.
+	
+\begin{solution}
+  $x$ is rationed in a way that consumers are unable to purchase quantities greater than $x1$
+\end{solution}
+
+\question Suppose a consumer always consumes 2 spoons of sugar with each cup of coffee. If the price of sugar is $\$0.10$ per spoonful and the price of coffee is $\$1.00$ per cup and the consumer has $\$6$, how many cups of coffee with they want to purchase?
+\begin{solution}
+  5 cups of coffee with 10 sugars.
+\end{solution}
+	
+\question Michael's preferences over apples $a$, bananas $b$, and oranges $o$ are given by:
+	
+	\begin{align*}
+		a \succ b \\
+		b \succ o \\
+		o \succ a
+	\end{align*}
+	
+Which of the rationality assumptions does not hold?
+	
+\question The following diagram shows three indifference curves for a consumer:
+	
+\begin{center}
+				\includegraphics[]{images/satiated.png}
+\end{center}
+	
+What can we say about this consumer?
+\begin{solution}
+  The preferences are satiated at a given point. In other words, the preferences are not monotonic.
+\end{solution}
+
+\question The following diagram shows three indifference curves for a consumer:
+	
+\begin{center}
+  \includegraphics[]{images/nonconves.png}
+\end{center}
+
+What can we say about this consumer's preferences?
+\begin{solution}
+  The preferences are not convex, and therefore aren't well-behaved.
+\end{solution}
+
+\question An agent has preferences over three goods, $x_1$, $x_2$, and $x_3$. The agent has income $M = 77$ and observes prices $p_1 = 3$, $p_2 = 2.5$, and $p_3 = 15$. What is the agent's budget constraint?
+\begin{solution}
+  $3x_1 + 2.5x_2 + 15x_3 = 77$
+\end{solution}
+
+\question The following diagram shows three indifference curves and a budget constraint for a consumer:
+	
+\begin{center}
+  \includegraphics[]{images/corner.png}
+\end{center}
+
+What amount of $x$ will the agent consume?
+
+\begin{solution}
+  The consumer will consume 0 of $x$. This is what is called a ``corner sollution''.
+\end{solution}
+
+
+        \fbox{\parbox{5.5in}{\centering For each of the following questions you will be given preferences that some consumer has over a set of bundles (each question corresponds to a different consumer). Identify which (if any) of the assumptions we discussed in class are violated by the listed preferences. There is only one correct answer per question. }}
+
+        \vspace{\stretch{1}}
+        \question[2] Preferences:
+        
+        \hspace{3cm} \begin{tabular}{c}
+        $(2,3) \succ (3,4)$ \\
+        $(3,4) \succ (1,5)$
+        \end{tabular}
+
+        Which assumption is violated?
+        \begin{checkboxes}
+          \choice Completeness
+          \choice Reflexivity
+          \choice Transitivity
+          \choice Monotonicity
+          \choice Convexity
+          \choice No assumptions are violated
+        \end{checkboxes}
+
+        \vspace{\stretch{1}}
+        \question[2] Preferences:
+        
+        \hspace{3cm} \begin{tabular}{l}
+        $(0,10) \sim (10,0)$ \\
+        $(10,0) \succ (5,5)$
+        \end{tabular}
+
+        Which assumption is violated?
+        \begin{checkboxes}
+          \choice Completeness
+          \choice Reflexivity
+          \choice Transitivity
+          \choice Monotonicity
+          \choice Convexity
+          \choice No assumptions are violated          
+        \end{checkboxes}
+
+       
+        \vspace{\stretch{1}}
+        
+        \question[2] Preferences:
+        
+        \hspace{3cm} \begin{tabular}{c}
+        $(2,3) \succ (2,3)$ \\
+        $(2,3) \succ (1,5)$
+        \end{tabular}
+
+        Which assumption is violated?
+        \begin{checkboxes}
+          \choice Completeness
+          \choice Reflexivity
+          \choice Transitivity
+          \choice Monotonicity
+          \choice Convexity
+          \choice No assumptions are violated
+        \end{checkboxes}
+
+        \newpage
+
+        \vspace{\stretch{1}}
+        
+        \question[2] Preferences:
+        
+        \hspace{3cm} \begin{tabular}{c}
+                       $(2,3) \succ (1,10)$ \\
+                       $(1,10) \succ (1,5)$ \\
+                       $(1,5) \succ (2,3)$
+        \end{tabular}
+
+        Which assumption is violated?
+        \begin{checkboxes}
+          \choice Completeness
+          \choice Reflexivity
+          \choice Transitivity
+          \choice Monotonicity
+          \choice Convexity
+          \choice No assumptions are violated
+        \end{checkboxes}
+        
+
+        \vspace{\stretch{2}}
+
+
+\end{questions}
+
+\pagebreak
+
+\fbox{\parbox{5.5in}{\centering \textbf{PART II: LONG ANSWER QUESTIONS} \\ Write the answer to each question in the space provided. }}
+
+\begin{questions}
+	
+% 	\question[20] In the rational choice model we usually assume that preferences are rational and well-behaved. 
+% 	\begin{parts}
+% 		\part[5] List and define (in a sentence or two) the three rationality assumptions.
+
+% 		\vspace{\stretch{1}}
+		
+% 		\part[5] List and define (in a sentence or two) the two assumptions needed for preferences to be well-behaved. 
+		
+% 		\vspace{\stretch{1}}
+		
+%               \end{parts}
+
+%               \newpage
+  \question[15] Using a diagram, explain why indifference curves cannot cross, assuming that preferences are rational and well-behaved. Be sure to clearly label all axes and curves.
+
+  \newpage
+
+  \question[15] Draw a set of indifference curves for an agent with satiated preferences. Clearly label all axes and the utility level of each indifference curve. Label the consumer's most-preferred bundle.
+
+  \newpage
+	
+% 		\vspace{\stretch{1}}
+
+	
+
+        % \question[10] Suppose a consumer has well-behaved, rational preferences. Using a diagram, derive an Engel curve for the consumer's consumption of $x_1$ such that $x_1$ is an inferior good for the consumer. 
+
+        % \vspace{\stretch{1}}
+
+	% % \newpage
+
+        % % \question[10] In the rational choice model we've looked at in class, we have assumed there are just two goods in the economy. How do we use this model to explain real world behavior where there are more than two goods?
+
+        % % \vspace{\stretch{1}}
+
+        % \newpage
+
+	
+	\question[30] Suppose an agent has preferences represented by the utility function 
+	
+	\[ u(x_1, x_2) = x_1^5x_2^2 \]
+	
+	The price of $x_1$ is 8 and the price of $x_2$ is 2. The consumer has an income of $m=30$.
+	
+	\begin{parts}
+		\part[5] Find the consumer's marginal rate of substitution. (Recall $MRS=\dfrac{\partial u/\partial x_1}{\partial u /\partial x_2}$).
+		
+		\vspace{\stretch{1}}
+		
+		\part[5] Write down the equation for the consumer's budget line.
+		
+		\vspace{\stretch{1}}
+
+                \newpage
+
+                \part[5] Write the two conditions that must hold if the consumer is consuming their optimal bundle.
+
+                \vspace{\stretch{1}}
+
+                \part[5] Are the consumer's preferences rational and well-behaved? How do you know?
+
+                \vspace{\stretch{1}}
+
+
+
+                \newpage
+		
+		\part[10] Using the budget line, the marginal rate of substitution, and the ratio of prices, find the consumer's optimal consumption of $x_1$ and $x_2$.
+
+		                \end{parts}
+	% 	\vspace{\stretch{1}}
+		
+	% 	\newpage 
+		
+	% 	\part[10] Find an expression for the demand curve for good one, $x_1 = x_1(p_1)$.
+		
+	% 	\vspace{\stretch{1}}
+
+        %         \newpage
+		
+	% 	\part[10] Find an expression for the Engel curve for this consumer, $x_1 = x_1(m)$. 
+		
+
+	% 	\vspace{\stretch{1}}
+		
+	% 	\newpage
+		
+		
+		
+	% \end{parts}
+	
+	\newpage
+	
+% 	\question[15] An agent's demand for good $x_1$ is given by the function
+% 	\[ x_1(p_1, p_2, m) = p_2m- p_1 - \ln\left(p_2^{-3}\right)\]
+% 	where $p_1$ is the price of $x_1$, $p_2$ is the price of a different good $x_2$, and $m$ is income.
+	
+% 	\begin{parts}
+% 		\part[5] Is $x_1$ normal or inferior? How do you know?
+		
+% 		\vspace{\stretch{1}}
+		
+% 		\part[5] Define a Giffen good. Is $x_1$ a Giffen good? Explain.
+		
+% 		\vspace{\stretch{1}}
+		
+% 		\newpage
+		
+% 		\part[5] Are $x_1$ and $x_2$ complements or substitutes? Explain.
+				
+% 	\end{parts}
+
+% \newpage
+
+% \question[20]
+% Michael's demand for coffee is given by the function 
+% \[ c(p_c, m) = \dfrac{m}{2p_c} \]
+
+% where $c$ is the quantity of coffee demanded, $p_c$ is the price of coffee, and $m$ is his income. 
+
+% \begin{parts}
+% \part[2] Suppose Michael's income is $\$20$ and the price of coffee is $\$2$. How much coffee will Michael consume?
+
+% \vspace{\stretch{1}}
+
+% \part[3] Suppose the price of coffee increases to $\$3$. How much coffee will Michael consume at this new price?
+
+% \vspace{\stretch{1}}
+
+% \newpage
+
+% \part[5] At the new price of $\$3$, how much additional income will Michael need in order to keep his coffee consumption unchanged from when the price was $\$2$?
+
+% \vspace{\stretch{1}}
+
+% \part[5] Is coffee a Giffen good for Michael? How do you know?
+
+% \vspace{\stretch{1}}
+
+% \newpage
+
+% \part[5] Is coffee normal or inferior for Michael? How do you know?
+
+% \vspace{\stretch{1}}
+
+% \end{parts}
+	
+% \end{questions}
+
+	
+% \newpage
+
+% \fbox{\parbox{5.5in}{\centering \textbf{EXTRA CREDIT} \\ Up to 5
+% points available.}}
+
+% \vspace{2em}
+
+% \begin{questions}
+
+%   \question Using a diagram, argue that a Giffen good is necessarily an inferior good.
+
+        \newpage
+
+        \question[20] A consumer with a monthly income of \$2,000 is deciding how much marijuana to consume in a month. They are choosing between a composite good (with a price of 1) and an amount of marijuana $m$ measured in grams. The price per gram of marijuana is \$15. Oregon law allows consumers to possess up to 28.3 grams (1 ounce) of usable marijuana at any given time. 
+
+        \begin{parts}
+          \part[10] Draw the consumer's budget set on a diagram, given that the consumer cannot purchase more than 28.3 grams. Label the axes, intercepts, and any lines drawn.
+
+\newpage
+
+          \part[10] Suppose the consumer would like to spend \$500 on marijuana and \$1,500 on the composite good. Is this bundle feasible? Explain.
+
+          \vspace{\stretch{1}}
+          \end{parts}
+
+\end{questions}
+
+	
+
+\end{document}
