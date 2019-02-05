@@ -1,4 +1,4 @@
-% Created 2019-01-24 Thu 10:40
+% Created 2019-01-24 Thu 15:31
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -25,7 +25,7 @@
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
 \usetheme{Boadilla}
-\author{ECON 4383: Economics of Discrimination}
+\author{ECON 383: Economics of Discrimination}
 \date{Winter 2019}
 \title{How to Read an Academic Paper}
 \hypersetup{
@@ -210,6 +210,7 @@ What are some ideas for future research?
 \item Discrimination may occur \emph{after} interview (or may be less likely to occur after interview)
 \item "Most black" names and "most white" names are (by definition) not representative of the \emph{average} black or white applicant
 \item It's unclear \emph{why} employers are discriminating (statistical discrimination?)
+\item Does not suggest that black names are \emph{in general} harmful (i.e. naming patterns are not necessarily irrational -- see Fryer and Levitt (2003), Fryer and Austen-Smith (2005))
 \end{itemize}
 \end{frame}
 

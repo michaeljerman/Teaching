@@ -100,35 +100,35 @@ What are some ideas for future research?
 - What questions remain open after reading the paper?
 - How can these questions be answered?
 
-# * Example
-# - Bertrand and Mullainathan (AER, 2004)
+* Example
+- Bertrand and Mullainathan (AER, 2004)
 
-# * What is the main research question?
-# - Are firms more likely to hire applicants with "white-sounding names" than "black-sounding names"?
-# - More generally, does racial prejudice exist in the labor market?
+* What is the main research question?
+- Are firms more likely to hire applicants with "white-sounding names" than "black-sounding names"?
+- More generally, does racial prejudice exist in the labor market?
 
-# * What methodology is used?
-# - Empirical paper
-# - Real-world experiment
-# - Create fake resumes and send them to potential employers
-# - Randomly assign each resume a name that is either "white" or "black"
+* What methodology is used?
+- Empirical paper
+- Real-world experiment
+- Create fake resumes and send them to potential employers
+- Randomly assign each resume a name that is either "white" or "black"
 
-# * Methods, continued
-# - Find jobs from newspaper advertisements in Boston and Chicago
-# - Send 4 resumes to each job: high skill/low skill and black/white
-# - Record which jobs respond to resume to set up interview
-# - The identification assumption is that black/white resumes would have the same call-back rates if not for the names
+* Methods, continued
+- Find jobs from newspaper advertisements in Boston and Chicago
+- Send 4 resumes to each job: high skill/low skill and black/white
+- Record which jobs respond to resume to set up interview
+- The identification assumption is that black/white resumes would have the same call-back rates if not for the names
 
-# * Potential limitations
-# - Not identifying hiring rates, simply interviews
-# - Discrimination may occur /after/ interview (or may be less likely to occur after interview)
-# - "Most black" names and "most white" names are (by definition) not representative of the /average/ black or white applicant
-# - It's unclear /why/ employers are discriminating (statistical discrimination?)
-# - Does not suggest that black names are /in general/ harmful (i.e. naming patterns are not necessarily irrational -- see Fryer and Levitt (2003), Fryer and Austen-Smith (2005)) 
+* Potential limitations
+- Not identifying hiring rates, simply interviews
+- Discrimination may occur /after/ interview (or may be less likely to occur after interview)
+- "Most black" names and "most white" names are (by definition) not representative of the /average/ black or white applicant
+- It's unclear /why/ employers are discriminating (statistical discrimination?)
+- Does not suggest that black names are /in general/ harmful (i.e. naming patterns are not necessarily irrational -- see Fryer and Levitt (2003), Fryer and Austen-Smith (2005)) 
 
-# * Future research
-# - Randomize gender
-# - Use trained actors to interview 
-# - Consider the effects of policy changes on callbacks/job offers
+* Future research
+- Randomize gender
+- Use trained actors to interview 
+- Consider the effects of policy changes on callbacks/job offers
 
 
