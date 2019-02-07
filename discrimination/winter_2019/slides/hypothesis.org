@@ -13,9 +13,9 @@
 #+beamer_header: \setbeamertemplate{footline}{} 
 #+beamer_header: \setbeamertemplate{enumerate items}[default] 
 
-#+TITLE: ECON 383: Economics of Discrimination
-#+AUTHOR: Sampling Distributions and Hypothesis Testing 
-#+DATE: Fall 2018 
+#+TITLE: Sampling Distributions and Hypothesis Testing 
+#+AUTHOR: ECON 383: Economics of Discrimination
+#+DATE: Winter 2019
 
 * Flipping a coin
 - Suppose I flip a coin and you get to observe the outcome of that coin flip (you don't get to touch the coin)
@@ -102,8 +102,8 @@ $$y_i = \mu + u_i$$
 - An estimate is statistically significant if the p-value falls below some threshold (5%, 1%, 0.1%)
 - This is the level at which we can be /reasonably confident/ that the null hypothesis is false
 - "Reasonable" is subjective! 
-  - Economics: $<$5% (1 in 20)
-  - Particle physics: $<$0.00003% (1 in 3.5 million)
+  - Economics: <5% (1 in 20)
+  - Particle physics: <0.00003% (1 in 3.5 million)
 
 * Simulation
 - We can't observe the true population parameters in the real world
@@ -122,7 +122,7 @@ $$y_i = \mu + u_i$$
 * Simulation
 - 5% of the sample means have a p-value less than 0.05
 - That's /exactly/ what we expect
-- $p=05$ means we /expect/ to be wrong 5% of the time
+- $p=.05$ means we /expect/ to be wrong 5% of the time
 - The p-value tells us how likely we are to be wrong in rejecting the null hypothesis given the null hypothesis is true 
   - 5% of the time we conclude that the coin is /not/ fair when it is in reality fair
 
@@ -148,3 +148,13 @@ $$callbacks_i = \beta_0 + \beta_1 AAName_i + u_i$$
 $$employment_c = \beta_0 + \beta_1 BTB_c + u_i$$
 
 
+* Reading empirical results
+- Estimates are usually reported as two numbers:
+
+$$1.54$$
+$$(0.56)$$
+
+- The top number is the estimate of $\beta_1$ (the treatment effect)
+- The bottom number is the /standard error/ (related to the p-value)
+- Rule of thumb: If the top number divided by the bottom number is greater than 2 (really, 1.96), then the estimate is significantly different from zero at the 5% level
+  - Considerate authors will use stars ($***$) to denote statistical significance

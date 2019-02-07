@@ -1,0 +1,274 @@
+% Created 2019-02-07 Thu 11:42
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 383: Economics of Discrimination}
+\date{Winter 2019}
+\title{Sampling Distributions and Hypothesis Testing}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Flipping a coin}
+\begin{itemize}
+\item Suppose I flip a coin and you get to observe the outcome of that coin flip (you don't get to touch the coin)
+\item You don't know if the coin is a "trick" coin or not
+\item Coin possibilities:
+\begin{itemize}
+\item Both sides are heads
+\item One heads, one tails
+\end{itemize}
+\item Your job is to figure out which type of coin it is
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-2]{Toss 1}
+\begin{itemize}
+\item First flip is heads (H)
+\item What can you say about the coin?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{Toss 2}
+\begin{itemize}
+\item Second flip gets heads again (HH)
+\item What can you say about the coin?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-4]{Toss 5}
+\begin{itemize}
+\item First five tosses are all heads (HHHHH)
+\item What can you say about the coin?
+\item How confident are you?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-5]{Confidence}
+\begin{itemize}
+\item We know the coin is either fair or both sides are heads
+\item We'd like to rule out one or the other
+\item For a moment, let's assume the coin is fair
+\begin{itemize}
+\item What is the probability that we would get HHHHH?
+\item $\left(\dfrac{1}{2}\right)^5 = \dfrac{1}{32}$
+\end{itemize}
+\item We can objectively say how unlikely it is that the coin is fair
+\item How many flips do we need to observe before we are confident?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-6]{Sampling distribution}
+\begin{itemize}
+\item Suppose there is an outcome variable $y_i$
+\begin{itemize}
+\item $y_i$ is determined by the equation:
+\end{itemize}
+\end{itemize}
+$$y_i = \mu + u_i$$
+\begin{itemize}
+\item $\mu$ is the true \emph{population} mean of $y_i$
+\item $u_i$ is a \emph{random error}
+\item As scientists, we want to find out what $\mu$ is
+\item We take a \emph{random sample} of $y$ and calculate the mean
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-7]{The null hypothesis}
+\begin{itemize}
+\item Problem:
+\begin{itemize}
+\item We don't know the true value of $\mu$
+\item We know that our sample mean will \emph{not} be equal to $\mu$
+\end{itemize}
+\item How do we know what the true value of $\mu$ is?
+\begin{itemize}
+\item We don't!
+\item The best we can do is \emph{assume} a value for $\mu$, then see if our sample mean is likely given our assumption
+\begin{itemize}
+\item Example: Assume the coin is fair
+\end{itemize}
+\item This assumption is the \emph{null hypothesis}
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{What do we know?}
+\begin{itemize}
+\item In expectation, the mean of my random sample of $y$ is equal to the true population mean $\mu$
+\begin{itemize}
+\item On average, a sample mean will be equal to the population mean
+\end{itemize}
+\item I know the \emph{distribution} of the sample means
+\begin{itemize}
+\item If the true population mean is 10, I'm unlikely to calculate a sample mean of 1,000,000
+\item How unlikely?
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-9]{Sampling distribution}
+\includegraphics[width=.9\linewidth]{./img/normal.png}
+\end{frame}
+
+\begin{frame}[label=sec-10]{Example}
+\begin{itemize}
+\item I assume that the true mean is 0
+$$H_0: \mu = 0$$
+\item I take a random sample and calculate the average
+$$\hat{\mu} = 0.793$$
+\item How likely is it that I would calculate a sample mean larger (in magnitude) than $0.793$?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Random sample}
+\includegraphics[width=.9\linewidth]{./img/normal.png}
+\end{frame}
+
+\begin{frame}[label=sec-12]{Random sample}
+\includegraphics[width=.9\linewidth]{./img/samp1.png}
+\end{frame}
+
+\begin{frame}[label=sec-13]{Random sample}
+\includegraphics[width=.9\linewidth]{./img/samp1_1.png}
+\end{frame}
+
+\begin{frame}[label=sec-14]{P-value}
+\begin{itemize}
+\item The area under the PDF in the tails is equal to the p-value
+\item It is the probability of calculating a sample mean at least as large as the one I observed \emph{given} the null hypothesis is true
+\item Small p-values mean that I am \emph{unlikely} to observe the mean that I did
+\begin{itemize}
+\item We can conclude that the true population mean \emph{probably isn't} the one I assumed
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Statistical significance}
+\begin{itemize}
+\item An estimate is statistically significant if the p-value falls below some threshold (5\%, 1\%, 0.1\%)
+\item This is the level at which we can be \emph{reasonably confident} that the null hypothesis is false
+\item "Reasonable" is subjective! 
+\begin{itemize}
+\item Economics: <5\% (1 in 20)
+\item Particle physics: <0.00003\% (1 in 3.5 million)
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Simulation}
+\begin{itemize}
+\item We can't observe the true population parameters in the real world
+\item Instead, let's simulate data to build intuition
+\begin{itemize}
+\item We can control everything, including the true population mean
+\end{itemize}
+\item Simulate $y_i$ where $\mu = 0$ and standard deviation is 1
+\item Conduct a series of experiments where we draw a random sample and calculate the mean
+\item How many of our experiments will we reject the null $\mu = 0$? (At the 5\% level)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-17]{Simulation}
+\includegraphics[width=.9\linewidth]{./img/experiment1.png}
+\end{frame}
+
+\begin{frame}[label=sec-18]{Simulation}
+\includegraphics[width=.9\linewidth]{./img/experiment2.png}
+\end{frame}
+
+\begin{frame}[label=sec-19]{Simulation}
+\begin{itemize}
+\item 5\% of the sample means have a p-value less than 0.05
+\item That's \emph{exactly} what we expect
+\item $p=.05$ means we \emph{expect} to be wrong 5\% of the time
+\item The p-value tells us how likely we are to be wrong in rejecting the null hypothesis given the null hypothesis is true 
+\begin{itemize}
+\item 5\% of the time we conclude that the coin is \emph{not} fair when it is in reality fair
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-20]{Treatment effects}
+\begin{itemize}
+\item True model:
+\end{itemize}
+$$y_i = \beta_0 + \beta_1 T_i + u_i$$
+\begin{itemize}
+\item $T_i$ is our \emph{treatment indicator}
+\begin{itemize}
+\item $T_i=1$ if individual $i$ has been treated, 0 otherwise
+\item Mean for untreated group: $\beta_0$
+\item Mean for treated group: $\beta_0 + \beta_1$
+\item Difference between treated and treated groups: $\beta_1$
+\item $\beta_1$ is the \emph{treatment effect}
+\end{itemize}
+\item Generally test the null hypothesis $H_0: \beta_1 = 0$
+\begin{itemize}
+\item Does treatment have an effect on the outcome variable?
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-21]{Examples}
+\begin{itemize}
+\item Does immigration lower wages of native workers in cities $c$ that have been exposed to immigration $T_c$?
+\end{itemize}
+$$wage_c = \beta_0 + \beta_1 T_c + immigration_c + u_c$$
+\begin{itemize}
+\item Do African-American names decrease the number of callbacks that a person gets?
+\end{itemize}
+$$callbacks_i = \beta_0 + \beta_1 AAName_i + u_i$$
+\begin{itemize}
+\item Do "ban the box" policies affect employment rates in cities that implement the policy?
+\end{itemize}
+$$employment_c = \beta_0 + \beta_1 BTB_c + u_i$$
+\end{frame}
+
+
+\begin{frame}[label=sec-22]{Reading empirical results}
+\begin{itemize}
+\item Estimates are usually reported as two numbers:
+\end{itemize}
+
+$$1.54$$
+$$(0.56)$$
+
+\begin{itemize}
+\item The top number is the estimate of $\beta_1$ (the treatment effect)
+\item The bottom number is the \emph{standard error} (related to the p-value)
+\item Rule of thumb: If the top number divided by the bottom number is greater than 2 (really, 1.96), then the estimate is significantly different from zero at the 5\% level
+\begin{itemize}
+\item Considerate authors will use stars ($***$) to denote statistical significance
+\end{itemize}
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
