@@ -1,0 +1,108 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: ECON 424: Introduction to Econometrics
+#+AUTHOR: Week 2
+#+DATE: Fall 2018 
+
+* Sampling distribution
+- Suppose there is an outcome variable $y_i$
+  - $y_i$ is determined by the equation:
+$$y_i = \mu + u_i$$
+  - $\mu$ is the true /population/ mean of $y_i$
+  - $u_i$ is a /random error/ 
+- As econometricians, we want to find out what $\mu$ is
+- We take a /random sample/ of $y$ and calculate the mean
+$$E(y_i) = \mu$$
+
+* The null hypothesis
+- Problem:
+  - We don't know the true value of $\mu$
+  - We know that our sample mean will /not/ be equal to $\mu$
+- How do we know what the true value of $\mu$ is?
+  - We don't!
+  - The best we can do is /assume/ a value for $\mu$, then see if our sample mean is likely given our assumption
+  - This assumption is the /null hypothesis/
+
+* What do we know?
+- In expectation, the mean of my random sample of $y$ is equal to the true population mean $\mu$
+  - On average, a sample mean will be equal to the population mean 
+- I know the /distribution/ of the sample means
+  - If the true population mean is 10, I'm unlikely to calculate a sample mean of 1,000,000
+  - How unlikely?
+
+* Sampling distribution
+[[./normal.png]]
+
+* Example
+- I assume that the true mean is 0
+  $$H_0: \mu = 0$$
+- I take a random sample and calculate the average
+  $$\hat{\mu} = 0.793$$
+- How likely is it that I would calculate a sample mean larger (in magnitude) than $0.793$?
+
+* Random sample
+[[./normal.png]]
+
+* Random sample
+[[./samp1.png]]
+
+* Random sample
+[[./samp1_1.png]]
+
+* P-value
+- The area under the PDF in the tails is equal to the p-value
+- It is the probability of calculating a sample mean at least as large as the one I observed /given/ the true population mean
+- Small p-values mean that I am /unlikely/ to observe the mean that I did
+  - We can conclude that the true population mean /probably isn't/ the one I assumed
+
+* Statistical significance
+- An estimate is statistically significant if the p-value falls below some threshold (5%, 1%, 0.1%)
+- This is the level at which we can be reasonably confident that the null hypothesis is false
+- In linear regressions, we usually consider a null hypothesis of 0 (no marginal effect)
+  - Rejecting the null means that we think there is some marginal effect
+
+* Simulation
+- We can't observe the true population parameters in the real world
+- Instead, let's simulate data to build intuition
+  - We can control everything, including the true population mean
+- Simulate $y_i$ where $\mu = 0$ and standard deviation is 1
+- Conduct a series of experiments where we draw a random sample and calculate the mean
+- How many of our experiments will we reject the null $\mu = 0$? (At the 5% level)
+
+* Simulation
+[[./experiment1.png]]
+
+* Simulation
+[[./experiment2.png]]
+
+* Simulation
+- 5% of the sample means have a p-value less than 0.05
+- That's /exactly/ what we expect
+- $p=05$ means we /expect/ to be wrong 5% of the time
+- The p-value tells us how likely we are to be wrong in rejecting the null hypothesis given the null hypothesis is true
+
+* Linear regression
+
+- True model:
+$$y_i = \beta_0 + \beta_1 x_i + u_i$$
+- Our goal is to estimate the $\beta s$
+  - Estimates: $\hat{\beta}_0$ and $\hat{\beta}_1$
+- $\beta_1$ is the /marginal effect/ of $x$ on $y$
+  - How much does a change in $x$ affect $y$?
+  - $\beta_1$ is the slope (or derivative)
+- Generally test the null hypothesis $H_0: \beta_1 = 0$
+  - Does $x$ have an effect on $y$?
+
