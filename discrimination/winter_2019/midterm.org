@@ -1,11 +1,24 @@
-* Growth
-- Reversal
-- European ancestry
-* Identification
-- Paper with bad identification
-* Immigration
-- 
-* Becker Model
-- Employee discrimination?
-* Statistical discrimination
-- 
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Midterm Exam
+#+date: Due in class Thursday, 2/7 at 12:00PM
+#+author: ECON 491
+
+*Instructions:* Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers either on paper in class or through Canvas (your answers may be either typed or hand-written). There are four question, worth 25 points each (for a total of 100 points). Each (sub)question can be sufficiently answered in one or two paragraphs. 
+
+
+1. *Economic Growth*
+  1. (15 points) The following figure shows the relationship between the level of income in 1500 (as measured by urbanization rates) and the level of income in 1995 for a collection of countries.
+[[./slides/img/ajr_r_figure1.png]]
+We observe that countries that were relatively rich in 1500 are now relatively poor today. What do all of these countries have in common? What caused their "reversal of fortunes?"
+  2. (10 points) In the data, there is a strong correlation between the percentage of the population with European ancestry and the average income. According to the economic research discussed in class, what is the most likely cause of this empirical relationship?
+
+2. *Immigration* A common concern about immigration (legal or otherwise) is that it will lower the wages of native-born workers (i.e. workers who were born in the United States).    
+  1. (10 points) According to the research discussed in class, is this concern well-founded? Does immigration decrease the wages of native workers?
+  2. (15 points) What strategies have economists used to identify the causal relationship between immigration and native wages? What are "identification strategies" utilized in this research?
+
+3. *The Becker Model of Discrimination* (25 points) Consider a theoretical model of discrimination where the workers are prejudiced (rather than the employers, as discussed in class). In particular, type A workers do not like to work with type B workers. Let $w_A$ and $w_B$ denote the wage levels of type A and type B workers, respectively (assume perfectly competitive labor markets). Type A workers have a "prejudice coefficient" of value $PC$. In other words, type A workers are only willing to work with type B workers if their wage if they are paid a wage premium of at least $w_A + PC$. If their employer pays them less than this, type A workers will quit and begin working for firms that do not employ type B workers (where they will earn $w_A$). What will happen in the long run in this labor market? What type of workers will firms employ? Will workers work together at the same firms? Are some firms more profitable than others? Explain your reasoning.
+
+
+4. *Statistical discrimination* (25 points) Suppose there are two types of workers in the economy, A and B. Assume that type A workers are, on average, more productive than type B workers (for instance, type A workers might have access to better schools than type B workers). Explain how it could be the case that some firms choose not to hire type B workers, even if: (a) qualified type B workers apply for open jobs, and (b) the firms are prejudiced in any way. /Hint: Such a situation could not occur under perfect competition, so you should identify an imperfection in the market that could give rise to this outcome/.
+
