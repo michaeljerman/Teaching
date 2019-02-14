@@ -1,0 +1,181 @@
+% Created 2019-02-14 Thu 10:01
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 383: Economics of Discrimination}
+\date{Winter 2019}
+\title{Black-White Test Gaps}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Productivity and wages}
+\begin{itemize}
+\item In competitive markets, workers are paid the value of their marginal product
+\item More productive workers make higher wages
+\item Labor-market prejudice alone likely can't explain all of the black/white wage gap (\textasciitilde{}21\%)
+\item Productivity likely a factor
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-2]{Determining productivity}
+\begin{itemize}
+\item Productivity a combination of innate "ability" and "skills" (education)
+\item Ability determined by environment, genes, opportunities, etc
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-3]{Ability tests}
+\begin{itemize}
+\item Various tests that measure cognitive "ability"
+\item IQ, standardized tests, AFQE, etc
+\item American Psychological Association: 75\% of variance in adult IQ is genetic
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-4]{Black/white test gap}
+\begin{itemize}
+\item We observe substantial test gaps between black and white students
+\item What explains these gaps?
+\begin{itemize}
+\item Genetics?
+\item Environment?
+\item Cultural bias?
+\end{itemize}
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-5]{Genetics}
+\begin{itemize}
+\item Historically common explanation for test gaps
+\item Commonly used to justify discrimination, prejudice, immigration restrictions, etc
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-6]{IQ over time}
+\begin{itemize}
+\item IQ increases substantially over time
+\item Black/white IQ gap today the same as 50-year IQ gap
+\begin{itemize}
+\item Average black IQ score today same as average white IQ score in 1969
+\end{itemize}
+\item Genetics unlikely to have "improved" over such short time spans
+\item Environmental differences likely explain a lot
+\begin{itemize}
+\item How does the environment experienced by the average black American today compare to that experienced by the average white American in 1969?
+\end{itemize}
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-7]{IQ gaps over time}
+\begin{itemize}
+\item The black/white test gap has \emph{decreased} substantially over past 50 years
+\item Genetics unlikely to explain this
+\item Gap increases as children age, suggesting environmental causes
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-8]{Fryer and Levitt (2004)}
+\begin{itemize}
+\item Use standardized test data to compare "ability" across races
+\item Data contains environmental information on students, including economics status of parents, background, etc
+\item Is it race that explains test gaps, or other environmental variables correlated with race?
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-9]{}
+\includegraphics[width=.9\linewidth]{./img/fryer_tab2.png}
+\end{frame}
+\begin{frame}[label=sec-10]{Fryer and Levitt (2004)}
+\begin{itemize}
+\item Black/white test gap almost entirely explained by environmental variables
+\item Gap increases after entering school, "probably" caused by school quality (they can't identify this properly)
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-11]{Lead exposure}
+\begin{itemize}
+\item Strong relationship between IQ and blood-lead levels (from medical literature)
+\item Differences in lead exposure among races (Flint, MI)
+\item How much can lead exposure explain differences in outcomes?
+\item Aggregate exposure to lead decreased over time: Drinking water, paint, gasoline, etc
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-12]{Nevin (2004)}
+\includegraphics[width=.9\linewidth]{./img/nevin_tab1.png}
+\end{frame}
+\begin{frame}[label=sec-13]{Lead exposure}
+\begin{itemize}
+\item Lead paint became less common as leaded gasoline became more common
+\item Exposure to car exhaust not as evenly distributed
+\item Cities contain more roads, more idling traffic, higher lead levels
+\item Increase in use of leaded gasoline mirrors (primarily white) suburban migration patterns
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-14]{IQ and behavior}
+\begin{itemize}
+\item To link lead to outcomes, we first need to link IQ to outcomes
+\item Causality: lead $\rightarrow$ IQ $\rightarrow$ outcomes
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-15]{}
+\includegraphics[width=.9\linewidth]{./img/nevin_tab2.png}
+\end{frame}
+\begin{frame}[label=sec-16]{}
+\includegraphics[width=.9\linewidth]{./img/nevin_tab3.png}
+\end{frame}
+\begin{frame}[label=sec-17]{Lead and IQ}
+\begin{itemize}
+\item A decline in blood-lead levels of 1 ug/dl associated with increase of .23 IQ points
+\item Average lead exposure in children fell from 24 to 10 from 1976 to 1991 (rise of unleaded gasoline)
+\item Declines greater for urban children
+\item Suggests a 6 point IQ increase for high end of lead exposure distribution
+\end{itemize}
+\end{frame}
+\begin{frame}[label=sec-18]{}
+\includegraphics[width=.9\linewidth]{./img/nevin_tab5.png}
+\end{frame}
+\begin{frame}[label=sec-19]{}
+\includegraphics[width=.9\linewidth]{./img/nevin_fig4.png}
+\end{frame}
+\begin{frame}[label=sec-20]{}
+\includegraphics[width=.9\linewidth]{./img/nevin_fig7.png}
+\end{frame}
+\begin{frame}[label=sec-21]{}
+\includegraphics[width=.9\linewidth]{./img/nevin_fig8.png}
+\end{frame}
+\begin{frame}[label=sec-22]{}
+\includegraphics[width=.9\linewidth]{./img/nevin_fig9.png}
+\end{frame}
+\begin{frame}[label=sec-23]{}
+\includegraphics[width=.9\linewidth]{./img/nevin_figure_whitelead.png}
+\end{frame}
+\begin{frame}[label=sec-24]{Summary}
+\begin{itemize}
+\item Test gap unlikely to be caused by genetics
+\item Observable family/environmental characteristics explain most of the gap
+\item Single environmental variable (lead) can explain much of the change in IQ, both over time and across groups
+\item Lead exposure strongly correlated with crime rates, teenage pregnancy
+\item Large differences in exposure to pollutants by race
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
