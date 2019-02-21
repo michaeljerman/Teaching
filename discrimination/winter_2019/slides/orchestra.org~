@@ -1,0 +1,161 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: Gender Pay Gaps
+#+AUTHOR: ECON 383: Economics of Discrimination
+#+DATE: Winter 2019
+
+* Sex vs gender
+- "Sex" often used to describe a /biological/ trait
+- How is sex defined?
+  - Public appearance?
+  - Private appearance?
+  - Reproductive ability?
+  - Chromosomes?
+  - Something else?
+
+* Gender theory
+- All definitions of sex/gender are incomplete
+- Definitions of sex/gender change dramatically over time and place
+- "Two sex" model is a relatively recent social development
+
+* Biological sex
+- Fausto-Sterling: 1.7% of people possess physical characteristics of both sexes 
+- Often sex is "assigned" by a doctor, with non-conforming characteristics medically altered at childhood
+
+* Genetic sex
+- Chromosomes sometimes used to determine sex (XX for female, XY for men)
+- Modern notion of "sex" predates the discovery of human genome
+- Most people are unaware of their genetic sex
+
+* 
+#+attr_latex: :width 0.75\textwidth
+[[./img/xy.jpg]]
+
+https://en.wikipedia.org/wiki/Androgen_insensitivity_syndrome
+
+* Caster Semenya
+- Olympic Gold Medal in Women's 800m
+- Subjected to (and "failed") IAAF gender testing procedure 
+- Female requirements: Low testosterone levels
+
+#+begin_quote
+"The IAAF stresses that it does not suspect her of deliberately cheating but questions whether she may have a rare medical condition which gives her an unfair advantage."
+
+BBC, 2009
+#+end_quote
+
+* Sex and gender in economics
+- Constrained by the data
+- Administrative data: Legal sex/gender
+- Survey data: Self reported, subject to survey choices
+- Economic methodology not well suited for many gender-related questions
+  - One famous economist's perspective: /Crossing, A Memoir/ by Deirdre McCloskey
+- Focus mostly on male/female wage gaps
+
+* Raw wage gap
+- The median female earns 77 cents for every dollar the median man earns
+- Controlling for observables (education, experience, occupation) shrinks the gap considerably
+- Which observables explain the raw wage gap? What explains the "residual"?
+
+* Goldin (2014)
+- /A Grand Gender Convergence: Its Last Chapter/
+#+BEGIN_QUOTE
+"The converging roles of men and women are among the grandest advances in society and the economy in the last century. These aspects of the grand gender convergence are figurative chapters in a history of gender roles. But what must the “last” chapter contain for there to be equality in the labor market?"
+#+END_QUOTE
+
+* Wage gap
+#+attr_latex: :width \textwidth
+[[./img/wage_gap.png]]
+
+* Employment gap
+#+attr_latex: :width \textwidth
+[[./img/employment_gap.png]]
+
+
+* Shrinking wage gap
+- Women today are:
+  - More educated
+  - Working more 
+- Women today are more /productive/ than in the past
+- Gains in productivity higher for women then men, wage gap decreases
+
+* Life-cycle earnings
+- Median and mean descriptive statistics consider all women who are currently working (cross-sectional observation)
+- Wage gap changes considerably over a woman's lifetime
+- Measure the wage gap by /cohort/: groups of women who are born within a certain time frame (5 years, beginning in 1923)
+  
+* 
+[[./img/goldin_fig1a.png]]
+
+* 
+[[./img/goldin_fig1b.png]]
+
+* Increasing wage gap
+Goldin:
+#+BEGIN_QUOTE
+The main conclusion from the aggregate earnings gender gaps is /that the difference in earnings by sex greatly increases during the first several decades of working life/
+#+END_QUOTE
+
+* Occupational choice
+- Men and women:
+  - sometimes choose to work in different industries
+  - choose different jobs /within/ an industry
+  - do the same jobs, but work different hours
+- Most of the wage gap is determined by /within industry/ differences, not /between industry/ differences
+
+* 
+[[./img/goldin_tab1.png]]
+
+* Industry heterogeneity
+- Within-industry wage gap is different across industries
+- Some industries have lower gaps, some have higher gaps
+- What do the industries with low (or high) wage gaps have in common?
+
+* 
+[[./img/goldin_fig2.png]]
+
+* Job characteristics
+- Collect data on job characteristics ("work activities" and "work context")
+- Compare industry groups by characteristics
+  - Time pressure: How often does this job require require the worker to meet strict deadlines?
+  - Contact with others: How much does this job require the worker to be in contact with others?
+  - Interpersonal relationships: Developing constructive and cooperative working relationships with others
+  - Structured work: To what extent is the job structured for the worker, rather than allowing the worker to determine tasks, priorities, deadlines?
+  - Freedom to make decisions: How much decision making freedom, without supervision, does the job offer?
+
+* 
+[[./img/goldin_fig5.png]] 
+
+* Hours and output
+- Some jobs can be done anywhere, anytime
+  - Output the same for any amount of time worked
+  - Expect hourly wages to be the same for part-time vs full-time
+- Others require more consistent time commitments
+  - Output greater for people who work more
+  - Expect hourly wages to be greater for full time workers
+
+* Pharmacy vs Law
+- Pharmacists tend to make the same amount regardless of how many hours they work (wages are /linear/ in hours)
+- Lawyers tend to make more if they work more hours (wages are /nonlinear/ in hours)
+
+* 
+#+ATTR_HTML: :height 625
+[[./img/goldin_tab3.png]]
+
+* Putting it all together
+- Women have greater pressure than men to raise families
+- Parenting requires flexibility, women self-select into jobs that allow for flexibility
+- Jobs that allow time flexibility have low wage gaps, jobs without flexible hours have greater wage gaps
