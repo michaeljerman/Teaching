@@ -1,0 +1,240 @@
+% Created 2019-02-28 Thu 10:20
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 383: Economics of Discrimination}
+\date{Winter 2019}
+\title{"Pollution" Theory}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+
+
+\begin{frame}[label=sec-1]{Gender discrimination}
+\begin{itemize}
+\item Residual wage gaps persist after controlling for observable characteristics
+\item Much of the residual gap can be explained by women's preferences (supply side)
+\item How might male preferences impact the gap? (demand side)
+\item What sort of preferences would "rationalize" demand-side prejudice?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-2]{Men vs women in sports}
+\begin{itemize}
+\item Kinesiology research (study of human movement and performance): 
+\begin{itemize}
+\item Top male athletes have advantages in short, quick speeds (sprint)
+\item Top female athletes have advantages in longer, endurance-based activities (long-distance)
+\item \emph{Extremely} simplified explanation!
+\end{itemize}
+\item Differences not \emph{necessarily} due to biology
+\begin{itemize}
+\item More men are exposed to sports, more resources used for training men, different cultural expectations, etc
+\end{itemize}
+\item Male advantage is lesser in longer-distance events
+\begin{itemize}
+\item Fastest 50m male swimmer is 12\% faster than fastest woman
+\item Fastest 1500m male swimmer is 9\% faster than fastest woman
+\item Gaps closing fastest for distance events
+\item Many endurance records held by women
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{Winter Olympics}
+\begin{itemize}
+\item Men and women (usually) compete separately
+\item Many male events not offered to women
+\item Events not available to women tend to be \emph{longer}, where men have \emph{less} of an advantage
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-4]{Examples}
+\begin{itemize}
+\item Luge
+\begin{itemize}
+\item Women's track: 1,201m
+\item Men's track: 1,344m
+\end{itemize}
+\item Unclear "natural" advantage for either gender
+\item Doubles luge is men only
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-5]{Cross-country}
+\begin{itemize}
+\item Women's length: 10km
+\item Men's length: 15km
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-6]{Speed skating}
+\begin{itemize}
+\item Women's longest distance: 10,000m
+\item Men's longest distance: 15,000m
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-7]{Ski jumping}
+\begin{itemize}
+\item Women's event (normal hill):
+\begin{itemize}
+\item One trial
+\item Two scored jumps
+\end{itemize}
+\item Men's event (normal hill)
+\begin{itemize}
+\item Two training sessions
+\item Qualification round
+\item One trial
+\item Two scored jumps
+\end{itemize}
+\item Women's event (large hill)
+\begin{itemize}
+\item Doesn't exist!
+\item Women hold records at many facilities
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{Alpine skiing}
+\begin{itemize}
+\item Women's downhill: 
+\begin{itemize}
+\item 2,710m with 730m drop
+\end{itemize}
+\item Men's downhill
+\begin{itemize}
+\item 2,857m with 825m drop
+\end{itemize}
+\item Distances differ much more across mountains than across genders
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-9]{Alpine skiing}
+\includegraphics[width=.9\linewidth]{./img/ski1.png}
+\end{frame}
+
+\begin{frame}[label=sec-10]{Alpine skiing}
+\includegraphics[width=.75\textwidth]{./img/ski2.png}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Justifications}
+\begin{itemize}
+\item Pierre de Coubertin (first IOC president, founder of modern Olympics):
+\end{itemize}
+\begin{quote}
+Women have but one task, that of the role of crowning the winner with garlands … in public competitions, women’s participation must be absolutely prohibited. It is indecent that spectators should be exposed to the risk of seeing the body of a women being smashed before their eyes.
+\end{quote}
+
+\begin{itemize}
+\item Gian Franco Kasper (head of International Ski Federation): Ski jumping is not "appropriate for ladies from a medical point of view."
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-12]{Goldin (2014)}
+\begin{itemize}
+\item \emph{A Pollution Theory of Discrimination: Male and Female Differences in Occupations and Earnings}
+\item Some jobs have a level of "prestige" for men
+\item Women working in the job lowers the level of prestige for men
+\begin{itemize}
+\item Prestige is "polluted" by women
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-13]{Skills and prestige}
+\begin{itemize}
+\item Jobs require a minimum level of skill in a certain characteristic (intelligence, education, strength, etc)
+\item Society confers prestige by the minimum level needed to perform the job
+\begin{itemize}
+\item Programmers have higher "prestige" than dishwashers
+\end{itemize}
+\item Individual skills not observed, employers substitute averages (statistical discrimination)
+\item Technology changes can affect the minimum skill required, but they do \emph{not} affect the level of prestige
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-14]{Equilibrium}
+\begin{itemize}
+\item Suppose men are the only workers in every field initially 
+\begin{itemize}
+\item Initial prejudice
+\end{itemize}
+\item When women enter market, only hired in jobs where the average female characteristic skill level is greater than the minimum level required
+\begin{itemize}
+\item Prestige does not change, everyone knows (average) women can do the job when they are hired
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Technology changes}
+\begin{itemize}
+\item Now suppose technology changes 
+\begin{itemize}
+\item Women more productive, more educated, etc
+\end{itemize}
+\item The average woman can succeed in more jobs (skills increase)
+\item \emph{Prestige} remains unchanged, as does \emph{perception} of women's skills
+\item Adding women to male fields suggests that the field is \emph{less prestigious} (requires lower skills), even if it is not
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Integration and segregation}
+\begin{itemize}
+\item Model predicts that integrated jobs will be those that require low skill (below female median)
+\begin{itemize}
+\item Prestige will not be affected
+\end{itemize}
+\item Qualified women above the median will not find work in high-prestige jobs (perceptions of prestige will decrease)
+\item \emph{Perceptions} of skills determine prestige
+\begin{itemize}
+\item If technology changes the minimum necessary skill to below the female median, job will remain segregated
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-17]{Feedback loops}
+\begin{itemize}
+\item Perceptions are a function of outcomes
+\item If women don't work certain jobs, can lead to the perception that they are incapable (regardless of actual skills)
+\item Example: Ski jump
+\begin{itemize}
+\item Added to Olympics for women in 2014 after lawsuits
+\item Lack of women contributes to perception that men are better at ski jump
+\item Women competing with men would decrease the perceived difficulty of ski jumping
+\item Successful women "pollute" ski jumping for men
+\item Men try to prevent qualified women from competing, fearing the perceived pollution
+\end{itemize}
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
