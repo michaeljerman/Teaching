@@ -1,0 +1,132 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: Language
+#+AUTHOR: ECON 383: Economics of Discrimination
+#+DATE: Winter 2019
+
+* Gender in language
+- Many languages are "gendered"
+- Pronouns may be male, female (or other)
+- Nouns can have gendered cases
+- Languages vary greatly on level of gendered words
+
+* Gender in English
+- English has roots in many different language families (Germanic, French)
+- Some nouns are gendered (-er or -ess nouns)
+- Gendered cases occasionally occur (boats, other vehicles)
+- Much attention paid to third-person singular pronouns (he, she)
+  - Various neutral pronouns proposed and used for hundreds of years
+  - "They" has a long history as singular third-person pronoun
+
+* In economics
+- Stevenson and Zlotnick (2018) analyze pronoun usage in economics textbooks
+- Fictional people in examples:
+  - 48% Men
+  - 35% Women
+  - 17% Neutral
+- Economists mentioned by name:
+  - 93% Men
+  - 7% Women
+
+* So what?
+- Many people believe that language can shape experience in very meaningful ways
+  - Language can undoubtedly reinforce stereotypes and shape expectations/aspirations
+  - "I can't operate on this child, he is my son!"
+- Many people believe that such concerns are overstated or irrelevant 
+  - Does the male word "murderer" /cause/ women to commit murder less frequently?
+
+* Causality
+- As economists, we are concerned with the /causal/ effect of language on economic outcomes
+- Chicken and egg: Does the default male pronoun commonly associated with doctors prevent (or discourage) female doctors, or is it simply a response to statistical differences between genders?
+- We must be worried about spurious correlation
+  - Example: Much of the Spanish speaking world is Catholic while much of the Hindi speaking world is Hindu
+    - Cultural differences might explain gender outcomes more than language
+
+* Jakiela and Ozier (2018)
+- /Gendered Language/
+- Center for Global Development working paper
+- How does language affect economic outcomes?
+
+* Methods
+- Index of frequency of gendered nouns in 4,346 languages
+  - 99% of the world's population
+- Compare differences in gender usage to female outcomes in the economy (employment gaps, attitudes)
+
+* Examples
+- Finnish and Swahili mostly ignore gender (even pronouns)
+- Spanish and Italian partition /all/ nouns as male or female
+
+* 
+[[./img/language_fig2.png]]
+
+* Cross-country differences
+- What is the correlation between a country's primary language and:
+  - female labor-force participation?
+  - gender attitudes?
+  - Schooling?
+
+* 
+[[./img/language_fig3.png]]
+
+* 
+[[./img/language_fig4.png]]
+
+
+* 
+[[./img/language_tab1.png]]
+
+
+* 
+[[./img/language_tab2.png]]
+
+
+* Within-country effects
+- Many countries have a variety of languages spoken among the population
+- Are there differences in outcomes for people within countries?
+- This allows us to control for country-level effects 
+- Many countries have little variation in LFP and education outcomes, makes it difficult to estimate
+
+* 
+[[./img/language_tab4.png]]
+
+
+* 
+[[./img/language_tab5.png]]
+
+
+* 
+[[./img/language_fig7a.png]]
+
+* 
+[[./img/language_fig7b.png]]
+
+* 
+[[./img/language_fig7c.png]]
+
+* Results
+- If the correlations described are causal, then gendered language: 
+  - responsible for keeping 125 million women out of the labor force worldwide
+  - increases primary-school completion gap by 3.72 percentage points
+
+* Related evidence
+- Ogunnaike et al (2010), Danziger and Ward (2010)
+  - Psychological studies of "implicit association" 
+  - Ask bilingual people to quickly associate certain words or names with "good" or "bad" traits
+  - Randomize language the test is given in
+  - Bilingual people more likely to have positive association to own-language concepts/names when tested in that language
+- Chen (2013)
+  - Speakers of languages that don't distinguish between present and future (i.e. German) save more for the future
+

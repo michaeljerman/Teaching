@@ -1,0 +1,214 @@
+% Created 2019-03-07 Thu 11:23
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 383: Economics of Discrimination}
+\date{Winter 2019}
+\title{Household Bargaining}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Household decisions}
+\begin{itemize}
+\item Many economic decisions happen at the household level
+\begin{itemize}
+\item How many children to have
+\item Business investment
+\item Investment in children
+\item Who does what work
+\item etc
+\end{itemize}
+\item Rarely do preferences perfectly align for all decision makers
+\item How are household decisions made?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-2]{Bargaining}
+\begin{itemize}
+\item Household members must \emph{strategically} interact in an attempt to obtain some outcome
+\begin{itemize}
+\item Interactions can be \emph{cooperative} or \emph{non-cooperative}
+\item Cooperative: outcome beneficial to each person
+\end{itemize}
+\item If no agreement is reached, then each person receives their fallback (default) outcome
+\item The likelihood of certain outcomes is determined by the value of the fallback outcomes
+\begin{itemize}
+\item Economists call this \emph{bargaining power}
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{Unequal bargaining}
+\begin{itemize}
+\item In theory, more bargaining power should lead to better outcomes for that person
+\begin{itemize}
+\item The threat of "walking away" becomes more credible
+\end{itemize}
+\item Changes in outcomes can be useful for identifying the underlying power dynamics/preferences
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-4]{Household bargaining power}
+In theory, we expect bargaining power to depend on:
+\begin{itemize}
+\item Individual income
+\begin{itemize}
+\item Household members with jobs can control distribution of resources
+\end{itemize}
+\item Social norms
+\begin{itemize}
+\item Socially "typical" outcome may be the default
+\end{itemize}
+\item Gender norms
+\begin{itemize}
+\item If no agreement on child care duties can be reached, responsibility will fall to female household members
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-5]{Example: Missing women}
+\begin{itemize}
+\item Sex balances in many places are skewed from biologically expected levels
+\begin{itemize}
+\item Europe: 50.1\% women
+\item India, China: 48.4\% women
+\end{itemize}
+\item Often women are undercounted or (more frequently) killed/abandoned at birth
+\item India and China alone have 70 million "missing" women
+\begin{itemize}
+\item Roughly the population of all adult women in the United States
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-6]{Explanations}
+\begin{itemize}
+\item Biology
+\item Female children are "normal goods"
+\item Social desirability of male/female children
+\item Different preferences for fathers/mothers
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-7]{Identification}
+\begin{itemize}
+\item We'd like to see how changes in bargaining positions
+\item Changes in income affect many things simultaneously
+\item Changes in female/male income increase bargaining, but could be caused by changes in social norms
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{}
+Nancy Qian, 2006: \emph{Missing Women and the Price of Tea in China: The Effect of Sex-Specific Earnings on Sex Imbalance}
+\begin{itemize}
+\item Quarterly Journal of Economics
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-9]{Exogenous changes in relative earnings}
+\begin{itemize}
+\item Goal is to find a "quasi-experimental" variation in male/female earnings
+\item Changes in earnings can't be related to aggregate income, changing social norms
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-10]{Tea and orchards}
+\begin{itemize}
+\item Tea is primarily picked by women in China
+\item Apples/oranges (orchard fruits) primarily picked by men
+\item We can exploit (exogenous) changes in the value of tea/orchards to study effect of relative wages
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Agricultural reform}
+\begin{itemize}
+\item Before 1978:
+\begin{itemize}
+\item Emphasis and regional quotas on grains
+\item State control, low efficiency (yields), low rural income
+\end{itemize}
+\item 1978-1980
+\begin{itemize}
+\item State control relaxed
+\item More specialization based on regional characteristics
+\item More opportunity for income
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-12]{}
+\includegraphics[width=.75\textwidth]{./img/qian_fig2b.png}
+\end{frame}
+
+\begin{frame}[label=sec-13]{}
+\includegraphics[width=.75\textwidth]{./img/qian_fig4a.png}
+\end{frame}
+
+\begin{frame}[label=sec-14]{}
+\includegraphics[width=.75\textwidth]{./img/qian_fig4b.png}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Identification}
+\begin{itemize}
+\item Changes in relative intensity of tea vs orchards causes exogenous change in relative male/female earnings
+\item Tea/orchards can't be causally related to culture (likely true)
+\item Reform itself can't be causally related to sex ratios (increase in income)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Other crops}
+\includegraphics[width=.75\textwidth]{./img/qian_fig5b.png}
+\end{frame}
+
+\begin{frame}[label=sec-17]{}
+\includegraphics[width=.75\textwidth]{./img/qian_fig6a.png}
+\end{frame}
+
+
+\begin{frame}[label=sec-18]{}
+\includegraphics[width=.75\textwidth]{./img/qian_fig6b.png}
+\end{frame}
+
+
+\begin{frame}[label=sec-19]{}
+\includegraphics[width=.75\textwidth]{./img/qian_fig6d.png}
+\end{frame}
+
+
+\begin{frame}[label=sec-20]{}
+\includegraphics[width=.75\textwidth]{./img/qian_fig7.png}
+\end{frame}
+
+\begin{frame}[label=sec-21]{}
+\includegraphics[width=.75\textwidth]{./img/qian_tab4.png}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

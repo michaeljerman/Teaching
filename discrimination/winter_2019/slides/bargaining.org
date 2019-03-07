@@ -1,0 +1,136 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: Household Bargaining
+#+AUTHOR: ECON 383: Economics of Discrimination
+#+DATE: Winter 2019
+
+* Household decisions
+- Many economic decisions happen at the household level
+  - How many children to have
+  - Business investment
+  - Investment in children
+  - Who does what work
+  - etc
+- Rarely do preferences perfectly align for all decision makers
+- How are household decisions made?
+
+* Bargaining
+- Household members must /strategically/ interact in an attempt to obtain some outcome
+  - Interactions can be /cooperative/ or /non-cooperative/
+  - Cooperative: outcome beneficial to each person
+- If no agreement is reached, then each person receives their fallback (default) outcome
+- The likelihood of certain outcomes is determined by the value of the fallback outcomes
+  - Economists call this /bargaining power/
+
+* Unequal bargaining
+- In theory, more bargaining power should lead to better outcomes for that person
+  - The threat of "walking away" becomes more credible 
+- Changes in outcomes can be useful for identifying the underlying power dynamics/preferences
+
+* Household bargaining power
+In theory, we expect bargaining power to depend on:
+- Individual income
+  - Household members with jobs can control distribution of resources
+- Social norms
+  - Socially "typical" outcome may be the default
+- Gender norms
+  - If no agreement on child care duties can be reached, responsibility will fall to female household members
+
+* Example: Missing women
+- Sex balances in many places are skewed from biologically expected levels
+  - Europe: 50.1% women
+  - India, China: 48.4% women
+- Often women are undercounted or (more frequently) killed/abandoned at birth
+- India and China alone have 70 million "missing" women
+  - Roughly the population of all adult women in the United States
+
+* Explanations
+- Biology
+- Female children are "normal goods"
+- Social desirability of male/female children
+- Different preferences for fathers/mothers
+
+* Identification
+- We'd like to see how changes in bargaining positions
+- Changes in income affect many things simultaneously
+- Changes in female/male income increase bargaining, but could be caused by changes in social norms
+
+* 
+Nancy Qian, 2006: /Missing Women and the Price of Tea in China: The Effect of Sex-Specific Earnings on Sex Imbalance/
+- Quarterly Journal of Economics 
+
+* Exogenous changes in relative earnings
+- Goal is to find a "quasi-experimental" variation in male/female earnings
+- Changes in earnings can't be related to aggregate income, changing social norms
+
+* Tea and orchards
+- Tea is primarily picked by women in China
+- Apples/oranges (orchard fruits) primarily picked by men
+- We can exploit (exogenous) changes in the value of tea/orchards to study effect of relative wages
+
+* Agricultural reform
+- Before 1978:
+  - Emphasis and regional quotas on grains
+  - State control, low efficiency (yields), low rural income
+- 1978-1980
+  - State control relaxed
+  - More specialization based on regional characteristics
+  - More opportunity for income
+
+* 
+#+attr_latex: :width .75\textwidth
+[[./img/qian_fig2b.png]]
+
+* 
+#+attr_latex: :width .75\textwidth
+[[./img/qian_fig4a.png]]
+
+* 
+#+attr_latex: :width .75\textwidth
+[[./img/qian_fig4b.png]]
+
+* Identification
+- Changes in relative intensity of tea vs orchards causes exogenous change in relative male/female earnings
+- Tea/orchards can't be causally related to culture (likely true)
+- Reform itself can't be causally related to sex ratios (increase in income)
+
+* Other crops
+#+attr_latex: :width .75\textwidth
+[[./img/qian_fig5b.png]]
+
+* 
+#+attr_latex: :width .75\textwidth
+[[./img/qian_fig6a.png]]
+
+
+* 
+#+attr_latex: :width .75\textwidth
+[[./img/qian_fig6b.png]]
+
+
+* 
+#+attr_latex: :width .75\textwidth
+[[./img/qian_fig6d.png]]
+
+
+* 
+#+attr_latex: :width .75\textwidth
+[[./img/qian_fig7.png]]
+
+* 
+#+attr_latex: :width .75\textwidth
+[[./img/qian_tab4.png]]
+
