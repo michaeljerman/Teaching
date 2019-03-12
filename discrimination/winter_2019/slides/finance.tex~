@@ -1,0 +1,215 @@
+% Created 2019-03-12 Tue 10:02
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 383: Economics of Discrimination}
+\date{Winter 2019}
+\title{Poverty and Credit}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Financial discrimination}
+\begin{itemize}
+\item Access to credit is highly correlated with race in many countries
+\item Men and women have different savings \emph{preferences} in many places
+\item What does economic theory tell us about the causes and consequences of this?
+\item What do the data say?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-2]{The consumer's problem}
+\begin{itemize}
+\item Economic models have optimizing consumers
+\item The "consumer's problem" is to maximize their lifetime utility:
+\end{itemize}
+$$\max_{\{c_t\}_{t=0}^T}~~ \sum_{t=0}^T \beta^t u(c_t)$$
+\begin{itemize}
+\item Consumers can save, borrow, invest in skills, etc to maximize well-being
+\item As $T\rightarrow \infty$, agents will end up consuming the same amount each period regardless of initial state ($t=0$)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{Initial conditions}
+\begin{itemize}
+\item Consumers with lower initial state will invest in assets, skills to increase future consumption
+\item Initial state won't matter in the limit
+\item It is theoretically difficult to generate inequality in economic models
+\begin{itemize}
+\item People need to have either:
+\begin{itemize}
+\item Different time preference
+\item Different access to financial markets
+\end{itemize}
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-4]{Optimal consumption path}
+\begin{itemize}
+\item Each period ($t$), agents must decide how much to borrow (or save) and consume
+\item When optimizing, this is determined by \emph{Euler equation}:
+\end{itemize}
+$$u'(c_t) = (1+r)\beta u'(c_{t+1})$$
+\begin{itemize}
+\item Optimizing agents \emph{smooth} their consumption
+\item Changes in (temporary) income will not affect consumption, simply save or borrow in response
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-5]{Poverty and savings}
+\begin{itemize}
+\item Many people who live in poverty lack access to formal savings instruments (banks, stocks, etc)
+\item Why is this the case? (Supply or demand?)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-6]{Savings behavior}
+\begin{itemize}
+\item We observe people living in poverty engaging in savings behavior
+\item Use extra income to buy bricks, make home larger (value is stored in home)
+\item ROSCA (rotating savings and credit associations)
+\begin{itemize}
+\item Everyone puts money in a common pot every month
+\item Each month one person (rotating) gets the entire pot
+\end{itemize}
+\item Common for people to belong to multiple ROSCA, other credit groups
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-7]{Supply side?}
+\begin{itemize}
+\item Banks incur fixed costs with each new bank account (paperwork, regulatory overhead, etc)
+\item This is why many banks require minimum balances or charge a fee
+\item Fees can be much higher than balances that poor would like to save (income <\$2/day)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{Dupas and Robinson}
+\begin{itemize}
+\item RCT: Give rural Kenyans access to savings technologies (i.e. bank accounts)
+\item Most women use the accounts, most men do not
+\item Saving instrument allowed them to invest more in businesses, purchase more food for family
+\item Few people used account after a year
+\item Poor don't seem to take advantage of better savings opportunities when they become available!
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-9]{Example}
+\begin{itemize}
+\item Banerjee and Duflo: Fruit vendors in Chennai, India borrow \textasciitilde{}\$50.00 each day for inventory, pay 4.69\% interest \emph{per day}
+\item Vendors also drink many cups of tea per day (\textasciitilde{}\$0.10)
+\item Drinking 2 fewer cups for three days would mean they are debt free in 90 days
+\item Being debt-free would save them \$2.00 per day
+\item Why?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-10]{Example}
+\begin{itemize}
+\item Duflo, Kremer, and Robinson: Farmers in western Kenya can invest in fertilizer, greatly increasing yields (and therefore profit)
+\item RCT: some farmers given fertilizer for free for a season, see yields increase
+\item Next year, 90\% go back to not using fertilizer!
+\item Farmers report that they don't have enough savings when it becomes time to buy fertilizer again
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Behavioral economics of saving and spending}
+\begin{itemize}
+\item People show \emph{time inconsistency} in their behavior
+\item Examples:
+\begin{itemize}
+\item Pressing "snooze" too many times on the alarm
+\item Asking someone to take a bag of chips away from you
+\item Limiting the amount of cash you take out from the ATM
+\item Casinos using chips instead of dollars (Disney dollars, gift cards, etc)
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-12]{Savings as a commitment device}
+\begin{itemize}
+\item Savings accounts allow you to bargain against your "future self"
+\item Putting money in an account is like "taking away the bag of chips"
+\item Offering people in poverty commitment devices (bank accounts that enforce self-imposed limits for withdraw or dates)  can increase savings considerably
+\item Savings increase for people who are simply offered account, regardless if they use it!
+\item With formal instruments, easy to take away the chips. Harder if you have to make the decision every day
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-13]{Example}
+\begin{itemize}
+\item Duflo, Kremer, and Robinson: Kenyan farmers offered chance to buy fertilizer immediately after previous year's harvest
+\item Now 50\% of farmers use fertilizer the next year
+\item Giving them the opportunity to buy in advance more effective than giving it to them for free!
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-14]{Arrow-Debreu economies}
+\begin{itemize}
+\item In the Arrow-Debreu model, agents face risk and uncertainty
+\item \emph{States} occur with certain probabilities
+\item "Bad" states mean less income, "good" states mean more income
+\item Uncertainty can be aggregate (macroeconomic) or idiosyncratic (only affects individuals)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-15]{State-contingent claims}
+\begin{itemize}
+\item Arrow-Debreu agents can trade \emph{state-contingent claims} with one another
+\begin{itemize}
+\item "If I get good state and you get a bad state, I agree to pay you if you do the same for me"
+\end{itemize}
+\item Optimizing agents choose to fully insure against bad states (recall Euler equation)
+\item Idiosyncratic risk does not affect agents, only affected by aggregate risk
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Poor vs rich state-contingent claims}
+\begin{itemize}
+\item Rich people have many formal instruments to insure against idiosyncratic risk (unemployment insurance, health insurance, car insurance, savings accounts, social security, tax deductions, etc)
+\item Poor are also very good at insuring against risk, but lack access to formal instruments
+\item Risk-pools are smaller -- aggregate risk is greater
+\item Farmers can't buy fertilizer because expenses "come up": neighbor gets sick, you help them out
+\item Having money tied up in commitment device changes "on-hand" cash, changes "contracts" with family/neighbors
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-17]{Policy}
+\begin{itemize}
+\item Formal credit opportunities make it less costly (economically and psychologically) to insure against idiosyncratic risk
+\item Access to developed financial systems allows risk to be spread more broadly, diminishing aggregate risk
+\begin{itemize}
+\item Bad harvests affect Kenyan farmers much more severely than Iowan farmers
+\end{itemize}
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
