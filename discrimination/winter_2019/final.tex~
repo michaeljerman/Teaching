@@ -1,0 +1,56 @@
+% Created 2019-03-15 Fri 15:15
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\author{ECON 383}
+\date{Due Friday, 3/22 at 5:00PM}
+\title{Final Exam}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+\textbf{Instructions:} Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers either on paper to my office (Bexell 342) or through Canvas (your answers may be either typed or hand-written). There are four question, worth 25 points each (for a total of 100 points). Each (sub)question can be sufficiently answered in one or two paragraphs. \textbf{The exam is due on Friday, March 22 at 5:00PM.}
+
+\begin{enumerate}
+\item \textbf{Goldin's Pollution Model of Discrimination} (25 points) The sport of Archery was featured at the 2016 Olympic games in Rio de Janeiro, Brazil. The event is segregated by gender, with women competing for one set of medals and men competing for a separate set of medals. Medals are determined by a head-to-head tournament, but before the tournament begins all of the archers compete in a "ranking round" where they are simply trying to earn the highest score possible. Both the male and female competitors shoot 72 arrows from a distance of 70 meters, which allows us to directly compare the results of the top female archers with the top male archers. Despite the fact that many more men are involved in competitive archery worldwide, 12 of the 64 women who competed in the event scored higher than the lowest male score, and 3 women had scores that would have placed them in the top half of the male field had they competed with the men. This suggests that many of the top female archers possess skills comparable to those of the top male archers. \\ Use Claudia Goldin's pollution model of discrimination to explain why the Olympics segregates male and female archers despite the fact that female archers may be able to compete at the same level as men.
+
+\item \textbf{Identification} (25 points) This question is based on the paper \emph{Do Firms Respond to Gender Pay Gap Transparency?} by Bennedsen, Simintzi, Tsoutsoura, and Wolfenzon. The paper is available on Canvas. 
+\begin{enumerate}
+\item (5 points) Explain the main research question that this paper attempts to answer.
+\item (5 points) What are the main results that the authors find?
+\item (5 points) Explain what is meant by the term "identification assumption." \emph{Note that this question is asking for the general definition of the term, not the specific identification assumption used in this paper (see the next part of this question).}
+\item (10 points) How did the authors identify the causal effect in question? What are the specific identification assumptions used in this paper?
+\end{enumerate}
+
+\item \textbf{Contraception and Economic Development} (25 points) The paper \emph{Contraception as Development} (discussed in class and available on Canvas) finds that the availability of contraception decreases overall fertility (the number of children born) and the increases the age at which the average woman has her first child. 
+\begin{enumerate}
+\item (10 points) Provide a possible explanation as to why increased availability of contraception may \textbf{not} cause a decrease in fertility. \emph{Hint: A diagram may be useful to answer this question (though not necessary).}
+\item (15 points) According to Table 6 in the paper, women who had access to family planning services through the PROFAMILIA program before the age of 24 had more education and were more likely to work in the formal sector than women who did not have access to family planning (on average). How does access to contraception (or family planning more generally) explain these results? In other words, what is a causal mechanism that explains this link?
+\end{enumerate}
+
+\item \textbf{Finance and Credit} (25 points) 
+\begin{enumerate}
+\item (10 points) In an Arrow-Debreu model of the economy, rational agents are able to fully insure themselves against idiosyncratic risk. Any unexpected negative event will have no impact on a person will have no negative impact on their economic well-being because the insurance (or neighbors and community) have compensate them for their losses, with the understanding that they will return the favor to other members of the community. \\ Suppose everyone in the world behaves like rational Arrow-Debreu agents. Explain how having access to formal credit markets (banks, insurance companies) can improve economic outcomes even if everyone is fully rational.
+\item (15 points) In the real world, we often observe people who experience poverty engaging in behavior that might be considered irrational. For instance, many people utilize short-term loans with extremely high interest rates even though they can live debt-free by forgoing "frivolous" consumption for a short period of time. Explain how poverty might \emph{cause} people to engage in this irrational behavior. Do we have any evidence that supports this causal explanation?
+\end{enumerate}
+\end{enumerate}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
