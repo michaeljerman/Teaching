@@ -1,0 +1,226 @@
+\documentclass[12pt]{article}
+
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{times}
+\usepackage[backend=bibtex, natbib=true, style=authoryear]{biblatex}
+\addbibresource{templatebib.bib}
+\usepackage{url}
+\usepackage{float}
+\usepackage[nottoc, notlof]{tocbibind}
+\usepackage{graphicx}
+\usepackage{ctable}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{threeparttable}
+%\usepackage{subfigure}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumerate}
+\usepackage{setspace}
+\usepackage{epigraph}
+\usepackage{appendix}
+\usepackage{etoolbox}
+\usepackage{bm} %use \boldsymbol{} for greek bold
+\usepackage{mathrsfs} %$\mathscr{L}$ or B for script letters
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+\usepackage{chngcntr}
+\usepackage{framed}
+
+\newcommand{\diff}{\mbox{Diff}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathcal{P}}
+\newcommand{\e}{\varepsilon}
+\newcommand{\av}{\mbox{Av}}
+\renewcommand{\l}{\lim_{n\rightarrow\infty}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bS}{\mathbf{\Sigma}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bM}{\mathbf{M}}
+\renewcommand{\wp}{\succeq}
+\renewcommand{\sp}{\succ}
+\newcommand{\wlp}{\preceq}
+\newcommand{\slp}{\prec}
+\newcommand{\ind}{\sim}
+\newcommand{\B}{\mathscr{B}}
+\renewcommand{\L}{\mathscr{L}}
+\newcommand{\der}[2]{\ensuremath{\dfrac{\partial #1}{\partial 
+#2}}}
+\renewcommand{\a}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\anum}[1]{\begin{align}#1\end{align}}
+
+
+
+%\bibpunct{(}{)}{;}{a}{,}{,}
+
+
+\frenchspacing
+
+%\doublespace
+
+% \setcounter{secnumdepth}{0}
+
+% \renewcommand*\thechapter{\Roman{chapter}}
+% \renewcommand*\thepart{\Roman{part}}
+% %\renewcommand*\thesection{\arabic{section}.}
+% \renewcommand*\thesubsection{\Alph{subsection}.}
+% \renewcommand*\thesubsubsection{\roman{subsubsection}}
+% \renewcommand*\theparagraph{\thesubsubsection}
+% \renewcommand*\thesubparagraph{\thesubsubsection}
+% %\renewcommand*\subsection{\thesection.}
+% %\renewcommand*\subsubsection{\thesubsection.}
+% %\renewcommand*\paragraph{\thesubsubsection.}
+% %\renewcommand*\subparagraph{\theparagraph.}
+
+% \setcounter{tocdepth}{1}
+
+
+
+
+\usepackage[parfill]{parskip}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\textsc{Economics 420 \\ Game Theory \\ Oregon State University \\ Spring 2019}}
+\end{center}
+
+\bigskip
+
+\begin{center} 
+  Bexell Hall, Room 207, Corvallis \\
+  MW 8:00-9:50am (4 Credits)
+\end{center}
+
+\bigskip
+
+\hrule
+\begin{center} \textbf{Instructor:} Michael Jerman \end{center}
+\begin{minipage}[t]{.49\textwidth}
+\begin{tabular}{ll}
+    \multicolumn{2}{l}{\underline{Contact Information:}} \\
+    Office: & Bexell 342 \\
+    Email: & michael.jerman@oregonstate.edu
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{.49\textwidth}
+\hfill
+\begin{tabular}{lr}
+  \multicolumn{2}{l}{\underline{Office Hours:}} \\
+  M/W & 11:00am-1:00pm \\
+  T/Th & By appoinment \\
+\end{tabular}
+\end{minipage}
+\hrule
+
+\paragraph{Course Description:} Throughout much of the history of economics the discipline focused on matters of decision theory. What
+goods and services should consumers buy to maximize their utility subject to their budget constraints? What
+products should firms make, how should they make them, and how many should they make?
+
+In the mid-twentieth century it became clear that many economic decisions had strategic dimensions: That is,
+outcomes depended not only on the choices of agents, but on the choices of other agents as well. This
+requires all of the involved agents (or players) to think about what their counterparts care about, predict what
+they are going to do, and respond accordingly. Game theory is the study of these interactions
+
+\paragraph{Learning Outcomes:} Upon completion of the course, students will:
+\begin{itemize}
+\item Gain knowledge of the fundamental principles of game theory
+\item Become familiar with basic classes of games
+\item Apply mathematical skills to solve for equilibrium
+  \item Recognize real-world applications and limitations of game theory
+\end{itemize}
+
+\paragraph{Prerequisites:} The prerequisite for this course is ECON 311 or ECON 411 (intermediate micro).
+
+\paragraph{Textbook:} There is no required textbook for this course. We will make periodic references to the textbook \textit{Games of Strategy} by Avinash Dixit, Susan Skeath, and David Reiley. The book is available through course reserves, but all required material will be made available on Canvas.
+
+\paragraph{Canvas:} All announcements, assignments, and grades will be will be posted on Canvas (canvas.oregonstate.edu). This is the official website for the course, and you will be responsible for any and all information that is posted there. Therefore if you have any difficulties accessing Canvas it is imperative that you resolve them as quickly as possible by contacting the Canvas support at canvas@oregonstate.edu.
+
+\paragraph{Attendance:} Participation in periodic in-class exercises will be recorded and may account for up 10\% extra credit.
+
+\paragraph{Homework:} There will be four homework assignments throughout the term. The homework will be graded primarily on completion and effort. No late assignments will be accepted. You are encouraged to work in together in groups, but each person must submit their own assignment. 
+
+\paragraph{Exams:} There will be one midterm examination and one comprehensive final examination. The midterm will be held in class on Wednesday, May 1 (week 5). The final exam is \textbf{tentatively} scheduled for Tuesday, June 11 at 9:30am (\textit{note that this date and time may be subject to change}). A non-graphing calculator is permitted for each exam. 
+
+No makeup exams will be given. If the midterm is missed due to a \textit{documented} emergency, the weight of the exam will be placed on final. An documented emergency that causes you to miss the final will result in an incomplete for the course. Missing any exam for a reason other than a documented emergency will result in a score of zero.
+
+\paragraph{Grades:} Your grade will be calculated based on the following weights:
+
+\begin{center}
+  \begin{tabular}{rl}
+    Homework: & 30\% \\
+    Midterm: & 30\% \\  
+    Final: & 40\%
+\end{tabular}
+\end{center}
+
+The \textit{minimum} letter grade that you will receive based on your weighted total of points earned is given below:
+
+\begin{center}
+\begin{tabular}{ccccccccccc}
+    A & A- & B+ & B & B- & C+ & C & C- & D+ & D & D- \\
+    93 & 90 & 87 & 83 & 80 & 77 & 73 & 70 & 67 & 63 & 60
+\end{tabular}
+\end{center}
+
+\paragraph{Statement Regarding Students with Disabilities:} Accommodations for students with disabilities are determined and approved by Disability Access Services (DAS). If you, as a student, believe you are eligible for accommodations but have not obtained approval please contact DAS immediately at 541-737-4098 or at http://ds.oregonstate.edu. DAS notifies students and faculty members of approved academic accommodations and coordinates implementation of those accommodations. While not required, students and faculty members are encouraged to discuss details of the implementation of individual accommodations.
+
+\paragraph{Student Conduct:} You are expected to adhere to the university's Code of Student Conduct, which is available at the following website:
+
+\begin{center}\footnotesize{\url{http://studentlife.oregonstate.edu/sites/studentlife.oregonstate.edu/files/code_of_student_conduct.pdf}}\end{center}
+
+At a minimum, any incidence of academic misconduct (as defined by the above code) will result in a grade of ``F'' for the course.
+
+\bigskip
+
+\hrule
+
+\bigskip
+
+\begin{center}
+
+  
+\textbf{Tentative Schedule} 
+
+\begin{tabular}{|r|c|c|}
+  \hline
+  & Reading & Assignments \\
+  \hline
+  \multirow{1}{*}{Week 1} & Chapters 1 \& 2 & \\
+  \hline
+  \multirow{1}{*}{Week 2} & Chapter 3 & \\
+  \hline
+  \multirow{1}{*}{Week 3} & Chapter 4 & Homework 1 due, Wednesday April 17\\
+  \hline
+  \multirow{1}{*}{Week 4} & Chapters 5 \& 6 & \\
+  \hline
+  \multirow{2}{*}{Week 5} & Chapter 7 & \textbf{Midterm, Wednesday May 1} \\
+  & & Homework 2 due, Monday April 30 \\
+  \hline
+  \multirow{1}{*}{Week 6} & Chapter 7 & \\
+  \hline
+  \multirow{1}{*}{Week 7} & Chapter 8 & Homework 3 due, Wednesday May 15 \\
+  \hline
+  \multirow{1}{*}{Week 8} & Chapter 9 \& 11 &\\
+  \hline
+  \multirow{1}{*}{Week 9} & Chapter 11 & \\
+  \hline
+  \multirow{1}{*}{Week 10} & Catch-up and review & Homework 4 due, Wednesday June 5 \\
+  \hline
+
+  \multicolumn{3}{|c|}{\textbf{Final Exam: Tuesday, June 11 at 9:30am}}\\
+  \hline
+		
+\end{tabular}
+	
+\end{center}
+
+
+%\printbibliography[title={\normalsize References}]
+\end{document}
