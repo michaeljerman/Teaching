@@ -1,23 +1,21 @@
-% Created 2018-04-09 Mon 07:30
-% Intended LaTeX compiler: pdflatex
+% Created 2019-04-03 Wed 07:42
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usetheme{Boadilla}
-\author{ECON 420: Game Theory}
-\date{Spring 2018}
-\title{Thinking about Games}
+\tolerance=1000
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -25,27 +23,20 @@
 \setbeamertemplate{navigation symbols}{}
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 420: Game Theory}
+\date{Spring 2019}
+\title{Thinking about Games}
 \hypersetup{
- pdfauthor={ECON 420: Game Theory},
- pdftitle={Thinking about Games},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
-\begin{frame}[label={sec:org55aeca8}]{}
-\alert{Reading}
-\begin{itemize}
-\item This week: Chapters 1 and 2
-\item Next week: Chapter 3
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:orgb92391a}]{}
-\alert{Nim}
+\begin{frame}[label=sec-1]{Nim}
 \begin{itemize}
 \item Today we'll play an alternative version of nim
 \item One row of 20 lines
@@ -55,14 +46,7 @@
 $$|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|$$
 \end{frame}
 
-\begin{frame}[label={sec:org38694a4}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/nim.png}
-\end{center}
-\end{frame}
-
-\begin{frame}[label={sec:org62a0610}]{}
-\alert{Decisions vs games}
+\begin{frame}[label=sec-2]{Decisions vs games}
 \begin{itemize}
 \item \emph{Decisions} are choices that can be made "without concern for reaction or response from others"
 \item \emph{Strategic games} (or just \emph{games}) are choices that occur among "mutually aware players"
@@ -72,8 +56,7 @@ $$|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org23550cf}]{}
-\alert{Classifying games}
+\begin{frame}[label=sec-3]{Classifying games}
 \begin{itemize}
 \item Games can be:
 \begin{itemize}
@@ -89,8 +72,7 @@ $$|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org8323f25}]{}
-\alert{Sequential vs simultaneous games}
+\begin{frame}[label=sec-4]{Sequential vs simultaneous games}
 \begin{itemize}
 \item Sequential games
 \begin{itemize}
@@ -105,68 +87,18 @@ $$|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org10a9723}]{}
-\alert{Nim}
+\begin{frame}[label=sec-5]{Sequential or simultaneous?}
 \begin{itemize}
-\item Sequential or simultaneous?
-\end{itemize}
-\begin{itemize}
-\item \emph{sequential}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org0346660}]{}
-\alert{Rock, paper, scissors}
-\begin{itemize}
-\item Sequential or simultaneous?
-\end{itemize}
-\begin{itemize}
-\item \emph{simultaneous}
+\item Nim
+\item Rock, paper, scissors
+\item Chess
+\item A single play in American football
+\item A soccer penalty kick
+\item Registering for classes
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org3901ce5}]{}
-\alert{Chess}
-\begin{itemize}
-\item Sequential or simultaneous?
-\end{itemize}
-\begin{itemize}
-\item \emph{sequential}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org3090fea}]{}
-\alert{A single play in American football}
-\begin{itemize}
-\item Sequential or simultaneous?
-\end{itemize}
-\begin{itemize}
-\item \emph{simultaneous}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:orgcd5b1ce}]{}
-\alert{A soccer penalty kick}
-\begin{itemize}
-\item Sequential or simultaneous?
-\end{itemize}
-\begin{itemize}
-\item \emph{simultaneous}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:orgb6ead02}]{}
-\alert{Registering for classes}
-\begin{itemize}
-\item Sequential or simultaneous?
-\end{itemize}
-\begin{itemize}
-\item ?
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org2851c79}]{}
-\alert{Constant-sum vs non-constant-sum games}
+\begin{frame}[label=sec-6]{Constant-sum vs non-constant-sum games}
 \begin{itemize}
 \item Constant sum
 \begin{itemize}
@@ -185,70 +117,28 @@ $$|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org1b0a14b}]{}
-\alert{Nim}
+\begin{frame}[label=sec-7]{Constant or non-constant sum?}
 \begin{itemize}
-\item Constant or non-constant sum?
-\end{itemize}
-\begin{itemize}
-\item \emph{constant (zero)}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:orgf53e0fe}]{}
-\alert{Rock, paper, scissors}
-\begin{itemize}
-\item Constant or non-constant sum?
-\end{itemize}
-\begin{itemize}
-\item \emph{constant (zero)}
+\item Nim
+\item Rock, paper, scissors
+\item Splitting the last piece of cake with someone
+\item Chicken (stay straight or swerve)
+\item International trade
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgf6f6f64}]{}
-\alert{Splitting the last piece of cake with someone}
-\begin{itemize}
-\item Constant or non-constant sum?
-\end{itemize}
-\begin{itemize}
-\item \emph{constant (not zero)}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:orgdd2318f}]{}
-\alert{Chicken (stay straight or swerve)}
-\begin{itemize}
-\item Constant or non-constant sum?
-\end{itemize}
-\begin{itemize}
-\item \emph{non-constant}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:orgc0cceed}]{}
-\alert{International trade}
-\begin{itemize}
-\item Constant or non-constant sum?
-\end{itemize}
-\begin{itemize}
-\item \emph{non-constant}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org6d18d46}]{}
-\alert{Example}
+\begin{frame}[label=sec-8]{Example}
 \begin{itemize}
 \item All-pay auction
 \begin{itemize}
-\item You will bid to receive a \$5 bill
+\item You will bid to receive a \$1 bill
 \item You have to pay me your highest bid \emph{regardless if you win or lose the auction}
-\item Everyone who bids has to pay, but only one person will win the \$5
+\item Everyone who bids has to pay, but only one person will win the \$1
 \end{itemize}
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org4bf111d}]{}
-\alert{Constant-sum games}
+\begin{frame}[label=sec-9]{Constant-sum games}
 \begin{itemize}
 \item Constant-sum games can be either:
 \begin{itemize}
@@ -263,8 +153,7 @@ $$|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgd2888e1}]{}
-\alert{Single-stage and repeated games}
+\begin{frame}[label=sec-10]{Single-stage and repeated games}
 \begin{itemize}
 \item Single-stage games are played (against some particular opponents) and never again
 \item Repeated games are played over and over
@@ -275,48 +164,16 @@ $$|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgec5dd6d}]{}
-\alert{Golden Balls (split or steal)}
+\begin{frame}[label=sec-11]{Single-stage or repeated?}
 \begin{itemize}
-\item Single-stage or repeated?
-\end{itemize}
-\begin{itemize}
-\item \emph{single-stage}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org28e9f92}]{}
-\alert{"Battle of wits" (poison cups)}
-\begin{itemize}
-\item Single-stage or repeated?
-\end{itemize}
-\begin{itemize}
-\item \emph{single-stage}
+\item Golden Balls (split or steal)
+\item "Battle of wits" (poison cups)
+\item A baseball plate appearance (pitcher vs batter)
+\item OPEC oil production
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgd3f0417}]{}
-\alert{A baseball plate appearance (pitcher vs batter)}
-\begin{itemize}
-\item Single-stage or repeated?
-\end{itemize}
-\begin{itemize}
-\item \emph{repeated}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:orgf7c0ab7}]{}
-\alert{OPEC oil production}
-\begin{itemize}
-\item Single-stage or repeated?
-\end{itemize}
-\begin{itemize}
-\item \emph{repeated}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org5d4ba61}]{}
-\alert{Perfect and imperfect information}
+\begin{frame}[label=sec-12]{Perfect and imperfect information}
 \begin{itemize}
 \item Perfect information
 \begin{itemize}
@@ -331,96 +188,33 @@ $$|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgc1ba695}]{}
-\alert{Nim}
+\begin{frame}[label=sec-13]{Perfect or imperfect information?}
 \begin{itemize}
-\item Perfect or imperfect information?
-\end{itemize}
-\begin{itemize}
-\item \emph{perfect information}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org73cba13}]{}
-\alert{Chess}
-\begin{itemize}
-\item Perfect or imperfect information?
-\end{itemize}
-\begin{itemize}
-\item \emph{perfect information}
+\item Nim
+\item Chess
+\item Vacation planning
+\item Applying for jobs
+\item Poker
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org47d3419}]{}
-\alert{Vacation planning}
-\begin{itemize}
-\item Perfect of imperfect information?
-\end{itemize}
-\begin{itemize}
-\item \emph{imperfect information (external uncertainty)}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org75cca11}]{}
-\alert{Applying for jobs}
-\begin{itemize}
-\item Perfect of imperfect information?
-\end{itemize}
-\begin{itemize}
-\item \emph{imperfect information (strategic uncertainty)}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org0c1762e}]{}
-\alert{Poker}
-\begin{itemize}
-\item Perfect of imperfect information?
-\end{itemize}
-\begin{itemize}
-\item \emph{imperfect information (strategic uncertainty)}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org23e400d}]{}
-\alert{Fixed and manipulable rules}
+\begin{frame}[label=sec-14]{Fixed and manipulable rules}
 \begin{itemize}
 \item Fixed rules can't be altered by players
 \item The choices available to each player are constant and known
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org3a89bc3}]{}
-\alert{Nim}
+\begin{frame}[label=sec-15]{Fixed or manipulable rules?}
 \begin{itemize}
-\item Fixed or manipulable rules?
-\end{itemize}
-\begin{itemize}
-\item \emph{fixed}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org8e32bb2}]{}
-\alert{Political campaigns}
-\begin{itemize}
-\item Fixed or manipulable rules?
-\end{itemize}
-\begin{itemize}
-\item \emph{manipulable}
+\item Nim
+\item Battle of wits
+\item Political campaigns
+\item Advertising
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org0c8c5a4}]{}
-\alert{Advertising}
-\begin{itemize}
-\item Fixed or manipulable rules?
-\end{itemize}
-\begin{itemize}
-\item \emph{manipulable}
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org33bb7bb}]{}
-\alert{Defining a game}
+\begin{frame}[label=sec-16]{Defining a game}
 \begin{itemize}
 \item A strategic game must contain three elements:
 \begin{enumerate}
@@ -432,8 +226,7 @@ $$|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgf88eeac}]{}
-\alert{Players}
+\begin{frame}[label=sec-17]{Players}
 \begin{itemize}
 \item The participants in the game who make choices
 \item Humans, firms, "nature", etc
@@ -453,13 +246,11 @@ $$|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|~|$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgd02ed5f}]{}
-\alert{Example}
+\begin{frame}[label=sec-18]{Example}
 Who are the players in a game of poker?
 \end{frame}
 
-\begin{frame}[label={sec:orgfeb9240}]{}
-\alert{Strategies}
+\begin{frame}[label=sec-19]{Strategies}
 \begin{itemize}
 \item The set of choices available to the player
 \item A complete strategy is a "map" (set of instructions) on how to play a game given any possible set of choices from the other players
@@ -468,20 +259,19 @@ Who are the players in a game of poker?
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgc04826c}]{}
-\alert{Payoffs}
+\begin{frame}[label=sec-20]{Payoffs}
 \begin{itemize}
 \item The outcomes of the game
 \item Can be profits, utility, money, wins and losses, etc
 \item In this class we will assume that higher payoffs are more desirable
 \item We will often need to calculate \emph{expected payoffs} if there is some randomness or uncertainty (imperfect information)
 \begin{itemize}
-\item For any possible outcome \(i\) with payoff \(\pi_i\), expected payoffs are \(\sum_i p_i \pi_i\), where \(p_i\) is the probability of \(i\) occurring
+\item For any possible outcome $i$ with payoff $\pi_i$, expected payoffs are $\sum_i p_i \pi_i$, where $p_i$ is the probability of $i$ occurring
 \end{itemize}
 \end{itemize}
 \end{frame}
-\begin{frame}[label={sec:org8b9cfda}]{}
-\alert{Examples}
+
+\begin{frame}[label=sec-21]{Examples}
 \begin{enumerate}
 \item Suppose I flip a coin
 \begin{itemize}
@@ -497,8 +287,7 @@ Who are the players in a game of poker?
 \end{enumerate}
 \end{frame}
 
-\begin{frame}[label={sec:org99774bb}]{}
-\alert{Equilibrium}
+\begin{frame}[label=sec-22]{Equilibrium}
 \begin{itemize}
 \item The outcome where nobody can do better by \emph{unilaterally} changing their strategy
 \item At equilibrium, nobody can say "I wish I had done that differently"
@@ -508,29 +297,32 @@ Who are the players in a game of poker?
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org7464fad}]{}
-\alert{One half the average game}
-What is an equilibrium of this game?
+\begin{frame}[label=sec-23]{One half the average game}
 \begin{itemize}
-\item Everyone picks 0
+\item What is an equilibrium of this game?
+\item Is it unique?
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org675636b}]{}
-\alert{Extra-credit game (choosing points)}
-What is an equilibrium of this game?
+\begin{frame}[label=sec-24]{Extra-credit game (choosing points)}
 \begin{itemize}
-\item Everyone chooses 1 point
-\item Any other equilibria?
+\item What is an equilibrium of this game?
+\item Is it unique?
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org345a1d1}]{}
-\alert{Guess the average}
+\begin{frame}[label=sec-25]{Extra credit game, part 2}
 \begin{itemize}
-\item Everyone write down a number between 0 and 100
-\item The winning number is the average number guessed
-\item Trade papers after writing down your number
+\item Get a blank sheet of paper and write your full name at the top
+\item You will choose to get either 2 points or 10 points extra credit on your first homework assignment
+\begin{itemize}
+\item If 2 or fewer people choose 10 points, everyone will get their chosen number of points
+\item If more than 2 people choose 10 points, \emph{nobody} gets any points
+\end{itemize}
+\item You can communicate with each other if you'd like (be respectful!)
+\item I will not reveal the choices (but you can reveal your own\ldots{})
+\item Bring your paper to the front when you've decided
 \end{itemize}
 \end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}

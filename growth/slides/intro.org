@@ -28,7 +28,7 @@
 
 * Prerequisites
 - Econ 311 (intermediate micro)
-- Econ 320 (intermediate macro)
+- Econ 315 (intermediate macro)
 
 * Textbook
 - Not required!

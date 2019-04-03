@@ -1,4 +1,4 @@
-% Created 2019-04-01 Mon 10:39
+% Created 2019-04-01 Mon 10:40
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -298,7 +298,7 @@ Friday, June 14 & Final project due\\
 \item The US shows remarkably constant growth historically
 \item In general, it is not the case that countries have constant growth
 \item The "rule of 72" shows how small differences in growth can translate into vastly different living standards
-\item Since 1870, US grew at an average of 1$_{\text{8}}$\%, UK by 1$_{\text{5}}$\%
+\item Since 1870, US grew at an average of 1.8\%, UK by 1.5\%
 \item UK was 31\% richer in 1870, 19\% poorer today (per capita)
 \end{itemize}
 \end{frame}
