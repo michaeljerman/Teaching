@@ -16,34 +16,34 @@
 
 #+TITLE: Population and Growth
 #+AUTHOR: ECON 499: Economic Growth and Development
-#+DATE: Spring 2018 
+#+DATE: Spring 2019 
 
-* 
-*Announcements*
-- Reading
-  - Chapters 4 
-- Meet here on Thursday (no lab)
-- Homework due on Thursday (uploaded to Canvas)
-  - Expect technological "hiccups"
+* Announcements
+- Meet in Bexell 120 on Wednesdays from now on (computer lab)
+- Homework due Wednesday , 4/17
+  - Expect technological "hiccups" when uploading
+- Download and install RStudio on your personal computer (https://www.rstudio.com)
+  - Also available on Citrix (https://apps.oregonstate.edu)
+  - Take a few minutes to play around and get acquainted with the basics
+  - Lots of great resources online (https://www.rstudio.com/online-learning/)
+- Use your own IDE/editor (or language) if you'd like
+  - Class time is reserved for R and RStudio only
 
-* 
-*Population and growth*
+
+* Population and growth
 - More people means more mouths to feed
 - More people also means more workers
 - How does production per capita respond to population growth?
 
 * 
-#+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/4.1.png]]
+[[./img/4_1.png]]
 
 * 
-#+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/4.2.png]]
+[[./img/4_2.png]]
 
-* 
-*Malthusian model*
+* Malthusian model
 - Thomas Malthus (1766-1834)
 - Productive resources are /scarce/, sometimes finite (land)
 - As population increases, land per person decreases, making people worse off
@@ -52,19 +52,16 @@
 - Malthus's solution: "Moral restraint"
 
 * Breakdown of the Malthusian Model 
-#+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/4.6.png]]
+[[./img/4_6.png]]
 
-* 	
-*Explaining population growth*
+* Explaining population growth
 - Solow model predicts that increased population growth can decrease income through capital dilution
 - Population growth in Solow model is /exogenous/, determined outside the model
 - Population growth usually modeled as /demographic transition/
 - Developing countries go through mortality and fertility transitions as they develop
 
-* 
-*Mortality transition*
+* Mortality transition
 - Life expectancy at birth: number of years a newborn baby in a given year will live on average
 - Most countries have seen life expectancy increase over last few centuries, beginning with developed countries
 - Three factors:
@@ -73,17 +70,14 @@
   3. Medical technology
 
 * 
-#+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/4.8.png]]
+[[./img/4_8.png]]
 
 * 
-#+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/4.9.png]]
+[[./img/4_9.png]]
 
-* 
-*Fertility transition*
+* Fertility transition
 - Total fertility rate: number of children the each woman would have if she lived through child-bearing age
 - Fertility rates decreased rapidly in developed world
 - Decreasing in developing world, but still higher than developed world
@@ -93,13 +87,11 @@
   3. Income and substitution effects
   4. Quantity/quality tradeoff
 
-* 	
-#+attr_html: :height 625 
+* US Fertility Rate	
 #+attr_latex: :width .75\textwidth 
-[[./img/4.10.png]]
+[[./img/4_10.png]]
 
-* 
-*Contraception*
+* Contraception
 - Fertility rates began declining in developed world long before contraception was widely available
 - Fertility in developing world decreasing contemporaneously with contraception
 - Micro studies:
@@ -107,21 +99,18 @@
   - Decreases unwanted pregnancies
   - Increases female "bargaining power", agency
 
-* 
-*Mortality reduction*
+* Mortality reduction
 - Perhaps parents don't care about the number of children, but rather the number that survive to adulthood
 - If mortality rates are high, parents will want more children to ensure more adult children
 - Declining mortality rates will mean fewer children, effects likely delayed
 
-* 
-*Income and substitution effects*
+* Income and substitution effects
 - Rising income means people can afford more of everything, including children (income effect)
 - Rising income means the opportunity cost of children is higher (substitution effect)
 - If substitution effect dominates, people want fewer children as income rises
 - In developing countries, female wages generally rise faster than male, substitution effect higher for women
 
-* 
-*Quantity/quality*
+* Quantity/quality
 - Development increases opportunities for children
 - Parents may invest more in children's education, knowing payoffs are higher
 - This leaves less resources for other children
@@ -134,51 +123,43 @@
 - Falling mortality rates give rise to increasing population until fertility declines as well
 
 * 
-#+attr_html: :height 625 
-#+attr_latex: :width .75\textwidth 
+#+attr_latex: :width .95\textwidth 
 [[./img/Demographic-Transition.png]]
 
 * 
-#+attr_html: :height 625 
-#+attr_latex: :width .75\textwidth 
+#+attr_latex: :width .95\textwidth 
 [[./img/demographic-transition-5.png]]
 
 * 	
 [[https://ourworldindata.org/grapher/child-mortality-vs-population-growth?time=1970..2015]]
 
-* 	
-*Fertility in the developed world*
+* Fertility in the developed world
 - Fertility rates in many developed countries are well below "replacement level"
 - Should expect declining populations (Japan projected to lose 29% of population by 2055)
 - Tempo effect: women delaying children can "artificially" reduce fertility rates but maintain constant population
 - Increasing wages and political freedom for women can increase tempo effects
 
-* 
-*HIV/AIDS*
+* HIV/AIDS
 - 90% of infected people live in developing countries
 - 5% of SSA infected (25% in Botswana)
 - Reverses many of the mortality gains experienced elsewhere
 - Life expectancy *decreased* 15 years in SSA
 
-* 
-*Aging*
+* Aging
 - Declining mortality rates mean more people live into old age
 - Declining fertility rates mean there are fewer children
 - Median global age will increase 10 years by 2050
 - Only workers create output, retired people don't work
 
 * 
-#+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/5.6.png]]
+[[./img/5_6.png]]
 
 * Working-age fraction of US population 
-#+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/5.7.png]]
+[[./img/5_7.png]]
 
-* 	
-*GDP per capita and aging*
+* GDP per capita and aging
 - GDP per worker = GDP/(# of workers)
 - GDP per capita = GDP/(total population)
 $$\text{GDP per capita} = \dfrac{\text{GDP}}{\text{workers}} \times \dfrac{\text{workers}}{\text{population}}$$

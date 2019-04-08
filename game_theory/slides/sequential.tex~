@@ -1,23 +1,21 @@
-% Created 2018-04-09 Mon 07:42
-% Intended LaTeX compiler: pdflatex
+% Created 2019-04-08 Mon 10:52
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usetheme{Boadilla}
-\author{ECON 420: Game Theory}
-\date{Spring 2018}
-\title{Sequential Games}
+\tolerance=1000
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -26,19 +24,19 @@
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 420: Game Theory}
+\date{Spring 2019}
+\title{Sequential Games}
 \hypersetup{
- pdfauthor={ECON 420: Game Theory},
- pdftitle={Sequential Games},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
-\begin{frame}[label={sec:org310cba3}]{}
-\alert{Centipede game}
+\begin{frame}[label=sec-1]{Centipede game}
 \begin{enumerate}
 \item 2 players play for 10 rounds
 \item Each round another unit of payoff is added to the pot (starting with one unit)
@@ -50,8 +48,7 @@
 \end{enumerate}
 \end{frame}
 
-\begin{frame}[label={sec:orgf146b48}]{}
-\alert{Sequential games}
+\begin{frame}[label=sec-2]{Sequential games}
 \begin{itemize}
 \item Games where there is a strict order of play
 \item Games where players take turns moving are sequential
@@ -59,8 +56,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgf5407a3}]{}
-\alert{Game trees}
+\begin{frame}[label=sec-3]{Game trees}
 \begin{itemize}
 \item We will visualize games using \alert{game trees}
 \item Representing a game as a tree is known as the "extensive form" of a game
@@ -68,8 +64,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org4f5838a}]{}
-\alert{Nodes and branches}
+\begin{frame}[label=sec-4]{Nodes and branches}
 \begin{itemize}
 \item \emph{Nodes} are points on the tree where choices are made
 \begin{itemize}
@@ -86,8 +81,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org9ad0a92}]{}
-\alert{External uncertainty}
+\begin{frame}[label=sec-5]{External uncertainty}
 \begin{itemize}
 \item With external uncertainty, we introduce nature as a "player"
 \item Nature gets its own node, branches are possible outcomes
@@ -95,14 +89,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgce36290}]{}
-\begin{center}
-\includegraphics[height=\textheight]{./img/GAMES4_FIG03.01.jpg}
-\end{center}
+\begin{frame}[label=sec-6]{}
+\includegraphics[height=\textheight]{./img/GAMES4_FIG03_01.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orgb8db8b7}]{}
-\alert{Moves vs strategy}
+\begin{frame}[label=sec-7]{Moves vs strategy}
 \begin{itemize}
 \item A choice of action at a node is called a \emph{move}
 \item A strategy is a \emph{complete plan of action}
@@ -113,16 +104,14 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgcc19ba1}]{}
-\alert{Example}
+\begin{frame}[label=sec-8]{Example}
 \begin{itemize}
 \item How many strategies does Ann have?
 \item What are they?
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgf48d68d}]{}
-\alert{Strategies}
+\begin{frame}[label=sec-9]{Strategies}
 \begin{itemize}
 \item Strategies must include actions at \emph{each node where a player can move}
 \item This includes the nodes that won't be reached if a player chooses a particular set of actions
@@ -131,8 +120,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orge524e7b}]{}
-\alert{Finding equilibria in game trees}
+\begin{frame}[label=sec-10]{Finding equilibria in game trees}
 \begin{itemize}
 \item Consider one person's decision tree (is this a game?)
 \item The player (Carmen) is considering whether or not to start smoking
@@ -141,14 +129,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org10f6f58}]{}
-\begin{center}
-\includegraphics[width=0.75\textwidth]{./img/GAMES4_FIG03.02.jpg}
-\end{center}
+\begin{frame}[label=sec-11]{}
+\includegraphics[width=0.75\textwidth]{./img/GAMES4_FIG03_02.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orgd8673fa}]{}
-\alert{A decision tree as a game}
+\begin{frame}[label=sec-12]{A decision tree as a game}
 \begin{itemize}
 \item Previous decision tree ignore that Carmen may become addicted if she starts smoking
 \begin{itemize}
@@ -160,14 +145,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org792c1c4}]{}
-\begin{center}
-\includegraphics[width=0.75\textwidth]{./img/GAMES4_FIG03.03.jpg}
-\end{center}
+\begin{frame}[label=sec-13]{}
+\includegraphics[width=0.75\textwidth]{./img/GAMES4_FIG03_03.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org1cbdef0}]{}
-\alert{Pruning}
+\begin{frame}[label=sec-14]{Pruning}
 \begin{itemize}
 \item Starting at the end, we can "prune" the branches that we know will not be chosen
 \item When there is one action remaining at the final nodes, this means that the "final" decision moves back to the previous node (rollback)
@@ -176,22 +158,18 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org0c8b008}]{}
-\alert{Smoking game}
+\begin{frame}[label=sec-15]{Smoking game}
 \begin{itemize}
 \item What are the rollback equilibrium strategies?
 \item Can either player do better by changing their strategies?
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orge5b4132}]{}
-\begin{center}
-\includegraphics[width=0.75\textwidth]{./img/GAMES4_FIG03.06.jpg}
-\end{center}
+\begin{frame}[label=sec-16]{}
+\includegraphics[width=0.75\textwidth]{./img/GAMES4_FIG03_06.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orgc7f0b27}]{}
-\alert{Three-player game}
+\begin{frame}[label=sec-17]{Three-player game}
 \begin{itemize}
 \item How many strategies does each player have?
 \item What is the rollback equilibrium?
@@ -199,8 +177,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgcf7ed20}]{}
-\alert{Example: Ultimatum game}
+\begin{frame}[label=sec-18]{Example: Ultimatum game}
 \begin{itemize}
 \item Player 1:
 \begin{itemize}
@@ -217,8 +194,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgb73dc76}]{}
-\alert{Example: Centipede game}
+\begin{frame}[label=sec-19]{Example: Centipede game}
 \begin{itemize}
 \item What does the game tree look like?
 \item What are the strategies for each player?
@@ -228,8 +204,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgb0d06de}]{}
-\alert{Limitations of rollback analysis} 
+\begin{frame}[label=sec-20]{Limitations of rollback analysis}
 \begin{itemize}
 \item Simple games can become difficult to express in extensive form 
 \begin{itemize}
@@ -240,20 +215,15 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgd4d9770}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG03.07.jpg}
-\end{center}
+\begin{frame}[label=sec-21]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG03_07.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org0c475f3}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG03.08.jpg}
-\end{center}
+\begin{frame}[label=sec-22]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG03_08.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orga057086}]{}
-\alert{Chess}
+\begin{frame}[label=sec-23]{Chess}
 \begin{itemize}
 \item 400 possible positions (nodes) after each player moves once
 \item 9 million after the third move
@@ -261,4 +231,19 @@
 \item 40 move game: More possible positions than fundamental particles in the universe
 \end{itemize}
 \end{frame}
+
+\begin{frame}[label=sec-24]{Extra credit game, part 2}
+\begin{itemize}
+\item Get a blank sheet of paper and write your full name at the top
+\item You will choose to get either 2 points or 10 points extra credit on your first homework assignment
+\begin{itemize}
+\item If 2 or fewer people choose 10 points, everyone will get their chosen number of points
+\item If more than 2 people choose 10 points, \emph{nobody} gets any points
+\end{itemize}
+\item You can communicate with each other if you'd like (be respectful!)
+\item I will not reveal the choices (but you can reveal your own\ldots{})
+\item Bring your paper to the front when you've decided
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}

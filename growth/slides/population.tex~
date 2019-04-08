@@ -1,0 +1,247 @@
+% Created 2019-04-08 Mon 11:31
+\documentclass[10pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 499: Economic Growth and Development}
+\date{Spring 2019}
+\title{Population and Growth}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Announcements}
+\begin{itemize}
+\item Meet in Bexell 120 on Wednesdays from now on (computer lab)
+\item Homework due Wednesday , 4/17
+\begin{itemize}
+\item Expect technological "hiccups" when uploading
+\end{itemize}
+\item Download and install RStudio on your personal computer (\url{https://www.rstudio.com})
+\begin{itemize}
+\item Also available on Citrix (\url{https://apps.oregonstate.edu})
+\item Take a few minutes to play around and get acquainted with the basics
+\item Lots of great resources online (\url{https://www.rstudio.com/online-learning/})
+\end{itemize}
+\item Use your own IDE/editor (or language) if you'd like
+\begin{itemize}
+\item Class time is reserved for R and RStudio only
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+
+\begin{frame}[label=sec-2]{Population and growth}
+\begin{itemize}
+\item More people means more mouths to feed
+\item More people also means more workers
+\item How does production per capita respond to population growth?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{}
+\includegraphics[width=.75\textwidth]{./img/4_1.png}
+\end{frame}
+
+\begin{frame}[label=sec-4]{}
+\includegraphics[width=.75\textwidth]{./img/4_2.png}
+\end{frame}
+
+\begin{frame}[label=sec-5]{Malthusian model}
+\begin{itemize}
+\item Thomas Malthus (1766-1834)
+\item Productive resources are \emph{scarce}, sometimes finite (land)
+\item As population increases, land per person decreases, making people worse off
+\item As poverty increases, people start dying and having fewer children, causing population to fall
+\item Population and income are self-regulating, mankind "stuck" at subsistence income level
+\item Malthus's solution: "Moral restraint"
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-6]{Breakdown of the Malthusian Model}
+\includegraphics[width=.75\textwidth]{./img/4_6.png}
+\end{frame}
+
+\begin{frame}[label=sec-7]{Explaining population growth}
+\begin{itemize}
+\item Solow model predicts that increased population growth can decrease income through capital dilution
+\item Population growth in Solow model is \emph{exogenous}, determined outside the model
+\item Population growth usually modeled as \emph{demographic transition}
+\item Developing countries go through mortality and fertility transitions as they develop
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{Mortality transition}
+\begin{itemize}
+\item Life expectancy at birth: number of years a newborn baby in a given year will live on average
+\item Most countries have seen life expectancy increase over last few centuries, beginning with developed countries
+\item Three factors:
+\begin{enumerate}
+\item More plentiful, nutritious food
+\item Public health: sanitation, clean water, etc
+\item Medical technology
+\end{enumerate}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-9]{}
+\includegraphics[width=.75\textwidth]{./img/4_8.png}
+\end{frame}
+
+\begin{frame}[label=sec-10]{}
+\includegraphics[width=.75\textwidth]{./img/4_9.png}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Fertility transition}
+\begin{itemize}
+\item Total fertility rate: number of children the each woman would have if she lived through child-bearing age
+\item Fertility rates decreased rapidly in developed world
+\item Decreasing in developing world, but still higher than developed world
+\item Possible explanations:
+\begin{enumerate}
+\item Contraception
+\item Declining mortality
+\item Income and substitution effects
+\item Quantity/quality tradeoff
+\end{enumerate}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-12]{US Fertility Rate}
+\includegraphics[width=.75\textwidth]{./img/4_10.png}
+\end{frame}
+
+\begin{frame}[label=sec-13]{Contraception}
+\begin{itemize}
+\item Fertility rates began declining in developed world long before contraception was widely available
+\item Fertility in developing world decreasing contemporaneously with contraception
+\item Micro studies:
+\begin{itemize}
+\item Making contraception available decreases number of offspring
+\item Decreases unwanted pregnancies
+\item Increases female "bargaining power", agency
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-14]{Mortality reduction}
+\begin{itemize}
+\item Perhaps parents don't care about the number of children, but rather the number that survive to adulthood
+\item If mortality rates are high, parents will want more children to ensure more adult children
+\item Declining mortality rates will mean fewer children, effects likely delayed
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Income and substitution effects}
+\begin{itemize}
+\item Rising income means people can afford more of everything, including children (income effect)
+\item Rising income means the opportunity cost of children is higher (substitution effect)
+\item If substitution effect dominates, people want fewer children as income rises
+\item In developing countries, female wages generally rise faster than male, substitution effect higher for women
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Quantity/quality}
+\begin{itemize}
+\item Development increases opportunities for children
+\item Parents may invest more in children's education, knowing payoffs are higher
+\item This leaves less resources for other children
+\item Parents choose having fewer, higher quality children
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-17]{}
+\alert{Demographic transition}
+\begin{itemize}
+\item In general, mortality rates decline before fertility rates
+\item We can model population growth as a \alert{demographic transition}
+\item Falling mortality rates give rise to increasing population until fertility declines as well
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-18]{}
+\includegraphics[width=.95\textwidth]{./img/Demographic-Transition.png}
+\end{frame}
+
+\begin{frame}[label=sec-19]{}
+\includegraphics[width=.75\textwidth]{./img/demographic-transition-5.png}
+\end{frame}
+
+\begin{frame}[label=sec-20]{}
+\url{https://ourworldindata.org/grapher/child-mortality-vs-population-growth?time=1970..2015}
+\end{frame}
+
+\begin{frame}[label=sec-21]{Fertility in the developed world}
+\begin{itemize}
+\item Fertility rates in many developed countries are well below "replacement level"
+\item Should expect declining populations (Japan projected to lose 29\% of population by 2055)
+\item Tempo effect: women delaying children can "artificially" reduce fertility rates but maintain constant population
+\item Increasing wages and political freedom for women can increase tempo effects
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-22]{HIV/AIDS}
+\begin{itemize}
+\item 90\% of infected people live in developing countries
+\item 5\% of SSA infected (25\% in Botswana)
+\item Reverses many of the mortality gains experienced elsewhere
+\item Life expectancy \alert{decreased} 15 years in SSA
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-23]{Aging}
+\begin{itemize}
+\item Declining mortality rates mean more people live into old age
+\item Declining fertility rates mean there are fewer children
+\item Median global age will increase 10 years by 2050
+\item Only workers create output, retired people don't work
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-24]{}
+\includegraphics[width=.75\textwidth]{./img/5_6.png}
+\end{frame}
+
+\begin{frame}[label=sec-25]{Working-age fraction of US population}
+\includegraphics[width=.75\textwidth]{./img/5_7.png}
+\end{frame}
+
+\begin{frame}[label=sec-26]{GDP per capita and aging}
+\begin{itemize}
+\item GDP per worker = GDP/(\# of workers)
+\item GDP per capita = GDP/(total population)
+\end{itemize}
+$$\text{GDP per capita} = \dfrac{\text{GDP}}{\text{workers}} \times \dfrac{\text{workers}}{\text{population}}$$
+$$\text{GDP per capita} = \text{GDP per worker} \times \dfrac{\text{workers}}{\text{population}}$$
+\begin{itemize}
+\item GDP per capita can decrease even as GDP per worker increases
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

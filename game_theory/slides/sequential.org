@@ -52,7 +52,7 @@
 
 * 
 #+attr_latex: :height \textheight 
-[[./img/GAMES4_FIG03.01.jpg]]
+[[./img/GAMES4_FIG03_01.jpg]]
 
 * Moves vs strategy
 - A choice of action at a node is called a /move/
@@ -78,7 +78,7 @@
 
 * 
 #+attr_latex: :width 0.75\textwidth 
-[[./img/GAMES4_FIG03.02.jpg]]
+[[./img/GAMES4_FIG03_02.jpg]]
 
 * A decision tree as a game
 - Previous decision tree ignore that Carmen may become addicted if she starts smoking
@@ -89,7 +89,7 @@
 
 * 
 #+attr_latex: :width 0.75\textwidth
-[[./img/GAMES4_FIG03.03.jpg]]
+[[./img/GAMES4_FIG03_03.jpg]]
 
 * Pruning
 - Starting at the end, we can "prune" the branches that we know will not be chosen
@@ -103,7 +103,7 @@
 
 * 
 #+attr_latex: :width 0.75\textwidth
-[[./img/GAMES4_FIG03.06.jpg]]
+[[./img/GAMES4_FIG03_06.jpg]]
 
 * Three-player game
 - How many strategies does each player have?
@@ -133,11 +133,11 @@
 
 * 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG03.07.jpg]]
+[[./img/GAMES4_FIG03_07.jpg]]
 
 * 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG03.08.jpg]]
+[[./img/GAMES4_FIG03_08.jpg]]
 
 * Chess
 - 400 possible positions (nodes) after each player moves once

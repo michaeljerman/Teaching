@@ -1,23 +1,21 @@
-% Created 2018-04-17 Tue 09:08
-% Intended LaTeX compiler: pdflatex
+% Created 2019-04-08 Mon 11:32
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usetheme{Boadilla}
-\author{ECON 499: Economic Growth and Development}
-\date{Spring 2018}
-\title{Population and Growth}
+\tolerance=1000
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -26,34 +24,40 @@
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 499: Economic Growth and Development}
+\date{Spring 2019}
+\title{Population and Growth}
 \hypersetup{
- pdfauthor={ECON 499: Economic Growth and Development},
- pdftitle={Population and Growth},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
-\begin{frame}[label={sec:org419035e}]{}
-\alert{Announcements}
+\begin{frame}[label=sec-1]{Announcements}
 \begin{itemize}
-\item Reading
+\item Meet in Bexell 120 on Wednesdays from now on (computer lab)
+\item Homework due Wednesday , 4/17
 \begin{itemize}
-\item Chapters 4
+\item Expect technological "hiccups" when uploading
 \end{itemize}
-\item Meet here on Thursday (no lab)
-\item Homework due on Thursday (uploaded to Canvas)
+\item Download and install RStudio on your personal computer (\url{https://www.rstudio.com})
 \begin{itemize}
-\item Expect technological "hiccups"
+\item Also available on Citrix (\url{https://apps.oregonstate.edu})
+\item Take a few minutes to play around and get acquainted with the basics
+\item Lots of great resources online (\url{https://www.rstudio.com/online-learning/})
+\end{itemize}
+\item Use your own IDE/editor (or language) if you'd like
+\begin{itemize}
+\item Class time is reserved for R and RStudio only
 \end{itemize}
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgd88e217}]{}
-\alert{Population and growth}
+
+\begin{frame}[label=sec-2]{Population and growth}
 \begin{itemize}
 \item More people means more mouths to feed
 \item More people also means more workers
@@ -61,20 +65,15 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org3290a85}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/4.1.png}
-\end{center}
+\begin{frame}[label=sec-3]{}
+\includegraphics[width=.75\textwidth]{./img/4_1.png}
 \end{frame}
 
-\begin{frame}[label={sec:orgfb88509}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/4.2.png}
-\end{center}
+\begin{frame}[label=sec-4]{}
+\includegraphics[width=.75\textwidth]{./img/4_2.png}
 \end{frame}
 
-\begin{frame}[label={sec:orgf530d5d}]{}
-\alert{Malthusian model}
+\begin{frame}[label=sec-5]{Malthusian model}
 \begin{itemize}
 \item Thomas Malthus (1766-1834)
 \item Productive resources are \emph{scarce}, sometimes finite (land)
@@ -85,14 +84,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org2b3aa1b}]{Breakdown of the Malthusian Model}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/4.6.png}
-\end{center}
+\begin{frame}[label=sec-6]{Breakdown of the Malthusian Model}
+\includegraphics[width=.75\textwidth]{./img/4_6.png}
 \end{frame}
 
-\begin{frame}[label={sec:orga0ff42d}]{}
-\alert{Explaining population growth}
+\begin{frame}[label=sec-7]{Explaining population growth}
 \begin{itemize}
 \item Solow model predicts that increased population growth can decrease income through capital dilution
 \item Population growth in Solow model is \emph{exogenous}, determined outside the model
@@ -101,8 +97,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org861daaf}]{}
-\alert{Mortality transition}
+\begin{frame}[label=sec-8]{Mortality transition}
 \begin{itemize}
 \item Life expectancy at birth: number of years a newborn baby in a given year will live on average
 \item Most countries have seen life expectancy increase over last few centuries, beginning with developed countries
@@ -115,20 +110,15 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org1125624}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/4.8.png}
-\end{center}
+\begin{frame}[label=sec-9]{}
+\includegraphics[width=.75\textwidth]{./img/4_8.png}
 \end{frame}
 
-\begin{frame}[label={sec:org3446baa}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/4.9.png}
-\end{center}
+\begin{frame}[label=sec-10]{}
+\includegraphics[width=.75\textwidth]{./img/4_9.png}
 \end{frame}
 
-\begin{frame}[label={sec:org6c3fe22}]{}
-\alert{Fertility transition}
+\begin{frame}[label=sec-11]{Fertility transition}
 \begin{itemize}
 \item Total fertility rate: number of children the each woman would have if she lived through child-bearing age
 \item Fertility rates decreased rapidly in developed world
@@ -143,14 +133,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org0191772}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/4.10.png}
-\end{center}
+\begin{frame}[label=sec-12]{US Fertility Rate}
+\includegraphics[width=.75\textwidth]{./img/4_10.png}
 \end{frame}
 
-\begin{frame}[label={sec:org53de3e1}]{}
-\alert{Contraception}
+\begin{frame}[label=sec-13]{Contraception}
 \begin{itemize}
 \item Fertility rates began declining in developed world long before contraception was widely available
 \item Fertility in developing world decreasing contemporaneously with contraception
@@ -163,8 +150,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgeeb7e43}]{}
-\alert{Mortality reduction}
+\begin{frame}[label=sec-14]{Mortality reduction}
 \begin{itemize}
 \item Perhaps parents don't care about the number of children, but rather the number that survive to adulthood
 \item If mortality rates are high, parents will want more children to ensure more adult children
@@ -172,8 +158,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgac12f58}]{}
-\alert{Income and substitution effects}
+\begin{frame}[label=sec-15]{Income and substitution effects}
 \begin{itemize}
 \item Rising income means people can afford more of everything, including children (income effect)
 \item Rising income means the opportunity cost of children is higher (substitution effect)
@@ -182,8 +167,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgc47f778}]{}
-\alert{Quantity/quality}
+\begin{frame}[label=sec-16]{Quantity/quality}
 \begin{itemize}
 \item Development increases opportunities for children
 \item Parents may invest more in children's education, knowing payoffs are higher
@@ -192,7 +176,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org6aa8698}]{}
+\begin{frame}[label=sec-17]{}
 \alert{Demographic transition}
 \begin{itemize}
 \item In general, mortality rates decline before fertility rates
@@ -201,24 +185,19 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org7a267de}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/Demographic-Transition.png}
-\end{center}
+\begin{frame}[label=sec-18]{}
+\includegraphics[width=.95\textwidth]{./img/Demographic-Transition.png}
 \end{frame}
 
-\begin{frame}[label={sec:org3c9ac42}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/demographic-transition-5.png}
-\end{center}
+\begin{frame}[label=sec-19]{}
+\includegraphics[width=.95\textwidth]{./img/demographic-transition-5.png}
 \end{frame}
 
-\begin{frame}[label={sec:org2d49e98}]{}
+\begin{frame}[label=sec-20]{}
 \url{https://ourworldindata.org/grapher/child-mortality-vs-population-growth?time=1970..2015}
 \end{frame}
 
-\begin{frame}[label={sec:org556a4bc}]{}
-\alert{Fertility in the developed world}
+\begin{frame}[label=sec-21]{Fertility in the developed world}
 \begin{itemize}
 \item Fertility rates in many developed countries are well below "replacement level"
 \item Should expect declining populations (Japan projected to lose 29\% of population by 2055)
@@ -227,8 +206,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgf59b13f}]{}
-\alert{HIV/AIDS}
+\begin{frame}[label=sec-22]{HIV/AIDS}
 \begin{itemize}
 \item 90\% of infected people live in developing countries
 \item 5\% of SSA infected (25\% in Botswana)
@@ -237,8 +215,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgaa9f537}]{}
-\alert{Aging}
+\begin{frame}[label=sec-23]{Aging}
 \begin{itemize}
 \item Declining mortality rates mean more people live into old age
 \item Declining fertility rates mean there are fewer children
@@ -247,20 +224,15 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org3e9e334}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/5.6.png}
-\end{center}
+\begin{frame}[label=sec-24]{}
+\includegraphics[width=.75\textwidth]{./img/5_6.png}
 \end{frame}
 
-\begin{frame}[label={sec:org4556f33}]{Working-age fraction of US population}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/5.7.png}
-\end{center}
+\begin{frame}[label=sec-25]{Working-age fraction of US population}
+\includegraphics[width=.75\textwidth]{./img/5_7.png}
 \end{frame}
 
-\begin{frame}[label={sec:org9f5dec4}]{}
-\alert{GDP per capita and aging}
+\begin{frame}[label=sec-26]{GDP per capita and aging}
 \begin{itemize}
 \item GDP per worker = GDP/(\# of workers)
 \item GDP per capita = GDP/(total population)
@@ -271,4 +243,5 @@ $$\text{GDP per capita} = \text{GDP per worker} \times \dfrac{\text{workers}}{\t
 \item GDP per capita can decrease even as GDP per worker increases
 \end{itemize}
 \end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}
