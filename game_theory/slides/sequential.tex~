@@ -1,4 +1,4 @@
-% Created 2018-04-09 Mon 07:34
+% Created 2018-04-09 Mon 07:42
 % Intended LaTeX compiler: pdflatex
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
@@ -37,7 +37,7 @@
 
 \maketitle
 
-\begin{frame}[label={sec:orgc6a7a20}]{}
+\begin{frame}[label={sec:org310cba3}]{}
 \alert{Centipede game}
 \begin{enumerate}
 \item 2 players play for 10 rounds
@@ -50,7 +50,7 @@
 \end{enumerate}
 \end{frame}
 
-\begin{frame}[label={sec:orgcb740b5}]{}
+\begin{frame}[label={sec:orgf146b48}]{}
 \alert{Sequential games}
 \begin{itemize}
 \item Games where there is a strict order of play
@@ -59,7 +59,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgfbac628}]{}
+\begin{frame}[label={sec:orgf5407a3}]{}
 \alert{Game trees}
 \begin{itemize}
 \item We will visualize games using \alert{game trees}
@@ -68,7 +68,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org354637a}]{}
+\begin{frame}[label={sec:org4f5838a}]{}
 \alert{Nodes and branches}
 \begin{itemize}
 \item \emph{Nodes} are points on the tree where choices are made
@@ -86,7 +86,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgeb9edd0}]{}
+\begin{frame}[label={sec:org9ad0a92}]{}
 \alert{External uncertainty}
 \begin{itemize}
 \item With external uncertainty, we introduce nature as a "player"
@@ -95,13 +95,13 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org9295c08}]{}
+\begin{frame}[label={sec:orgce36290}]{}
 \begin{center}
 \includegraphics[height=\textheight]{./img/GAMES4_FIG03.01.jpg}
 \end{center}
 \end{frame}
 
-\begin{frame}[label={sec:orgf1d5444}]{}
+\begin{frame}[label={sec:orgb8db8b7}]{}
 \alert{Moves vs strategy}
 \begin{itemize}
 \item A choice of action at a node is called a \emph{move}
@@ -113,7 +113,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orge08ff38}]{}
+\begin{frame}[label={sec:orgcc19ba1}]{}
 \alert{Example}
 \begin{itemize}
 \item How many strategies does Ann have?
@@ -121,7 +121,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org0db5041}]{}
+\begin{frame}[label={sec:orgf48d68d}]{}
 \alert{Strategies}
 \begin{itemize}
 \item Strategies must include actions at \emph{each node where a player can move}
@@ -131,7 +131,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org6d0eece}]{}
+\begin{frame}[label={sec:orge524e7b}]{}
 \alert{Finding equilibria in game trees}
 \begin{itemize}
 \item Consider one person's decision tree (is this a game?)
@@ -141,13 +141,13 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org05c9af0}]{}
+\begin{frame}[label={sec:org10f6f58}]{}
 \begin{center}
 \includegraphics[width=0.75\textwidth]{./img/GAMES4_FIG03.02.jpg}
 \end{center}
 \end{frame}
 
-\begin{frame}[label={sec:org20fcdb4}]{}
+\begin{frame}[label={sec:orgd8673fa}]{}
 \alert{A decision tree as a game}
 \begin{itemize}
 \item Previous decision tree ignore that Carmen may become addicted if she starts smoking
@@ -160,13 +160,13 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org51bdc8e}]{}
+\begin{frame}[label={sec:org792c1c4}]{}
 \begin{center}
 \includegraphics[width=0.75\textwidth]{./img/GAMES4_FIG03.03.jpg}
 \end{center}
 \end{frame}
 
-\begin{frame}[label={sec:orgf62ab2a}]{}
+\begin{frame}[label={sec:org1cbdef0}]{}
 \alert{Pruning}
 \begin{itemize}
 \item Starting at the end, we can "prune" the branches that we know will not be chosen
@@ -176,7 +176,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org1a8cfe9}]{}
+\begin{frame}[label={sec:org0c8b008}]{}
 \alert{Smoking game}
 \begin{itemize}
 \item What are the rollback equilibrium strategies?
@@ -184,13 +184,13 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org2a2928f}]{}
+\begin{frame}[label={sec:orge5b4132}]{}
 \begin{center}
 \includegraphics[width=0.75\textwidth]{./img/GAMES4_FIG03.06.jpg}
 \end{center}
 \end{frame}
 
-\begin{frame}[label={sec:orgd0f6b96}]{}
+\begin{frame}[label={sec:orgc7f0b27}]{}
 \alert{Three-player game}
 \begin{itemize}
 \item How many strategies does each player have?
@@ -199,13 +199,14 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org8646709}]{}
+\begin{frame}[label={sec:orgcf7ed20}]{}
 \alert{Example: Ultimatum game}
-Player 1:
+\begin{itemize}
+\item Player 1:
 \begin{itemize}
 \item Choose how to split 10 units so that both players get at least one unit
 \end{itemize}
-Player 2:
+\item Player 2:
 \begin{itemize}
 \item Choose to either:
 \begin{enumerate}
@@ -213,9 +214,10 @@ Player 2:
 \item Reject the split (neither player gets anything)
 \end{enumerate}
 \end{itemize}
+\end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org92ebed9}]{}
+\begin{frame}[label={sec:orgb73dc76}]{}
 \alert{Example: Centipede game}
 \begin{itemize}
 \item What does the game tree look like?
@@ -226,7 +228,7 @@ Player 2:
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgc580eac}]{}
+\begin{frame}[label={sec:orgb0d06de}]{}
 \alert{Limitations of rollback analysis} 
 \begin{itemize}
 \item Simple games can become difficult to express in extensive form 
@@ -238,19 +240,19 @@ Player 2:
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org8c60620}]{}
+\begin{frame}[label={sec:orgd4d9770}]{}
 \begin{center}
 \includegraphics[width=.75\textwidth]{./img/GAMES4_FIG03.07.jpg}
 \end{center}
 \end{frame}
 
-\begin{frame}[label={sec:orgf3e2cd4}]{}
+\begin{frame}[label={sec:org0c475f3}]{}
 \begin{center}
 \includegraphics[width=.75\textwidth]{./img/GAMES4_FIG03.08.jpg}
 \end{center}
 \end{frame}
 
-\begin{frame}[label={sec:org2c3272c}]{}
+\begin{frame}[label={sec:orga057086}]{}
 \alert{Chess}
 \begin{itemize}
 \item 400 possible positions (nodes) after each player moves once

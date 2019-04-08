@@ -1,4 +1,4 @@
-% Created 2019-04-03 Wed 07:42
+% Created 2019-04-08 Mon 07:13
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -304,24 +304,10 @@ Who are the players in a game of poker?
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label=sec-24]{Extra-credit game (choosing points)}
+\begin{frame}[label=sec-24]{Extra-credit game from last class (choosing points)}
 \begin{itemize}
 \item What is an equilibrium of this game?
 \item Is it unique?
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label=sec-25]{Extra credit game, part 2}
-\begin{itemize}
-\item Get a blank sheet of paper and write your full name at the top
-\item You will choose to get either 2 points or 10 points extra credit on your first homework assignment
-\begin{itemize}
-\item If 2 or fewer people choose 10 points, everyone will get their chosen number of points
-\item If more than 2 people choose 10 points, \emph{nobody} gets any points
-\end{itemize}
-\item You can communicate with each other if you'd like (be respectful!)
-\item I will not reveal the choices (but you can reveal your own\ldots{})
-\item Bring your paper to the front when you've decided
 \end{itemize}
 \end{frame}
 % Emacs 25.2.2 (Org mode 8.2.10)
