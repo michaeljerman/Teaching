@@ -116,8 +116,7 @@
 - This leaves less resources for other children
 - Parents choose having fewer, higher quality children
 
-* 
-*Demographic transition*
+* Demographic transition
 - In general, mortality rates decline before fertility rates
 - We can model population growth as a *demographic transition*
 - Falling mortality rates give rise to increasing population until fertility declines as well

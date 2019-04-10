@@ -1,23 +1,21 @@
-% Created 2018-04-16 Mon 07:20
-% Intended LaTeX compiler: pdflatex
+% Created 2019-04-10 Wed 07:45
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usetheme{Boadilla}
-\author{ECON 420: Game Theory}
-\date{Spring 2018}
-\title{Simultaneous Games}
+\tolerance=1000
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -26,27 +24,19 @@
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 420: Game Theory}
+\date{Spring 2019}
+\title{Simultaneous Games}
 \hypersetup{
- pdfauthor={ECON 420: Game Theory},
- pdftitle={Simultaneous Games},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
-\begin{frame}[label={sec:org464b79c}]{}
-\alert{Announcements}
-\begin{itemize}
-\item Homework due on Wednesday
-\item Reading: Chapter 4
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org75b03f0}]{}
-\alert{Simultaneous games}
+\begin{frame}[label=sec-1]{Simultaneous games}
 \begin{itemize}
 \item Players move at the same time
 \item No knowledge of what other players choose when own choices are made
@@ -54,8 +44,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org4b15052}]{}
-\alert{Example}
+\begin{frame}[label=sec-2]{Example}
 \begin{itemize}
 \item Your firm is competing against another firm (randomly matched)
 \item Your team is tasked with setting prices for you firm's product
@@ -76,8 +65,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgcde33fe}]{}
-\alert{Strategies}
+\begin{frame}[label=sec-3]{Strategies}
 \begin{itemize}
 \item Recall that strategies are \emph{complete plans of action}
 \item In simultaneous games, only one choice can be made
@@ -92,8 +80,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgf4bc3cb}]{}
-\alert{Game table}
+\begin{frame}[label=sec-4]{Game table}
 \begin{itemize}
 \item Simultaneous move games can be represented with a \emph{game table}
 \item Contains information on players, strategies, and payoffs
@@ -101,14 +88,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org0555a5e}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.01.jpg}
-\end{center}
+\begin{frame}[label=sec-5]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_01.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orga65aae8}]{}
-\alert{Example: American football play}
+\begin{frame}[label=sec-6]{Example: American football play}
 \begin{itemize}
 \item Offensive team chooses from among types of plays
 \item Defensive team simultaneously chooses type of play to counter offense
@@ -116,17 +100,14 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgaaaef25}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.02.jpg}
-\end{center}
+\begin{frame}[label=sec-7]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_02.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orge548e35}]{Example: Pricing game}
+\begin{frame}[label=sec-8]{Example: Pricing game}
 \end{frame}
 
-\begin{frame}[label={sec:org92d2af1}]{}
-\alert{Best response}
+\begin{frame}[label=sec-9]{Best response}
 \begin{itemize}
 \item We can analyze simultaneous move games by describing player's \emph{best response} actions
 \item The best response is the action that maximizes a player's payoffs \emph{given} the action of the opposing player(s)
@@ -134,14 +115,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org024ba13}]{Suppose Row plays top:}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.01.jpg}
-\end{center}
+\begin{frame}[label=sec-10]{Suppose Row plays top:}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_01.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org83a0cbb}]{}
-\alert{Nash equilibrium}
+\begin{frame}[label=sec-11]{Nash equilibrium}
 \begin{itemize}
 \item Nash equilibrium occurs when both players are \emph{simultaneously} choosing their best-response actions
 \item Neither player can achieve higher payoffs by changing their actions \emph{given} the action of the other player
@@ -149,20 +127,15 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org31188d4}]{Nash equilibrium: (Low, Middle)}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.01.jpg}
-\end{center}
+\begin{frame}[label=sec-12]{Nash equilibrium: (Low, Middle)}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_01.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org2761500}]{Still a Nash equilibrium?}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.03.jpg}
-\end{center}
+\begin{frame}[label=sec-13]{Still a Nash equilibrium?}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_03.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orgc1c5e8a}]{}
-\alert{Beliefs}
+\begin{frame}[label=sec-14]{Beliefs}
 \begin{itemize}
 \item How can a player choose a best "response" if they are playing simultaneously?
 \begin{itemize}
@@ -178,21 +151,16 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org3619743}]{Will Row play Low if they believe Column isn't playing Middle?}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.01.jpg}
-\end{center}
+\begin{frame}[label=sec-15]{Will Row play Low if they believe Column isn't playing Middle?}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_01.jpg}
 \end{frame}
 
 
-\begin{frame}[label={sec:orgeb34651}]{What is the Nash equilibrium?}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.02.jpg}
-\end{center}
+\begin{frame}[label=sec-16]{What is the Nash equilibrium?}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_02.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orgc12bf41}]{}
-\alert{Extra credit}
+\begin{frame}[label=sec-17]{Extra credit}
 \begin{itemize}
 \item Write your name at the top of a blank sheet of paper
 \item Answer the following questions. For each answer that is the same for \emph{everyone else}, you will receive 2 points extra credit on the homework
@@ -205,4 +173,5 @@
 \end{enumerate}
 \end{itemize}
 \end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}

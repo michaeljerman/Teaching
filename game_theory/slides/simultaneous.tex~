@@ -1,23 +1,21 @@
-% Created 2018-04-15 Sun 20:55
-% Intended LaTeX compiler: pdflatex
+% Created 2019-04-10 Wed 07:44
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usetheme{Boadilla}
-\author{ECON 420: Game Theory}
-\date{Spring 2018}
-\title{Simultaneous Games}
+\tolerance=1000
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -26,27 +24,19 @@
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 420: Game Theory}
+\date{Spring 2019}
+\title{Simultaneous Games}
 \hypersetup{
- pdfauthor={ECON 420: Game Theory},
- pdftitle={Simultaneous Games},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
-\begin{frame}[label={sec:org1a6ffda}]{}
-\alert{Announcements}
-\begin{itemize}
-\item Homework due on Wednesday
-\item Reading: Chapter 4
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org8df44b3}]{}
-\alert{Simultaneous games}
+\begin{frame}[label=sec-1]{Simultaneous games}
 \begin{itemize}
 \item Players move at the same time
 \item No knowledge of what other players choose when own choices are made
@@ -54,8 +44,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org13c5efc}]{}
-\alert{Example}
+\begin{frame}[label=sec-2]{Example}
 \begin{itemize}
 \item Your firm is competing against another firm (randomly matched)
 \item Your team is tasked with setting prices for you firm's product
@@ -76,8 +65,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org32e18c4}]{}
-\alert{Strategies}
+\begin{frame}[label=sec-3]{Strategies}
 \begin{itemize}
 \item Recall that strategies are \emph{complete plans of action}
 \item In simultaneous games, only one choice can be made
@@ -92,8 +80,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orga19dd30}]{}
-\alert{Game table}
+\begin{frame}[label=sec-4]{Game table}
 \begin{itemize}
 \item Simultaneous move games can be represented with a \emph{game table}
 \item Contains information on players, strategies, and payoffs
@@ -101,14 +88,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org18ad93f}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.01.jpg}
-\end{center}
+\begin{frame}[label=sec-5]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_01.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orge1fb37d}]{}
-\alert{Example: American football play}
+\begin{frame}[label=sec-6]{Example: American football play}
 \begin{itemize}
 \item Offensive team chooses from among types of plays
 \item Defensive team simultaneously chooses type of play to counter offense
@@ -116,17 +100,14 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgba4d509}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.02.jpg}
-\end{center}
+\begin{frame}[label=sec-7]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_02.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org7d91c6c}]{Example: Pricing game}
+\begin{frame}[label=sec-8]{Example: Pricing game}
 \end{frame}
 
-\begin{frame}[label={sec:org7d6d2b6}]{}
-\alert{Best response}
+\begin{frame}[label=sec-9]{Best response}
 \begin{itemize}
 \item We can analyze simultaneous move games by describing player's \emph{best response} actions
 \item The best response is the action that maximizes a player's payoffs \emph{given} the action of the opposing player(s)
@@ -134,14 +115,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org11e32ba}]{Suppose Row plays top:}
-\begin{center}
+\begin{frame}[label=sec-10]{Suppose Row plays top:}
 \includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.01.jpg}
-\end{center}
 \end{frame}
 
-\begin{frame}[label={sec:orgb08e9ff}]{}
-\alert{Nash equilibrium}
+\begin{frame}[label=sec-11]{Nash equilibrium}
 \begin{itemize}
 \item Nash equilibrium occurs when both players are \emph{simultaneously} choosing their best-response actions
 \item Neither player can achieve higher payoffs by changing their actions \emph{given} the action of the other player
@@ -149,20 +127,15 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgde73322}]{Nash equilibrium: (Low, Middle)}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.01.jpg}
-\end{center}
+\begin{frame}[label=sec-12]{Nash equilibrium: (Low, Middle)}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_01.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org4be4826}]{Still a Nash equilibrium?}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.03.jpg}
-\end{center}
+\begin{frame}[label=sec-13]{Still a Nash equilibrium?}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_03.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org201e12f}]{}
-\alert{Beliefs}
+\begin{frame}[label=sec-14]{Beliefs}
 \begin{itemize}
 \item How can a player choose a best "response" if they are playing simultaneously?
 \begin{itemize}
@@ -178,9 +151,27 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgf3369ee}]{Will Row play Low if they believe Column isn't playing Middle?}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.01.jpg}
-\end{center}
+\begin{frame}[label=sec-15]{Will Row play Low if they believe Column isn't playing Middle?}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_01.jpg}
 \end{frame}
+
+
+\begin{frame}[label=sec-16]{What is the Nash equilibrium?}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_02.jpg}
+\end{frame}
+
+\begin{frame}[label=sec-17]{Extra credit}
+\begin{itemize}
+\item Write your name at the top of a blank sheet of paper
+\item Answer the following questions. For each answer that is the same for \emph{everyone else}, you will receive 2 points extra credit on the homework
+\begin{enumerate}
+\item Select "Heads" or "Tails"
+\item Choose one of the numbers 7, 100, 13, 261, 99, 555
+\item You are to meet someone in Corvallis. You have not been instructed where to meet, you have no prior understanding with the person on where to meet, and you cannot communicate with each other. You are simply told that you will have to guess where to meet, that the other person is being told the same thing, and that you will just have to try to make your guesses coincide. Where do you go?
+\item You are told the date but not the hour of the meeting in question 3. The two of you must guess the exact minute of the day for the meeting. At what time will you appear?
+\item Write some positive number.
+\end{enumerate}
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}

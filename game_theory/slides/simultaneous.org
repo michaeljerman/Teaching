@@ -16,21 +16,14 @@
 
 #+TITLE: Simultaneous Games
 #+AUTHOR: ECON 420: Game Theory
-#+DATE: Spring 2018 
+#+DATE: Spring 2019 
 
-* 
-*Announcements*
-- Homework due on Wednesday
-- Reading: Chapter 4
-
-* 
-*Simultaneous games*
+* Simultaneous games
 - Players move at the same time
 - No knowledge of what other players choose when own choices are made
 - Simultaneous games have /imperfect information/
 
-* 
-*Example*
+* Example
 - Your firm is competing against another firm (randomly matched)
 - Your team is tasked with setting prices for you firm's product
   - You can choose a price of $5 or $10 per unit
@@ -42,8 +35,7 @@
     - Firm that chooses $5 gets $10 profit
     - Firm that chooses $10 gets $5 profit
 
-* 
-*Strategies*
+* Strategies
 - Recall that strategies are /complete plans of action/
 - In simultaneous games, only one choice can be made
   - Little difference between action and strategy
@@ -51,8 +43,7 @@
   - Example: Rock, paper, scissors
 - For now, consider only /pure strategies/ (non-probabilistic) 
 
-* 
-*Game table*
+* Game table
 - Simultaneous move games can be represented with a /game table/
 - Contains information on players, strategies, and payoffs
 - Games represented as game tables are said to be in /normal form/ (or /strategic form/)
@@ -60,10 +51,9 @@
 * 
 #+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG04.01.jpg]]
+[[./img/GAMES4_FIG04_01.jpg]]
 
-* 
-*Example: American football play*
+* Example: American football play
 - Offensive team chooses from among types of plays
 - Defensive team simultaneously chooses type of play to counter offense
 - Payoffs are zero-sum: whatever offense gains (in yards) is equal to what the defense loses
@@ -71,12 +61,11 @@
 * 
 #+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG04.02.jpg]]
+[[./img/GAMES4_FIG04_02.jpg]]
 
 * Example: Pricing game
 
-* 
-*Best response*
+* Best response
 - We can analyze simultaneous move games by describing player's /best response/ actions
 - The best response is the action that maximizes a player's payoffs /given/ the action of the opposing player(s)
 - /If/ the other player does X, /then/ I should do Y
@@ -84,10 +73,9 @@
 * Suppose Row plays top:
 #+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG04.01.jpg]]
+[[./img/GAMES4_FIG04_01.jpg]]
 
-* 
-*Nash equilibrium*
+* Nash equilibrium
 - Nash equilibrium occurs when both players are /simultaneously/ choosing their best-response actions
 - Neither player can achieve higher payoffs by changing their actions /given/ the action of the other player
 - Not necessarily the best outcome for both players 
@@ -95,15 +83,14 @@
 * Nash equilibrium: (Low, Middle)
 #+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG04.01.jpg]]
+[[./img/GAMES4_FIG04_01.jpg]]
 
 * Still a Nash equilibrium?
 #+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG04.03.jpg]]
+[[./img/GAMES4_FIG04_03.jpg]]
 
-* 
-*Beliefs*
+* Beliefs
 - How can a player choose a best "response" if they are playing simultaneously?
   - What are they responding to?
 - Players form /beliefs/ about what other players will do
@@ -115,16 +102,15 @@
 * Will Row play Low if they believe Column isn't playing Middle?
 #+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG04.01.jpg]]
+[[./img/GAMES4_FIG04_01.jpg]]
 
 
 * What is the Nash equilibrium?
 #+attr_html: :height 625 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG04.02.jpg]]
+[[./img/GAMES4_FIG04_02.jpg]]
 
-* 
-*Extra credit*
+* Extra credit
 - Write your name at the top of a blank sheet of paper
 - Answer the following questions. For each answer that is the same for /everyone else/, you will receive 2 points extra credit on the homework
   1. Select "Heads" or "Tails"
