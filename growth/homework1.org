@@ -1,0 +1,7 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 1
+#+date: Due Wednesday, 4/17
+#+author: ECON 499: Growth and Development
+
+*Instructions:* Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.

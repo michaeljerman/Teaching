@@ -1,0 +1,211 @@
+---
+title: "Introduction to R"
+output: pdf_document
+---
+
+## Basics
+
+R is a programming languange designed for math and science. It is powerful, widely used, open-source, and free. You can interact with R directly through the command line or by using an "integrated development environment" (IDE) like RStudio, which is what we will use in class (these notes are also created in RStudio).
+
+Create a new script by clicking the "plus" button in the top left of RStudio, then select "R Script." A new window will open with a blank script. Save this file in a logical place and give it a logical name (*yourlastname_homework1.R* is a good choice). 
+
+Now begin writing some code in the script file. Type:
+
+```{r results="hide"}
+2+2
+```
+
+Into the script, then click Run (or press Ctrl+Enter). The code will be exectuted in the "Terminal" window below, and the results will be printed. It should look like:
+
+```{r echo=F}
+2+2
+```
+
+We can add comments to the script by using the "\#" symbol. Any line that begins with "\#" will be ignored by R. It is useful to add comments frequently so we know what we were thinking when we return to our code at a later date.
+
+```{r}
+# This code will answer question 2 from the homework
+(29639/1617)^(1/100) - 1
+```
+
+## Variables
+
+R is based on the idea of "objects," which are simply variables that we can define and call at later points in the code. We assign values to variables using the `<-` command (think of it like an arrow). The variable is assigned the value to the right of the assignment operator:
+
+```{r}
+# The following variable is the GDP in 2000:
+x_tplusn <- 29639
+# The next variable is GDP in 1900:
+x_t <- 1617
+# Next is the number of years:
+n <- 100
+# Plugging these numbers into our equation for growth:
+(x_tplusn/x_t)^(1/n) - 1
+```
+
+## Functions
+
+Functions in R work just like functions in math. A function takes a value as an input and transforms it into an output. The syntax in R is:
+
+```{r results="hide"}
+# Create a function f(x) = x^2
+f <- function(x) x^2
+```
+
+We can now call the function at anytime:
+```{r}
+f(3)
+```
+```{r}
+f(9)
+```
+
+We can also use variables as inputs to our functions:
+```{r}
+z <- 3.3
+f(z)
+```
+
+And we can save the output of a function as a variable to use later:
+```{r}
+y <- f(z)
+y
+```
+
+R executes each line of code individually. Sometimes when we write functions it is useful to use multiple lines. We can do this by wrapping the function code in brackets `{}`
+
+```{r}
+growth <- function(x_tplusn, x_t, n) {
+  (x_tplusn/x_t)^(1/100) - 1
+}
+```
+Note that we used the same variable names as before. This is ok, because R creates new variables inside the function definition, so they won't interfere with our previous variables. In fact, we can enter the same variables we defined before into our function:
+```{r}
+# Note that the order of the variables matters!
+growth(x_tplusn, x_t, n)
+```
+
+## Vectors
+
+We will often work with lists of numbers, like a sequence of GDP from 1960 to 2010. We can store all of this data as a single object (variable) called a vector. We create vectors in R using the `c()` function:
+
+```{r}
+a <- c(2, 10, 34, -7, 1.5)
+a
+```
+
+We can find the size of a vector with the `length()` function:
+```{r}
+length(a)
+```
+
+We can get individual elements from the vector by using a index that corresponds to the position of that value in the vector:
+```{r}
+# Prints the first value of a:
+a[1]
+```
+```{r}
+# Prints the third value of a:
+a[3]
+```
+```{r}
+# Prints the first and third values of a:
+a[c(1,3)]
+```
+```{r}
+# Prints the first through third values of a:
+a[1:3]
+```
+
+## Loops
+Sometimes we want to perform the same operation on many numbers (like the numbers in a vector). We can do this efficiently by using loops. For instance, suppose we want to calculate the log of all the numbers in `a`. We can do it the hard way:
+
+```{r}
+# The hard way:
+# note that we can't take the log of a negative number!
+c(log(a[1]), log(a[2]), log(a[3]), log(a[4]), log(a[5]))
+```
+
+Easier is to tell R to calculate the log for each of the values in turn:
+```{r results=F}
+# Loop
+# Begin by telling R which values to loop over. 
+# The loop will begin at the first value in a and end at the last value
+for (i in 1:length(a)){
+  # Everything in the brackets will be executed for i=1,2,3,4,5
+  # R creates a new variable i and inputs it into everything we type here:
+  log(a[i])
+}
+```
+```{r echo=F}
+# Loop
+# Begin by telling R which values to loop over. 
+# The loop will begin at the first value in a and end at the last value
+for (i in 1:length(a)){
+  # Everything in the brackets will be executed for i=1,2,3,4,5
+  # R creates a new variable i and inputs it into everything we type here:
+  print(log(a[i]))
+}
+```
+
+Let's create a vector of GDP for 100 years. In our simulation, GDP will start at 100 in year 1, then grow at 2% per year.
+
+```{r}
+# Create a "blank" vector which is just a bunch of zeros. 
+# We'll overwrite these default values in our loop.
+# the "rep" function creates a vector of values. 
+# The first argument is the value to be repeated, 
+# the second is the number of times to repeat the value.
+# y is just a vector of 100 zeros
+y = rep(0, 100)
+# Now set the first value to 100 (our initial gdp)
+y[1] <- 100
+# Loop over the remaining values, adding 2% each year
+# Note that the loop starts at 2. What happens if it starts at 1?
+for (i in 2:length(y)){
+  y[i] <- 1.02*y[i-1]
+}
+```
+## Vector operations
+Even easier than a loop is directly applying a function to a variable. Most functions in R can be used this way:
+```{r}
+a2 <- log(a)
+a2
+```
+Note that we can't do vectorized operations when our loop is recursive (each value is a function of the previous value).
+
+## Plots
+
+We could print `y` and look at our values, but this is not a good way to visualize 100 data points. Let's instead plot the data using the `plot` command:
+```{r}
+plot(y)
+```
+
+The plot function accepts lots of optional arguments (type `?plot` in the console to see the options, or use google). We should try to make our graphs look as pretty as possible. 
+
+```{r}
+# Note that the labels have to be in quotes.
+# If not, R will think you are referencing variables and get mad.
+plot(y, xlab="Time", ylab="GDP", main="Simulated GDP with 2% Growth")
+```
+
+There are lots and lots of options. Plotting and visualization is one of R's strong suits. Get creative! 
+```{r}
+par(mar = c(5,5,2,5))
+plot(1901:2000, y, 
+     xlab="Year",
+     ylab="GDP",
+     main="Simulated GDP with 2% Growth",
+     type="l",
+     lwd=2,
+     col="red")
+par(new=T)
+plot(log(y), xlab=NA, ylab=NA, axes=F, col="blue", lwd=2, type="l", lty=2)
+axis(side=4)
+mtext(side = 4, line = 3, "log(GDP)")
+legend("topleft",
+       legend=c("GDP", "log(GDP)"),
+       lty=c(1,2), lwd=c(2,2), col=c("red", "blue"))
+```
+
+
