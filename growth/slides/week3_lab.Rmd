@@ -1,0 +1,204 @@
+---
+title: "Week 3 Lab"
+author: "ECON 499: Growth and Development"
+output: pdf_document
+---
+
+## R Markdown
+
+One of the biggest challenges when doing computational and empirical work is finding an efficient and aesthetically pleasing way to present the results of our analysis. Manually creating tables and copy/pasting graphs and images into MSWord documents can be very time consuming and can make it difficult to make small edits to existing documents. R Studio simplifies this process for us integrating *markdown* into interface. 
+
+Markdown is a (confusingly named) *markup language*. Markup languages take unformatted "plain" text and transform it into nicely formatted output document, like a pdf. Creating markup documents is different from the usual "what you see is what you get" method (like MSWord) in that we don't see what our finished document will look like until we ask a program to convert the markup. Though we lose some control over formatting, this can actually be a benefit as we don't have to spend as much time concerning ourselves with formatting when we insert tables, figures, or make other edits to the document. 
+
+R Studio uses a particular "flavor" of markdown called "R Markdown." Create a new R Markdown file by selecting File $\rightarrow$ New File $\rightarrow$ R Markdown. Choose a title for the project ("`Homework 1`"" would be a good choice here) and write your name in the "Author" field. Select the type of document you wish to create (let's choose "PDF" for now)[^1]. R Studio will open a new text document for you with some lines of code already written. Save this file with a logical name and to a logical location on your computer.
+
+[^1]: You will need to have TeX installed on your computer for this to work. MiKTeX is a popular choice. 
+
+The first few lines of this new file should look something like this:
+
+```{yaml eval=FALSE}
+---
+title: "Homework 1"
+author: "Michael Jerman"
+output: pdf_document
+---
+```
+
+This header information was created automatically by R Studio, and it tells R Studio how to set the title and byline for the finished document. Don't edit this unless you absolutely have to. 
+
+The rest of the document contains some basic information for you, as well as some basic examples of how to use R Markdown. Before doing anything else, click the "Knit" button at the top of the window. R Studio will transform the raw document that you are looking at into a nice-looking PDF that should open automatically. Take a few minutes to look at how the raw text is converted into the finished product.
+
+Now we can delete everything under the header (the second set of three dashes `---`). Create a new section of the document by typing
+
+```{markdown eval=FALSE}
+## Question 1
+```
+
+and clicking the Knit button again. The `#` symbol tells R Studio to make everything that follows on that line into a section header. We can add more `#`s to make the header print smaller, or choose just one `#` to make it smaller. This can be useful if we have sections and subsections, or questions with subparts. For instance, we might write something like 
+
+```{markdown eval=FALSE}
+## Question 1
+### Part a
+Answer to part a
+
+### Part b
+Answer to part b
+```
+
+Markdown has many features, including lists, links, images, and tables. You can view a "cheatsheet" at [https://www.rstudio.com/wp-content/uploads/2015/03/rmarkdown-reference.pdf](https://www.rstudio.com/wp-content/uploads/2015/03/rmarkdown-reference.pdf).
+
+### Math typesetting
+One of the most useful features of R Markdown its ability to easily create nice-looking mathematical symbols and expressions. This is done by borrowing a syntax from another markup language called "LaTeX". The syntax may seem difficult at first, but it is easy to master through repetition. 
+
+In the first R question of homework 1, you are asked to create an R function for the equation $y_t = k_t^a$. As part of our answer, we might want to type this expression so it can be easily read by someone else. 
+
+First we need to tell R Studio that we're writing in "math mode". This is accomplished by putting a dollar sign (`$`) before and after the section of code that we want to write as math. For instance, type
+
+```{markdown eval=FALSE}
+y
+```
+
+and 
+
+```{markdown eval=FALSE}
+$y$
+```
+
+on two separate lines, and click Knit to see how these are rendered in the finished document. 
+
+The expression $y_t$ contains a subscript $t$. We add subscripts in math mode by using the underscore `_`:
+
+```{markdown eval=FALSE}
+$y_t$
+```
+
+The underscore tells R Studio to make the symbol immediately following it a subscript. We can similarly add superscripts (exponents) with the `^` symbol (shift-6):
+
+```{markdown eval=FALSE}
+$y_t = k_t^a$
+```
+
+Subscripts and exponents can be combined in any order:
+```{markdown eval=FALSE}
+$Y_t = K_t^a L_t^{1-a}$
+```
+
+Note that the $1-a$ is wrapped in brackets. Try the same expression without brackets to see how it is rendered. 
+
+Greek letters can be added by typing the name of the letter after a backslash. `\alpha` will be transformed into $\alpha$, `\beta` into $\beta$, and so forth. Upper-case Greek letters are printed by simply capitalizing the first letter. Compare the output of the following two lines:
+
+```{markdown eval=FALSE}
+$\delta k_t$
+$\Delta k_t$
+```
+
+Note that we need to leave a space between the letter and the next symbol or we will encounter an error. 
+
+Another useful command is `\frac{}{}`. This creates a fraction, where everything in the first set of brackets becomes the numerator, and everything in the second set becomes the denominator:
+
+```{markdown eval=FALSE}
+$y_t = \frac{Y_t}{L_t}$
+$k_t = \frac{K_t}{L_t}$
+```
+
+### Code blocks
+Sometimes it's useful to write raw code in our documents that can be read in the finished product. The challenge to writing raw code is that R Markdown will try to convert the raw code when we create the final document. To prevent R Markdown for trying to format the text, we can wrap the text in a *code block*. Use the back-quote (`` ` ``) before and after that section of code:
+
+```{markdown eval=FALSE}
+`Y_t` prints the raw code instead of the formatted text 
+```
+
+### Images
+Suppose we want to include a image in our final document, like for the last question from homework 1. In R, we create a plot and save it as `question5_image.png`. To include that image in our final document, we simply type:
+
+```{markdown eval=FALSE}
+![](question5_image.png)
+```
+
+R Studio will include this image in our final output. Therefore if we change `question5_image.png`, we don't have to copy and paste it each time, we simply click Knit and the document will be recreated with the most recent version of the file.
+
+Note the exclamation point. If we exclude this, markdown will instead create a link to the file. 
+
+It's even possible to execute code directly from within a Rmd file! In this case, we don't even need to save our images as everything is generated automatically. This is more advanced and can become very confusing, but you can check the Rmd version of this document to see how it is done.
+
+## Third-Party Packages
+R is an open-source program, and one of its many strengths is the large number of functions and tools that have been created by third parties. These "add-on" programs are not included in the standard installation of R, but we can download and use them whenever we wish. To demonstrate this, let's download and use the popular `ggplot2` package:
+
+```{r eval=FALSE}
+install.packages("ggplot2") # We only have to do this once
+library(ggplot2) # We have to do this every time we want to use a ggplot2 function
+```
+```{r echo=FALSE, results=FALSE}
+library(ggplot2)
+```
+
+If everything goes well, we now have the ability to execute `ggplot2` functions in our code. This package is a way to make nice-looking graphs and is famous for (what many people consider) its easy syntax and flexibility.
+
+In questions 4 and 5 of the homework we simulate the time path of capital and income in a Solow economy:
+
+```{r message=FALSE, warning=FALSE}
+clm <- function(kt, d, a, s){
+  s*kt^a + kt - d*kt 
+}
+k <- rep(400, 200)
+for (t in 2:200){
+  k[t] <- clm(k[t-1], 0.05, 0.5, 0.5)
+}
+y <- k^0.5
+```
+
+To plot $y_t$, first initialize an empty ggplot object:
+
+```{r message=FALSE, warning=FALSE}
+p <- ggplot()
+```
+
+To make the plot, we simply add features to this object. First, let's add a line that plots y over time:
+```{r message=FALSE, warning=FALSE}
+p <- p + geom_line(aes(x = seq(1,200), y = y))
+```
+
+We've updated the `p` object by adding to the original `p` and reassigning it. The `geom_line()` function creates a line on the ggplot from a set of aesthetics, determined by the `aes()` function. We specify that the x-axis is a sequence of numbers from 1 to 200 (`seq(1,200)`) and the y-axis is our previously-defined vector `y`. 
+
+We can view the newly-updated ggplot object by executing:
+
+```{r message=FALSE, warning=FALSE}
+p
+```
+
+Now let's update our labels with the `lab()` function:
+
+```{r message=FALSE, warning=FALSE}
+p <- p + labs(x = "Time", y = "GDP per capita", title = "Simulated GDP per capita")
+p
+```
+
+We add a horizontal line at the steady state with the `geom_hline()` function:
+```{r message=FALSE, warning=FALSE}
+p <- p + geom_hline(aes(yintercept = 10))
+p
+```
+
+There are many more options available. See [https://github.com/rstudio/cheatsheets/blob/master/data-visualization-2.1.pdf](https://github.com/rstudio/cheatsheets/blob/master/data-visualization-2.1.pdf) for an overview.
+
+```{r message=FALSE, warning=FALSE}
+library(gridExtra)
+
+p_y <- ggplot() + 
+  geom_line(aes(y=y, x=seq(1,200)), color="red") +
+  labs(x="Time", y="GDP") +
+  scale_y_continuous(limits=c(0,20)) +
+  geom_hline(aes(yintercept=10), color="red", linetype=8) +
+  annotate("text", x = 25, y = 9, label="Steady State") +
+  theme_classic()
+
+p_k  <- ggplot() + 
+  geom_line(aes(y=k, x=seq(1,200)), color="blue") +
+  labs(x="", y="Capital") +
+  scale_y_continuous(limits=c(0,400)) +
+  geom_hline(aes(yintercept=100), color="blue", linetype=8) +
+  annotate("text", x = 25, y = 80, label="Steady State") +
+  theme_classic()
+
+grid.arrange(p_k, p_y,  ncol=1, top="Simulated Solow Economy")
+```

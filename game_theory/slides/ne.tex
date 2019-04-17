@@ -1,23 +1,21 @@
-% Created 2018-04-16 Mon 12:46
-% Intended LaTeX compiler: pdflatex
+% Created 2019-04-17 Wed 07:27
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usetheme{Boadilla}
-\author{ECON 420: Game Theory}
-\date{Spring 2018}
-\title{Nash Equilibrium}
+\tolerance=1000
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -26,19 +24,19 @@
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 420: Game Theory}
+\date{Spring 2019}
+\title{Nash Equilibrium}
 \hypersetup{
- pdfauthor={ECON 420: Game Theory},
- pdftitle={Nash Equilibrium},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
-\begin{frame}[label={sec:orgf082e89}]{}
-\alert{Pick-a-color game}
+\begin{frame}[label=sec-1]{Pick-a-color game}
 \begin{itemize}
 \item Two types of teams, A and B
 \item Your team will play against the other type (A vs B)
@@ -60,8 +58,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org5416928}]{}
-\alert{Pick-a-color game (version 2)}
+\begin{frame}[label=sec-2]{Pick-a-color game (version 2)}
 \begin{itemize}
 \item Each team chooses "orange" or "black"
 \item Payoffs for \alert{A} teams:
@@ -81,14 +78,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org523579e}]{Pick a color, normal form}
-\end{frame}
-
-\begin{frame}[label={sec:orgd86dc42}]{Version 2, normal form}
-\end{frame}
-
-\begin{frame}[label={sec:orgbd1f451}]{}
-\alert{Prisoners' Dilemma}
+\begin{frame}[label=sec-3]{Prisoners' Dilemma}
 \begin{itemize}
 \item The story:
 \begin{itemize}
@@ -101,22 +91,18 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgc929148}]{Prisoners' dilemma}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.04.jpg}
-\end{center}
+\begin{frame}[label=sec-4]{Prisoners' dilemma}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_04.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org63400c8}]{}
-\alert{Best responses}
+\begin{frame}[label=sec-5]{Best responses}
 \begin{enumerate}
 \item Suppose husband believes wife will confess. What is his best response?
 \item Suppose husband believes wife will deny. What is his best response?
 \end{enumerate}
 \end{frame}
 
-\begin{frame}[label={sec:org7b31583}]{}
-\alert{Dominance}
+\begin{frame}[label=sec-6]{Dominance}
 \begin{itemize}
 \item If a strategy is \emph{always} a best response, that strategy is a \emph{dominant} strategy
 \item If a strategy is \emph{never} a best response, that strategy is a \emph{dominated} strategy
@@ -126,8 +112,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orge55f229}]{}
-\alert{Prisoners' dilemma}
+\begin{frame}[label=sec-7]{Prisoners' dilemma}
 \begin{itemize}
 \item Both players have a dominant strategy
 \item Dominance solution is worse for both players than outcome where both cooperate with each other
@@ -135,14 +120,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgdfbe306}]{Fiscal and monetary policy game}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.05.jpg}
-\end{center}
+\begin{frame}[label=sec-8]{Fiscal and monetary policy game}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_05.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org32eef70}]{}
-\alert{One player has a dominant strategy}
+\begin{frame}[label=sec-9]{One player has a dominant strategy}
 \begin{itemize}
 \item Congress has a dominant strategy, Fed does not
 \item But Fed knows that Congress has dominant strategy
@@ -150,8 +132,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgd7940a1}]{}
-\alert{Successive elimination of dominated strategies}
+\begin{frame}[label=sec-10]{Successive elimination of dominated strategies}
 \begin{itemize}
 \item If a strategy is dominated, then it won't be played at the equilibrium
 \begin{itemize}
@@ -163,15 +144,12 @@
 \end{frame}
 
 
-\begin{frame}[label={sec:orgfdf85bf}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.01.jpg}
-\end{center}
+\begin{frame}[label=sec-11]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_01.jpg}
 \end{frame}
 
 
-\begin{frame}[label={sec:orgaf8fc16}]{}
-\alert{Weak dominance}
+\begin{frame}[label=sec-12]{Weak dominance}
 \begin{itemize}
 \item A strategy is \emph{weakly dominant} if it never yields a worse outcome than any other strategy
 \begin{itemize}
@@ -181,30 +159,24 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgdecf9cf}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.03.jpg}
-\end{center}
+\begin{frame}[label=sec-13]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_03.jpg}
 \end{frame}
 
 
 
-\begin{frame}[label={sec:org8cdde7c}]{}
-\alert{Elimination of weakly dominated strategies}
+\begin{frame}[label=sec-14]{Elimination of weakly dominated strategies}
 \begin{itemize}
 \item We can sometimes find a Nash equilibrium by eliminating weakly dominated strategies
 \item However, we can also eliminate other Nash equilibrium with this strategy!
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org18cf05c}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.06.jpg}
-\end{center}
+\begin{frame}[label=sec-15]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_06.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org15e27e9}]{}
-\alert{Best response analysis}
+\begin{frame}[label=sec-16]{Best response analysis}
 \begin{itemize}
 \item The Nash equilibrium is a mutual best response
 \item We can find the best response for each player for any given opponent strategy
@@ -216,21 +188,16 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org54e7d29}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.01.jpg}
-\end{center}
+\begin{frame}[label=sec-17]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_01.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org6733a4b}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.06.jpg}
-\end{center}
+\begin{frame}[label=sec-18]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_06.jpg}
 \end{frame}
 
 
-\begin{frame}[label={sec:orgc72f2ae}]{}
-\alert{Three player games}
+\begin{frame}[label=sec-19]{Three player games}
 \begin{itemize}
 \item We need three dimensions to describe the payoff space with three players
 \item Alternatively, write multiple game matrices for two players, given the choices of a third player
@@ -238,25 +205,19 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org60c7691}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.08.jpg}
-\end{center}
+\begin{frame}[label=sec-20]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_08.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orgc8f0320}]{}
-\alert{Pure coordination} 
+\begin{frame}[label=sec-21]{Pure coordination}
 \begin{itemize}
 \item Many games have multiple Nash equilibria
 \item If the payoffs are identical across equilibria, then it is a game of \emph{pure coordination}
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org1252543}]{}
-\alert{Pure coordination example}
-\begin{itemize}
-\item You are to meet someone in Corvallis. You have not been instructed where to
-\end{itemize}
+\begin{frame}[label=sec-22]{Pure coordination example}
+You are to meet someone in Corvallis. You have not been instructed where to
 meet, you have no prior understanding with the person on where to meet, and
 you cannot communicate with each other. You are simply told that you will
 have to guess where to meet, that the other person is being told the same
@@ -264,17 +225,15 @@ thing, and that you will just have to try to make your guesses coincide. Where
 do you go?
 \end{frame}
 
-\begin{frame}[label={sec:orgb33307b}]{Games with no pure strategy equilibrium}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04.14.jpg}
-\end{center}
+\begin{frame}[label=sec-23]{Games with no pure strategy equilibrium}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG04_14.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org95a96c1}]{}
-\alert{Games with no pure strategy equilibrium}
+\begin{frame}[label=sec-24]{Games with no pure strategy equilibrium}
 \begin{itemize}
 \item What should players do?
 \item More importantly: What \emph{shouldn't} players do?
 \end{itemize}
 \end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}

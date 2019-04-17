@@ -50,7 +50,7 @@ is the country above or below the steady state level of $k$?
 function of $k_t,~\delta,~\alpha,$ and $s$.
 
 5. Simulate what will happen to this economy's level of capital per worker and output per
-worker over 200 periods if the country begins at $k_1 = 400$. Plot the time path of and
+worker over 200 periods if the country begins at $k_1 = 400$. Plot the time path of $k_t$ and $y_t$
 on separate graphs. For each plot:
     1. Add a horizontal line to signify the steady-state value
     2. Create an informative title for the plot
