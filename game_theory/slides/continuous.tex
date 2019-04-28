@@ -1,23 +1,21 @@
-% Created 2018-04-23 Mon 07:58
-% Intended LaTeX compiler: pdflatex
+% Created 2019-04-24 Wed 07:27
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usetheme{Boadilla}
-\author{ECON 420: Game Theory}
-\date{Spring 2018}
-\title{Continuous Strategies and Rationalizability}
+\tolerance=1000
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -26,30 +24,28 @@
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 420: Game Theory}
+\date{Spring 2019}
+\title{Continuous Strategies and Rationalizability}
 \hypersetup{
- pdfauthor={ECON 420: Game Theory},
- pdftitle={Continuous Strategies and Rationalizability},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
 
-\begin{frame}[label={sec:org7b1ebf7}]{}
-\alert{Announcements}
+\begin{frame}[label=sec-1]{Announcements}
 \begin{itemize}
-\item Reading: Chapter 5 and 6
 \item Homework due next Monday
 \item Midterm exam next Wednesday
 \end{itemize}
 \end{frame}
 
 
-\begin{frame}[label={sec:org4df1834}]{}
-\alert{Continuous strategies}
+\begin{frame}[label=sec-2]{Continuous strategies}
 \begin{itemize}
 \item So far: Games with \emph{discrete} strategies
 \begin{itemize}
@@ -61,12 +57,11 @@
 \end{frame}
 
 
-\begin{frame}[label={sec:orgf715342}]{}
-\alert{Price-setting game}
+\begin{frame}[label=sec-3]{Price-setting game}
 \begin{itemize}
 \item Suppose there are two competing restaurants (they make only one dish)
-\item Both firms must choose their prices \(p_1\) and \(p_2\)
-\item The number of dishes each restaurant sells is \(Q_i = 44 - 2p_i + p_j\)
+\item Both firms must choose their prices $p_1$ and $p_2$
+\item The number of dishes each restaurant sells is $Q_i = 44 - 2p_i + p_j$
 \begin{itemize}
 \item After a price change, half of your usual customers will leave to go to the other restaurant
 \end{itemize}
@@ -75,8 +70,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org8b7b291}]{}
-\alert{Best response}
+\begin{frame}[label=sec-4]{Best response}
 \begin{itemize}
 \item Profit depends on the pricing choice of the other firm
 \item Restaurants try to profit maximize given the price that they think the other will choose
@@ -84,8 +78,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orge227bb5}]{}
-\alert{Can the restaurants do better?}
+\begin{frame}[label=sec-5]{Can the restaurants do better?}
 \begin{itemize}
 \item Suppose an outside company buys both restaurants
 \item The firm is now a monopolist, chooses one price for both locations
@@ -93,8 +86,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org200e6be}]{}
-\alert{Collusion}
+\begin{frame}[label=sec-6]{Collusion}
 \begin{itemize}
 \item The pricing game is a form of a prisoners' dilemma (with continuous strategies)
 \item The firms could cooperate to split the monopolist profits
@@ -103,9 +95,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org9d95879}]{}
-\alert{Limitations of NE?}
-
+\begin{frame}[label=sec-7]{Limitations of NE?}
 Example:
 \begin{itemize}
 \item Player A: Chooses "Up" or "Down"
@@ -120,8 +110,7 @@ Example:
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org73f2a65}]{}
-\alert{Why might we not see a NE?}
+\begin{frame}[label=sec-8]{Why might we not see a NE?}
 \begin{itemize}
 \item Often, player A won't choose Down, because it is risky
 \item Why is it risky?
@@ -136,14 +125,11 @@ Example:
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orge8b05d8}]{Example}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG05.03.jpg}
-\end{center}
+\begin{frame}[label=sec-9]{Example}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG05_03.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orgbf74e97}]{}
-\alert{Rationalization}
+\begin{frame}[label=sec-10]{Rationalization}
 \begin{itemize}
 \item Suppose games are properly specified
 \item Nash equilibrium:
@@ -155,14 +141,11 @@ Example:
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org6573edd}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG05.05.jpg}
-\end{center}
+\begin{frame}[label=sec-11]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG05_05.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:orgd141ca3}]{}
-\alert{Rationalizability}
+\begin{frame}[label=sec-12]{Rationalizability}
 \begin{itemize}
 \item Multiple outcomes can be supported by rational "chains" of thought
 \begin{itemize}
@@ -173,25 +156,23 @@ Example:
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgb3faa36}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG05.06.jpg}
-\end{center}
+\begin{frame}[label=sec-13]{}
+\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG05_06.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org6763a6d}]{}
-\alert{Rationalizability}
+\begin{frame}[label=sec-14]{Rationalizability}
 \begin{itemize}
 \item Note: Not all strategies that are never a best response are dominated by some other strategy
 \item Sometimes rationalizability can lead to a NE (but not always)
 \end{itemize}
 \end{frame}
-\begin{frame}[label={sec:org5bfcd1d}]{}
-\alert{Cournot competition}
+
+\begin{frame}[label=sec-15]{Cournot competition}
 \begin{itemize}
 \item Suppose there are two fishing boats that choose how many fish to catch each day
-\item The local fish market buys the fish for a price \(P=60-Y\)
+\item The local fish market buys the fish for a price $P=60-Y$
 \item Boat one has costs of 30 per fish and boat 2 has costs 36 per fish
 \end{itemize}
 \end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}

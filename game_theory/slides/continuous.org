@@ -16,26 +16,22 @@
 
 #+TITLE: Continuous Strategies and Rationalizability
 #+AUTHOR: ECON 420: Game Theory
-#+DATE: Spring 2018 
+#+DATE: Spring 2019 
 
 
-* 
-*Announcements*
-- Reading: Chapter 5 and 6
+* Announcements
 - Homework due next Monday
 - Midterm exam next Wednesday
 
 
-* 
-*Continuous strategies*
+* Continuous strategies
 - So far: Games with /discrete/ strategies
   - Choosing from a finite set of actions
 - Many games have many (or infinite) available actions
 - Can we generalize the notion of /best response/ to these settings?
 
 
-* 
-*Price-setting game*
+* Price-setting game
 - Suppose there are two competing restaurants (they make only one dish)
 - Both firms must choose their prices $p_1$ and $p_2$
 - The number of dishes each restaurant sells is $Q_i = 44 - 2p_i + p_j$
@@ -43,27 +39,23 @@
 - The dishes cost $8 to make for each restaurant
 - Which price should each restaurant choose?
 
-* 
-*Best response*
+* Best response
 - Profit depends on the pricing choice of the other firm
 - Restaurants try to profit maximize given the price that they think the other will choose
 - This pricing strategy is the /best response/ of the restaurant
 
-* 
-*Can the restaurants do better?*
+* Can the restaurants do better?
 - Suppose an outside company buys both restaurants
 - The firm is now a monopolist, chooses one price for both locations
 - What is the optimal price? What are the profits?
 
-* 
-*Collusion*
+* Collusion
 - The pricing game is a form of a prisoners' dilemma (with continuous strategies)
 - The firms could cooperate to split the monopolist profits
 - But each can do better (individually) by choosing something /other/ than the monopolist price
 - Cooperation is /never/ a best response
 
-* 
-*Limitations of NE?*
+* Limitations of NE?
 
 Example:
 - Player A: Chooses "Up" or "Down"
@@ -74,8 +66,7 @@ Example:
   - Down, Left: (3 chocolates, 2 chocolates)
   - Down, Right: (50% penalty on midterm, 1 chocolate) 
 
-* 
-*Why might we not see a NE?*
+* Why might we not see a NE?
 - Often, player A won't choose Down, because it is risky
 - Why is it risky?
   - A might think B doesn't like chocolate
@@ -85,10 +76,9 @@ Example:
 
 * Example
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG05.03.jpg]]
+[[./img/GAMES4_FIG05_03.jpg]]
 
-* 
-*Rationalization*
+* Rationalization
 - Suppose games are properly specified 
 - Nash equilibrium:
   - The choice of each player is their best response given their beliefs about what the other players are doing
@@ -97,10 +87,9 @@ Example:
 
 * 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG05.05.jpg]]
+[[./img/GAMES4_FIG05_05.jpg]]
 
-* 
-*Rationalizability*
+* Rationalizability
 - Multiple outcomes can be supported by rational "chains" of thought
   - Not necessarily NE
 - But not /every/ outcome is supported by rationality
@@ -108,14 +97,13 @@ Example:
 
 * 
 #+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG05.06.jpg]]
+[[./img/GAMES4_FIG05_06.jpg]]
 
-* 
-*Rationalizability*
+* Rationalizability
 - Note: Not all strategies that are never a best response are dominated by some other strategy
 - Sometimes rationalizability can lead to a NE (but not always)
-* 
-*Cournot competition*
+
+* Cournot competition
 - Suppose there are two fishing boats that choose how many fish to catch each day
 - The local fish market buys the fish for a price $P=60-Y$
 - Boat one has costs of 30 per fish and boat 2 has costs 36 per fish
