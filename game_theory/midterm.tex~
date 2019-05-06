@@ -6,8 +6,13 @@
 
 
 \pagestyle{headandfoot}
+<<<<<<< HEAD
 \firstpageheader{\bfseries Economics 420}{\bfseries Midterm Exam}{\bfseries May 1, 2019}
 \runningheader{\bfseries Economics 420}{\bfseries Midterm Exam}{\bfseries May 1, 2019}
+=======
+\firstpageheader{\bfseries Economics 420}{\bfseries Midterm Exam}{\bfseries May 2, 2018}
+\runningheader{\bfseries Economics 420}{\bfseries Midterm Exam}{\bfseries May 2, 2018}
+>>>>>>> 9c19745331b23635e9f3c8cb6e8cf3db42b98e07
 \firstpagefooter{}{}{}
 \runningfooter{}{Page \thepage\ of \numpages}{}
 
@@ -17,7 +22,11 @@
 
 \begin{center}
 \fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em]
+<<<<<<< HEAD
 Write your name in the space provided below. \\[.5em] There are 6 questions with multiple parts worth a total of 110 points. \\[.5em] You will have until 9:50AM to complete the exam, which translates to 1 point per minute. It is likely that you will run out of time, so budget accordingly. }}}
+=======
+Write your name in the space provided below. \\[.5em] There are 6 questions with multiple parts worth a total of 110 points, and one extra credit question worth 5 points. \\[.5em] You will have until 9:50AM to complete the exam, which translates to 1 point per minute. It is likely that you will run out of time, so budget accordingly. }}}
+>>>>>>> 9c19745331b23635e9f3c8cb6e8cf3db42b98e07
 \end{center}
 
 \vspace{\stretch{1}}
@@ -48,7 +57,11 @@ Write your name in the space provided below. \\[.5em] There are 6 questions with
   \question[20] Consider the following sequential game expressed in extensive form:
 
   \begin{center}
+<<<<<<< HEAD
     \includegraphics[width=.5\textwidth]{img/1.jpg}
+=======
+    \includegraphics[width=.5\textwidth]{1.jpg}
+>>>>>>> 9c19745331b23635e9f3c8cb6e8cf3db42b98e07
   \end{center}
 
   \begin{parts}
@@ -76,7 +89,11 @@ Write your name in the space provided below. \\[.5em] There are 6 questions with
 
   \question[20] Consider the following simultaneous game expressed in normal form:
   \begin{center}
+<<<<<<< HEAD
     \includegraphics[width=.5\textwidth]{img/2.jpg}
+=======
+    \includegraphics[width=.5\textwidth]{2.jpg}
+>>>>>>> 9c19745331b23635e9f3c8cb6e8cf3db42b98e07
   \end{center}
   \begin{parts}
     \part[5] Identify the strictly dominant and weakly dominant strategies for each player.
@@ -115,6 +132,7 @@ Write your name in the space provided below. \\[.5em] There are 6 questions with
 
   \newpage
 
+<<<<<<< HEAD
   \question[20] Consider the following game between two players, A and B:
   \begin{center}
     \includegraphics[width=.5\textwidth]{homework/hw2_5.png}
@@ -124,10 +142,27 @@ Write your name in the space provided below. \\[.5em] There are 6 questions with
     \vspace{\stretch{1}}
     \newpage
     \part[10] Which of the outcomes to the game are rationalizable? Explain.
+=======
+  \question[20] Consider the following game between two players, 1 and 2:
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{3.jpg}
+  \end{center}
+  \begin{parts}
+    \part[10] Express this game in normal form (as a game table) and identify \textit{all} of the pure-strategy Nash equilibria. 
+    \vspace{\stretch{1}}
+    \newpage
+    \part[10] Which of the Nash equilibria you identified above are subgame perfect? Explain.
+>>>>>>> 9c19745331b23635e9f3c8cb6e8cf3db42b98e07
     \vspace{\stretch{1}}
   \end{parts}
 
 
+<<<<<<< HEAD
+=======
+  \question[5] \textbf{Extra Credit:} Explain how one of the players in the Cuban Missile Crisis used rollback analysis when choosing their strategies.
+
+  \vspace{\stretch{1}}
+>>>>>>> 9c19745331b23635e9f3c8cb6e8cf3db42b98e07
   
     
 \end{questions}
