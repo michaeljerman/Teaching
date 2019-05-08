@@ -1,0 +1,221 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+\usepackage{fancyvrb}
+
+% Exam and class details
+\newcommand{\examdate}{May 15, 2019 }
+\newcommand{\coursename}{ECON 499}
+\newcommand{\examtype}{Midterm Exam}
+% Leave space after time
+\newcommand{\exambegintime}{}
+\newcommand{\examendtime}{4pm }
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries \coursename}{\bfseries \examtype}{\bfseries \examdate}
+\runningheader{\bfseries  \coursename}{\bfseries \examtype}{\bfseries \examdate}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em]
+Write your name in the space provided below. \\[.5em] There are 8 questions (with multiple parts) worth a total of 100 points You have until \examendtime on \examdate to complete the exam. }}}
+\end{center}
+
+\vspace{\stretch{1}}
+
+\centering \makebox[.7\textwidth]{Name:\enspace\hrulefill}
+
+
+\vspace{\stretch{1}}
+
+\centering \makebox[.2\textwidth]{Score:\enspace\hrulefill /100}
+
+
+\pagebreak
+
+\begin{questions}
+
+%%   \question[15] Each of the following parts shows a block of code that can be executed in Julia (using Jupyter). Your response to each question should be output that is displayed if the code block were executed. Each question is worth 5 points.
+%%   \begin{parts}
+%%     \part
+    
+%% \begin{Verbatim}[frame=single]
+%% midterm_fun = function(x, y)
+%%     z = x^2 + 4*y - 2
+%%     return z
+%% end
+%% midterm_fun(2, 3)
+%% \end{Verbatim}
+
+
+%% \vspace{\stretch{1}}
+%% \part 
+%% \begin{Verbatim}[frame=single]
+%% X = zeros(10)
+%% X[1] = 10  
+%% for i in 2:10
+%%     X[i] = X[i-1] + 1
+%% end
+%% X[3]
+%% \end{Verbatim}
+
+
+
+%% \vspace{\stretch{1}}
+%% \part 
+%% \begin{Verbatim}[frame=single]
+%% using Roots
+%% f(x) = x^2
+%% f_root = fzero(f, [-1,1])
+%% f_root
+%% \end{Verbatim}
+
+
+
+%%     \vspace{\stretch{1}}    
+
+%%   \end{parts}
+  
+
+%%   \newpage
+
+  \question[10] For each of the following production functions, express the function in per worker terms (each answer should contain a lower-case ``$y$'' and ``$k$'').
+  \begin{parts}
+
+    \part[4] $Y_t = K_t^\alpha L_t^{1-\alpha}$
+
+    \vspace{\stretch{1}}
+
+    \part[3] $Y_t = A_tK_t^\alpha L_t^{1-\alpha}$
+
+    \vspace{\stretch{1}}
+
+    \part[3] $Y_t = K_t^\alpha (h_tL_t)^{1-\alpha}$
+
+    \vspace{\stretch{1}}
+
+  \end{parts}
+
+  \newpage
+
+
+  \question[15] The growth rate of a series $X_t$ between periods $t$ and $t+1$ is defined as:
+  \[ g = \dfrac{X_{t+1} - X_t}{X_t} \]
+\begin{parts}
+
+\part[5] Starting from the definition above, derive an equation for the long-run average growth rate of a series between periods $t$ and $t+n$.
+
+
+\vspace{\stretch{1}}
+
+\newpage
+
+\part[5] In 1870, the GDP per capita in the United States was approximately \$4,000. In 2016 (146 years later), GDP per capita was approximately \$52,000. Using the formula you derived above, calculate the average growth rate of GDP per capita over this period.
+
+\vspace{\stretch{1}}
+
+\part[5] Suppose that the average growth rate of GDP per capita since 1870 was 3\%, instead of the answer you calculated above. What would GDP per capita have been in 2016 if this were the case? 
+
+\vspace{\stretch{1}}
+
+\end{parts}
+\newpage
+
+
+\question[5] Illustrate the five stages of the demographic transition by graphing the typical paths of fertility and mortality as a country develops. Clearly label each of the five stages of the demographic transition on your graph, and briefly describe how population changes during each stage.
+
+\vspace{\stretch{1}}
+
+\newpage
+
+\question[10] \textbf{The Malthusian Model}
+\begin{parts}
+  \part[5] In the Malthusian model, what is the long-run growth rate of population? What is the long-run growth rate of income per capita? 
+
+\vspace{\stretch{1}}
+
+\part[5] According to Malthus, why do residents of some countries have higher income than residents of other countries?
+
+\vspace{\stretch{1}}
+
+\end{parts}
+
+\newpage
+
+\question[10] Suppose that someone with no education has human capital $h_0$. The return to education for each of the first four years of school is 13.4\% per year. The returns for the next four years (years five through eight) are 10.1\% per year, and the returns for each year over eight years are 6.8\% per year.
+
+Consider two countries, $i$ and $j$, that are the same in every way except for their average levels of educational attainment. In country $i$, the average worker has 5 years of education, while in country $j$ the average worker has just 3 years of education. Calculate $y_i/y_j$, the ratio of income per capita between the two countries.
+
+
+
+\vspace{\stretch{1}}
+
+\newpage
+
+\question[10] Suppose a country with constant population is at it's steady state when there is a sudden decrease in the number of workers in the economy (the growth rate of workers becomes negative). How will income per worker respond to this change? Explain (you may use a diagram if you wish).
+
+\newpage
+
+\question[30] In this question you will solve a version of the Solow model. Suppose that a country has the production function
+\[Y_t = K_t^\alpha \left(h_t\bar{L}\right)^{1-\alpha}\]
+Human capital grows exogenously at a rate $\hat{h}$, so
+\[ \hat{h} = \dfrac{h_{t+1} - h_t}{h_t} \]
+Note that there is no population growth in this country.
+\begin{parts}
+  \part[2] Write down the capital law of motion for this economy.
+
+  \vspace{\stretch{1}}
+
+  \part[3] Find an expression for $y_t$ (income per worker).
+
+  
+  \vspace{\stretch{1}}
+
+
+
+  \part[5] Using your answers above, express the capital law of motion in per-worker terms.
+
+  \vspace{\stretch{1}}
+  
+  \newpage
+
+\part[5] Suppose the country has a constant investment/savings rate of $s$ and a constant depreciation rate of $\delta$. Find an expression for $\Delta k_t$ in terms of $s$, $\delta$, $k_t$, $\hat{h}$, and $\alpha$.
+
+\vspace{\stretch{2}}
+
+\newpage
+
+\part[5] Using a graph, find the steady-state level of capital per worker $k^{*}$ and income per \\ worker $y^{*}$.
+
+\newpage
+
+\part[5] Solve for $k^{*}$ and $y^{*}$ analytically.
+
+\vspace{\stretch{2}}
+
+\part[5] Now suppose that the savings rate in the country increases from $s$ to $s'$. What will happen to the steady-state level of income per capita?
+
+\vspace{\stretch{1}}
+
+\end{parts}
+
+\newpage
+
+\question[10] Suppose that all countries share an identical production function $y_t =  k_t^\alpha$ where $y_t$ is income per capita. The savings rate for the countries is $s(k_t)$, which is a function of the level of capital per worker. Specifically,
+\[ s(k_t) = \begin{cases} 0.5 &\text{ if $k_t < \bar{k}$} \\
+0.75 &\text{ if $k_t \geq \bar{k}$} \end{cases}\]
+where $\bar{k}$ is a number greater than zero. This means that when a country reaches a certain level of development ($\bar{k}$) the savings rate increases (because people are wealthy enough to save more). 
+
+Illustrate the Solow model with this savings behavior graphically by plotting the production function along with the investment and depreciation curves. Identify any steady-state(s) that exist in this economy.
+
+
+\end{questions}
+\end{document}
