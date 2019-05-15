@@ -1,0 +1,56 @@
+---
+title: "Homework 1"
+author: "ECON 499: Growth and Development"
+date: "Due Wednesday, 4/17"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+**Instructions:** Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion. For this assignment, you may submit multiple files if you'd like--for instance, a Word file for the analytical questions and a script for the R questions. In the future we will use R Markdown to submit one file for each assignment.
+
+### Analytical Questions
+
+1. Suppose that in a particular country, GDP per capita was \$1000 in 1900 and \$4000 in 1948.
+Using the rule of 72, approximate the annual growth rate of GDP per capita.
+
+2. In 1900 GDP per capita in Japan was \$1,617. In 2000 it was \$29,639. Calculate the trowth
+rate of income per capita in Japan over this period. Now suppose that Japan grows at the
+same rate for the century following 2000. What will Japanese GDP per capita be in the year
+2100?
+
+
+3. In 2009 GDP per capita in the United States was \$41,099, whereas GDP per capita in Sri
+Lanka was \$4,034. Suppose that income per capita in the United States has been growing at
+a constant rate of 1.8% per year. Calculate the year in which income per capita in the United
+States was equal to year 2009 inocme per capita in Sri Lanka.
+  
+4. Country A and Country B have the same exact fundamentals, but Country A is twice as rich
+as Country B. Which country would you expect to have higher growth in the short run? How
+will their growth rates compare in the long run?
+
+4. Give an example of something that is correlated with GDP per capita where it is clear a
+priority that causation runs from GDP to that measure and not in the other direction.
+
+### R Questions
+
+1. Suppose output is determined by the production function $Y_t = K_t^\alpha L_t^{1-\alpha}$. Create a function
+that returns output per worker as a function of capital per worker $k_t$.
+
+2. Using the same production function as above, create a function that returns the steady state
+value of capital per worker $k$ as a function of $\alpha$, $\delta$ (the depreciation rate), and $s$ (the
+savings rate).
+
+3. Suppose $\alpha = 1/2$ and $k=400$. If the savings rate is 50% and the depreciation rate is 5%,
+is the country above or below the steady state level of $k$?
+
+4. Create a capital law of motion function. That is, create a function that outputs $k_{t+1}$ as a
+function of $k_t,~\delta,~\alpha,$ and $s$.
+
+5. Simulate what will happen to this economy's level of capital per worker and output per
+worker over 200 periods if the country begins at $k_1 = 400$. Plot the time path of $k_t$ and $y_t$
+on separate graphs. For each plot:
+    1. Add a horizontal line to signify the steady-state value
+    2. Create an informative title for the plot

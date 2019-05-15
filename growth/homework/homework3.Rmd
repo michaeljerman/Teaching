@@ -1,0 +1,93 @@
+---
+title: "Homework 3"
+author: "ECON 499: Growth and Development"
+date: "Due Wednesday, 5/22"
+output: word_document 
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+### Instructions 
+You will answer each question in RMarkdown format by editing this document. When prompted, enter your code and responses after each question. You will submit this RMarkdown file and the "knitted" output on Canvas.
+
+#### Question 1
+Rename this file as `lastname_homework3.Rmd` (using your last name). Next, edit the header section, changing the author, date, and output type (if necessary). Save the file and press the "knit" button to check for errors (do this often).
+
+#### Question 2
+Below this question, create a new R code chunk. Code chunks are created by typing three backticks (the key to the left of the number 1 on the keyboard), followed by a bracketed r, then close the block with three more backticks. 
+
+```` ```{r} ```` 
+
+`# Code goes here`
+
+```` ``` ````
+
+In this code block, load the `tidyverse` and `pwt9` packages using the `library()` function (note that you may have to install these packages first). Use the `data()` function to load the PWT data. Knit the document to check for errors.
+
+[//]: ################ Enter your answer to question 2 below: ################
+
+
+
+
+
+#### Question 3 
+The following code creates a data frame for the United States data, then plots GDP per capita:  
+
+
+```{r eval=FALSE}
+df <- pwt9.0 %>% 
+  filter(isocode=="USA") %>%
+  mutate(gdp_percap = log(rgdpna/pop))
+  
+ggplot(df) + 
+  geom_line(aes(x = year, y = gdp_percap)) +
+  xlab("Year") +
+  ylab("GDP per capita") +
+  ggtitle("Log GDP per capita in the United States") +
+  theme_bw()
+```
+
+The variable `rgdpna` in the PWT is the GDP measure that we will use. `pop` is the population of the country. Both variables are measured in the same units. Choose a country that you would like to analyze for the remainder of the course. Using the above code as a guide, plot log GDP per capita in a code chunk below.
+
+[//]: ################ Enter your answer to question 3 below: ################
+
+
+
+
+
+#### Question 4
+Repeat question 3, but plot GDP per *worker* in your country instead of GDP per *capita*. How does GDP per worker compare to GDP per capita? What is a possible explanation  for this difference (you may wish to spend some time with wikipedia or google to answer this question if you aren't familiar with the demographics of your country of choice).
+
+[//]: ################ Enter your answer to question 4 below: ################
+
+
+
+
+
+#### Question 5
+Does your country appear to be at a steady state in the sample period? Explain.
+
+[//]: ################ Enter your answer to question 5 below: ################
+
+
+
+
+
+#### Question 6
+Using an R code chunk, calculate the average annual growth rate of GDP per worker, human capital (variable `hc`), and capital per worker (`rkna/emp`) for your country. 
+
+[//]: ################ Enter your answer to question 5 below: ################
+
+
+
+
+
+
+
+
+#### Question 7
+Using your answer to question 6, use an R code chunk to calculate the growth rate of productivity in your country. For the capital share of income $\alpha$, use the average value of `1 - labsh`.
+
+[//]: ################ Enter your answer to question 5 below: ################
