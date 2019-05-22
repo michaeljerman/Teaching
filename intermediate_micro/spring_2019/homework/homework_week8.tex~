@@ -1,0 +1,82 @@
+% Created 2018-03-13 Tue 07:05
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\author{ECON 311}
+\title{Homework 6}
+\hypersetup{
+ pdfauthor={ECON 311},
+ pdftitle={Homework 6},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
+ pdflang={English}}
+\date{Due Wednesday, November 28}
+\begin{document}
+
+\maketitle
+\begin{enumerate}
+
+\item Michael is hosting Thanksgiving dinner at his house this year. Based on the number of guests he expects
+to have, he must cook 20 pounds of food. In order to make that much food, he must employ various
+productive factors. In particular, he can bribe his family and friends to help out for $L$ hours and utilize
+his kitchen appliances (oven and stove) for $A$ hours (turkey and pie are cooked in the oven, while side
+dishes require more labor input to create). Labor and appliance hours create food according to the
+production function
+$F = 3A^{1/2} L^{1/2}$ ,
+where $F$ is the total amount of food produced (in pounds).
+In order to induce family and friends to cook, he must pay them in the form of one beverage per hour
+(\$2.00 per hour). Appliance time requires electricity, and for each hour that an appliance is utilized it
+increases his electric bill by \$1.00.
+\begin{enumerate}
+  \item Find the cost-minimizing combination of labor $L$ and appliance time $A$ that Michael should utilize in order to produce $F=20$ pounds of food.
+  \item How much will it cost for Michael to make 20 pounds of food (assuming he is minimizing costs)?
+  \item Now suppose Michael is uncertain about how many guests will show up at his house, and therefore doesn't know how much food to prepare. Find Michael's cost function for some unknown quantity of food $F$.
+\end{enumerate}
+   
+
+
+\item For each of the following cost functions, find an expression for: \\
+(i.) Variable cost, \(c_v(y)\) \\
+(ii.) Fixed cost, \(F\) \\
+(iii.) Average cost, \(AC(y)\) \\
+(iv.) Average variable cost, \(AVC(y)\) \\
+(v.) Average fixed cost, \(AFC(y)\) \\
+(vi.) Marginal cost, \(MC(y)\) \\
+\begin{enumerate}
+\item \(c(y) = y^2 + 1\)
+\item \(c(y) = 3y^2 + 2y + 5\)
+\item \(c(y) = 4y^3 + 7y\)
+\item \(c(y) = 2y + 2\)
+\end{enumerate}
+
+
+\item Suppose a monopolist firm has the (short run) cost function
+
+  $$c(y) = y^2 + 2y + 9.$$
+
+  Market demand is given by:
+  
+$$D(p) = 50 - 3p$$
+\begin{enumerate}  
+\item Find the inverse demand function \(p(y) = D^{-1}(y)\).
+\item Find the expression for the firm's total revenue function \(R(y)\).
+\item Find \(MR\) and \(MC\). What is the firm's profit maximization condition?
+\item Find the profit maximizing quantity and price. What are the firm's profits?
+\end{enumerate}
+\end{enumerate}
+
+\end{document}

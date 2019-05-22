@@ -1,0 +1,9 @@
+---
+title: "Growth Regressions"
+author: 'ECON 499: Growth and Development'
+date: "Week 8"
+output: beamer_presentation
+---
+
+## Test slide
+some test
