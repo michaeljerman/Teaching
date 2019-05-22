@@ -17,7 +17,7 @@ Getting started
 Cobb-Douglas production
 ========================================================
 
-$$ Y_t = A_t K_t^\alpha (L_t)^(1-\alpha) $$
+$$ Y_t = A_t K_t^\alpha (L_t)^{1-\alpha} $$
 
 Steady-state:
 
