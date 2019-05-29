@@ -15,16 +15,9 @@
 
 #+TITLE: Uncertainty
 #+AUTHOR: ECON 420: Game Theory
-#+DATE: Spring 2018 
+#+DATE: Spring 2019 
 
-* 
-*Announcements* 
-- Homework 3 on Canvas 
-  - Due /Monday, May 21/
-- Reading: Chapter 8
-
-* 
-*Uncertainty*
+* Uncertainty
 - So far: Strategic uncertainty
   - Some players unaware of the actions of other players
   - Example: Simultaneous-move games
@@ -32,90 +25,147 @@
   - "Nature" changes aspects of the game
   - Players cannot control external uncertainty, must take it into account when making decisions 
 
-* 
-*Expected Utility Theory*
+* Expected Utility Theory
 - Events that happen according to some probability distribution are called /gambles/ 
 - Agents are able to rank gambles by comparing the /expected utility/ that they would receive from the potential outcomes of the gamble
 - The utility that we will use is /von Neumann-Morgenstern (VNM)/ utility
 
-* 
-*Risk preference* 
+* Risk preference
 - When there is uncertainty we can calculate the /expected value/ of a gamble
 - But people do not just consider expected value when making decisions
 - Some people might be willing to pay to avoid risk (risk aversion)
 
-* 
-*Example*
+* Example
 - Suppose I flip a coin. If heads, you get $100. If tails, you get $0. 
   - What is the expected value?
   - How much would you pay to play this game?
 - Suppose instead the payoffs are $1 million for heads, $0 for tails. 
 
-* 
-*VNM Utility and Risk Preference*
+* VNM Utility and Risk Preference
 - Outcomes are denoted $D$ (dollars)
 - Agents in the model have preferences over outcomes represented by utility $u=u(D)$
 - The risk preference of the agent depends on the concavity of the utility function $u$
 - Agents with /diminishing marginal utility/ are risk averse
   - Concave utility function
 
-* Risk aversion
-
-* Risk seeking
-
-* 
-*Example*
+* Example
 - A farmer's crop yield depends on weather 
 - Farmer gets good weather with 50%
 - Yield with good weather is $160,000, yield in bad weather is $40,000
 - Farmer has VNM utility $u(D) = \sqrt{D}$
 
-* 
-*Risk sharing*
+* Risk sharing
 - Risk averse agents willing to pay to remove risk 
 - Agents can therefore benefit from trading /state-contingent claims/ with one another 
   - You agree to pay someone else if you have a good outcome, someone else pays you if you have a bad outcome
 
-* 
-*Example*
+* Example
 - Suppose there is another farmer that has the same weather probability and outcomes (weather probability is independent of first farmer)
 - Farmers agree to a contract: If one farmer gets good luck and the other gets bad luck, lucky farmer pays $60,000 to the unlucky farmer
 - Are the farmers better off?
 
-* 
-*Example*
+* Example
 - Now suppose the other farmer faces no uncertainty and will earn $100,000 with probability 1
 - The farmer with risk is willing to accept their certainty equivalence instead of the gamble
 - Is the riskless farmer willing to buy the risk in exchange for the certainty equivalence?
 
-* 
-*Example*
+* Example
 - Now suppose the farmer without risk is /risk neutral/
 - What is the maximum that this farmer is willing to pay for the gamble?
 
-* 
-*Insurance and risk*
+* Insurance and risk
 - Suppose there are thousands of farmers with identical risk/outcomes
 - A single entity (insurance company) can buy the risk of all of the farmers and make them better off
 - Law of large numbers says that the insurance company will earn the expected value of the gamble
 
-* 
-*Manipulating Risk*
+* Manipulating Risk
 - Sometimes agents have control over risk and can use it to their advantage
 - By increasing risk, the probability of "tail events" increases
 - This is why underdogs in sports often choose risky actions
 
-* 
-*Example*
-- A basketball team scores 60 points per game on average
-- They are playing a better opponent and must score at least 80 points to win
+* Example
+- A basketball team scores 100 points per game on average
+- They are playing a better opponent and must score at least 120 points to win
 - How can this team maximize their chances of winning?
 
-* 
-*Cheap Talk*
-- In coordination games, players may be able to costlessly communicate before the game begins
-- This might allow players to better coordinate on preferred outcomes
+# * Cheap Talk
+# - In coordination games, players may be able to costlessly communicate before the game begins
+# - This might allow players to better coordinate on preferred outcomes
 
-* 
-#+attr_latex: :width .75\textwidth 
-[[./img/GAMES4_FIG08.03.jpg]]
+# * 
+# [[./img/GAMES4_FIG08_03.jpg]]
+
+* Market for Lemons (Akerlof, 1970)
+- Two types of used cars: high quality and low quality ("lemons")
+- Buyers cannot directly observe car quality
+  - Willing to pay $6,000 for low quality
+  - Willing to pay $16,000 for high quality
+- Sellers know quality of their car
+  - Value of high quality: $12,500
+  - Value of low quality: $3,000
+
+* Buyers
+- Single market price for both cars $p$
+  - Buyers can't observe quality, so only one market
+- Suppose buyers can observe fraction of high quality cars in the market $f$
+- Buyers will purchase a used car if $EV > p$
+
+* Sellers
+- High quality owners sell if $p>12,500$
+- Low quality owners sell if $p>3000$
+- When will high-quality cars be bought and sold on the market?
+
+* Market for high quality cars
+- What happens if $f$ falls below the critical value?
+- Consumers would be willing to pay $p>12,500$ (if they were assured of getting high quality car)
+- But sellers unable to find buyers at that price 
+- No high quality cars will be bought or sold!
+  - $f=0$
+- Market price: $3,000<p<6,000$
+
+* Market failure
+- Sellers willing to sell high quality for $p>12,500$
+- Buyers willing to buy high quality for $p<16,000$
+- Market equilibrium is /inefficient/
+  - Buyers /and/ sellers could be made better off without making anyone worse off
+
+* Adverse selection
+- Market for lemons is an example of /adverse selection/
+- With imperfect information, one side must form expectations
+- This can make $p$ low enough that some high-quality goods (or services) exit the market
+- This reduces EV, further reducing price
+- Only products that remain in market are low quality
+
+* Example: Health insurance
+- Health insurance providers do not know consumers' health as well as the individual
+- Offer a single price to "similar" consumers
+- Healthiest consumers may find price to be too high (expected utility greater without insurance)
+- This reduces the average health of remaining consumers
+- Insurance companies raise price to account for higher risk
+  - Process repeats
+- "Death spiral" -- market collapses
+  - Rationale behind "individual mandate" and universal systems
+
+* Signalling
+- How do we overcome uncertainty and adverse selection?
+- "Cheap talk" insufficient, no cost to lying about quality
+- Quality signals must impose a cost on the player signalling in order to prevent "cheaters"
+- Example: Product warranties
+  - Used car dealers sometimes offer promises to repair a car if it breaks down 
+  - Unlikely to offer warranty for lemons
+- Example: Product design and marketing
+  - Producers of high-quality products can "afford" fancy design and marketing
+
+* Screening
+- Why do employers value some majors higher than others?
+- In general, degrees that are harder result in higher wages
+- Employers know that "low quality" workers are unlikely to take hard classes
+  - High quality workers may have an easier time, less of an investment
+- This separates high-quality from low-quality workers
+- Major choice is (partly) a /signal/ to employers 
+
+* Separating vs pooling equilibrium
+- Screening costs must be high enough to prevent low-quality players from cheating
+- But screening costs must be /low/ enough to make it worth it for high-quality players to join
+- If the screening costs are too high or too low, then all players will /pool/ together and be indistinguishable
+- Examples: California food labeling laws vs "certified organic" labels

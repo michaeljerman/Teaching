@@ -1,23 +1,21 @@
-% Created 2018-05-14 Mon 05:30
-% Intended LaTeX compiler: pdflatex
+% Created 2019-05-29 Wed 07:40
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usetheme{Boadilla}
-\author{ECON 420: Game Theory}
-\date{Spring 2018}
-\title{Uncertainty}
+\tolerance=1000
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -26,30 +24,19 @@
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 420: Game Theory}
+\date{Spring 2019}
+\title{Uncertainty}
 \hypersetup{
- pdfauthor={ECON 420: Game Theory},
- pdftitle={Uncertainty},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
-\begin{frame}[label={sec:org282533e}]{}
-\alert{Announcements} 
-\begin{itemize}
-\item Homework 3 on Canvas 
-\begin{itemize}
-\item Due \emph{Monday, May 21}
-\end{itemize}
-\item Reading: Chapter 8
-\end{itemize}
-\end{frame}
-
-\begin{frame}[label={sec:org6f426f7}]{}
-\alert{Uncertainty}
+\begin{frame}[label=sec-1]{Uncertainty}
 \begin{itemize}
 \item So far: Strategic uncertainty
 \begin{itemize}
@@ -64,8 +51,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org79d087b}]{}
-\alert{Expected Utility Theory}
+\begin{frame}[label=sec-2]{Expected Utility Theory}
 \begin{itemize}
 \item Events that happen according to some probability distribution are called \emph{gambles}
 \item Agents are able to rank gambles by comparing the \emph{expected utility} that they would receive from the potential outcomes of the gamble
@@ -73,8 +59,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgdb5dc03}]{}
-\alert{Risk preference} 
+\begin{frame}[label=sec-3]{Risk preference}
 \begin{itemize}
 \item When there is uncertainty we can calculate the \emph{expected value} of a gamble
 \item But people do not just consider expected value when making decisions
@@ -82,8 +67,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org3ec13ab}]{}
-\alert{Example}
+\begin{frame}[label=sec-4]{Example}
 \begin{itemize}
 \item Suppose I flip a coin. If heads, you get \$100. If tails, you get \$0. 
 \begin{itemize}
@@ -94,12 +78,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org9743b8d}]{}
-\alert{VNM Utility and Risk Preference}
+\begin{frame}[label=sec-5]{VNM Utility and Risk Preference}
 \begin{itemize}
-\item Outcomes are denoted \(D\) (dollars)
-\item Agents in the model have preferences over outcomes represented by utility \(u=u(D)\)
-\item The risk preference of the agent depends on the concavity of the utility function \(u\)
+\item Outcomes are denoted $D$ (dollars)
+\item Agents in the model have preferences over outcomes represented by utility $u=u(D)$
+\item The risk preference of the agent depends on the concavity of the utility function $u$
 \item Agents with \emph{diminishing marginal utility} are risk averse
 \begin{itemize}
 \item Concave utility function
@@ -107,24 +90,16 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgceb4f1d}]{Risk aversion}
-\end{frame}
-
-\begin{frame}[label={sec:org8e72400}]{Risk seeking}
-\end{frame}
-
-\begin{frame}[label={sec:orgfe61d1a}]{}
-\alert{Example}
+\begin{frame}[label=sec-6]{Example}
 \begin{itemize}
 \item A farmer's crop yield depends on weather
 \item Farmer gets good weather with 50\%
 \item Yield with good weather is \$160,000, yield in bad weather is \$40,000
-\item Farmer has VNM utility \(u(D) = \sqrt{D}\)
+\item Farmer has VNM utility $u(D) = \sqrt{D}$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org6790e51}]{}
-\alert{Risk sharing}
+\begin{frame}[label=sec-7]{Risk sharing}
 \begin{itemize}
 \item Risk averse agents willing to pay to remove risk
 \item Agents can therefore benefit from trading \emph{state-contingent claims} with one another 
@@ -134,8 +109,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org2611476}]{}
-\alert{Example}
+\begin{frame}[label=sec-8]{Example}
 \begin{itemize}
 \item Suppose there is another farmer that has the same weather probability and outcomes (weather probability is independent of first farmer)
 \item Farmers agree to a contract: If one farmer gets good luck and the other gets bad luck, lucky farmer pays \$60,000 to the unlucky farmer
@@ -143,8 +117,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgaace258}]{}
-\alert{Example}
+\begin{frame}[label=sec-9]{Example}
 \begin{itemize}
 \item Now suppose the other farmer faces no uncertainty and will earn \$100,000 with probability 1
 \item The farmer with risk is willing to accept their certainty equivalence instead of the gamble
@@ -152,16 +125,14 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org7b4eed0}]{}
-\alert{Example}
+\begin{frame}[label=sec-10]{Example}
 \begin{itemize}
 \item Now suppose the farmer without risk is \emph{risk neutral}
 \item What is the maximum that this farmer is willing to pay for the gamble?
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org5d92c5a}]{}
-\alert{Insurance and risk}
+\begin{frame}[label=sec-11]{Insurance and risk}
 \begin{itemize}
 \item Suppose there are thousands of farmers with identical risk/outcomes
 \item A single entity (insurance company) can buy the risk of all of the farmers and make them better off
@@ -169,8 +140,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org55ba178}]{}
-\alert{Manipulating Risk}
+\begin{frame}[label=sec-12]{Manipulating Risk}
 \begin{itemize}
 \item Sometimes agents have control over risk and can use it to their advantage
 \item By increasing risk, the probability of "tail events" increases
@@ -178,26 +148,137 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org99e9ed5}]{}
-\alert{Example}
+\begin{frame}[label=sec-13]{Example}
 \begin{itemize}
-\item A basketball team scores 60 points per game on average
-\item They are playing a better opponent and must score at least 80 points to win
+\item A basketball team scores 100 points per game on average
+\item They are playing a better opponent and must score at least 120 points to win
 \item How can this team maximize their chances of winning?
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orged3689b}]{}
-\alert{Cheap Talk}
+\begin{frame}[label=sec-14]{Market for Lemons (Akerlof, 1970)}
 \begin{itemize}
-\item In coordination games, players may be able to costlessly communicate before the game begins
-\item This might allow players to better coordinate on preferred outcomes
+\item Two types of used cars: high quality and low quality ("lemons")
+\item Buyers cannot directly observe car quality
+\begin{itemize}
+\item Willing to pay \$6,000 for low quality
+\item Willing to pay \$16,000 for high quality
+\end{itemize}
+\item Sellers know quality of their car
+\begin{itemize}
+\item Value of high quality: \$12,500
+\item Value of low quality: \$3,000
+\end{itemize}
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org83a93f4}]{}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG08.03.jpg}
-\end{center}
+\begin{frame}[label=sec-15]{Buyers}
+\begin{itemize}
+\item Single market price for both cars $p$
+\begin{itemize}
+\item Buyers can't observe quality, so only one market
+\end{itemize}
+\item Suppose buyers can observe fraction of high quality cars in the market $f$
+\item Buyers will purchase a used car if $EV > p$
+\end{itemize}
 \end{frame}
+
+\begin{frame}[label=sec-16]{Sellers}
+\begin{itemize}
+\item High quality owners sell if $p>12,500$
+\item Low quality owners sell if $p>3000$
+\item When will high-quality cars be bought and sold on the market?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-17]{Market for high quality cars}
+\begin{itemize}
+\item What happens if $f$ falls below the critical value?
+\item Consumers would be willing to pay $p>12,500$ (if they were assured of getting high quality car)
+\item But sellers unable to find buyers at that price
+\item No high quality cars will be bought or sold!
+\begin{itemize}
+\item $f=0$
+\end{itemize}
+\item Market price: $3,000<p<6,000$
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-18]{Market failure}
+\begin{itemize}
+\item Sellers willing to sell high quality for $p>12,500$
+\item Buyers willing to buy high quality for $p<16,000$
+\item Market equilibrium is \emph{inefficient}
+\begin{itemize}
+\item Buyers \emph{and} sellers could be made better off without making anyone worse off
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-19]{Adverse selection}
+\begin{itemize}
+\item Market for lemons is an example of \emph{adverse selection}
+\item With imperfect information, one side must form expectations
+\item This can make $p$ low enough that some high-quality goods (or services) exit the market
+\item This reduces EV, further reducing price
+\item Only products that remain in market are low quality
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-20]{Example: Health insurance}
+\begin{itemize}
+\item Health insurance providers do not know consumers' health as well as the individual
+\item Offer a single price to "similar" consumers
+\item Healthiest consumers may find price to be too high (expected utility greater without insurance)
+\item This reduces the average health of remaining consumers
+\item Insurance companies raise price to account for higher risk
+\begin{itemize}
+\item Process repeats
+\end{itemize}
+\item "Death spiral" -- market collapses
+\begin{itemize}
+\item Rationale behind "individual mandate" and universal systems
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-21]{Signalling}
+\begin{itemize}
+\item How do we overcome uncertainty and adverse selection?
+\item "Cheap talk" insufficient, no cost to lying about quality
+\item Quality signals must impose a cost on the player signalling in order to prevent "cheaters"
+\item Example: Product warranties
+\begin{itemize}
+\item Used car dealers sometimes offer promises to repair a car if it breaks down
+\item Unlikely to offer warranty for lemons
+\end{itemize}
+\item Example: Product design and marketing
+\begin{itemize}
+\item Producers of high-quality products can "afford" fancy design and marketing
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-22]{Screening}
+\begin{itemize}
+\item Why do employers value some majors higher than others?
+\item In general, degrees that are harder result in higher wages
+\item Employers know that "low quality" workers are unlikely to take hard classes
+\begin{itemize}
+\item High quality workers may have an easier time, less of an investment
+\end{itemize}
+\item This separates high-quality from low-quality workers
+\item Major choice is (partly) a \emph{signal} to employers
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-23]{Separating vs pooling equilibrium}
+\begin{itemize}
+\item Screening costs must be high enough to prevent low-quality players from cheating
+\item But screening costs must be \emph{low} enough to make it worth it for high-quality players to join
+\item If the screening costs are too high or too low, then all players will \emph{pool} together and be indistinguishable
+\item Examples: California food labeling laws vs "certified organic" labels
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}
