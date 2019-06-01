@@ -1,0 +1,32 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries Economics 420}{\bfseries Final Review}{\bfseries June 7, 2018}
+\runningheader{\bfseries Economics 420}{\bfseries Midterm Exam}{\bfseries June 7, 2018}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em]
+This is the final homework assignment for this course. All of the questions are from the final exams from previous terms, so consider this to be a practice exam as well as a homework assignment. \textit{Note that there are no first-half questions (before the midterm) here, but the final exam will be comprehensive}. }}}
+\end{center}
+
+\begin{questions}
+
+
+
+    
+\end{questions}
+
+	
+
+\end{document}
