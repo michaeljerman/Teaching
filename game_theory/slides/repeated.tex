@@ -1,23 +1,21 @@
-% Created 2018-05-30 Wed 05:38
-% Intended LaTeX compiler: pdflatex
+% Created 2019-06-03 Mon 08:27
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
-\usetheme{Boadilla}
-\author{ECON 420: Game Theory}
-\date{Spring 2018}
-\title{Repeated Games}
+\tolerance=1000
 \usecolortheme{seagull}
 \usefonttheme[onlylarge]{structurebold}
 \usefonttheme[onlymath]{serif}
@@ -26,33 +24,23 @@
 \setbeamertemplate{itemize item}[triangle]
 \setbeamertemplate{footline}{}
 \setbeamertemplate{enumerate items}[default]
+\usetheme{Boadilla}
+\author{ECON 420: Game Theory}
+\date{Spring 2019}
+\title{Repeated Games}
 \hypersetup{
- pdfauthor={ECON 420: Game Theory},
- pdftitle={Repeated Games},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 25.2.2 (Org mode 9.1.6)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
-\begin{frame}[label={sec:org2a3ee08}]{}
-\alert{Announcements}
-\begin{itemize}
-\item Homework 4 due next Wednesday (will be posted later today)
-\item Final exam: Friday, June 15 at 7:30am (!)
-\end{itemize}
+\begin{frame}[label=sec-1]{Prisoners' Dilemma}
+\includegraphics[width=.9\linewidth]{./img/GAMES4_FIG10_01.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org85b3298}]{Prisoners' Dilemma}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG10.01.jpg}
-\end{center}
-\end{frame}
-
-\begin{frame}[label={sec:org537aded}]{}
-\alert{Game 1}
+\begin{frame}[label=sec-2]{Game 1}
 \begin{itemize}
 \item You will play the prisoners' dilemma against a random opponent
 \item Write your name at the top of a sheet of paper
@@ -62,14 +50,11 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org4a52643}]{Restaurant Pricing Game}
-\begin{center}
-\includegraphics[width=.75\textwidth]{./img/GAMES4_FIG10.02.jpg}
-\end{center}
+\begin{frame}[label=sec-3]{Restaurant Pricing Game}
+\includegraphics[width=.9\linewidth]{./img/GAMES4_FIG10_02.jpg}
 \end{frame}
 
-\begin{frame}[label={sec:org6648943}]{}
-\alert{Game 2}
+\begin{frame}[label=sec-4]{Game 2}
 \begin{itemize}
 \item Pair up with one of your classmates
 \item Play the restaurant pricing game for 5 rounds
@@ -79,8 +64,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org8f3e027}]{}
-\alert{Game 3}
+\begin{frame}[label=sec-5]{Game 3}
 \begin{itemize}
 \item Play the restaurant pricing game again
 \begin{itemize}
@@ -90,19 +74,15 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgbed9a7b}]{}
-\alert{Repetition and cooperation}
+\begin{frame}[label=sec-6]{Repetition and cooperation}
 \begin{itemize}
 \item Which version of the game are we most likely to observe cooperation? Why?
 \item Which version of the game are we \emph{least} likely to observe cooperation?
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgade0f03}]{The game tree}
-\end{frame}
 
-\begin{frame}[label={sec:orgee8a9f9}]{}
-\alert{Strategies in repeated games}
+\begin{frame}[label=sec-7]{Strategies in repeated games}
 \begin{itemize}
 \item Strategies can be extremely complicated in repeated games 
 \begin{itemize}
@@ -113,8 +93,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgf21b2b9}]{}
-\alert{Rollback equilibrium}
+\begin{frame}[label=sec-8]{Rollback equilibrium}
 \begin{itemize}
 \item Suppose the game is played a finite number of times
 \begin{itemize}
@@ -127,24 +106,21 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgbf58669}]{}
-\alert{Tit-for-tat}
+\begin{frame}[label=sec-9]{Tit-for-tat}
 \begin{itemize}
 \item Strategy: Cooperate in first round, then do whatever opponent does in previous round
 \item Allows for cooperative outcomes, but "punishes" opponent for defecting
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org68e5daa}]{}
-\alert{Grim-trigger}
+\begin{frame}[label=sec-10]{Grim-trigger}
 \begin{itemize}
 \item Strategy: Cooperate in every round if opponent also cooperates, defect forever if opponent defects once
 \item Most severe punishment for opponent
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org2900518}]{}
-\alert{Time value}
+\begin{frame}[label=sec-11]{Time value}
 \begin{itemize}
 \item Suppose the restaurant pricing game is repeated monthly
 \begin{itemize}
@@ -160,8 +136,7 @@
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:org1ee58e9}]{}
-\alert{Present value}
+\begin{frame}[label=sec-12]{Present value}
 \begin{itemize}
 \item To compare money now with money later, we need to calculate the \emph{present value} of money later
 \item The PV of future money is the amount we'd be willing to accept today instead
@@ -171,11 +146,7 @@
 $$PV = \dfrac{I}{1+r}$$
 \end{frame}
 
-\begin{frame}[label={sec:org0492365}]{Example}
-\end{frame}
-
-\begin{frame}[label={sec:org5df0f40}]{}
-\alert{Defecting against a grim trigger}
+\begin{frame}[label=sec-13]{Defecting against a grim trigger}
 \begin{itemize}
 \item Receive the higher payoff at first, non-cooperative outcome forever after
 \item Is immediate payoff the long-run loss?
@@ -187,8 +158,7 @@ $$PV = \dfrac{I}{1+r}$$
 \end{frame}
 
 
-\begin{frame}[label={sec:orgcf27c4b}]{}
-\alert{Penalties and rewards}
+\begin{frame}[label=sec-14]{Penalties and rewards}
 \begin{itemize}
 \item Perhaps there is a social cost to defecting (snitches get stitches?)
 \item In this case, the payoff table is poorly specified
@@ -197,8 +167,7 @@ $$PV = \dfrac{I}{1+r}$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgdab8e35}]{}
-\alert{Experiments with repeated games}
+\begin{frame}[label=sec-15]{Experiments with repeated games}
 \begin{itemize}
 \item Robert Axelrod created a computer "tournament" where teams could submit computer programs to play a repeated prisoners' dilemma
 \item Teams chose a strategy for the programs, then they play other randomly selected programs
@@ -212,10 +181,10 @@ $$PV = \dfrac{I}{1+r}$$
 \end{itemize}
 \end{frame}
 
-\begin{frame}[label={sec:orgccd13e5}]{}
-\alert{Axelrod}:
+\begin{frame}[label=sec-16]{Axelrod:}
 \begin{itemize}
 \item "Don't be envious. Don't be the first to defect. Reciprocate both cooperation and defection. Don't be too clever."
 \end{itemize}
 \end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}
