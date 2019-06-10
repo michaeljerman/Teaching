@@ -1,0 +1,105 @@
+---
+title: "Final Project"
+author: "ECON 499: Growth and Development"
+date: "Due Friday, June 14"
+output: pdf_document 
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+### Instructions 
+1. Select a country that you would like to analyze using the PWT data. It's likely preferable to choose the same country you've been working with thus far.
+2. Create a new `Rmd` file in RMarkdown called `lastname_final.Rmd`. 
+3. In a code chunk, load the required packages using the `library()` command, and load the PWT data using the `data()` command.
+3. Answer each question in the Rmd file, using R code chunks and "math mode" where applicable. Place the answer to each question in it's own section (create sections using the "hashtag" key, for example `# Question 1`.
+4. When you are finished, submit the knitted document (either as MSWord or HTML format) on Canvas. Your code and answers should be clearly presented on the final document.
+
+
+## Population and Labor
+#### Question 1
+
+Plot GDP per capita and GDP per worker across time for your country, using the same graph. Use the `rgdpna` variable for GDP, `pop` for population, and `emp` for employment. Add an appropriate title and axis labels to the plot.
+
+#### Question 2
+
+On a separate graph, plot the labor force participation rate over the sample period (labor force participation is employment divided by population). 
+
+#### Question 3
+
+Are there any major changes or trends in labor force participation in your country? What are some possible causes of these changes/trends? How does it impact per capita income?
+
+## Steady States
+
+#### Question 4
+
+Create a new data frame from the PWT that only includes for your country. Add new variables to this new data frame for each of:
+
+- Annual savings rate 
+- Employment
+- log GDP per worker 
+- log Capital per worker 
+- Depreciation rate
+- Capital share of income
+- log human capital
+
+The following code creates this data frame for US data (you'll need to edit it accordingly):
+
+```{r eval=FALSE}
+usa <- pwt9.0 %>% 
+  filter(isocode=="USA") %>%
+  mutate(L = emp) %>%                      # Employment growth  
+  mutate(s = (rdana - rconna)/rgdpna) %>%  # Savings rate
+  mutate(lny = log(rgdpna/L)) %>%          # GDP per worker
+  mutate(lnk = log(rkna/L)) %>%            # Capital per worker 
+  mutate(d = delta) %>%                    # Depreciation
+  mutate(a = 1 - labsh) %>%                # Capital share
+  mutate(lnh = log(hc))                    # Human capital
+```
+
+#### Question 5
+  
+Create a new variable in your data frame for productivity $Z_t$ for each year in the sample:
+
+$$\log(A_t) = \log(y_t) - \alpha_t \log(k_t) - (1-\alpha_t) \log(h_t)$$
+
+$$\log(Z_t) = \frac{1}{1-\alpha_t} log(A_t)$$
+
+#### Question 6
+
+Calculate the average growth rate of $Z_t$ and growth rate of  the number of workers for each year, then create a new variable for the predicted steady-state level of income for each year. Plot the predicted steady state income per effective worker.
+
+```{r eval=FALSE}
+usa <- usa %>% 
+  mutate(lnA = lny - a*lnk - (1-a)*lnh) %>%
+  mutate(lnZ = 1/(1-a)*lnA) %>%
+  mutate(Zhat = lnZ - lag(lnZ)) %>%
+  mutate(mean_Zhat = mean(Zhat, na.rm=T)) %>%
+  mutate(Lhat = log(L) - lag(log(L))) %>%
+  mutate(ystar = (s/(d + Lhat + mean_Zhat))^(a/(1-a))*hc)
+ggplot(usa) + geom_line(aes(x=year, y=ystar))
+```
+
+#### Question 7
+
+Create graphs for the savings rate, the depreciation rate, productivity ($Z_t$), employment, human capital, and capital share of income. Compare these graphs to the graph created in question 6 above. Which of the components of the steady-state in your country appear to be most significant in terms of explaining the changes and trends in the steady state? According to your research, what historical facts of your country might explain these changes?
+
+## Efficiency and Technology
+
+#### Question 8
+
+Using the method of "development accounting," calculate the ratio $A_t^c/A_t^{usa}$ where $A_t^c$ is the level of productivity in your country in time $t$. How does productivity in your country compare to that of the United States?
+
+#### Question 9
+
+According to your research, how many years "behind" the United States is your country in terms of technological sophistication? Using this number and assuming the global growth rate in technology is $\widehat{T} = 0.54\%$ per year, calculate the efficiency of your country relative to the United States. 
+
+#### Question 10
+
+According to your research, what are the specific differences in efficiency between your country and the United States that might explain your answer to question 9?
+
+
+
+
+
