@@ -1,0 +1,144 @@
+#+latex_header: \usepackage{fullpage} \setlength\parindent{0pt}
+#+options: toc:nil num:nil 
+#+title: Homework 1
+#+date: Due Sunday, July 7 at 11:59PM Pacific Time
+#+author: ECON 424
+
+*Instructions:* The problems are based on the week 1 and week 2 course material. Enter your answers on Canvas by the due date. You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment. Round all answers to the nearest 2 decimal places.
+
+1. Given the function $Z=8X + 2Y^4 + 3$, compute $\frac{\partial Z}{\partial Y}$
+  1. $3$
+  2. $8$   
+  3. $8Y^3$ 
+  4. $8 + 8Y^3$ 
+# Ans: $8Y^3$
+
+2. [@2] Given the estimated regression equation: $$PERCENT\_TIP = 10 - TABLE\_SIZE +  TABLE\_SIZE^2 + 0.4SERVICE\_QUALITY$$ compute $\frac{\partial PERCENT\_TIP}{\partial TABLE\_SIZE}$
+  1. $0.4$
+  2. $-6 + 2TABLE\_SIZE$
+  3. $-6$
+  4. $2TABLE\_SIZE$
+  5. $0$
+# Ans: $-6 + 2TABLE\_SIZE$
+
+3. [@3] Given the function $Y = X$, compute $\frac{dY}{dX}$.
+# Ans: 1
+
+4. [@4] A researcher has collected the following sample data: $$3 ~~~  5 ~~~   12 ~~~   3  ~~~  2$$ What is the variance?
+# Ans: 16.5
+
+5. [@5] Refer to the data in question 4. What is the standard deviation?
+# Ans: 4.062
+
+Use the following information to complete questions 6 and 7:
+
+Covariance is  a measure of association between two variables and is something that you’ll  encounter a bunch in this course.  Sample covariance is given by $$s_{xy} = \dfrac{\sum_i (x_i - \bar{x})(y_i - \bar{y})}{n-1}$$ The covariance yields just the direction of the relationship, not the strength of the  relationship.  A positive covariance suggests that x and y are positively related, a negative covariance suggests that x and y are negatively related, and a zero covariance suggests that x and y are not related.  The correlation coefficient takes things one step further.  It provides not only the direction of the relationship between two variables, but also the strength.  The formula for the sample correlation coefficient is given by $$r_{xy} = \dfrac{s_{xy}}{s_xs_y}$$ where $s_x$ and $s_y$ are sample standard deviations of x and y, respectively.   Correlation coefficients take on values between $-1$ (stronger negative relationship) and 1 (stronger positive relationship). The following observations are given for a sample of two variables: 
+|  Y |  x |
+|----+----|
+|  5 |  2 |
+|  8 | 12 |
+| 18 |  3 |
+| 20 |  6 |
+| 22 | 11 |
+| 30 | 19 |
+| 10 | 18 |
+|  7 | 9  |
+
+6. [@6] Compute the sample correlation coefficient between x and y.
+# Ans: 0.35
+
+7. [@7] Refer to the data for question 6.  The sample correlation coefficient you computed suggests what type of relationship between x and y?
+  1. positive
+  2. negative
+  3. no relationship
+# Ans: positive  
+
+Use the following information to complete questions 8 and 9:
+
+Roth is a computer consulting firm.  The number of new clients that they have obtained each month has ranged from 0 to 6.  The number of new clients has the probability distribution that is shown below.
+| Number of New Clients | Probability |
+|-----------------------+-------------|
+|                     0 |        0.05 |
+|                     1 |        0.10 |
+|                     2 |        0.15 |
+|                     3 |        0.35 |
+|                     4 |        0.20 |
+|                     5 |        0.10 |
+|                     6 |        0.05 |
+
+8. [@8] What is the expected number of new clients per month?
+# Ans: 3.05
+
+9. [@9] Refer to the data for question 8 above. What is the standard deviation?
+# Ans: 1.431
+
+10. [@10] The length of time patients must wait to see a doctor in a local clinic is Uniformly distributed between 15 minutes and 2.5 hours.  Compute the probability that the patient would have to wait between 45 minutes and 2 hours.
+# Ans: 75/135 = 0.555555
+
+11. [@11] Refer to question 10. Compute the probability that the patient would have to wait exactly 50 minutes.
+# Ans: 0
+
+12. [@12] Which of the following is not a characteristic of the Normal probability distribution?
+  1. The mean, median, and mode are equal
+  2. The mean of the distribution can be negative, zero, or positive
+  3. The distribution is symmetrical
+  4. The standard deviation must be 1
+# Ans: The standard deviation must be 1
+
+Use the following information to complete questions 13 and 14:
+
+The average score for male golfers is 95 and the average score for female golfers is 106. Use these values as the population means for men and women and assume that the population standard deviation is 14 strokes for both.  
+
+13. [@13] A simple random sample of 30 male golfers is taken.  What is the probability that the sample mean is within 3 strokes of the population mean for the sample of male golfers?
+# Ans: 0.758
+
+14. [@14] Assume that male golf scores are distributed Normally.  What is the probability that  a randomly selected male golfer’s score is within 3 strokes of the population mean?
+# Ans:  0.166
+
+Use the following information to complete questions 15 and 16:
+
+Consider a population of four families with the following data representing the number of children in each family:
+
+| Family | Children |
+|--------+----------|
+| A      |        2 |
+| B      |        6 |
+| C      |        4 |
+| D      |        3 |
+
+15. [@15] Determine the sampling distribution of $\bar{x}$ for $n = 2$.  You should record your results in a frequency table, like we did in the lecture.  How many unique values does your random variable $\bar{x}$ take on?  
+# Ans: 6
+
+16. [@16] Refer to the data for question 15. Compute $E(\bar{x})$.
+# Ans 3.75
+
+17. [@17] In order to estimate the average time spent on the computer terminals per student at a local university, data were collected for a sample of 81 business students over a one-week period. Assume the population standard deviation is 1.8 hours. If the sample mean is 9 hours, then what is the 95% confidence interval?
+# Ans: 8.61 to 9.39 hours
+
+18. [@18] The following random sample from a population whose values are Normally distributed was collected. $$10~~~    12 ~~~   18 ~~~ 16$$ What is the 80% confidence interval for $\mu$?
+# Ans: 11.009 to 16.991
+
+19. [@19] A random sample of 16 statistics examinations from a large population was taken. The  average score in the sample was 78.6 with a variance of 4. We are interested in determining whether the average grade of the population is significantly more than 75 (Hint: You should use a one-tailed test). Assume the distribution of the population of grades is normal. The p-value ranges from:
+  1. 0.005 to 0.01
+  2. 0.01 to 0.025
+  3. 0.025 to 0.05
+  4. 0.05 to 0.1
+# Ans: 0.025 to 0.05
+
+20. [@20] Refer to question 19.  At the 5% level, it can be concluded that the average grade of the population
+  1. Is not significantly greater than 75
+  2. Is significantly greater than 75
+  3. Is not significantly greater than 78.6
+  4. Is significantly greater than 78.6
+# Ans: Is significantly greater than 75
+
+21. [@21] In order to determine the average price of hotel rooms in Small Town, U.S.A., a sample of 64 hotels was selected.  It was determined that the average price of the rooms in the sample was $43.  The population standard deviation is known to be $10.  Your job is to use a 5% level of significance and determine whether or not the average room price is significantly different from $40 using the p-value approach. Compute the p-value (use the 2p approach).
+# Ans 0.0164
+
+22. [@22] Refer to question 21.  What is your conclusion?
+  1. Reject the null hypothesis at the 5% level
+  2. Fail to reject the null hypothesis at the 5% level
+  3. Reject the null hypothesis at the 95% level
+  4. Fail to reject the null hypothesis at the 95% level
+
+# Ans: Reject the null hypothesis at the 5% level
