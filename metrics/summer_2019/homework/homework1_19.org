@@ -1,0 +1,15 @@
+
+#+latex_header: \usepackage{fullpage} \setlength\parindent{0pt}
+#+options: toc:nil num:nil 
+#+title: 
+#+date: 
+#+author: 
+
+
+19. [@19] A random sample of 16 statistics examinations from a large population was taken. The  average score in the sample was 78.6 with a variance of 64. We are interested in determining whether the average grade of the population is significantly more than 75 (Hint: You should use a one-tailed test). Assume the distribution of the population of grades is normal. The p-value ranges from:
+  1. 0.005 to 0.01
+  2. 0.01 to 0.025
+  3. 0.025 to 0.05
+  4. 0.05 to 0.1
+# Ans: 0.025 to 0.05
+

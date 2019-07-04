@@ -1,0 +1,39 @@
+% Created 2019-07-03 Wed 23:04
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage} \setlength\parindent{0pt}
+\date{}
+\title{}
+\hypersetup{
+ pdfauthor={},
+ pdftitle={},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\begin{enumerate}
+\setcounter{enumi}{18}
+\item A random sample of 16 statistics examinations from a large population was taken. The  average score in the sample was 78.6 with a variance of 4. We are interested in determining whether the average grade of the population is significantly more than 75 (Hint: You should use a one-tailed test). Assume the distribution of the population of grades is normal. The p-value ranges from:
+\begin{enumerate}
+\item 0.005 to 0.01
+\item 0.01 to 0.025
+\item 0.025 to 0.05
+\item 0.05 to 0.1
+\end{enumerate}
+\end{enumerate}
+\end{document}
