@@ -1,0 +1,158 @@
+
+#+latex_header: \usepackage{fullpage} \setlength\parindent{0pt}
+#+options: toc:nil num:nil 
+#+title: Homework 2
+#+date: Due Sunday, July 7 at 11:59PM Pacific Time
+#+author: ECON 424
+
+*Instructions:* The problems are based on the week 1 and week 2 course material. Enter your answers on Canvas by the due date. You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment. 
+
+1.  If $b_1$ is an estimator for $\beta_1$ such that $E(b_1) = \beta_1$, then it must be the case that:
+  1. $b_1$ is an efficient estimator
+  2. $b_1$ is an unbiased estimator
+  3. $b_1$ is a linear estimator
+  4. $b_1$ is a preferred estimator
+
+2. [@2]  Which of the following is NOT an assumption of the Simple Linear Regression Model?
+  1. The value of $y$, for each value of $x$, is $$y = \beta_1 + \beta_2 x + e$$ 
+  2. The variance of the random error $e$ is $var(e)= \sigma^2$
+  3. The covariance between any pair of random errors $e_i$ and $e_j$ is zero
+  4. The parameter estimate of $\beta_1$ is unbiased
+
+3. [@3] The OLS estimators for $\beta_1$ and $\beta_2$ are formulas derived
+by minimizing:
+  1. The sum of the error terms or residuals
+  2. The sum of the squared residuals
+  3. The slope of the regression line
+  4. The fit of the regression line to the observed data.
+
+4. [@4] Applying OLS to our data gives us the following estimated regression equation: $$\hat{y} = 3.41 + 12.89 x$$ What would the forecast value be when the independent variable is 15.0?
+  1. 196.76
+  2. 16.30
+  3. 244.50
+  4. 32.19
+
+5. [@5] Under the Gauss-Markov Theorem when assumptions SR1--SR5 are met, what estimators of $\beta_1$ and $\beta_2$ may have smaller variances than $b_1$ and $b_2$?
+  1. None
+  2. A non-linear estimator
+  3. A Normally distributed estimator
+  4. An estimator derived from economic theory
+
+6. [@6] What mathematical theorem allows for Normally distributed least squares estimators when assumptions SR1--SR5 hold but the error term is NOT Normally distributed?
+  1. Central Limit Theorem
+  2. Gauss-Markov Theorem
+  3. Law of Large Numbers
+  4. The Least Squares Principle
+
+7.  How do you interpret the estimated value of $\gamma_2$ in the following equation: $$\ln(ENT\_EXP) = \gamma_1 + \gamma_2(INCOME) + e$$ where $INCOME$ is annual household income (in thousands) and $ENT\_EXP$  is annual entertainment expenses?
+  1. The income elasticity of entertainment
+  2. When multiplied by 100 it is the percentage increase in entertainment expenses associated with an additional $1000 in income
+  3. The increase in entertainment expenses associated with a 1% increase in income
+  4. The average of the logarithm of entertainment expenses for a household with zero income 
+
+/Answer questions 8 through 18 using the below “Tipping Data” data set. The data were collected outside of five Virginia restaurants during Summer 2003 and consist of five variables:/
+- Percent Tip
+- Service Quality: Measured on a 7 point scale (1 lowest, 7 highest)
+- Server Gender: “1” = Male, “2” = Female
+- Server Beauty: Measured on a 5 point scale (1 = Homely, 2 = Below Average, 3  = Average, 4 = Above Average, 5 = Strikingly Handsome/Beautiful)
+- Customer Gender: “1” = Male, “2” = Female
+
+8. [@8] Calculate mean percent tip.  
+  1. 288
+  2. 21.27
+  3. 19.22
+  4. 18.52
+  5. 0.779
+
+9. [@9] Calculate the kurtosis associated with percent tip.  
+  1. 288
+  2. 21.27
+  3. 19.22
+  4. 18.52
+  5. 0.779
+
+10. [@10] What is your sample size (number of observations)?
+  1. 5
+  2. 2
+  3. 1,440
+  4. 288
+  5. 576
+
+11. [@11] Regress percent tip on service quality.  Your estimated regression equation is
+  1. $Percent~Tip = 14.78 + 0.78(Service~Quality)$
+  2. $\widehat{Percent~Tip} = 14.78 + 0.78(Service~Quality)$
+  3. $\widehat{Percent~Tip} = 0.78 + 14.78(Service~Quality)$
+  4. $Percent~Tip = 14.78 + 0.78(Service~Quality)$
+  5. $\widehat{Percent~Tip} = 0.78(Service~Quality)$
+
+12. [@12] Regress percent tip on service quality.  How do you interpret the intercept?
+  1. Expected percent tip is 14.78%
+  2. An increase in Service Quality by 1 increases percent tip by 0.78 percentage points.
+  3. An increase in Service Quality by 1 increases percent tip by 14.78 percentage
+points.
+  4. Expected  percent tip when $Service~Quality = 0$ is 14.78%
+  5. Expected percent tip when $Service~Quality = 1$ is 0.78%
+
+13. [@13] Regress percent tip on service quality.  How do you interpret the coefficient on Service Quality?
+  1. Expected percent tip is 14.78%
+  2. An increase in Service Quality by 1 increases percent tip by 0.78 percentage points.
+  3. An increase in Service Quality by 1 increases percent tip by 14.78 percentage points.
+  4. Expected percent tip when $Service~Quality = 0$ is 14.78%
+  5. Expected percent tip when $Service~Quality = 1$ is .78%
+
+14. [@14] Regress percent tip on service quality.  Compute the covariance between the constant and the coefficient on service quality.
+  1. 1.92
+  2. 0.330
+  3. $-0.621$
+  4. $0.109$
+  5. $3.67$
+
+15. [@15] Regress percent tip on service quality.  Compute the standard error associated with the coefficient on service quality.
+  1. 1.92
+  2. 0.330
+  3. $-0.621$
+  4. $0.109$
+  5. $3.67$
+
+16. [@16] Regress percent tip on service quality.  Compute the residual associated with the (service quality, percent tip) data point (7, 20).
+  1. $-0.24$
+  2. 0.24
+  3. 20.24
+  4. $-20.24$
+  5. 0
+
+17. [@17]  Regress percent tip on service quality.  What is predicted percent tip when service quality is 5?
+  1. 20.24
+  2. $-20.24$
+  3. $18.68$
+  4. $10.88$
+  5. 15
+
+18. [@18]  Regress the natural log of percent tip on service quality.  Based on your results, an increase in service quality by 1 increases percent tip by:
+  1. 1.4%
+  2. 0.037%
+  3. 2.7%
+  4. 270%
+  5. 3.7%
+
+19. [@19] In an economic model that uses income to predict monthly expenditures on entertainment, what is the dependent variable?
+  1. Income
+  2. Monthly expenditures on entertainment
+  3. Income elasticity
+  4. Demand for entertainment
+
+20. [@20] In an economic model that uses income to predict monthly expenditures on entertainment, what is the independent or explanatory variable?
+  1. Income
+  2. Monthly expenditures on entertainment
+  3. Income elasticity
+  4. Demand for entertainment
+
+21. [@21] Which of the following non-linear adjustments CANNOT be accommodated using OLS?
+  1. Including an independent variable that has been squared
+  2. Taking the natural log of the dependent variable
+  3. Raising parameters to a power
+  4. Including an independent variable that has been cubed
+
+22. [@22] True or False: The Gauss-Markov Theorem depends on the assumption of Normality.
+  1. True
+  2. False

@@ -1,0 +1,256 @@
+% Created 2019-07-08 Mon 13:20
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage} \setlength\parindent{0pt}
+\author{ECON 424}
+\date{Due Sunday, July 21 at 11:59PM Pacific Time}
+\title{Homework 2}
+\hypersetup{
+ pdfauthor={ECON 424},
+ pdftitle={Homework 2},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\textbf{Instructions:} The problems are based on the week 1 and week 2 course material. Enter your answers on Canvas by the due date. You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment. 
+
+\begin{enumerate}
+\item If \(b_1\) is an estimator for \(\beta_1\) such that \(E(b_1) = \beta_1\), then it must be the case that:
+\begin{enumerate}
+\item \(b_1\) is an efficient estimator
+\item \(b_1\) is an unbiased estimator
+\item \(b_1\) is a linear estimator
+\item \(b_1\) is a preferred estimator
+\end{enumerate}
+
+\setcounter{enumi}{1}
+\item Which of the following is NOT an assumption of the Simple Linear Regression Model?
+\begin{enumerate}
+\item The value of \(y\), for each value of \(x\), is $$y = \beta_1 + \beta_2 x + e$$
+\item The variance of the random error \(e\) is \(var(e)= \sigma^2\)
+\item The covariance between any pair of random errors \(e_i\) and \(e_j\) is zero
+\item The parameter estimate of \(\beta_1\) is unbiased
+\end{enumerate}
+
+\setcounter{enumi}{2}
+\item The OLS estimators for \(\beta_1\) and \(\beta_2\) are formulas derived by minimizing:
+\begin{enumerate}
+\item The sum of the error terms or residuals
+\item The sum of the squared residuals
+\item The slope of the regression line
+\item The fit of the regression line to the observed data.
+\end{enumerate}
+
+\setcounter{enumi}{3}
+\item Applying OLS to our data gives us the following estimated regression equation: $$\hat{y} = 3.41 + 12.89 x$$ What would the forecast value be when the independent variable is 15.0?
+\begin{enumerate}
+\item 196.76
+\item 16.30
+\item 244.50
+\item 32.19
+\end{enumerate}
+
+\setcounter{enumi}{4}
+\item Under the Gauss-Markov Theorem when assumptions SR1--SR5 are met, what estimators of \(\beta_1\) and \(\beta_2\) may have smaller variances than \(b_1\) and \(b_2\)?
+\begin{enumerate}
+\item None
+\item A non-linear estimator
+\item A Normally distributed estimator
+\item An estimator derived from economic theory
+\end{enumerate}
+
+\setcounter{enumi}{5}
+\item What mathematical theorem allows for Normally distributed least squares estimators when assumptions SR1--SR5 hold but the error term is NOT Normally distributed?
+\begin{enumerate}
+\item Central Limit Theorem
+\item Gauss-Markov Theorem
+\item Law of Large Numbers
+\item The Least Squares Principle
+\end{enumerate}
+
+\item How do you interpret the estimated value of \(\gamma_2\) in the following equation: $$\ln(ENT\_EXP) = \gamma_1 + \gamma_2(INCOME) + e$$ where \(INCOME\) is annual household income (in thousands) and \(ENT\_EXP\)  is annual entertainment expenses?
+\begin{enumerate}
+\item The income elasticity of entertainment
+\item When multiplied by 100 it is the percentage increase in entertainment expenses associated with an additional \$1000 in income
+\item The increase in entertainment expenses associated with a 1\% increase in income
+\item The average of the logarithm of entertainment expenses for a household with zero income
+\end{enumerate}
+\end{enumerate}
+
+
+
+\begin{itemize}
+\item \emph{Answer questions 8 through 18 using the below “Tipping Data” data set. The data were collected outside of five Virginia restaurants during Summer 2003 and consist of five variables:}
+\begin{itemize}
+\item Percent Tip
+\item Service Quality: Measured on a 7 point scale (1 lowest, 7 highest)
+\item Server Gender: “1” = Male, “2” = Female
+\item Server Beauty: Measured on a 5 point scale (1 = Homely, 2 = Below Average, 3  = Average, 4 = Above Average, 5 = Strikingly Handsome/Beautiful)
+\item Customer Gender: “1” = Male, “2” = Female
+\end{itemize}
+\end{itemize}
+
+
+
+\begin{enumerate}
+\setcounter{enumi}{7}
+\item Calculate mean percent tip.  
+\begin{enumerate}
+\item 288
+\item 21.27
+\item 19.22
+\item 18.52
+\item 0.779
+\end{enumerate}
+
+\setcounter{enumi}{8}
+\item Calculate the kurtosis associated with percent tip.  
+\begin{enumerate}
+\item 288
+\item 21.27
+\item 19.22
+\item 18.52
+\item 0.779
+\end{enumerate}
+
+\setcounter{enumi}{9}
+\item What is your sample size (number of observations)?
+\begin{enumerate}
+\item 5
+\item 2
+\item 1,440
+\item 288
+\item 576
+\end{enumerate}
+
+\setcounter{enumi}{10}
+\item Regress percent tip on service quality.  Your estimated regression equation is
+\begin{enumerate}
+\item \(Percent~Tip = 14.78 + 0.78(Service~Quality)\)
+\item \(\widehat{Percent~Tip} = 14.78 + 0.78(Service~Quality)\)
+\item \(\widehat{Percent~Tip} = 0.78 + 14.78(Service~Quality)\)
+\item \(Percent~Tip = 14.78 + 0.78(Service~Quality)\)
+\item \(\widehat{Percent~Tip} = 0.78(Service~Quality)\)
+\end{enumerate}
+
+\setcounter{enumi}{11}
+\item Regress percent tip on service quality.  How do you interpret the intercept?
+\begin{enumerate}
+\item Expected percent tip is 14.78\%
+\item An increase in Service Quality by 1 increases percent tip by 0.78 percentage points.
+\item An increase in Service Quality by 1 increases percent tip by 14.78 percentage points.
+\item Expected  percent tip when \(Service~Quality = 0\) is 14.78\%
+\item Expected percent tip when \(Service~Quality = 1\) is 0.78\%
+\end{enumerate}
+
+\setcounter{enumi}{12}
+\item Regress percent tip on service quality.  How do you interpret the coefficient on Service Quality?
+\begin{enumerate}
+\item Expected percent tip is 14.78\%
+\item An increase in Service Quality by 1 increases percent tip by 0.78 percentage points.
+\item An increase in Service Quality by 1 increases percent tip by 14.78 percentage points.
+\item Expected percent tip when \(Service~Quality = 0\) is 14.78\%
+\item Expected percent tip when \(Service~Quality = 1\) is .78\%
+\end{enumerate}
+
+\setcounter{enumi}{13}
+\item Regress percent tip on service quality.  Compute the covariance between the constant and the coefficient on service quality.
+\begin{enumerate}
+\item 1.92
+\item 0.330
+\item \(-0.621\)
+\item \(0.109\)
+\item \(3.67\)
+\end{enumerate}
+
+\setcounter{enumi}{14}
+\item Regress percent tip on service quality.  Compute the standard error associated with the coefficient on service quality.
+\begin{enumerate}
+\item 1.92
+\item 0.330
+\item \(-0.621\)
+\item \(0.109\)
+\item \(3.67\)
+\end{enumerate}
+
+\setcounter{enumi}{15}
+\item Regress percent tip on service quality.  Compute the residual associated with the (service quality, percent tip) data point (7, 20).
+\begin{enumerate}
+\item \(-0.24\)
+\item 0.24
+\item 20.24
+\item \(-20.24\)
+\item 0
+\end{enumerate}
+
+\setcounter{enumi}{16}
+\item Regress percent tip on service quality.  What is predicted percent tip when service quality is 5?
+\begin{enumerate}
+\item 20.24
+\item \(-20.24\)
+\item \(18.68\)
+\item \(10.88\)
+\item 15
+\end{enumerate}
+
+\setcounter{enumi}{17}
+\item Regress the natural log of percent tip on service quality.  Based on your results, an increase in service quality by 1 increases percent tip by:
+\begin{enumerate}
+\item 1.4\%
+\item 0.037\%
+\item 2.7\%
+\item 270\%
+\item 3.7\%
+\end{enumerate}
+
+\setcounter{enumi}{18}
+\item In an economic model that uses income to predict monthly expenditures on entertainment, what is the dependent variable?
+\begin{enumerate}
+\item Income
+\item Monthly expenditures on entertainment
+\item Income elasticity
+\item Demand for entertainment
+\end{enumerate}
+
+\setcounter{enumi}{19}
+\item In an economic model that uses income to predict monthly expenditures on entertainment, what is the independent or explanatory variable?
+\begin{enumerate}
+\item Income
+\item Monthly expenditures on entertainment
+\item Income elasticity
+\item Demand for entertainment
+\end{enumerate}
+
+\setcounter{enumi}{20}
+\item Which of the following non-linear adjustments CANNOT be accommodated using OLS?
+\begin{enumerate}
+\item Including an independent variable that has been squared
+\item Taking the natural log of the dependent variable
+\item Raising parameters to a power
+\item Including an independent variable that has been cubed
+\end{enumerate}
+
+\setcounter{enumi}{21}
+\item True or False: The Gauss-Markov Theorem depends on the assumption of Normality.
+\begin{enumerate}
+\item True
+\item False
+\end{enumerate}
+\end{enumerate}
+\end{document}

@@ -1,4 +1,4 @@
-% Created 2019-06-23 Sun 00:26
+% Created 2019-07-08 Mon 13:14
 % Intended LaTeX compiler: pdflatex
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
@@ -17,10 +17,10 @@
 \usepackage{fullpage} \setlength\parindent{0pt}
 \author{ECON 424}
 \date{Due Sunday, July 7 at 11:59PM Pacific Time}
-\title{Homework 1}
+\title{Homework 2}
 \hypersetup{
  pdfauthor={ECON 424},
- pdftitle={Homework 1},
+ pdftitle={Homework 2},
  pdfkeywords={},
  pdfsubject={},
  pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
@@ -28,210 +28,227 @@
 \begin{document}
 
 \maketitle
-\textbf{Instructions:} The problems are based on the week 1 and week 2 course material. Enter your answers on Canvas by the due date. You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment. Round all answers to the nearest 2 decimal places.
+\textbf{Instructions:} The problems are based on the week 1 and week 2 course material. Enter your answers on Canvas by the due date. You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment. 
 
 \begin{enumerate}
-\item Given the function \(Z=8X + 2Y^4 + 3\), compute \(\frac{\partial Z}{\partial Y}\)
+\item If \(b_1\) is an estimator for \(\beta_1\) such that \(E(b_1) = \beta_1\), then it must be the case that:
 \begin{enumerate}
-\item \(3\)
-\item \(8\)
-\item \(8Y^3\)
-\item \(8 + 8Y^3\)
-\end{enumerate}
+\item \(b_1\) is an efficient estimator
+\item \(b_1\) is an unbiased estimator
+\item \(b_1\) is a linear estimator
+\item \(b_1\) is a preferred estimator
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{1}
-\item Given the estimated regression equation: $$PERCENT\_TIP = 10 - TABLE\_SIZE +  TABLE\_SIZE^2 + 0.4SERVICE\_QUALITY$$ compute \(\frac{\partial PERCENT\_TIP}{\partial TABLE\_SIZE}\)
+\item Which of the following is NOT an assumption of the Simple Linear Regression Model?
 \begin{enumerate}
-\item \(0.4\)
-\item \(-6 + 2TABLE\_SIZE\)
-\item \(-6\)
-\item \(2TABLE\_SIZE\)
-\item \(0\)
-\end{enumerate}
+\item The value of \(y\), for each value of \(x\), is $$y = \beta_1 + \beta_2 x + e$$
+\item The variance of the random error \(e\) is \(var(e)= \sigma^2\)
+\item The covariance between any pair of random errors \(e_i\) and \(e_j\) is zero
+\item The parameter estimate of \(\beta_1\) is unbiased
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{2}
-\item Given the function \(Y = X\), compute \(\frac{dY}{dX}\).
+\item The OLS estimators for \(\beta_1\) and \(\beta_2\) are formulas derived
 \end{enumerate}
-
+by minimizing:
+\begin{enumerate}
+\item The sum of the error terms or residuals
+\item The sum of the squared residuals
+\item The slope of the regression line
+\item The fit of the regression line to the observed data.
+\end{enumerate}
 \begin{enumerate}
 \setcounter{enumi}{3}
-\item A researcher has collected the following sample data: $$3 ~~~  5 ~~~   12 ~~~   3  ~~~  2$$ What is the variance?
+\item Applying OLS to our data gives us the following estimated regression equation: $$\hat{y} = 3.41 + 12.89 x$$ What would the forecast value be when the independent variable is 15.0?
+\begin{enumerate}
+\item 196.76
+\item 16.30
+\item 244.50
+\item 32.19
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{4}
-\item Refer to the data in question 4. What is the standard deviation?
+\item Under the Gauss-Markov Theorem when assumptions SR1--SR5 are met, what estimators of \(\beta_1\) and \(\beta_2\) may have smaller variances than \(b_1\) and \(b_2\)?
+\begin{enumerate}
+\item None
+\item A non-linear estimator
+\item A Normally distributed estimator
+\item An estimator derived from economic theory
 \end{enumerate}
 
-Use the following information to complete questions 6 and 7:
-
-Covariance is  a measure of association between two variables and is something that you’ll  encounter a bunch in this course.  Sample covariance is given by $$s_{xy} = \dfrac{\sum_i (x_i - \bar{x})(y_i - \bar{y})}{n-1}$$ The covariance yields just the direction of the relationship, not the strength of the  relationship.  A positive covariance suggests that x and y are positively related, a negative covariance suggests that x and y are negatively related, and a zero covariance suggests that x and y are not related.  The correlation coefficient takes things one step further.  It provides not only the direction of the relationship between two variables, but also the strength.  The formula for the sample correlation coefficient is given by $$r_{xy} = \dfrac{s_{xy}}{s_xs_y}$$ where \(s_x\) and \(s_y\) are sample standard deviations of x and y, respectively.   Correlation coefficients take on values between \(-1\) (stronger negative relationship) and 1 (stronger positive relationship). The following observations are given for a sample of two variables: 
-\begin{center}
-\begin{tabular}{rr}
-Y & x\\
-\hline
-5 & 2\\
-8 & 12\\
-18 & 3\\
-20 & 6\\
-22 & 11\\
-30 & 19\\
-10 & 18\\
-7 & 9\\
-\end{tabular}
-\end{center}
-
-\begin{enumerate}
 \setcounter{enumi}{5}
-\item Compute the sample correlation coefficient between x and y.
+\item What mathematical theorem allows for Normally distributed least squares estimators when assumptions SR1--SR5 hold but the error term is NOT Normally distributed?
+\begin{enumerate}
+\item Central Limit Theorem
+\item Gauss-Markov Theorem
+\item Law of Large Numbers
+\item The Least Squares Principle
 \end{enumerate}
 
+\item How do you interpret the estimated value of \(\gamma_2\) in the following equation: $$\ln(ENT\_EXP) = \gamma_1 + \gamma_2(INCOME) + e$$ where \(INCOME\) is annual household income (in thousands) and \(ENT\_EXP\)  is annual entertainment expenses?
 \begin{enumerate}
-\setcounter{enumi}{6}
-\item Refer to the data for question 6.  The sample correlation coefficient you computed suggests what type of relationship between x and y?
-\begin{enumerate}
-\item positive
-\item negative
-\item no relationship
+\item The income elasticity of entertainment
+\item When multiplied by 100 it is the percentage increase in entertainment expenses associated with an additional \$1000 in income
+\item The increase in entertainment expenses associated with a 1\% increase in income
+\item The average of the logarithm of entertainment expenses for a household with zero income
 \end{enumerate}
 \end{enumerate}
 
-Use the following information to complete questions 8 and 9:
+\emph{Answer questions 8 through 18 using the below “Tipping Data” data set. The data were collected outside of five Virginia restaurants during Summer 2003 and consist of five variables:}
+\begin{itemize}
+\item Percent Tip
+\item Service Quality: Measured on a 7 point scale (1 lowest, 7 highest)
+\item Server Gender: “1” = Male, “2” = Female
+\item Server Beauty: Measured on a 5 point scale (1 = Homely, 2 = Below Average, 3  = Average, 4 = Above Average, 5 = Strikingly Handsome/Beautiful)
+\item Customer Gender: “1” = Male, “2” = Female
 
-Roth is a computer consulting firm.  The number of new clients that they have obtained each month has ranged from 0 to 6.  The number of new clients has the probability distribution that is shown below.
-\begin{center}
-\begin{tabular}{rr}
-Number of New Clients & Probability\\
-\hline
-0 & 0.05\\
-1 & 0.10\\
-2 & 0.15\\
-3 & 0.35\\
-4 & 0.20\\
-5 & 0.10\\
-6 & 0.05\\
-\end{tabular}
-\end{center}
-
-\begin{enumerate}
 \setcounter{enumi}{7}
-\item What is the expected number of new clients per month?
+\item Calculate mean percent tip.  
+\begin{enumerate}
+\item 288
+\item 21.27
+\item 19.22
+\item 18.52
+\item 0.779
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{8}
-\item Refer to the data for question 8 above. What is the standard deviation?
+\item Calculate the kurtosis associated with percent tip.  
+\begin{enumerate}
+\item 288
+\item 21.27
+\item 19.22
+\item 18.52
+\item 0.779
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{9}
-\item The length of time patients must wait to see a doctor in a local clinic is Uniformly distributed between 15 minutes and 2.5 hours.  Compute the probability that the patient would have to wait between 45 minutes and 2 hours.
+\item What is your sample size (number of observations)?
+\begin{enumerate}
+\item 5
+\item 2
+\item 1,440
+\item 288
+\item 576
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{10}
-\item Refer to question 10. Compute the probability that the patient would have to wait exactly 50 minutes.
+\item Regress percent tip on service quality.  Your estimated regression equation is
+\begin{enumerate}
+\item \(Percent~Tip = 14.78 + 0.78(Service~Quality)\)
+\item \(\widehat{Percent~Tip} = 14.78 + 0.78(Service~Quality)\)
+\item \(\widehat{Percent~Tip} = 0.78 + 14.78(Service~Quality)\)
+\item \(Percent~Tip = 14.78 + 0.78(Service~Quality)\)
+\item \(\widehat{Percent~Tip} = 0.78(Service~Quality)\)
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{11}
-\item Which of the following is not a characteristic of the Normal probability distribution?
+\item Regress percent tip on service quality.  How do you interpret the intercept?
 \begin{enumerate}
-\item The mean, median, and mode are equal
-\item The mean of the distribution can be negative, zero, or positive
-\item The distribution is symmetrical
-\item The standard deviation must be 1
+\item Expected percent tip is 14.78\%
+\item An increase in Service Quality by 1 increases percent tip by 0.78 percentage points.
+\item An increase in Service Quality by 1 increases percent tip by 14.78 percentage
 \end{enumerate}
+\end{itemize}
+points.
+\begin{enumerate}
+\item Expected  percent tip when \(Service~Quality = 0\) is 14.78\%
+\item Expected percent tip when \(Service~Quality = 1\) is 0.78\%
 \end{enumerate}
-
-Use the following information to complete questions 13 and 14:
-
-The average score for male golfers is 95 and the average score for female golfers is 106. Use these values as the population means for men and women and assume that the population standard deviation is 14 strokes for both.  
-
 \begin{enumerate}
 \setcounter{enumi}{12}
-\item A simple random sample of 30 male golfers is taken.  What is the probability that the sample mean is within 3 strokes of the population mean for the sample of male golfers?
+\item Regress percent tip on service quality.  How do you interpret the coefficient on Service Quality?
+\begin{enumerate}
+\item Expected percent tip is 14.78\%
+\item An increase in Service Quality by 1 increases percent tip by 0.78 percentage points.
+\item An increase in Service Quality by 1 increases percent tip by 14.78 percentage points.
+\item Expected percent tip when \(Service~Quality = 0\) is 14.78\%
+\item Expected percent tip when \(Service~Quality = 1\) is .78\%
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{13}
-\item Assume that male golf scores are distributed Normally.  What is the probability that  a randomly selected male golfer’s score is within 3 strokes of the population mean?
+\item Regress percent tip on service quality.  Compute the covariance between the constant and the coefficient on service quality.
+\begin{enumerate}
+\item 1.92
+\item 0.330
+\item \(-0.621\)
+\item \(0.109\)
+\item \(3.67\)
 \end{enumerate}
 
-Use the following information to complete questions 15 and 16:
-
-Consider a population of four families with the following data representing the number of children in each family:
-
-\begin{center}
-\begin{tabular}{lr}
-Family & Children\\
-\hline
-A & 2\\
-B & 6\\
-C & 4\\
-D & 3\\
-\end{tabular}
-\end{center}
-
-\begin{enumerate}
 \setcounter{enumi}{14}
-\item Determine the sampling distribution of \(\bar{x}\) for \(n = 2\).  You should record your results in a frequency table, like we did in the lecture.  How many unique values does your random variable \(\bar{x}\) take on?
+\item Regress percent tip on service quality.  Compute the standard error associated with the coefficient on service quality.
+\begin{enumerate}
+\item 1.92
+\item 0.330
+\item \(-0.621\)
+\item \(0.109\)
+\item \(3.67\)
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{15}
-\item Refer to the data for question 15. Compute \(E(\bar{x})\).
+\item Regress percent tip on service quality.  Compute the residual associated with the (service quality, percent tip) data point (7, 20).
+\begin{enumerate}
+\item \(-0.24\)
+\item 0.24
+\item 20.24
+\item \(-20.24\)
+\item 0
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{16}
-\item In order to estimate the average time spent on the computer terminals per student at a local university, data were collected for a sample of 81 business students over a one-week period. Assume the population standard deviation is 1.8 hours. If the sample mean is 9 hours, then what is the 95\% confidence interval?
+\item Regress percent tip on service quality.  What is predicted percent tip when service quality is 5?
+\begin{enumerate}
+\item 20.24
+\item \(-20.24\)
+\item \(18.68\)
+\item \(10.88\)
+\item 15
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{17}
-\item The following random sample from a population whose values are Normally distributed was collected. $$10~~~    12 ~~~   18 ~~~ 16$$ What is the 80\% confidence interval for \(\mu\)?
+\item Regress the natural log of percent tip on service quality.  Based on your results, an increase in service quality by 1 increases percent tip by:
+\begin{enumerate}
+\item 1.4\%
+\item 0.037\%
+\item 2.7\%
+\item 270\%
+\item 3.7\%
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{18}
-\item A random sample of 16 statistics examinations from a large population was taken. The  average score in the sample was 78.6 with a variance of 4. We are interested in determining whether the average grade of the population is significantly more than 75 (Hint: You should use a one-tailed test). Assume the distribution of the population of grades is normal. The p-value ranges from:
+\item In an economic model that uses income to predict monthly expenditures on entertainment, what is the dependent variable?
 \begin{enumerate}
-\item 0.005 to 0.01
-\item 0.01 to 0.025
-\item 0.025 to 0.05
-\item 0.05 to 0.1
-\end{enumerate}
+\item Income
+\item Monthly expenditures on entertainment
+\item Income elasticity
+\item Demand for entertainment
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{19}
-\item Refer to question 19.  At the 5\% level, it can be concluded that the average grade of the population
+\item In an economic model that uses income to predict monthly expenditures on entertainment, what is the independent or explanatory variable?
 \begin{enumerate}
-\item Is not significantly greater than 75
-\item Is significantly greater than 75
-\item Is not significantly greater than 78.6
-\item Is significantly greater than 78.6
-\end{enumerate}
+\item Income
+\item Monthly expenditures on entertainment
+\item Income elasticity
+\item Demand for entertainment
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{20}
-\item In order to determine the average price of hotel rooms in Small Town, U.S.A., a sample of 64 hotels was selected.  It was determined that the average price of the rooms in the sample was \$43.  The population standard deviation is known to be \$10.  Your job is to use a 5\% level of significance and determine whether or not the average room price is significantly different from \$40 using the p-value approach. Compute the p-value (use the 2p approach).
+\item Which of the following non-linear adjustments CANNOT be accommodated using OLS?
+\begin{enumerate}
+\item Including an independent variable that has been squared
+\item Taking the natural log of the dependent variable
+\item Raising parameters to a power
+\item Including an independent variable that has been cubed
 \end{enumerate}
 
-\begin{enumerate}
 \setcounter{enumi}{21}
-\item Refer to question 21.  What is your conclusion?
+\item True or False: The Gauss-Markov Theorem depends on the assumption of Normality.
 \begin{enumerate}
-\item Reject the null hypothesis at the 5\% level
-\item Fail to reject the null hypothesis at the 5\% level
-\item Reject the null hypothesis at the 95\% level
-\item Fail to reject the null hypothesis at the 95\% level
+\item True
+\item False
 \end{enumerate}
 \end{enumerate}
 \end{document}
