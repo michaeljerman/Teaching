@@ -1,0 +1,255 @@
+% Created 2019-07-17 Wed 23:26
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+\author{ECON 424}
+\date{Due Sunday, July 28 at 11:59PM Pacific Time}
+\title{Homework 3}
+\hypersetup{
+ pdfauthor={ECON 424},
+ pdftitle={Homework 3},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\textbf{Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date. You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.} 
+
+\begin{enumerate}
+\item You estimate a regression model using a sample of 62 observations and obtain the following results (estimated standard errors in parentheses below coefficient estimates): $$\hat{y}= \underset{(3.86)}{97.25} + \underset{(9.41)}{33.74}x$$ If you are interested in a 95\% confidence interval estimate for \(\beta_2\), the coefficient on \(x\), what is your \(t_{\alpha/2}\)?
+\begin{enumerate}
+\item 1.296
+\item 1.671
+\item 2.000
+\item 2.024
+\item 1.999
+\end{enumerate}
+
+\setcounter{enumi}{1}
+\item Refer to question 1.  What is your estimate of the standard error of \(\beta_2\)?
+\begin{enumerate}
+\item 3.86
+\item 9.42
+\item 14.90
+\item 88.74
+\end{enumerate}
+
+\setcounter{enumi}{2}
+\item Refer to question 1.  What is your estimate of \(\beta_2\)?
+\begin{enumerate}
+\item 97.25
+\item 33.74
+\item 3.86
+\item 9.42
+\end{enumerate}
+
+\setcounter{enumi}{3}
+\item Refer to question 1.  What are the endpoints of your 95\% confidence interval associated with \(\beta_2\)?
+\begin{enumerate}
+\item 14.90, 52.58
+\item 24.32, 43.16
+\item -3.58, 3.58
+\item 30.16, 37.32
+\end{enumerate}
+
+\setcounter{enumi}{4}
+\item Refer to the regression model and sample size in question 1. If you are interested in an 80\% confidence interval estimate for \(\beta_2\), the coefficient on \(x\), what is your \(t_{\alpha/2}\)?
+\begin{enumerate}
+\item 0.847
+\item 1.295
+\item 1.296
+\item 2.024
+\end{enumerate}
+
+\setcounter{enumi}{5}
+\item Refer to question 5.  What are the endpoints of your 80\% confidence interval associated with \(\beta_2\)?
+\begin{enumerate}
+\item 14.674, 52.806
+\item 25.761, 41.719
+\item 21.541, 45.939
+\item 21.532, 45.948
+\end{enumerate}
+
+\setcounter{enumi}{6}
+\item How do you interpret the confidence interval you calculated in question 6?
+\begin{enumerate}
+\item There’s an 80\% chance that the sample regression coefficient \(b_2\) lies in this interval
+\item There’s a 20\% chance that the sample regression coefficient \(b_2\) lies in this interval
+\item There’s an 80\% chance that the population regression coefficient \(\beta_2\) lies in this interval
+\item There’s a 20\% chance that the population regression coefficient \(\beta_2\) lies in this interval
+\item There’s a 10\% chance that the population regression coefficient \(\beta_2\) lies in this interval
+\end{enumerate}
+\end{enumerate}
+
+\textbf{For questions 8 through 14, refer to the regression model and sample size in question 1.}
+
+\begin{enumerate}
+\setcounter{enumi}{7}
+\item Perform a two--tailed test of significance, at the 1\% level, of the coefficient on \(x\).  What is your \(\alpha\)?
+\begin{enumerate}
+\item 0.01
+\item 0.02
+\item 0.05
+\item 0.10
+\end{enumerate}
+
+\setcounter{enumi}{8}
+\item Refer to question 8.  What are your null and alternative hypotheses?
+\begin{enumerate}
+\item \(H_0: \beta_2= 0,~ H_a: \beta_2 < 0\)
+\item \(H_0: \beta_2= 0,~ H_a: \beta_2 > 0\)
+\item \(H_0: \beta_2= 0,~ H_a: \beta_2 \neq 0\)
+\item \(H_0: \beta_2= 0,~ H_a: b_2 \neq 0\)
+\item \(H_0: \beta_2= 0,~ H_a: b_2 > 0\)
+\end{enumerate}
+
+\setcounter{enumi}{9}
+\item Refer to question 8.  What is the value of your test statistic?
+\begin{enumerate}
+\item 33.74
+\item 97.25
+\item 3.58
+\item 25.19
+\item 0.38
+\end{enumerate}
+
+\setcounter{enumi}{10}
+\item Refer to question 8.  What are your critical values?
+\begin{enumerate}
+\item 2.660
+\item 2.657
+\item \textpm{} 2.660
+\item \textpm{} 2.657
+\item \textpm{} 2.390
+\end{enumerate}
+
+\setcounter{enumi}{11}
+\item Refer to question 8.  What is your p-value (use the 2p approach)?
+\begin{enumerate}
+\item 0
+\item 0.000337
+\item 0.000674
+\item 0.00068
+\end{enumerate}
+
+\setcounter{enumi}{12}
+\item Refer to question 8.  What is your conclusion?
+\begin{enumerate}
+\item Reject the null hypothesis at the 1\% level
+\item Fail to reject the null hypothesis at the 1\% level
+\item Reject the null hypothesis at the .5\% level
+\item Fail to reject the null hypothesis at the .5\% level
+\end{enumerate}
+
+\setcounter{enumi}{13}
+\item If you were interested in performing a test of \(H_0: \beta_2= 35,~ H_a: \beta_2 \neq 35\), what would your test  statistic be?
+\begin{enumerate}
+\item 33.74
+\item 3.58
+\item -0.134
+\item 0.134
+\item -3.58
+\end{enumerate}
+
+\setcounter{enumi}{14}
+\item When computing interval estimates and performing hypothesis tests using the Simple Linear Regression Model, if our sample size is 30 or larger, we can invoke the \(\text{\underline{\hspace{1.5cm}}}\) and claim that the b’s are distributed Normally.  However, because we do not know \(\text{\underline{\hspace{1.5cm}}}\), we say that the b’s are better described by the Student’s t distribution.
+\begin{enumerate}
+\item Gauss-Markov Theorem; the population standard deviation
+\item Central Limit Theorem; the population standard deviation
+\item Gauss-Markov Theorem; the variance of the error term
+\item Central Limit Theorem; the variance of the error term
+\end{enumerate}
+\end{enumerate}
+
+\textbf{Answer questions 16 through 22 using the below “Tipping Data” data set. The data were collected outside of five Virginia restaurants during Summer 2003 and consist of five variables:}
+\begin{itemize}
+\item \textbf{Percent Tip}
+\item \textbf{Service Quality--Measured on a 7 point scale (1 lowest, 7 highest)}
+\item \textbf{Server Gender--“1” = Male, “2” = Female}
+\item \textbf{Server Beauty--Measured on a 5 point scale (1 = Homely, 2 = Below Average, 3  = Average, 4 = Above Average, 5 = Strikingly Handsome/Beautiful)}
+\item \textbf{Customer Gender--“1” = Male, “2” = Female}
+\end{itemize}
+\begin{enumerate}
+\setcounter{enumi}{15}
+\item Regress percent tip on service quality.  What is the p-value associated with a two-tailed test of significance of the coefficient on service quality (use the 2p approach)?
+\begin{enumerate}
+\item 0.000
+\item 0.129
+\item 0.019
+\item 0.330
+\item 0.0095
+\end{enumerate}
+
+\setcounter{enumi}{16}
+\item Refer to question 16. Using a 1\% level of significance, what is your conclusion?
+\begin{enumerate}
+\item Reject the null hypothesis at the 1\% level
+\item Reject the null hypothesis at the .5\% level
+\item Fail to reject the null hypothesis at the 1\% level
+\item Fail to reject the null hypothesis at the 0.5\% level
+\end{enumerate}
+
+\setcounter{enumi}{17}
+\item Regress percent tip on service quality.  What is the p-value associated with a one-tailed test of the significance of the coefficient on service quality of the type \(H_0: \beta_2 = 0\) vs. \(H_a: \beta_2 > 0\)?
+\begin{enumerate}
+\item 0.000
+\item 0.129
+\item 0.019
+\item 0.330
+\item 0.0095
+\end{enumerate}
+
+\setcounter{enumi}{18}
+\item Regress percent tip on service quality.  What are the endpoints of your 95\% confidence interval estimate for \(\beta_2\), the coefficient on service quality?
+\begin{enumerate}
+\item 0.33, 0.78
+\item 0.129, 1.428
+\item 11.009, 18.551
+\item 0.78, 0.78
+\end{enumerate}
+
+\setcounter{enumi}{19}
+\item Regress percent tip on service quality.  What are the endpoints of your 80\% confidence interval estimate for \(\beta_2\), the coefficient on service quality?
+\begin{enumerate}
+\item 0.129, 1.428
+\item 11.009, 18.551
+\item 0.355, 1.202
+\item 12.319, 17.241
+\item 0.78, 0.78
+\end{enumerate}
+
+\setcounter{enumi}{20}
+\item When working with the Student’s t-distribution in a regression context, degrees of freedom equals the sample size, \(n\), minus \(\text{\underline{\hspace{1.5cm}}}\).
+\begin{enumerate}
+\item the number of regression parameters, including the constant
+\item the number of regression parameters, not including the constant
+\item one-half of the number of regression parameters
+\item zero
+\end{enumerate}
+
+\setcounter{enumi}{21}
+\item You estimate a regression model using a sample of 25 observations and obtain the following results (estimated standard errors in parentheses below coefficient estimates): $$\hat{y}= \underset{(3.86)}{97.25} + \underset{(9.41)}{33.74}x$$ What are the end points of the 98\% confidence interval estimate for \(\beta_2\), the coefficient on \(x\) (note that because n < 30, you can’t rely on the Central Limit Theorem, so you’d need to assume that
+\end{enumerate}
+the underlying population from which you are sampling is Normally distributed)?
+\begin{enumerate}
+\item -5.77, 25.51
+\item 16.32 , 23.16
+\item 11.19, 28.29
+\item 12.90, 26.58
+\end{enumerate}
+\end{document}

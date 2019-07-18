@@ -1,0 +1,108 @@
+
+#+latex_header: \usepackage{fullpage} \setlength\parindent{0pt}
+#+options: toc:nil num:nil 
+#+title: 
+#+date: 
+#+author: 
+
+
+
+
+8. [@8] Calculate mean percent tip.  
+  1. 288
+  2. 21.27
+  3. 19.22
+  4. 18.52
+  5. 0.779
+
+9. [@9] Calculate the kurtosis associated with percent tip.  
+  1. 288
+  2. 21.27
+  3. 19.22
+  4. 18.52
+  5. 0.779
+
+10. [@10] What is your sample size (number of observations)?
+  1. 5
+  2. 2
+  3. 1,440
+  4. 288
+  5. 576
+
+11. [@11] Regress percent tip on service quality.  Your estimated regression equation is
+  1. $Percent~Tip = 14.78 + 0.78(Service~Quality)$
+  2. $\widehat{Percent~Tip} = 14.78 + 0.78(Service~Quality)$
+  3. $\widehat{Percent~Tip} = 0.78 + 14.78(Service~Quality)$
+  4. $Percent~Tip = 14.78 + 0.78(Service~Quality)$
+  5. $\widehat{Percent~Tip} = 0.78(Service~Quality)$
+
+12. [@12] Regress percent tip on service quality.  How do you interpret the intercept?
+  1. Expected percent tip is 14.78%
+  2. An increase in Service Quality by 1 increases percent tip by 0.78 percentage points.
+  3. An increase in Service Quality by 1 increases percent tip by 14.78 percentage points.
+  4. Expected  percent tip when $Service~Quality = 0$ is 14.78%
+  5. Expected percent tip when $Service~Quality = 1$ is 0.78%
+
+13. [@13] Regress percent tip on service quality.  How do you interpret the coefficient on Service Quality?
+  1. Expected percent tip is 14.78%
+  2. An increase in Service Quality by 1 increases percent tip by 0.78 percentage points.
+  3. An increase in Service Quality by 1 increases percent tip by 14.78 percentage points.
+  4. Expected percent tip when $Service~Quality = 0$ is 14.78%
+  5. Expected percent tip when $Service~Quality = 1$ is .78%
+
+14. [@14] Regress percent tip on service quality.  Compute the covariance between the constant and the coefficient on service quality.
+  1. 1.92
+  2. 0.330
+  3. $-0.621$
+  4. $0.109$
+  5. $3.67$
+
+15. [@15] Regress percent tip on service quality.  Compute the standard error associated with the coefficient on service quality.
+  1. 1.92
+  2. 0.330
+  3. $-0.621$
+  4. $0.109$
+  5. $3.67$
+
+16. [@16] Regress percent tip on service quality.  Compute the residual associated with the (service quality, percent tip) data point (7, 20).
+  1. $-0.24$
+  2. 0.24
+  3. 20.24
+  4. $-20.24$
+  5. 0
+
+17. [@17]  Regress percent tip on service quality.  What is predicted percent tip when service quality is 5?
+  1. 20.24
+  2. $-20.24$
+  3. $18.68$
+  4. $10.88$
+  5. 15
+
+18. [@18]  Regress the natural log of percent tip on service quality.  Based on your results, an increase in service quality by 1 increases percent tip by:
+  1. 1.4%
+  2. 0.037%
+  3. 2.7%
+  4. 270%
+  5. 3.7%
+
+19. [@19] In an economic model that uses income to predict monthly expenditures on entertainment, what is the dependent variable?
+  1. Income
+  2. Monthly expenditures on entertainment
+  3. Income elasticity
+  4. Demand for entertainment
+
+20. [@20] In an economic model that uses income to predict monthly expenditures on entertainment, what is the independent or explanatory variable?
+  1. Income
+  2. Monthly expenditures on entertainment
+  3. Income elasticity
+  4. Demand for entertainment
+
+21. [@21] Which of the following non-linear adjustments CANNOT be accommodated using OLS?
+  1. Including an independent variable that has been squared
+  2. Taking the natural log of the dependent variable
+  3. Raising parameters to a power
+  4. Including an independent variable that has been cubed
+
+22. [@22] True or False: The Gauss-Markov Theorem depends on the assumption of Normality.
+  1. True
+  2. False
