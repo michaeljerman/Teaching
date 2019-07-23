@@ -243,13 +243,12 @@
 \end{enumerate}
 
 \setcounter{enumi}{21}
-\item You estimate a regression model using a sample of 25 observations and obtain the following results (estimated standard errors in parentheses below coefficient estimates): $$\hat{y}= \underset{(3.86)}{97.25} + \underset{(9.41)}{33.74}x$$ What are the end points of the 98\% confidence interval estimate for \(\beta_2\), the coefficient on \(x\) (note that because n < 30, you can’t rely on the Central Limit Theorem, so you’d need to assume that
-\end{enumerate}
-the underlying population from which you are sampling is Normally distributed)?
+\item You estimate a regression model using a sample of 25 observations and obtain the following results (estimated standard errors in parentheses below coefficient estimates): $$\hat{y}= \underset{(3.86)}{97.25} + \underset{(9.41)}{33.74}x$$ What are the end points of the 98\% confidence interval estimate for \(\beta_2\), the coefficient on \(x\) (note that because \(n < 30\), you can’t rely on the Central Limit Theorem, so you’d need to assume that  the underlying population from which you are sampling is Normally distributed)?
 \begin{enumerate}
 \item -5.77, 25.51
 \item 16.32 , 23.16
 \item 11.19, 28.29
 \item 12.90, 26.58
+\end{enumerate}
 \end{enumerate}
 \end{document}
