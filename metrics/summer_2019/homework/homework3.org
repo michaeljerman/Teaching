@@ -6,7 +6,7 @@
 
 *Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date. You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.* 
 
-1. You estimate a regression model using a sample of 62 observations and obtain the following results (estimated standard errors in parentheses below coefficient estimates): $$\hat{y}= \underset{(3.86)}{97.25} + \underset{(9.41)}{33.74}x$$ If you are interested in a 95% confidence interval estimate for $\beta_2$, the coefficient on $x$, what is your $t_{\alpha/2}$?
+1. You estimate a regression model using a sample of 62 observations and obtain the following results (estimated standard errors in parentheses below coefficient estimates): $$\hat{y}= \underset{(3.86)}{97.25} + \underset{(9.42)}{33.74}x$$ If you are interested in a 95% confidence interval estimate for $\beta_2$, the coefficient on $x$, what is your $t_{\alpha/2}$?
   1. 1.296
   2. 1.671
   3. 2.000
@@ -15,7 +15,7 @@
 
 2. [@2] Refer to question 1.  What is your estimate of the standard error of $\beta_2$?
   1. 3.86
-  2. 9.41
+  2. 9.42
   3. 14.90
   4. 88.74
 
@@ -150,7 +150,7 @@
   3. one-half of the number of regression parameters
   4. zero
 
-22. [@22] You estimate a regression model using a sample of 25 observations and obtain the following results (estimated standard errors in parentheses below coefficient estimates): $$\hat{y}= \underset{(3.86)}{97.25} + \underset{(9.41)}{33.74}x$$ What are the end points of the 98% confidence interval estimate for $\beta_2$, the coefficient on $x$ (note that because $n < 30$, you can’t rely on the Central Limit Theorem, so you’d need to assume that  the underlying population from which you are sampling is Normally distributed)?
+22. [@22] You estimate a regression model using a sample of 25 observations and obtain the following results (estimated standard errors in parentheses below coefficient estimates): $$\hat{y}= \underset{(3.86)}{97.25} + \underset{(3.42)}{19.74}x$$ What are the end points of the 98% confidence interval estimate for $\beta_2$, the coefficient on $x$ (note that because $n < 30$, you can’t rely on the Central Limit Theorem, so you’d need to assume that  the underlying population from which you are sampling is Normally distributed)?
   1. -5.77, 25.51
   2. 16.32 , 23.16
   3. 11.19, 28.29

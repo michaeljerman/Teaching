@@ -1,0 +1,163 @@
+#+latex_header: \usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+#+options: toc:nil num:nil 
+#+title: Homework 4
+#+date: Due Sunday, August 4th at 11:59PM Pacific Time
+#+author: ECON 424
+
+*Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date. You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.* 
+
+1.  What does $R^2$, the coefficient of determination, measure?
+  1.  the probability of the true value falling within the forecast interval
+  2.  the p-value on the coefficient we are using to test our hypothesis of interest
+  3.  the confidence interval of the error terms as determined by the coefficients
+  4.  the proportion of the variation in y explained by x within the regression model
+
+2. [@2] You have estimated a Simple Linear Regression Model and your printout includes the following information 
+\begin{align*}
+s_{xy} &= 3614.00 \\
+s_{x}  &= 12.72\\
+s_{y} &= 394.61 \\
+SST &= 758912.00
+\end{align*} 
+1. [ ] What is $R^2$ for this regression model?
+  1. 0.72
+  2. 0.11
+  3. 0.03
+  4. 0.53
+
+3. [@3] Refer to question 2.  Calculate SSE.  
+  1. 546,416.64
+  2. 212,495.36
+  3. 364,277.76
+  4. 5019.44
+
+4. [@4] While working with the sales manager of your firm you have estimated the following model of sales volume as a function of monthly household income: \[ \widehat{\ln(Q)} = \underset{(0.781)}{3.418} + \underset{(0.392)}{1.212}\cdot\ln(I) \] Where Q is monthly sales volume, I is monthly household income in thousands, and standard errors are listed below the parameter estimates. What is the income elasticity of your firm’s product?
+  1. 1.212
+  2.  2.206
+  3. 3.418
+  4. 4.630
+
+5. [@5] In a regression analysis, if SSE = 200 and SSR = 300, then the coefficient of determination is
+  1. 0.667
+  2. 0.600
+  3. 0.400
+  4. 1.500
+
+6. [@6] If the coefficient of determination is 0.9, the percentage of variation in the dependent variable explained by the variation in the independent variable is 
+  1. 0.90%
+  2.  90%
+  3. 81%
+  4. 0.81%
+
+*Answer questions 7 through 11 using the below data on X and Y (Y is the dependent variable):*
+
+| Y | X |
+|---+---|
+| 4 | 2 |
+| 3 | 1 |
+| 4 | 4 |
+| 6 | 3 |
+| 8 | 5 |
+
+7. [@7] Compute total sum of squares (SST).
+  1. 2
+  2.  4
+  3. 6
+  4. 10
+  5.  16
+
+8. [@8] Compute the sum of squares due to the regression (SSR).
+  1. 2
+  2.  4
+  3. 6
+  4. 10
+  5.  16
+
+9. [@9] Compute the sum of squares due to error (SSE).
+  1. 2
+  2.  4
+  3. 6
+  4. 10
+  5.  16
+
+10. [@10] Compute $\widehat{\sigma}^2$, the estimated variance of the error term.
+  1. 1.41
+  2.  1.99
+  3. 0.447
+  4. 1.48
+  5. 0.625
+
+11. [@11] Compute the coefficient of determination.  
+  1. 0.600
+  2. 0.625
+  3. 0.375
+  4. 0.141
+  5. 0.391
+
+12. [@12] What hypothesis is tested when using the Jarque-Berra test?
+  1. $H_0:$ The model is correctly specified as estimated
+  2.  $H_0:$ The error term is normally distributed
+  3. $H_0:$ The error term is uncorrelated with x
+  4. $H_0:$ The error term is random 
+
+*Answer questions 13 through 22 using the below “Tipping Data” data set.*
+
+13. [@13] Regress percent tip on service quality.  What is predicted percent tip when service quality equals 3?
+  1. 0.78
+  2.  14.78
+  3. 17.12
+  4. 17.78
+  5.  15.56
+
+14. [@14] Regress percent tip on service quality.  What is the Root Mean Squared Error ($\widehat{\sigma}$)?
+  1. 0.019
+  2.  3.79
+  3. 5.57
+  4. 6.16
+
+15. [@15] What is mean service quality?
+  1. 0.78
+  2.  5.70
+  3. 14.78
+  4. 19.22
+
+16. [@16] Construct a 90% prediction interval around the predicted percent tip you computed in question 13.  What is your $t_{\alpha/2}$?  
+  1. 2.024
+  2.  1.65
+  3. 1.28
+  4. -1.28
+
+17. [@17] Refer to question 16.  Compute the estimated variance of the forecast error, $\widehat{var(f)}$.  
+  1. 6.98
+  2.  33.55
+  3. 38.87
+  4. 64.83
+
+18. [@18] Refer to question 16.  What are the endpoints of your 90% prediction interval?
+  1. 9.14, 25.10
+  2.  6.83, 27.41
+  3. 4.50, 29.74
+  4. 10.22, 22.31
+
+19. [@19] Regress percent tip on service quality.  Compute the Jarque-Bera (JB) test statistic.
+  1. 4408
+  2. 0.7769
+  3. 3.22
+  4. 21.05
+
+20. [@20] Refer to question 19.  Compute the p-value associated with the JB test statistic.
+  1. 0
+  2. 0.6781
+  3. 0.0123
+  4. 0.2134
+  5. 0.3779
+
+21. [@21] Using a 10% level of significance, what is the critical value associated with the JB test?
+  1. 5.991
+  2.  9.210
+  3. 4.605
+  4. 10.597
+
+22. [@22] Refer to questions 19-21.  Using a 10% level of significance, what is your conclusion?
+  1. The results of the test suggest that the residuals are Normally distributed, and therefore suggest that the error term is Normally distributed.
+  2.  The results of the test reveal that the residuals are not Normally distributed, and therefore suggest that the error term is not Normally distributed. 

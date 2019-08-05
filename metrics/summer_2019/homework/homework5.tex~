@@ -1,0 +1,311 @@
+% Created 2019-08-04 Sun 22:22
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+\author{ECON 424}
+\date{Due Sunday, August 11th at 11:59PM Pacific Time}
+\title{Homework 5}
+\hypersetup{
+ pdfauthor={ECON 424},
+ pdftitle={Homework 5},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\textbf{Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date.You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.} 
+
+\begin{enumerate}
+\item In the multiple regression model, the error term e is assumed to be a random variable with a mean of 
+\begin{enumerate}
+\item 0
+\item -1
+\item 1
+\item any value
+\end{enumerate}
+
+\setcounter{enumi}{1}
+\item A multiple regression model has
+\begin{enumerate}
+\item only one independent variable
+\item more than one dependent variable
+\item more than one independent variable
+\item at least 3 dependent variables
+\end{enumerate}
+
+\setcounter{enumi}{2}
+\item In the multiple regression model, the variance of the error term is assumed to be the same for all values of the independent variable.  This assumption is referred to as
+\begin{enumerate}
+\item multicollinearity
+\item no specification error
+\item independence
+\item Normality
+\item homoskedasticity
+\end{enumerate}
+
+\setcounter{enumi}{3}
+\item A multiple regression model has the form Ŷ = 5 + 6X + 7W.  As X increases by 1 unit (holding W constant), Y is expected to
+\begin{enumerate}
+\item increase by 11 units
+\item decrease by 11 units
+\item increase by 6 units
+\item decrease by 6 units
+\end{enumerate}
+
+\setcounter{enumi}{4}
+\item How should \(\beta_k\) in the general multiple regression model be interpreted?
+\begin{enumerate}
+\item The number of units of change in the expected value of y for a 1 unit increase in \(x_k\) when all  remaining variables are unchanged
+\item The magnitude by which \(x_k\) varies in the model
+\item The amount of variation in y explained by \(x_k\) in the model
+\item The number of observations used in the model.
+\end{enumerate}
+
+\setcounter{enumi}{5}
+\item Which of the following is not an assumption of the multiple regression model?
+\begin{enumerate}
+\item The values of each X are not random and are not exact linear functions of the other explanatory variables.
+\item \(var(Y) = var(e) = \sigma^2\)
+\item The least squares estimators are BLUE.
+\item \(cov(Y_i, Y_j) = cov(e_i, e_j) = 0; ~~   (i\neqj)\)
+\end{enumerate}
+
+\setcounter{enumi}{6}
+\item A model estimated using a dataset with 125 observations generates the following results.
+\end{enumerate}
+
+\begin{center}
+\begin{tabular}{lrrr}
+ & SS & df & MS\\
+\hline
+Model & 919587.543 & 4 & 229896.9\\
+Residual & 2590390.62 & 121 & 534.2113\\
+\end{tabular}
+\end{center}
+
+
+\begin{center}
+\begin{tabular}{lrrrr}
+Variable & Coef. & Std. Err. & t & P>t\\
+\hline
+\(X_2\) & -0.0126355 & 0.005519 & -2.28937 & 0.022\\
+\$X\(_{\text{3}}\) & 0.5957923 & 0.014482 & 41.13934 & 0.000\\
+\$X\(_{\text{4}}\) & 1.124589 & 0.877192 & 1.282032 & 0.200\\
+\(X_5\) & 0.3237421 & 0.060709 & 5.332661 & 0.000\\
+Constant & 8.86016 & 1.766116 & 5.016749 & 0.000\\
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item[{$\square$}] What is the \(R^2\) for this sample?
+\begin{enumerate}
+\item 0.2620
+\item 0.3550
+\item 0.0888
+\item 0.2172
+\end{enumerate}
+
+\setcounter{enumi}{7}
+\item The matrix below represents the variance-covariance matrix estimated from a multiple regression model:
+\end{enumerate}
+
+$$\left[ \begin{array}{ccc} A & B & C \\ D & E & F \\ G & H & I \end{array} \right]$$
+
+\begin{enumerate}
+\item[{$\square$}] Which 2 elements of the matrix should always be equal?
+\begin{enumerate}
+\item A \& I
+\item B \& H
+\item C \& G
+\item D \& F
+\end{enumerate}
+
+\setcounter{enumi}{8}
+\item The matrix below represents the variance-covariance matrix estimated from a multiple regression model:
+\end{enumerate}
+
+$$\left[ \begin{array}{ccc} A & B & C \\ D & E & F \\ G & H & I \end{array} \right]$$
+
+\begin{enumerate}
+\item[{$\square$}] Which element of the matrix cannot be negative?
+\begin{enumerate}
+\item A
+\item B
+\item C
+\item D
+\end{enumerate}
+\end{enumerate}
+
+*Answer questions 10-14 using the below partial regression output based on a sample of 16 observations.
+
+\begin{center}
+\begin{tabular}{lrr}
+ & Coefficient & Standard Error\\
+\hline
+Constant & 12.924 & 4.425\\
+\(X_2\) & -3.682 & 2.630\\
+\(X_3\) & 45.216 & 12.560\\
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\setcounter{enumi}{9}
+\item The estimated regression equation is
+\begin{enumerate}
+\item \(Y = \beta_1 + \beta_2 X_2 + \beta_3 X_3 + e\)
+\item \(E(Y) = \beta_1 + \beta_2 X_2 + \beta_3 X_3\)
+\item \(\widehat{Y} = 12.924 - 3.682X_2 + 45.216X_3\)
+\item \(\widehat{Y} = 4.425 + 2.63X_2 + 12.56X_3\)
+\item \(\widehat{Y} = 12.924 + 3.682X_2 + 45.216X_3\)
+\end{enumerate}
+
+\setcounter{enumi}{10}
+\item The interpretation of the coefficient of \(X_2\) is that
+\begin{enumerate}
+\item a one unit increase in \(X_2\) will lead to a 3.682 unit decrease in Y
+\item a one unit increase in \(X_2\) will lead to a 3.682 unit decrease in Y when all other variables are held constant
+\item a one unit increase in \(X_2\) will lead to a 3.682 unit decrease in \(X_3\) when all other variables are held constant
+\item It is impossible to interpret the coefficient
+\end{enumerate}
+
+\setcounter{enumi}{11}
+\item We want to test whether the coefficient on \(X_2\) is significant using a two-tailed test of significance (note that because \(n < 30\), you can’t rely on the Central Limit Theorem, so you’d need to assume that the underlying population from which you are sampling is Normally distributed). The test statistic equals
+\begin{enumerate}
+\item -1.4
+\item 1.4
+\item 3.6
+\item 5
+\end{enumerate}
+
+\setcounter{enumi}{12}
+\item Refer to question 12.  Using a 1\% level of significance, what are your critical values?   
+\begin{enumerate}
+\item \(\pm 2.650\)
+\item \(\pm 2.660\)
+\item \(\pm 2.921\)
+\item \(\pm 2.977\)
+\item \(\pm 3.012\)
+\end{enumerate}
+
+\setcounter{enumi}{13}
+\item Refer to question 12.  What is your conclusion?
+\begin{enumerate}
+\item The coefficient on \(X_2\) is statistically significant at the 1\% level
+\item The coefficient on \(X_2\) is not statistically significant at the 1\% level
+\item The coefficient on \(X_2\) is statistically significant at the .5\% level
+\item The coefficient on \(X_2\) is not statistically significant at the .5\% level
+\end{enumerate}
+
+\setcounter{enumi}{14}
+\item If you have the following econometric model:
+\end{enumerate}
+
+\[y = \beta_1 + \beta_2x - \beta_3 x^2 + e\] 
+
+\begin{enumerate}
+\item[{$\square$}] What is \(dy/dx\) (remember that this means the derivative of y with respect to x)?
+\begin{enumerate}
+\item \(\beta_2\)
+\item \(\beta_3 + \beta_2\)
+\item \(\beta_2 -2\beta_3x\)
+\item \(\beta_1 + 2\beta_2\)
+\end{enumerate}
+
+\setcounter{enumi}{15}
+\item How can you estimate non-linear functional forms using least squares?
+\begin{enumerate}
+\item estimate the linear approximation over small ranges at a time
+\item transform, such as squaring or cubing, some explanatory variables.
+\item use a very large sample so you do not have to assume the error terms are Normally distributed
+\item It cannot be done.  You need to use another estimation technique.
+\end{enumerate}
+
+\setcounter{enumi}{16}
+\item A model estimated using a dataset with 65 observations generates the following results.
+\end{enumerate}
+
+\begin{center}
+\begin{tabular}{lrrrr}
+Variable & Coef. & Std. Err. & t & P>t\\
+\hline
+\(X_2\) & -0.01264 & 0.005519 & -2.28937 & 0.022\\
+\(X_3\) & 0.595792 & 0.014482 & 41.13934 & 0.000\\
+\(X_4\) & 1.124589 & 0.877192 & 1.282032 & 0.200\\
+\(X_5\) & 0.323742 & 0.060709 & 5.332661 & 0.000\\
+Constant & 8.86016 & 1.766116 & 5.016749 & 0.000\\
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item[{$\square$}] What are the endpoints for the 99\% confidence interval for \(\beta_5\) (the coefficient on \(X_5\))?  
+\begin{enumerate}
+\item 0.1623, 0.4852
+\item -5.0089, 5.6564
+\item 0.2630, 0.3845
+\item 0.1786, 0.4688
+\end{enumerate}
+
+\setcounter{enumi}{17}
+\item Refer to the regression output in question 17.  If you want to test the hypothesis that \(\beta_3=0.45\), what is the test statistic (\(\beta_3\) is the coefficient on \(X_3\))?
+\begin{enumerate}
+\item 41.139
+\item 10.067
+\item 31.072
+\item 0.000
+\end{enumerate}
+\end{enumerate}
+
+\textbf{Answer questions 19 through 22 using the “Tipping Data” data set.}
+
+\begin{enumerate}
+\setcounter{enumi}{18}
+\item Regress percent tip on service quality and service quality squared. What is your estimated regression equation?
+\begin{enumerate}
+\item \(\widehat{PercentTip} = 14.78 + 0.78\cdot Service Quality + 0.608\cdot Service Quality^2\)
+\item \(\widehat{PercentTip} = 11.41 + 2.16\cdot Service Quality - 0.13\cdot Service Quality^2\)
+\item \(\widehat{PercentTip} = 11.41 + 2.16\cdot Service Quality\)
+\item \(\widehat{PercentTip} = 23.11 + 1.2\cdot Service Quality - 0.19\cdot Service Quality^2\)
+\end{enumerate}
+
+\setcounter{enumi}{19}
+\item Refer to question 19.  Are either \(Service Quality\) or \(Service Quality^2\) significant at the 10\% level using a two-tailed test of significance?
+\begin{enumerate}
+\item Yes
+\item No
+\end{enumerate}
+
+\setcounter{enumi}{20}
+\item Refer to question 19.  What are the endpoints associated with the 85\% confidence interval for the coefficient on Service Quality?
+\begin{enumerate}
+\item -0.35, 4.68
+\item -1.69, 6.02
+\item -0.66, 4.99
+\item 0.30, 1.25
+\end{enumerate}
+
+\setcounter{enumi}{21}
+\item Refer to question 19.  What does the  slope of \(Percent Tip\) with respect to \(Service Quality\) equal when \(Service Quality = 2\)?  (Hint: Take the derivative of your estimated regression equation with respect to \(Service Quality\) and then plug in \(Service Quality = 2\))
+\begin{enumerate}
+\item 2.16
+\item 1.64
+\item 2.13
+\item 2.6
+\end{enumerate}
+\end{enumerate}
+\end{document}

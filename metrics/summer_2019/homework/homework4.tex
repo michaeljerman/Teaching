@@ -1,0 +1,266 @@
+% Created 2019-07-29 Mon 23:36
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+\author{ECON 424}
+\date{Due Sunday, August 4th at 11:59PM Pacific Time}
+\title{Homework 4}
+\hypersetup{
+ pdfauthor={ECON 424},
+ pdftitle={Homework 4},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\textbf{Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date. You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.} 
+
+\begin{enumerate}
+\item What does \(R^2\), the coefficient of determination, measure?
+\begin{enumerate}
+\item the probability of the true value falling within the forecast interval
+\item the p-value on the coefficient we are using to test our hypothesis of interest
+\item the confidence interval of the error terms as determined by the coefficients
+\item the proportion of the variation in y explained by x within the regression model
+\end{enumerate}
+
+\setcounter{enumi}{1}
+\item You have estimated a Simple Linear Regression Model and your printout includes the following information
+\end{enumerate}
+\begin{align*}
+s_{xy} &= 3614.00 \\
+s_{x}  &= 12.72\\
+s_{y} &= 394.61 \\
+SST &= 758912.00
+\end{align*} 
+\begin{enumerate}
+\item[{$\square$}] What is \(R^2\) for this regression model?
+\begin{enumerate}
+\item 0.72
+\item 0.11
+\item 0.03
+\item 0.53
+\end{enumerate}
+
+\setcounter{enumi}{2}
+\item Refer to question 2.  Calculate SSE.  
+\begin{enumerate}
+\item 546,416.64
+\item 212,495.36
+\item 364,277.76
+\item 5019.44
+\end{enumerate}
+
+\setcounter{enumi}{3}
+\item While working with the sales manager of your firm you have estimated the following model of sales volume as a function of monthly household income: \[ \widehat{\ln(Q)} = \underset{(0.781)}{3.418} + \underset{(0.392)}{1.212}\cdot\ln(I) \] Where Q is monthly sales volume, I is monthly household income in thousands, and standard errors are listed below the parameter estimates. What is the income elasticity of your firm’s product?
+\begin{enumerate}
+\item 1.212
+\item 2.206
+\item 3.418
+\item 4.630
+\end{enumerate}
+
+\setcounter{enumi}{4}
+\item In a regression analysis, if SSE = 200 and SSR = 300, then the coefficient of determination is
+\begin{enumerate}
+\item 0.667
+\item 0.600
+\item 0.400
+\item 1.500
+\end{enumerate}
+
+\setcounter{enumi}{5}
+\item If the coefficient of determination is 0.9, the percentage of variation in the dependent variable explained by the variation in the independent variable is 
+\begin{enumerate}
+\item 0.90\%
+\item 90\%
+\item 81\%
+\item 0.81\%
+\end{enumerate}
+\end{enumerate}
+
+\textbf{Answer questions 7 through 11 using the below data on X and Y (Y is the dependent variable):}
+
+\begin{center}
+\begin{tabular}{rr}
+Y & X\\
+\hline
+4 & 2\\
+3 & 1\\
+4 & 4\\
+6 & 3\\
+8 & 5\\
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\setcounter{enumi}{6}
+\item Compute total sum of squares (SST).
+\begin{enumerate}
+\item 2
+\item 4
+\item 6
+\item 10
+\item 16
+\end{enumerate}
+
+\setcounter{enumi}{7}
+\item Compute the sum of squares due to the regression (SSR).
+\begin{enumerate}
+\item 2
+\item 4
+\item 6
+\item 10
+\item 16
+\end{enumerate}
+
+\setcounter{enumi}{8}
+\item Compute the sum of squares due to error (SSE).
+\begin{enumerate}
+\item 2
+\item 4
+\item 6
+\item 10
+\item 16
+\end{enumerate}
+
+\setcounter{enumi}{9}
+\item Compute \(\widehat{\sigma}^2\), the estimated variance of the error term.
+\begin{enumerate}
+\item 1.41
+\item 1.99
+\item 0.447
+\item 1.48
+\item 0.625
+\end{enumerate}
+
+\setcounter{enumi}{10}
+\item Compute the coefficient of determination.  
+\begin{enumerate}
+\item 0.600
+\item 0.625
+\item 0.375
+\item 0.141
+\item 0.391
+\end{enumerate}
+
+\setcounter{enumi}{11}
+\item What hypothesis is tested when using the Jarque-Berra test?
+\begin{enumerate}
+\item \(H_0:\) The model is correctly specified as estimated
+\item \(H_0:\) The error term is normally distributed
+\item \(H_0:\) The error term is uncorrelated with x
+\item \(H_0:\) The error term is random
+\end{enumerate}
+\end{enumerate}
+
+\textbf{Answer questions 13 through 22 using the below “Tipping Data” data set.}
+
+\begin{enumerate}
+\setcounter{enumi}{12}
+\item Regress percent tip on service quality.  What is predicted percent tip when service quality equals 3?
+\begin{enumerate}
+\item 0.78
+\item 14.78
+\item 17.12
+\item 17.78
+\item 15.56
+\end{enumerate}
+
+\setcounter{enumi}{13}
+\item Regress percent tip on service quality.  What is the Root Mean Squared Error (\(\widehat{\sigma}\))?
+\begin{enumerate}
+\item 0.019
+\item 3.79
+\item 5.57
+\item 6.16
+\end{enumerate}
+
+\setcounter{enumi}{14}
+\item What is mean service quality?
+\begin{enumerate}
+\item 0.78
+\item 5.70
+\item 14.78
+\item 19.22
+\end{enumerate}
+
+\setcounter{enumi}{15}
+\item Construct a 90\% prediction interval around the predicted percent tip you computed in question 13.  What is your \(t_{\alpha/2}\)?  
+\begin{enumerate}
+\item 2.024
+\item 1.65
+\item 1.28
+\item -1.28
+\end{enumerate}
+
+\setcounter{enumi}{16}
+\item Refer to question 16.  Compute the estimated variance of the forecast error, \(\widehat{var(f)}\).  
+\begin{enumerate}
+\item 6.98
+\item 33.55
+\item 38.87
+\item 64.83
+\end{enumerate}
+
+\setcounter{enumi}{17}
+\item Refer to question 16.  What are the endpoints of your 90\% prediction interval?
+\begin{enumerate}
+\item 9.14, 25.10
+\item 6.83, 27.41
+\item 4.50, 29.74
+\item 10.22, 22.31
+\end{enumerate}
+
+\setcounter{enumi}{18}
+\item Regress percent tip on service quality.  Compute the Jarque-Bera (JB) test statistic.
+\begin{enumerate}
+\item 4408
+\item 0.7769
+\item 3.22
+\item 21.05
+\end{enumerate}
+
+\setcounter{enumi}{19}
+\item Refer to question 19.  Compute the p-value associated with the JB test statistic.
+\begin{enumerate}
+\item 0
+\item 0.6781
+\item 0.0123
+\item 0.2134
+\item 0.3779
+\end{enumerate}
+
+\setcounter{enumi}{20}
+\item Using a 10\% level of significance, what is the critical value associated with the JB test?
+\begin{enumerate}
+\item 5.991
+\item 9.210
+\item 4.605
+\item 10.597
+\end{enumerate}
+
+\setcounter{enumi}{21}
+\item Refer to questions 19-21.  Using a 10\% level of significance, what is your conclusion?
+\begin{enumerate}
+\item The results of the test suggest that the residuals are Normally distributed, and therefore suggest that the error term is Normally distributed.
+\item The results of the test reveal that the residuals are not Normally distributed, and therefore suggest that the error term is not Normally distributed.
+\end{enumerate}
+\end{enumerate}
+\end{document}

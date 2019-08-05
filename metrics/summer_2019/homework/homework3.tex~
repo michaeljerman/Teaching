@@ -1,4 +1,4 @@
-% Created 2019-07-17 Wed 23:26
+% Created 2019-07-24 Wed 10:30
 % Intended LaTeX compiler: pdflatex
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
@@ -31,7 +31,7 @@
 \textbf{Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date. You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.} 
 
 \begin{enumerate}
-\item You estimate a regression model using a sample of 62 observations and obtain the following results (estimated standard errors in parentheses below coefficient estimates): $$\hat{y}= \underset{(3.86)}{97.25} + \underset{(9.41)}{33.74}x$$ If you are interested in a 95\% confidence interval estimate for \(\beta_2\), the coefficient on \(x\), what is your \(t_{\alpha/2}\)?
+\item You estimate a regression model using a sample of 62 observations and obtain the following results (estimated standard errors in parentheses below coefficient estimates): $$\hat{y}= \underset{(3.86)}{97.25} + \underset{(9.42)}{33.74}x$$ If you are interested in a 95\% confidence interval estimate for \(\beta_2\), the coefficient on \(x\), what is your \(t_{\alpha/2}\)?
 \begin{enumerate}
 \item 1.296
 \item 1.671
