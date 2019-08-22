@@ -1,0 +1,41 @@
+#+latex_header: \usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+#+options: toc:nil num:nil 
+#+title: Midterm Solutions 
+#+date: 
+#+author: ECON 424
+
+
+1. **Answer: d**
+2. **Answer: b**
+[[./img/2.png]]
+3. [@3] **Answer: c**
+4. **Answer: a**
+[[./img/4.png]]
+5. [@5] **Answer: b**
+[[./img/5a.png]]
+
+[[./img/5b.png]]
+
+[[./img/5c.png]]
+6. [@6] **Answer: a**
+7. **Answer: d**
+8. **Answer: b**
+9. **Answer: d**
+[[./img/9.png]]
+10. [@10] **Answer: c**
+11. **Answer: b**
+12. **Answer: d**
+[[./img/12.png]]
+13. [@13] **Answer: c**
+14. **Answer: c**
+[[./img/14.png]]
+15. [@15] **Answer: a**
+16. **Answer: a**
+[[./img/16.png]]
+17. [@17] **Answer: c**
+18. **Answer: c**
+19. **Answer: b**
+
+$$t = \dfrac{\widehat{\beta}_2}{se(\beta_2)} = \dfrac{6.2}{3.1} = 2$$
+
+20. [@20] **Answer: a**

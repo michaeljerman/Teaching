@@ -1,0 +1,188 @@
+#+latex_header: \usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+#+options: toc:nil num:nil 
+#+title: Homework 5
+#+date: Due Sunday, August 11th at 11:59PM Pacific Time
+#+author: ECON 424
+
+*Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date.You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.* 
+
+1. In the multiple regression model, the error term e is assumed to be a random variable with a mean of 
+  1. 0
+  2. -1
+  3. 1
+  4. any value
+
+2. [@2] A multiple regression model has
+  1. only one independent variable
+  2. more than one dependent variable
+  3. more than one independent variable
+  4. at least 3 dependent variables
+
+3. [@3] In the multiple regression model, the variance of the error term is assumed to be the same for all values of the independent variable.  This assumption is referred to as
+  1. multicollinearity
+  2. no specification error
+  3. independence
+  4. Normality
+  5. homoskedasticity
+
+4. [@4] A multiple regression model has the form Ŷ = 5 + 6X + 7W.  As X increases by 1 unit (holding W constant), Y is expected to
+  1. increase by 11 units
+  2. decrease by 11 units
+  3. increase by 6 units
+  4. decrease by 6 units
+
+5. [@5] How should $\beta_k$ in the general multiple regression model be interpreted?
+  1. The number of units of change in the expected value of y for a 1 unit increase in $x_k$ when all  remaining variables are unchanged
+  2. The magnitude by which $x_k$ varies in the model
+  3. The amount of variation in y explained by $x_k$ in the model
+  4. The number of observations used in the model.
+
+6. [@6] Which of the following is not an assumption of the multiple regression model?
+  1. The values of each X are not random and are not exact linear functions of the other explanatory variables.
+  2. $var(Y) = var(e) = \sigma^2$
+  3. The least squares estimators are BLUE.
+  4. $cov(Y_i, Y_j) = cov(e_i, e_j) = 0; ~~   (i\neq j)$
+
+7. [@7] A model estimated using a dataset with 125 observations generates the following results.
+
+|          |         SS |  df |       MS |
+|----------+------------+-----+----------|
+| Model    | 919587.543 |   4 | 229896.9 |
+| Residual | 2590390.62 | 121 | 534.2113 |
+
+
+| Variable |      Coef. | Std. Err. |        t |   P>t |
+|----------+------------+-----------+----------+-------|
+| $X_2$    | -0.0126355 |  0.005519 | -2.28937 | 0.022 |
+| $X_3     |  0.5957923 |  0.014482 | 41.13934 | 0.000 |
+| $X_4     |   1.124589 |  0.877192 | 1.282032 | 0.200 |
+| $X_5$    |  0.3237421 |  0.060709 | 5.332661 | 0.000 |
+| Constant |    8.86016 |  1.766116 | 5.016749 | 0.000 |
+
+7. [ ] What is the $R^2$ for this sample?
+  1. 0.2620
+  2. 0.3550
+  3. 0.0888
+  4. 0.2172
+
+8. [@8] The matrix below represents the variance-covariance matrix estimated from a multiple regression model:
+
+$$\left[ \begin{array}{ccc} A & B & C \\ D & E & F \\ G & H & I \end{array} \right]$$
+
+8. [ ] Which 2 elements of the matrix should always be equal?
+  1. A & I
+  2. B & H
+  3. C & G
+  4. D & F
+
+9. [@9] The matrix below represents the variance-covariance matrix estimated from a multiple regression model:
+
+$$\left[ \begin{array}{ccc} A & B & C \\ D & E & F \\ G & H & I \end{array} \right]$$
+
+9. [ ] Which element of the matrix cannot be negative?
+  1. A
+  2. B
+  3. C
+  4. D
+
+*Answer questions 10-14 using the below partial regression output based on a sample of 16 observations.
+
+|          | Coefficient | Standard Error |
+|----------+-------------+----------------|
+| Constant |      12.924 |          4.425 |
+| $X_2$    |      -3.682 |          2.630 |
+| $X_3$    |      45.216 |         12.560 |
+
+10. [@10] The estimated regression equation is
+  1. $Y = \beta_1 + \beta_2 X_2 + \beta_3 X_3 + e$
+  2. $E(Y) = \beta_1 + \beta_2 X_2 + \beta_3 X_3$
+  3. $\widehat{Y} = 12.924 - 3.682X_2 + 45.216X_3$
+  4. $\widehat{Y} = 4.425 + 2.63X_2 + 12.56X_3$
+  5. $\widehat{Y} = 12.924 + 3.682X_2 + 45.216X_3$
+
+11. [@11] The interpretation of the coefficient of $X_2$ is that
+  1. a one unit increase in $X_2$ will lead to a 3.682 unit decrease in Y
+  2. a one unit increase in $X_2$ will lead to a 3.682 unit decrease in Y when all other variables are held constant
+  3. a one unit increase in $X_2$ will lead to a 3.682 unit decrease in $X_3$ when all other variables are held constant
+  4. It is impossible to interpret the coefficient
+
+12. [@12] We want to test whether the coefficient on $X_2$ is significant using a two-tailed test of significance (note that because $n < 30$, you can’t rely on the Central Limit Theorem, so you’d need to assume that the underlying population from which you are sampling is Normally distributed). The test statistic equals
+  1. -1.4
+  2. 1.4
+  3. 3.6
+  4. 5
+
+13. [@13] Refer to question 12.  Using a 1% level of significance, what are your critical values?   
+  1. $\pm 2.650$
+  2. $\pm 2.660$
+  3. $\pm 2.921$
+  4. $\pm 2.977$
+  5. $\pm 3.012$
+
+14. [@14] Refer to question 12.  What is your conclusion?
+  1. The coefficient on $X_2$ is statistically significant at the 1% level
+  2. The coefficient on $X_2$ is not statistically significant at the 1% level
+  3. The coefficient on $X_2$ is statistically significant at the .5% level
+  4. The coefficient on $X_2$ is not statistically significant at the .5% level
+
+15. [@15] If you have the following econometric model: 
+
+\[y = \beta_1 + \beta_2x - \beta_3 x^2 + e\] 
+
+15. [ ] What is $dy/dx$ (remember that this means the derivative of y with respect to x)?
+  1. $\beta_2$ 
+  2. $\beta_3 + \beta_2$
+  3. $\beta_2 -2\beta_3x$
+  4. $\beta_1 + 2\beta_2$
+
+16. [@16] How can you estimate non-linear functional forms using least squares?
+  1. estimate the linear approximation over small ranges at a time
+  2. transform, such as squaring or cubing, some explanatory variables.
+  3. use a very large sample so you do not have to assume the error terms are Normally distributed
+  4. It cannot be done.  You need to use another estimation technique.
+
+17. [@17] A model estimated using a dataset with 65 observations generates the following results. 
+
+| Variable |    Coef. | Std. Err. |        t |   P>t |
+|----------+----------+-----------+----------+-------|
+| $X_2$    | -0.01264 |  0.005519 | -2.28937 | 0.022 |
+| $X_3$    | 0.595792 |  0.014482 | 41.13934 | 0.000 |
+| $X_4$    | 1.124589 |  0.877192 | 1.282032 | 0.200 |
+| $X_5$    | 0.323742 |  0.060709 | 5.332661 | 0.000 |
+| Constant |  8.86016 |  1.766116 | 5.016749 | 0.000 |
+
+17. [ ] What are the endpoints for the 99% confidence interval for $\beta_5$ (the coefficient on $X_5$)?  
+  1. 0.1623, 0.4852
+  2. -5.0089, 5.6564
+  3. 0.2630, 0.3845
+  4. 0.1786, 0.4688
+
+18. [@18] Refer to the regression output in question 17.  If you want to test the hypothesis that $\beta_3=0.45$, what is the test statistic ($\beta_3$ is the coefficient on $X_3$)?
+  1. 41.139
+  2. 10.067
+  3. 31.072
+  4. 0.000
+
+*Answer questions 19 through 22 using the “Tipping Data” data set.*
+ 
+19. [@19] Regress percent tip on service quality and service quality squared. What is your estimated regression equation?
+  1. $\widehat{PercentTip} = 14.78 + 0.78\cdot Service Quality + 0.608\cdot Service Quality^2$
+  2. $\widehat{PercentTip} = 11.41 + 2.16\cdot Service Quality - 0.13\cdot Service Quality^2$
+  3. $\widehat{PercentTip} = 11.41 + 2.16\cdot Service Quality$
+  4. $\widehat{PercentTip} = 23.11 + 1.2\cdot Service Quality - 0.19\cdot Service Quality^2$
+
+20. [@20] Refer to question 19.  Are either $Service Quality$ or $Service Quality^2$ significant at the 10% level using a two-tailed test of significance?
+  1. Yes
+  2. No
+
+21. [@21] Refer to question 19.  What are the endpoints associated with the 85% confidence interval for the coefficient on Service Quality?
+  1. -0.35, 4.68
+  2. -1.69, 6.02
+  3. -0.66, 4.99
+  4. 0.30, 1.25
+
+22. [@22] Refer to question 19.  What does the  slope of $Percent Tip$ with respect to $Service Quality$ equal when $Service Quality = 2$?  (Hint: Take the derivative of your estimated regression equation with respect to $Service Quality$ and then plug in $Service Quality = 2$)
+  1. 2.16
+  2. 1.64
+  3. 2.13
+  4. 2.6
