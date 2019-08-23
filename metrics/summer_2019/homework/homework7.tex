@@ -1,0 +1,249 @@
+% Created 2019-08-18 Sun 14:04
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+\author{ECON 424}
+\date{Due Sunday, August 25th at 11:59PM Pacific Time}
+\title{Homework 7}
+\hypersetup{
+ pdfauthor={ECON 424},
+ pdftitle={Homework 7},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\textbf{Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date.You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.} 
+
+\begin{enumerate}
+\item Which of the following terms is NOT commonly used to refer to an indicator variable?
+\begin{enumerate}
+\item dummy
+\item binary
+\item dichotomous
+\item digital
+\end{enumerate}
+
+\setcounter{enumi}{1}
+\item Which of the following variables is modeled with an indicator variable that shifts the intercept?
+\begin{enumerate}
+\item height in inches
+\item gender
+\item years of education
+\item weight in pounds
+\end{enumerate}
+
+\setcounter{enumi}{2}
+\item The Chow test is a specific application of a(n)
+\begin{enumerate}
+\item z-test
+\item \(\chi^2\) test
+\item F-test
+\item t-test
+\end{enumerate}
+
+\setcounter{enumi}{3}
+\item The following econometric model is considered to estimate earnings:  
+$$Y=\beta_1+\beta_2 EDU + \beta_3 EXPER + e$$
+$Y$ is earnings, \(EDU\) is years of education, and \(EXPER\) is years of work experience. If you suspect that males earn higher wages than females and that the wage difference increases with education how would you adjust the above econometric model?
+\begin{enumerate}
+\item include a binary variable for gender, \(MALE\)
+\item include an interaction term equal to \(MALE*EDU\)
+\item include an indicator variable for \(MALE\) and one for \(FEMALE\)
+\item include a binary variable for MALE and an interaction term equal to \(MALE*EDU\)
+\end{enumerate}
+
+\setcounter{enumi}{4}
+\item A large company is accused of gender discrimination in wages.  The following model has been estimated from the company’s human resources information:
+$$\widehat{\ln(WAGE)}= 1.439 + 0.0834EDU+ 0.0512 EXPER + 0.1932MALE$$
+ Where \(WAGE\) is hourly wage, \(EDU\) is years of education, \(EXPER\) is years of relevant experience, and \(MALE\) indicates the employee is male.  How much more do men at the firm earn, on average?
+\begin{enumerate}
+\item \$1.21 per hour more than females
+\item 19.32\% per hour more than females
+\item \$19.32 per hour more than females
+\item \$19,320 more per year than females
+\end{enumerate}
+
+\setcounter{enumi}{5}
+\item If you perform a Chow test to compare two regressions and reject the null hypothesis, what should you conclude?
+\begin{enumerate}
+\item the regressions are significantly different
+\item the regressions are not statistically different
+\item the regressions are equivalent
+\item the regressions are unit root stationary
+\end{enumerate}
+
+\setcounter{enumi}{6}
+\item The following econometric model is considered to estimate earnings:
+
+$$Y = \beta_1+ \beta_2EDU + \beta_3EXPER + \beta_4MALE + \beta_5FEMALE + e$$
+
+\(Y\) is earnings, \(EDU\) is years of education, \(EXPER\) is years of work experience, \(MALE\) is a dummy equal to one if the earner is male and 0 otherwise, and \(FEMALE\) is a dummy equal to one if the earner is a female and 0 otherwise.  The problem with this econometric model is that (remember that the intercept, or constant, variable equals 1):
+\begin{enumerate}
+\item \(MALE + FEMALE = EDU\)
+\item \(EDU + EXPER = 1\)
+\item \(MALE = 1\)
+\item \(MALE + FEMALE = 1\)
+\item There is no problem with this econometric model
+\end{enumerate}
+
+\setcounter{enumi}{7}
+\item Refer to question 7.  This is an illustration of
+\begin{enumerate}
+\item the Chow Test
+\item heteroskedasticity
+\item the dummy variable trap
+\item cointegration
+\item instrumental variables
+\end{enumerate}
+
+\setcounter{enumi}{8}
+\item Refer to question 7.  One way in which to avoid the problem with this econometric model is to
+\begin{enumerate}
+\item include either \(EDU\) or \(EXPER\) but not both
+\item not include a constant (intercept) in the regression
+\item include two constants (intercepts) in the regression
+\item include either MALE or FEMALE but not both
+\item b or d
+\end{enumerate}
+
+\setcounter{enumi}{9}
+\item The following, abridged sample regression function was estimated in a paper I published in 2011 in the Journal of Labor Research that looked at gender differences in tip earnings using survey data collected outside of five Virginia restaurants in Summer 2002 and 2003:
+\begin{align*} \widehat{\ln(TIP)} = &0.9 + 0.06SERVICE QUALITY + 0.539MALE SERVER - \\ &0.078MALESERVER*SERVICE QUALITY
+\end{align*}
+\(TIP\) is the dollar amount of the customer’s tip, \(SERVICE QUALITY\) is the customer’s rating of service quality on a 7 point scale (1 worst, 7 best), and \(MALE SERVER\) is a dummy equal to one if the server was a male and 0 otherwise. \(Male\) servers earn \rule{1cm}{0.01cm} more in tips than female servers  when service quality is zero (plug in \(SERVICE QUALITY = 0\) and then evaluate--make sure that you remember that the dependent variable is the natural log of \(TIP\)).  
+\begin{enumerate}
+\item 7.8\%
+\item 46.1\%
+\item 0.461\%
+\item 0.539
+\item 53.9\%
+\end{enumerate}
+
+\setcounter{enumi}{10}
+\item Refer to question 10.  True or False:  The sample regression function specification is such that the effect of server gender on tip earnings varies by service quality.
+\begin{enumerate}
+\item True
+\item False
+\end{enumerate}
+
+\setcounter{enumi}{11}
+\item Refer to question 10.  What is \(\widehat{ln(TIP)}_{Male Server = 1} - \widehat{ln(TIP)}_{Male Server = 0}\) (evaluate the sample regression function  separately for \(MALE SERVER = 1\) and \(MALE SERVER = 0\) and take the difference)?
+\begin{enumerate}
+\item \(0.539 - 0.078SERVICE QUALITY\)
+\item \(0.9 - 0.06SERVICE QUALITY\)
+\item \(0.9 + 0.06SERVICE QUALITY + 0.539MALE SERVER - 0.078MALESERVER*SERVICE QUALITY\)
+\item \(0.078SERVICE QUALITY\)
+\end{enumerate}
+
+\setcounter{enumi}{12}
+\item Refer to question 10.  The effect of server gender on tip earnings would be stated as such--male servers earn more in tips than female servers when the service quality provided by both is \rule{1cm}{0.01cm} (your response to question 12 could be of assistance in answering this).  
+\begin{enumerate}
+\item 7
+\item \(0 < 7\)
+\item \(6.91\)
+\item \(0 < 6.91\)
+\item \(0 > 6.91\)
+\end{enumerate}
+\end{enumerate}
+
+\textbf{Answer questions 14 through 20 using the below “Tipping Data” data set.}
+
+\begin{enumerate}
+\setcounter{enumi}{13}
+\item True or False: Including in a regression model a server gender indicator variable \(MALE SERVER\), a customer gender indicator variables \(FEMALE CUSTOMER\), and a constant, is an illustration of the dummy variable trap.
+\begin{enumerate}
+\item True
+\item False
+\end{enumerate}
+
+\setcounter{enumi}{14}
+\item Regress the natural log of Percent Tip on the indicator variable Attractive Server, which equals 1 if Server Beauty is 4 or 5 and equals 0 otherwise. What does the coefficient on Attractive Server equal?
+\begin{enumerate}
+\item 0.037
+\item 0.055
+\item 0.067
+\item 1.20
+\item 1.66
+\end{enumerate}
+
+\setcounter{enumi}{15}
+\item Refer to question 15.  The coefficient on Attractive Server is statistically significant, using a two-tailed test of significance, at the \rule{1cm}{0.01cm} level.
+\begin{enumerate}
+\item 1\%
+\item 5\%
+\item 10\%
+\item It is not statistically significant
+\end{enumerate}
+
+\setcounter{enumi}{16}
+\item Regress the natural log of Percent Tip on Service Quality, Attractive Server (defined in question 15), and the interaction variable Attractive Server \(*\) Service Quality.  The coefficients on Attractive Server and Attractive Server \(*\) Service Quality, respectively, are:
+\begin{enumerate}
+\item \(0.176\), \(-0.024\)
+\item \(0.041\), \(0.176\)
+\item \(0.169\), \(-0.020\)
+\item \(1.55\), \(-0.125\)
+\end{enumerate}
+
+\setcounter{enumi}{17}
+\item Refer to question 17. The coefficients on Attractive Server and Attractive Server \(*\) Service Quality are statistically significant, using a two-tailed test of significance, at the \rule{1cm}{0.01cm} level.
+\begin{enumerate}
+\item 1\%
+\item 5\%
+\item 10\%
+\item Neither is statistically significant
+\end{enumerate}
+
+\setcounter{enumi}{18}
+\item Attractive Server, defined in question 15, is an example of a(n) \rule{1cm}{0.01cm} indicator variable.
+\begin{enumerate}
+\item intercept
+\item slope
+\item DD
+\item dummy variable trap
+\end{enumerate}
+
+\setcounter{enumi}{19}
+\item Attractive Server*Service Quality is an example of a(n) \rule{1cm}{0.01cm} indicator variable.  
+\begin{enumerate}
+\item intercept
+\item slope
+\item DD
+\item dummy variable trap
+\end{enumerate}
+
+\setcounter{enumi}{20}
+\item Indicator variables for Fall, Winter, and Spring are examples of \rule{1cm}{0.01cm} indicator variables.
+\begin{enumerate}
+\item Year
+\item Regime
+\item Seasonal
+\item DD
+\end{enumerate}
+
+\setcounter{enumi}{21}
+\item Indicator variables for 2007, 2008, and 2009 are examples of \rule{1cm}{0.01cm} indicator variables.
+\begin{enumerate}
+\item Year
+\item Regime
+\item Seasonal
+\item DD
+\end{enumerate}
+\end{enumerate}
+\end{document}

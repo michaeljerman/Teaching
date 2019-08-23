@@ -1,0 +1,285 @@
+% Created 2019-08-11 Sun 23:12
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+\author{ECON 424}
+\date{Due Sunday, August 18th at 11:59PM Pacific Time}
+\title{Homework 6}
+\hypersetup{
+ pdfauthor={ECON 424},
+ pdftitle={Homework 6},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\textbf{Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date.You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.} 
+
+\begin{enumerate}
+\item The Adjusted \(R^2\) is adjusted for
+\begin{enumerate}
+\item the number of dependent variables
+\item the number of independent variables
+\item the number of equations
+\item detrimental situations
+\end{enumerate}
+
+\setcounter{enumi}{1}
+\item In a regression model involving more than one independent variable, which of the following tests must be used in order to determine if the relationship between the dependent variable and the set of independent variables is significant?
+\begin{enumerate}
+\item t test
+\item F test
+\item either a t test or a chi-square test can be used
+\item chi-square test
+\end{enumerate}
+
+\setcounter{enumi}{2}
+\item In order to test for the significance of a regression model involving 14 independent variables and 255 observations, the numerator and denominator degrees of freedom (respectively) associated with the F test are
+\begin{enumerate}
+\item 14 and 255
+\item 255 and 14
+\item 13 and 240
+\item 14 and 240
+\end{enumerate}
+
+\setcounter{enumi}{3}
+\item In a regression model involving 44 observations, the following estimated regression equation was obtained:
+\end{enumerate}
+$$\widehat{Y} = 29 + 18X_1 + 43X_2 + 87X_3$$
+\begin{enumerate}
+\item[{$\square$}] For this model, SSR = 600 and SSE = 400.  The F statistic for testing the significance of this model is
+\begin{enumerate}
+\item 1.5
+\item 20
+\item 0.6
+\item 0.67
+\end{enumerate}
+
+\setcounter{enumi}{4}
+\item Refer to question 4.  What is the p-value associated with your test statistic?
+\begin{enumerate}
+\item 0.0000000445
+\item 0.015
+\item 0.985
+\item 1
+\end{enumerate}
+
+\setcounter{enumi}{5}
+\item Running auxillary regressions where each explanatory variable is estimated as a function of the remaining explanatory variables can help detect
+\begin{enumerate}
+\item omitted relevant variables
+\item irrelevant variables included
+\item collinearity
+\item heteroskedasticity
+\end{enumerate}
+
+\setcounter{enumi}{6}
+\item When a set of variables with exact/perfect collinearity is included in an econometric model coefficient estimates are
+\begin{enumerate}
+\item undefined
+\item unbiased
+\item biased upward
+\item biased, but the direction is unclear
+\end{enumerate}
+
+\setcounter{enumi}{7}
+\item The following regression model has been estimated using a dataset with 4854 observations:
+\end{enumerate}
+
+\begin{center}
+\begin{tabular}{lrrr}
+ & SS & df & MS\\
+\hline
+Model & 919587.543 & 4 & 229896.9\\
+Residual & 2590390.62 & 121 & 534.2113\\
+\end{tabular}
+\end{center}
+
+\begin{center}
+\begin{tabular}{lrrrr}
+Variable & Coef. & Std. Err. & t & P > t\\
+\hline
+\(X_2\) & -0.0126355 & 0.005519 & -2.28937 & 0.022\\
+\(X_3\) & 0.5957923 & 0.014482 & 41.13934 & 0.000\\
+\(X_4\) & 1.124589 & 0.877192 & 1.282032 & 0.200\\
+\(X_5\) & 0.3237421 & 0.060709 & 5.332661 & 0.000\\
+Constant & 8.86016 & 1.766116 & 5.016749 & 0.000\\
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item[{$\square$}] Calculate the F-statistic to test \(H_0: \beta_2= \beta_3=\beta_4= \beta_5= 0\) (\(\beta_k\) is the coefficient on \(X_k\)).  
+\begin{enumerate}
+\item 430.35
+\item 0.2620
+\item 76.80
+\item 2.8169
+\end{enumerate}
+
+\setcounter{enumi}{8}
+\item Refer to question 8.  If you perform this F test at the 1\% level, what is your critical value?
+\begin{enumerate}
+\item 1.95
+\item 2.37
+\item 3.02
+\item 3.32
+\end{enumerate}
+
+\setcounter{enumi}{9}
+\item Refer to questions 8 and 9.  What is your conclusion (use a 1\% level of significance)?
+\begin{enumerate}
+\item The model is significant
+\item The model is not significant
+\end{enumerate}
+
+\setcounter{enumi}{10}
+\item Consider the estimated regression equation \(\widehat{Y} = b_1 + b_2X_2 + b_3X_3\). \(X_2\) and \(X_3\) are both relevant variables and have non-zero covariance.  If I instead estimated the regression equation \(\widehat{Y} = b_1+ b_2X_2\), what would my estimated regression equation suffer from?
+\begin{enumerate}
+\item collinearity
+\item irrelevant variables
+\item omitted variable bias
+\item exact/perfect collinearity
+\end{enumerate}
+
+\setcounter{enumi}{11}
+\item Consider the following data on \(Y\), \(X_2\), and \(X_3\).  If I estimated the regression equation \(\widehat{Y} = b_1+ b_2X_2+ b_3X_3\), what would my estimated regression equation suffer from?
+\end{enumerate}
+
+\begin{center}
+\begin{tabular}{rrr}
+\(Y\) & \(X_2\) & \(X_3\)\\
+\hline
+4 & 2 & 4\\
+8 & 4 & 8\\
+9 & 6 & 12\\
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item[{$\square$}] \begin{enumerate}
+\item collinearity
+\item irrelevant variables
+\item omitted variable bias
+\item exact/perfect collinearity
+\end{enumerate}
+
+\setcounter{enumi}{12}
+\item True or False: Collinearity that is not exact constitutes a violation of the least squares assumptions.
+\begin{enumerate}
+\item True
+\item False
+\end{enumerate}
+
+\setcounter{enumi}{13}
+\item When performing an F-test, if the null hypothesis is \(H_0:  \beta_2= \beta_3 = 0\) what is the alternative hypothesis?
+\begin{enumerate}
+\item \(\beta_2\neq 0\) and  \(\beta_3 \neq 0\)
+\item \(\beta_2\neq 0\) or \(\beta_3 \neq 0\)
+\item (\(\beta_2 < 0\) and \(\beta_3 = 0\)) or (\(\beta_2 = 0\) and \(\beta_3 \neq 0\))
+\item (\(\beta_2 < 0\) and \(\beta_3 > 0\)) or (\(\beta_2 < 0\) and \(\beta_3 < 0\))
+\end{enumerate}
+\end{enumerate}
+
+\textbf{Answer questions 15 through 21 using the below “Tipping Data” data set.}
+
+\begin{enumerate}
+\setcounter{enumi}{14}
+\item Regress \(Percent Tip\) on \(Service Quality\), \(Service Quality^2\), and \(Service Quality^3\).  What is the adjusted \(R^2\) from this regression?
+\begin{enumerate}
+\item 0.0125
+\item 0.0140
+\item 0.0209
+\item 0.0228
+\end{enumerate}
+
+\setcounter{enumi}{15}
+\item Regress \(Percent Tip\) on \(Service Quality\), \(Service Quality^2\), and \(Service Quality^3\). Test, using an F test, that the coefficients on \(Service Quality^2\) and \(Service Quality^3\) are jointly equal to zero (\(H_0: \beta_3 = \beta_4= 0\)).  What is your F statistic?
+\begin{enumerate}
+\item 0.54
+\item 0.89
+\item 1.15
+\item 2.21
+\end{enumerate}
+
+\setcounter{enumi}{16}
+\item Refer to question 16.  What is the p-value associated with this F test?
+\begin{enumerate}
+\item 0.0873
+\item 0.3189
+\item 0.4116
+\item 0.5846
+\end{enumerate}
+
+\setcounter{enumi}{17}
+\item Refer to question 16.  If you are using a 5\% level of significance, what is the critical value associated with this F test?
+\begin{enumerate}
+\item 2.40
+\item 3.03
+\item 3.74
+\item 4.68
+\end{enumerate}
+
+\setcounter{enumi}{18}
+\item Refer to questions 16. What is your conclusion from the F test (use a 5\% level of significance)?
+\begin{enumerate}
+\item \(Service Quality^2\) and \(Service Quality^3\) are jointly significant
+\item \(Service Quality^2\) and \(Service Quality^3\) are not jointly significant
+\end{enumerate}
+
+\setcounter{enumi}{19}
+\item Regress \(Percent Tip\) on \(Service Quality\).  Perform a RESET test of the second type of artificial model that includes both \(Percent Tip^2\) and  \(Percent Tip^3\) on the right hand side.  What is the p-value associated with this test?  
+\begin{enumerate}
+\item 0.0873
+\item 0.4450
+\item 0.4546
+\item 0.5846
+\end{enumerate}
+
+\setcounter{enumi}{20}
+\item Refer to question 20.  What is your conclusion (use a 5\% level of significance)?
+\begin{enumerate}
+\item The regression model is not misspecified.
+\item The regression model is misspecified (can be improved upon)
+\end{enumerate}
+
+\setcounter{enumi}{21}
+\item You estimate 4 different specifications of an econometric model by adding a variable each time and get the following results:
+\end{enumerate}
+
+\begin{center}
+\begin{tabular}{lrrr}
+ & \(R^2\) & Adj \(R^2\) & AIC\\
+\hline
+Model A & 0.3458 & 0.3285 & 22.56\\
+Model B & 0.3689 & 0.3394 & 22.37\\
+Model C & 0.4256 & 0.3916 & 21.21\\
+Model D & 0.4299 & 0.3911 & 21.79\\
+\end{tabular}
+\end{center}
+
+\begin{enumerate}
+\item[{$\square$}] Which model appears to be correctly specified?
+\begin{enumerate}
+\item A
+\item B
+\item C
+\item D
+\end{enumerate}
+\end{enumerate}
+\end{document}

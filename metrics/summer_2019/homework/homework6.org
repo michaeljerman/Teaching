@@ -1,0 +1,167 @@
+#+latex_header: \usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+#+options: toc:nil num:nil 
+#+title: Homework 6
+#+date: Due Sunday, August 18th at 11:59PM Pacific Time
+#+author: ECON 424
+
+*Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date.You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.* 
+
+1. The Adjusted $R^2$ is adjusted for
+  1. the number of dependent variables
+  2. the number of independent variables
+  3. the number of equations
+  4. detrimental situations
+
+2. [@2] In a regression model involving more than one independent variable, which of the following tests must be used in order to determine if the relationship between the dependent variable and the set of independent variables is significant?
+  1. t test
+  2. F test
+  3. either a t test or a chi-square test can be used
+  4. chi-square test
+
+3. [@3] In order to test for the significance of a regression model involving 14 independent variables and 255 observations, the numerator and denominator degrees of freedom (respectively) associated with the F test are
+  1. 14 and 255
+  2. 255 and 14
+  3. 13 and 240
+  4. 14 and 240
+
+4. [@4] In a regression model involving 44 observations, the following estimated regression equation was obtained:
+$$\widehat{Y} = 29 + 18X_1 + 43X_2 + 87X_3$$
+4. [ ] For this model, SSR = 600 and SSE = 400.  The F statistic for testing the significance of this model is
+  1. 1.5
+  2. 20
+  3. 0.6
+  4. 0.67
+
+5. [@5] Refer to question 4.  What is the p-value associated with your test statistic?
+  1. 0.0000000445
+  2. 0.015
+  3. 0.985
+  4. 1
+
+6. [@6] Running auxillary regressions where each explanatory variable is estimated as a function of the remaining explanatory variables can help detect
+  1. omitted relevant variables
+  2. irrelevant variables included
+  3. collinearity
+  4. heteroskedasticity
+
+7. [@7] When a set of variables with exact/perfect collinearity is included in an econometric model coefficient estimates are
+  1. undefined
+  2. unbiased
+  3. biased upward
+  4. biased, but the direction is unclear
+
+8. [@8] The following regression model has been estimated using a dataset with 4854 observations: 
+
+|          |         SS |  df |       MS |
+|----------+------------+-----+----------|
+| Model    | 919587.543 |   4 | 229896.9 |
+| Residual | 2590390.62 | 121 | 534.2113 |
+
+| Variable |      Coef. | Std. Err. |        t | P > t |
+|----------+------------+-----------+----------+-------|
+| $X_2$    | -0.0126355 |  0.005519 | -2.28937 | 0.022 |
+| $X_3$    |  0.5957923 |  0.014482 | 41.13934 | 0.000 |
+| $X_4$    |   1.124589 |  0.877192 | 1.282032 | 0.200 |
+| $X_5$    |  0.3237421 |  0.060709 | 5.332661 | 0.000 |
+| Constant |    8.86016 |  1.766116 | 5.016749 | 0.000 |
+
+8. [ ] Calculate the F-statistic to test $H_0: \beta_2= \beta_3=\beta_4= \beta_5= 0$ ($\beta_k$ is the coefficient on $X_k$).  
+  1. 430.35
+  2. 0.2620
+  3. 76.80
+  4. 2.8169
+
+9. [@9] Refer to question 8.  If you perform this F test at the 1% level, what is your critical value?
+  1. 1.95
+  2. 2.37
+  3. 3.02
+  4. 3.32
+
+10. [@10] Refer to questions 8 and 9.  What is your conclusion (use a 1% level of significance)?
+  1. The model is significant
+  2. The model is not significant
+
+11. [@11] Consider the estimated regression equation $\widehat{Y} = b_1 + b_2X_2 + b_3X_3$. $X_2$ and $X_3$ are both relevant variables and have non-zero covariance.  If I instead estimated the regression equation $\widehat{Y} = b_1+ b_2X_2$, what would my estimated regression equation suffer from?
+  1. collinearity
+  2. irrelevant variables
+  3. omitted variable bias
+  4. exact/perfect collinearity
+
+12. [@12]  Consider the following data on $Y$, $X_2$, and $X_3$.  If I estimated the regression equation $\widehat{Y} = b_1+ b_2X_2+ b_3X_3$, what would my estimated regression equation suffer from?
+
+| $Y$ | $X_2$ | $X_3$ |
+|-----+-------+-------|
+|   4 |     2 |     4 |
+|   8 |     4 |     8 |
+|   9 |     6 |    12 |
+
+1. [ ]   
+  1. collinearity
+  2. irrelevant variables
+  3. omitted variable bias
+  4. exact/perfect collinearity
+
+13. [@13] True or False: Collinearity that is not exact constitutes a violation of the least squares assumptions.
+  1. True
+  2. False
+
+14. [@14] When performing an F-test, if the null hypothesis is $H_0:  \beta_2= \beta_3 = 0$ what is the alternative hypothesis?
+  1. $\beta_2\neq 0$ and  $\beta_3 \neq 0$
+  2. $\beta_2\neq 0$ or $\beta_3 \neq 0$
+  3. ($\beta_2 \neq 0$ and $\beta_3 = 0$) or ($\beta_2 = 0$ and $\beta_3 \neq 0$)
+  4. ($\beta_2 < 0$ and $\beta_3 > 0$) or ($\beta_2 < 0$ and $\beta_3 < 0$)
+
+*Answer questions 15 through 21 using the below “Tipping Data” data set.*
+
+15. [@15] Regress $Percent Tip$ on $Service Quality$, $Service Quality^2$, and $Service Quality^3$.  What is the adjusted $R^2$ from this regression?
+  1. 0.0125
+  2. 0.0140
+  3. 0.0209
+  4. 0.0228
+
+16. [@16] Regress $Percent Tip$ on $Service Quality$, $Service Quality^2$, and $Service Quality^3$. Test, using an F test, that the coefficients on $Service Quality^2$ and $Service Quality^3$ are jointly equal to zero ($H_0: \beta_3 = \beta_4= 0$).  What is your F statistic?
+  1. 0.54
+  2. 0.89
+  3. 1.15
+  4. 2.21
+
+17. [@17] Refer to question 16.  What is the p-value associated with this F test?
+  1. 0.0873
+  2. 0.3189
+  3. 0.4116
+  4. 0.5846
+
+18. [@18] Refer to question 16.  If you are using a 5% level of significance, what is the critical value associated with this F test?
+  1. 2.40
+  2. 3.03
+  3. 3.74
+  4. 4.68
+
+19. [@19] Refer to questions 16. What is your conclusion from the F test (use a 5% level of significance)?
+  1. $Service Quality^2$ and $Service Quality^3$ are jointly significant
+  2. $Service Quality^2$ and $Service Quality^3$ are not jointly significant
+
+20. [@20] Regress $Percent Tip$ on $Service Quality$.  Perform a RESET test of the second type of artificial model that includes both $Percent Tip^2$ and  $Percent Tip^3$ on the right hand side.  What is the p-value associated with this test?  
+  1. 0.0873
+  2. 0.4450
+  3. 0.4546
+  4. 0.5846
+
+21. [@21] Refer to question 20.  What is your conclusion (use a 5% level of significance)?
+  1. The regression model is not misspecified.
+  2. The regression model is misspecified (can be improved upon)
+
+22. [@22] You estimate 4 different specifications of an econometric model by adding a variable each time and get the following results:
+
+|         |  $R^2$ | Adj $R^2$ |   AIC |
+|---------+--------+-----------+-------|
+| Model A | 0.3458 |    0.3285 | 22.56 |
+| Model B | 0.3689 |    0.3394 | 22.37 |
+| Model C | 0.4256 |    0.3916 | 21.21 |
+| Model D | 0.4299 |    0.3911 | 21.79 |
+
+22. [ ] Which model appears to be correctly specified?
+  1. A
+  2. B
+  3. C
+  4. D
