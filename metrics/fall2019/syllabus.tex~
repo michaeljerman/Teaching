@@ -1,0 +1,222 @@
+\documentclass[12pt]{article}
+
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{times}
+\usepackage[backend=bibtex, natbib=true, style=authoryear]{biblatex}
+\addbibresource{templatebib.bib}
+\usepackage{url}
+\usepackage{float}
+\usepackage[nottoc, notlof]{tocbibind}
+\usepackage{graphicx}
+\usepackage{ctable}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{threeparttable}
+%\usepackage{subfigure}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumerate}
+\usepackage{setspace}
+\usepackage{epigraph}
+\usepackage{appendix}
+\usepackage{etoolbox}
+\usepackage{bm} %use \boldsymbol{} for greek bold
+\usepackage{mathrsfs} %$\mathscr{L}$ or B for script letters
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+\usepackage{chngcntr}
+\usepackage{framed}
+
+\newcommand{\diff}{\mbox{Diff}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathcal{P}}
+\newcommand{\e}{\varepsilon}
+\newcommand{\av}{\mbox{Av}}
+\renewcommand{\l}{\lim_{n\rightarrow\infty}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bS}{\mathbf{\Sigma}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bM}{\mathbf{M}}
+\renewcommand{\wp}{\succeq}
+\renewcommand{\sp}{\succ}
+\newcommand{\wlp}{\preceq}
+\newcommand{\slp}{\prec}
+\newcommand{\ind}{\sim}
+\newcommand{\B}{\mathscr{B}}
+\renewcommand{\L}{\mathscr{L}}
+\newcommand{\der}[2]{\ensuremath{\dfrac{\partial #1}{\partial 
+#2}}}
+\renewcommand{\a}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\anum}[1]{\begin{align}#1\end{align}}
+
+
+
+%\bibpunct{(}{)}{;}{a}{,}{,}
+
+
+\frenchspacing
+
+%\doublespace
+
+% \setcounter{secnumdepth}{0}
+
+% \renewcommand*\thechapter{\Roman{chapter}}
+% \renewcommand*\thepart{\Roman{part}}
+% %\renewcommand*\thesection{\arabic{section}.}
+% \renewcommand*\thesubsection{\Alph{subsection}.}
+% \renewcommand*\thesubsubsection{\roman{subsubsection}}
+% \renewcommand*\theparagraph{\thesubsubsection}
+% \renewcommand*\thesubparagraph{\thesubsubsection}
+% %\renewcommand*\subsection{\thesection.}
+% %\renewcommand*\subsubsection{\thesubsection.}
+% %\renewcommand*\paragraph{\thesubsubsection.}
+% %\renewcommand*\subparagraph{\theparagraph.}
+
+% \setcounter{tocdepth}{1}
+% 
+
+
+% \usepackage{titlesec}
+% \titleformat{\chapter}[display]{\normalfont\centering\bfseries}{\MakeUppercase{\chaptertitlename}~\MakeUppercase{\thechapter}}{12pt}{\MakeUppercase}
+% \titleformat{\section}[display]{\normalfont\centering\bfseries}{\thesection}{}{}
+% \titleformat{\subsection}[display]{\normalfont\bfseries}{\thesubsection}{}{}
+
+\usepackage[parfill]{parskip}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\textsc{Economics 424 \\ Introduction to Econometrics \\ Oregon State University \\ Fall 2019 \\ 4 Credits}}
+\end{center}
+
+\bigskip
+
+\begin{center}
+  \textbf{Lecture} \\
+  Strand Agriculture, Room 110  \\
+  M 4:00PM--5:50PM \\
+  W 4:00PM--4:50PM
+  \textbf{Lab} \\
+  Bexell Hall, Room 120  \\
+  W 5:00PM--5:50PM 
+
+\end{center}
+
+\bigskip
+
+\hrule
+\begin{center} \textbf{Instructor:} Michael Jerman \end{center}
+\begin{minipage}[t]{.49\textwidth}
+\begin{tabular}{ll}
+    \multicolumn{2}{l}{\underline{Contact Information:}} \\
+    Office: & Bexell 337 (Corvallis Campus) \\
+    Email: & michael.jerman@oregonstate.edu
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{.49\textwidth}
+\hfill
+\begin{tabular}{ll}
+    \multicolumn{2}{l}{\underline{Office Hours:}} \\
+    Th: & 12:00PM--2:00PM\\
+    \multicolumn{2}{l}{Or by appointment}
+\end{tabular}
+\end{minipage}
+\hrule
+
+\paragraph*{Course Description:} Application of statistical techniques, including sampling theory, 
+hypothesis testing, and multiple regression analysis, to economic models. 
+Economic modeling, analysis of economic data, and policy analysis are 
+emphasized. ECON 424 and ECON 427 cannot both be taken for credit toward the major.
+
+\paragraph{Learning Outcomes:}
+
+By the end of the course, students should be able to:
+\begin{itemize}
+\item Explain the fundamental theory underlying regression analysis (that is,
+what it is and why 
+we use it)
+\item Identify the major properties of the 
+ordinary least squares regression estimator
+\item Estimate economic relationships by apply
+ing regression analysis to data
+\item Test economic hypotheses
+\item Interpret a
+nd analyze regression estimates
+\item Make predictions about economic phenomena
+  using regression analysis
+
+\end{itemize}
+
+\paragraph{Prerequisites:} The prerequisites for this course are ST 351 or ECON 423 and 
+ECON 311, ECON 411 or ECON 507.
+
+\paragraph{Canvas:} All announcements, assignments, course materials, and grades will be will be posted on Canvas (canvas.oregonstate.edu). This is the official website for the course, and you will be responsible for any and all information that is posted there. Therefore if you have any difficulties accessing Canvas it is imperative that you resolve them as quickly as possible by contacting the Canvas support at canvas@oregonstate.edu.
+
+\paragraph{Course Materials:} The recommended textbook for this course is Wooldridge, Jeffrey M. 
+Introductory Econometrics: A Modern Approach (6th Edition). Cengage Learning, 2015. 
+
+The hardcover version of the book is quite expensive, but earlier editions and ebook versions of the book are also 
+suitable, but I will not provide support to translate page or problem numbers or substantive differences between editions.
+
+
+\paragraph{Attendance:} Your grade will not formally depend on your attendance during the lectures, but you will be responsible for everything that is discussed in class. As a general rule you should NOT expect, slides, notes, or other materials to be made available outside of class.
+
+\paragraph{Homework:} There will be periodic homework assignments based on the course material covered during the lecture. Late online homework will not receive credit. You are encouraged to work together in groups, but each person must submit their own assignment. Homework is graded primarily on effort and completion. Many of the exam questions will be \textit{very} similar to homework questions.
+
+\paragraph{Lab Assignments:} Each lab session, you will receive an assignment for that session. You will estimate econometric models using the computer and turn in answers to questions listed on the assignment sheet about 
+your computer work and estimates. You will have until noon on the Monday following each lab to submit lab work 
+to me by Canvas.To receive full credit, submitted lab assignments must include answers to lab exercises and the Stata do-file used to generate these answers. 
+
+\paragraph{Exams:} There will be one midterm examination and one comprehensive final examination. The midterm will be held in class on Monday, October 28 (week 5). The final exam is \textbf{tentatively} scheduled for Wednesday, December 11 at 2:00PM (\textit{note that this date and time may be subject to change}). A non-graphing calculator is permitted for each exam. 
+
+No makeup exams will be given. If a midterm is missed due to a \textit{documented} emergency, the weight of that exam will be placed on final. An documented emergency that causes you to miss the final will result in an incomplete for the course. Missing any exam for a reason other than a documented emergency will result in a score of zero.
+
+\paragraph{Grades:} Your grade will be calculated based on the following weights:
+
+\begin{center}
+\begin{tabular}{rl}
+  Homework: & 25\% \\
+  Lab assignments: & 20\% \\
+  Midterm: & 25\% \\
+  Final: & 30\% \\
+\end{tabular}
+\end{center}
+
+The \textit{minimum} letter grade that you will receive based on your weighted total of points earned is given below:
+
+\begin{center}
+\begin{tabular}{ccccccccccc}
+    A & A- & B+ & B & B- & C+ & C & C- & D+ & D & D- \\
+    93 & 90 & 87 & 83 & 80 & 77 & 73 & 70 & 67 & 63 & 60
+\end{tabular}
+\end{center}
+
+\paragraph{Stata:} This class will make heavy use of Stata. Learning how to use Stata will serve you well in this class and beyond. There are a number of guides to using Stata, including Acock, A Gentle Introduction to Stata
+and Baum, An Introduction to Modern Econometrics Using Stata, that you might find useful.
+The web has many free resources. Among the best are:
+\begin{itemize}
+\item http://data.princeton.edu/stata/
+\item http://www.ats.ucla.edu/stat/stata/
+\item http://www.stata.com/links/resources1.html
+\end{itemize}
+
+
+\paragraph{Statement Regarding Students with Disabilities:} Accommodations for students with disabilities are determined and approved by Disability Access Services (DAS). If you, as a student, believe you are eligible for accommodations but have not obtained approval please contact DAS immediately at 541-737-4098 or at http://ds.oregonstate.edu. DAS notifies students and faculty members of approved academic accommodations and coordinates implementation of those accommodations. While not required, students and faculty members are encouraged to discuss details of the implementation of individual accommodations.
+
+\paragraph{Student Conduct:} You are expected to adhere to the university's Code of Student Conduct, which is available at the following website:
+
+\begin{center}\footnotesize{\url{http://studentlife.oregonstate.edu/sites/studentlife.oregonstate.edu/files/code_of_student_conduct.pdf}}\end{center}
+
+At a minimum, any incidence of academic misconduct (as defined by the above code) will result in a grade of ``F'' for the course.
+
+\paragraph{Student Athletes:} Accommodations based on conflicts with athletic schedules must be arranged at least one week prior to the date of conflict. 
+
+
+
+\end{document}
