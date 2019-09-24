@@ -1,4 +1,4 @@
-% Created 2019-04-03 Wed 10:12
+% Created 2019-04-03 Wed 10:13
 \documentclass[10pt]{beamer}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -45,7 +45,7 @@
 \end{frame}
 
 \begin{frame}[label=sec-2]{}
-\includegraphics[width=.75\textwidth]{./img/3.1.png}
+\includegraphics[width=.75\textwidth]{./img/3_1.png}
 \end{frame}
 
 \begin{frame}[label=sec-3]{Properties of capital}

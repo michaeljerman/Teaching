@@ -1,0 +1,158 @@
+#+OPTIONS: toc:nil num:nil 
+#+REVEAL_TRANS: none 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [12pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default]
+#+beamer_header: \pagestyle{empty}
+
+#+TITLE: Data and Statistics
+#+AUTHOR: ECON 423: Pre-Econometrics
+#+DATE: Fall 2019 
+
+* Statistics and Econometrics
+- Example: The August unemployment rate in Oregon was 4.0%
+- Where does this number come from?
+  - Unemployment = $\dfrac{\text{\# unemployed}}{\text{\# in labor force}}$
+  - Many of us are in the labor force. Did anyone ask you if you're employed?
+
+* Example: Unemployment
+- The Bureau of Labor Statistics (BLS) conducts a /survey/ of 60,000 households
+  - Q29a: /Did you work at a job or business at any time during 2018?/
+  - Q30: /[If you] did not work in 2018, did you spend any time trying to find a job or on layoff?/
+
+- Unemployment /estimate/: 
+$$\dfrac{\text{\# of people who answer no to Q29a}}{\text{\# of people who answer yes to Q30}}$$
+
+- This is the unemployment rate of people who were surveyed
+  - But this is *not* the true unemployment rate!
+
+* Example: Unemployment
+- To get the true unemployment rate we would need to survey all 4.19 million Oregonians
+- Use 4.0% because we think it strongly resembles the true rate
+  - How strong is the resemblance?
+  - How do we know if it is a "good" figure to use?
+- We use *statistics* to answer these questions
+
+* Econometrics (Next term, 424 or 427)
+- Combine statistics with economic theory
+  - Quantify economic relationships
+    - Elasticities, impact of economic policies
+  - Test economic theory
+  - Make statistical inference
+
+* This term
+- Data and descriptive statistics
+- Probability 
+- Random variables and probability distributions
+- Estimation and hypothesis testing
+
+Note: Statistics and econometrics gets much more difficult over time!
+
+* Statistics
+Two branches: 
+1. Descriptive statistics
+  - Describe and summarize data
+    - Tables, graphs, numerical summaries
+    - Example: Christian Yelich's on-base percentage was 0.429 in 2019
+2. Statistical inference
+  - Draw conclusions about the *population* of interest using information from a *sample*
+
+* Definitions
+- *Population*: The entire collection of individuals or objects about which we wish to obtain information
+- *Parameter*: A descriptive measure of the /population/ 
+  - Typically parameters are unknown
+- *Sample*: Set of data drawn from the population of interest
+- *Statistic*: A descriptive measure of a /sample/
+
+* Statistical inference
+1. Compute a *statistic* from a sample 
+2. Use the statistic to draw conclusions (inference) about the parameter of interest
+  - When used this way, a statistic is said to be an /estimate/ of the population parameter
+
+* Example: Unemployment
+- *Population*: All adults in the United States
+- *Parameter*: The percentage of US adults who are not employed and are looking for work
+  - We don't know what this number is!
+- *Sample*: A survey of 60,000 people conducted by the BLS
+- *Statistic*: The number of people in the sample who are not employed and are looking for work
+  - Observe 4.0% unemployment in the sample
+- Use 4.0% to estimate the population unemployment. We /infer/ that the true unemployment rate is approximately 4.0%
+
+* Definitions
+- *Variable*: A characteristic that varies from one person (or object) to another
+- *Data*: Values of a variable
+- *Data set*: A collection of data, organized in a rectangular matrix (see example)
+
+* Types of data
+\begin{center}
+\small
+\begin{tabular}{r|cccccccc}
+& & \multicolumn{7}{c}{Variable} \\
+\cline{5-8} \\[.05em]
+\textbf{Type:} & & \multicolumn{3}{c}{Qualitative} & & \multicolumn{3}{c}{Quantitative} \\
+\cline{3-5} \cline{7-9} \\[.05em]
+\textbf{Scale:} & & \underline{Nominal} & & \underline{Ordinal} & & \underline{Discrete} & & \underline{Continuous} \\
+\end{tabular}
+\end{center}
+
+* Variable types
+- Qualitative 
+  - Categorical variables
+  - Examples: Gender, religion, caste
+  - Qualitative data with only two values is called *binary*
+- Quantitative 
+  - Numerical 
+  - Examples: Age, years of education, number of siblings
+
+* Qualitative variable scales
+- Ordinal scale
+  - Natural ordering to the variable
+  - Example: Highest degree obtained
+    - High school=1, College = 2, Masters=3, PhD=4, ...
+- Nominal scale
+  - Cannot be ordered (order does not matter)
+  - Example: Gender
+    - Male=0, Female=1, ...
+
+* Quantitative variables
+- Quantitative variables can be measured on a /cardinal/ scale
+  - Magnitude (the size of the number) matters 
+  - Comparisons of numbers are possible
+  - Example: Age
+    - A 20 year old is twice as old as a 10 year old
+    - The difference between 8 and 10 is the same as the difference between 10 and 12
+
+* Scales of quantitative variables
+- Continuous
+  - Can take any possible value in a given interval
+  - Example: Income, prices 
+- Discrete
+  - Possible values can be listed (or "counted")
+  - Example: Years of schooling, number of people in the room
+
+* Indicator variables
+- Also called /dummy variables/
+- Only takes the value of zero or one
+- Can be constructed from any other type of variable by imposing logical conditions
+- Example: Religion indicator
+$$\text{indicator} = \begin{cases} 1 \text{ if religion = Hindu} \\ 0 \text{ otherwise} \end{cases}$$
+- Example: High school education indicator
+$$\text{indicator} = \begin{cases} 1 \text{ if years of schooling } \geq 12 \\ 0 \text{ otherwise} \end{cases}$$
+- Example: Female indicator
+$$\text{indicator} = \begin{cases} 1 \text{ sex is female } \\ 0 \text{ otherwise} \end{cases}$$
+
+* Random samples
+A sample from a population is a *random sample* if each member of the population is equally likely to be chosen.
+- Easy to conceptualize, difficult to implement in practice 
+- Statistical inference is much easier when samples are random
+- Examples: Phone surveys, siblings question

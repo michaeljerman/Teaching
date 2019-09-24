@@ -13,6 +13,7 @@
 #+beamer_header: \setbeamertemplate{itemize item}[triangle] 
 #+beamer_header: \setbeamertemplate{footline}{} 
 #+beamer_header: \setbeamertemplate{enumerate items}[default]
+#+beamer_header: \pagestyle{empty}
 
 #+TITLE: Physical Capital
 #+AUTHOR: ECON 499: Growth and Development

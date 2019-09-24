@@ -1,0 +1,127 @@
+% Created 2019-09-24 Tue 11:40
+\documentclass[12pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\pagestyle{empty}
+\usetheme{Boadilla}
+\author{ECON 423: Pre-Econometrics}
+\date{Fall 2019}
+\title{Data and Statistics}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Statistics and Econometrics}
+\begin{itemize}
+\item Example: The August unemployment rate in Oregon was 4.0\%
+\item Where does this number come from?
+\begin{itemize}
+\item Unemployment = $\dfrac{\text{\# unemployed}}{\text{\# in labor force}}$
+\item Many of us are in the labor force. Did anyone ask you if you're employed?
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-2]{Example: Unemployment}
+\begin{itemize}
+\item The Bureau of Labor Statistics (BLS) conducts a \emph{survey} of 60,000 households
+\begin{itemize}
+\item Q29a: \emph{Did you work at a job or business at any time during 2018?}
+\item Q30: \emph{[If you] did not work in 2018, did you spend any time trying to find a job or on layoff?}
+\end{itemize}
+
+\item Unemployment \emph{estimate}:
+\end{itemize}
+$$\dfrac{\text{\# of people who answer no to Q29a}}{\text{\# of people who answer yes to Q30}}$$
+
+\begin{itemize}
+\item This is the unemployment rate of people who were surveyed
+\begin{itemize}
+\item But this is \alert{not} the true unemployment rate!
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{Example: Unemployment}
+\begin{itemize}
+\item To get the true unemployment rate we would need to survey all 4.19 million Oregonians
+\item Use 4.0\% because we think it strongly resembles the true rate
+\begin{itemize}
+\item How strong is the resemblance?
+\item How do we know if it is a "good" figure to use?
+\end{itemize}
+\item We use \alert{statistics} to answer these questions
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-4]{Econometrics (Next term)}
+\begin{itemize}
+\item Combine statistics with economic theory
+\begin{itemize}
+\item Quantify economic relationships
+\begin{itemize}
+\item Elasticities, impact of economic policies
+\end{itemize}
+\item Test economic theory
+\item Make statistical inference
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-5]{This term}
+\begin{itemize}
+\item Data and descriptive statistics
+\item Probability
+\item Random variables and probability distributions
+\item Estimation and hypothesis testing
+\end{itemize}
+
+Note: Statistics and econometrics gets much more difficult over time!
+\end{frame}
+
+\begin{frame}[label=sec-6]{Statistics}
+Two branches: 
+\begin{enumerate}
+\item Descriptive statistics
+\begin{itemize}
+\item Describe and summarize data
+\begin{itemize}
+\item Tables, graphs, numerical summaries
+\item Example: Christian Yelich's on-base-percentage was 0.429 in 2019
+\end{itemize}
+\end{itemize}
+\item Statistical inference
+\begin{itemize}
+\item Draw conclusions about the \alert{population} of interest using information from a \alert{sample}
+\end{itemize}
+\end{enumerate}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

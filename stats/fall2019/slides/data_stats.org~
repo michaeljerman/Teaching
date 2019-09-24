@@ -1,0 +1,205 @@
+#+OPTIONS: toc:nil num:nil 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [10pt, t] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default] 
+
+#+TITLE: ECON 424: Introduction to Econometrics
+#+AUTHOR: Week 1
+#+DATE: Fall 2018 
+
+* Question 1
+
+We observe that students who attend every lecture earn higher grades than their classmates who miss class. 
+
+- Can we conclude that going to class improves your grade?
+
+* Question 1
+
+We observe that students who attend every lecture earn higher grades than their classmates who miss class. 
+
+- How can we find the causal effect of attendance on grades?
+
+* Question 2
+
+\begin{center}
+\begin{tabular}{r|ccc}
+X & 0 & 1 & 2 \\
+\hline 
+Pr(X) & $\frac{5}{12}$ & $\frac{1}{2}$ & $\frac{1}{12}$ 
+\end{tabular}
+\end{center}
+
+- (a) Find $E(X)$
+
+* Question 2
+
+\begin{center}
+\begin{tabular}{r|ccc}
+X & 0 & 1 & 2 \\
+\hline 
+Pr(X) & $\frac{5}{12}$ & $\frac{1}{2}$ & $\frac{1}{12}$ 
+\end{tabular}
+\end{center}
+
+- (b) Find $V(X)$
+
+* Question 2
+
+\begin{center}
+\begin{tabular}{r|ccc}
+X & 0 & 1 & 2 \\
+\hline 
+Pr(X) & $\frac{5}{12}$ & $\frac{1}{2}$ & $\frac{1}{12}$ 
+\end{tabular}
+\end{center}
+
+- (c) Find $Pr(X\leq 1)$
+
+* Question 3
+The probability that Mr. Smith will sell his yacht at a profit of $3,000 is $\frac{1}{5}$, the probability that he will sell it at a profit of $1,500 is $\frac{3}{10}$, and the probability that he will break even is $\frac{7}{20}$, and the probability that he will lose $1,500 is $\frac{3}{20}$. What is his expected profit?
+
+* Question 4
+\begin{center}
+\begin{tabular}{c|cc}
+Y & \multicolumn{2}{c}{X} \\
+ & -1 & 1 \\
+\hline 
+\\[-.5em]
+-1 & $\frac{1}{8}$ & $\frac{2}{5}$ \\[.5em]
+0 & 0 & $\frac{1}{4}$ \\[.5em]
+1 & $\frac{1}{8}$ & 0
+\end{tabular}
+\end{center}
+
+- (a) Find the marginal distribution of X
+
+* Question 4
+\begin{center}
+\begin{tabular}{c|cc}
+Y & \multicolumn{2}{c}{X} \\
+ & -1 & 1 \\
+\hline 
+\\[-.5em]
+-1 & $\frac{1}{8}$ & $\frac{2}{5}$ \\[.5em]
+0 & 0 & $\frac{1}{4}$ \\[.5em]
+1 & $\frac{1}{8}$ & 0
+\end{tabular}
+\end{center}
+
+- (b) Find the marginal distribution of Y
+
+* Question 4
+\begin{center}
+\begin{tabular}{c|cc}
+Y & \multicolumn{2}{c}{X} \\
+ & -1 & 1 \\
+\hline 
+\\[-.5em]
+-1 & $\frac{1}{8}$ & $\frac{2}{5}$ \\[.5em]
+0 & 0 & $\frac{1}{4}$ \\[.5em]
+1 & $\frac{1}{8}$ & 0
+\end{tabular}
+\end{center}
+
+- (c) Find the conditional distribution of X given $Y=1$
+
+* Question 4
+\begin{center}
+\begin{tabular}{c|cc}
+Y & \multicolumn{2}{c}{X} \\
+ & -1 & 1 \\
+\hline 
+\\[-.5em]
+-1 & $\frac{1}{8}$ & $\frac{2}{5}$ \\[.5em]
+0 & 0 & $\frac{1}{4}$ \\[.5em]
+1 & $\frac{1}{8}$ & 0
+\end{tabular}
+\end{center}
+
+- (d) Find the conditional distribution of X given $Y=-1$
+
+* Question 4
+\begin{center}
+\begin{tabular}{c|cc}
+Y & \multicolumn{2}{c}{X} \\
+ & -1 & 1 \\
+\hline 
+\\[-.5em]
+-1 & $\frac{1}{8}$ & $\frac{2}{5}$ \\[.5em]
+0 & 0 & $\frac{1}{4}$ \\[.5em]
+1 & $\frac{1}{8}$ & 0
+\end{tabular}
+\end{center}
+
+- (e) Find $E(X)$ and $E(Y)$
+
+* Question 4
+\begin{center}
+\begin{tabular}{c|cc}
+Y & \multicolumn{2}{c}{X} \\
+ & -1 & 1 \\
+\hline 
+\\[-.5em]
+-1 & $\frac{1}{8}$ & $\frac{2}{5}$ \\[.5em]
+0 & 0 & $\frac{1}{4}$ \\[.5em]
+1 & $\frac{1}{8}$ & 0
+\end{tabular}
+\end{center}
+
+- (f) Find $V(X)$ and $V(Y)$
+
+* Question 4
+\begin{center}
+\begin{tabular}{c|cc}
+Y & \multicolumn{2}{c}{X} \\
+ & -1 & 1 \\
+\hline 
+\\[-.5em]
+-1 & $\frac{1}{8}$ & $\frac{2}{5}$ \\[.5em]
+0 & 0 & $\frac{1}{4}$ \\[.5em]
+1 & $\frac{1}{8}$ & 0
+\end{tabular}
+\end{center}
+
+- (g) Find $cov(X,Y)$ 
+
+* Question 4
+\begin{center}
+\begin{tabular}{c|cc}
+Y & \multicolumn{2}{c}{X} \\
+ & -1 & 1 \\
+\hline 
+\\[-.5em]
+-1 & $\frac{1}{8}$ & $\frac{2}{5}$ \\[.5em]
+0 & 0 & $\frac{1}{4}$ \\[.5em]
+1 & $\frac{1}{8}$ & 0
+\end{tabular}
+\end{center}
+
+- (h) Find $corr(X,Y)$ 
+
+* Question 4
+\begin{center}
+\begin{tabular}{c|cc}
+Y & \multicolumn{2}{c}{X} \\
+ & -1 & 1 \\
+\hline 
+\\[-.5em]
+-1 & $\frac{1}{8}$ & $\frac{2}{5}$ \\[.5em]
+0 & 0 & $\frac{1}{4}$ \\[.5em]
+1 & $\frac{1}{8}$ & 0
+\end{tabular}
+\end{center}
+
+- (i) Find $E(X | Y=-1)$ and $V(X | Y=-1)$
+

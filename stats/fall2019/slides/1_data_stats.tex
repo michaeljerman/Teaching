@@ -1,0 +1,280 @@
+% Created 2019-09-24 Tue 14:34
+\documentclass[12pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\usecolortheme{seagull}
+\usefonttheme[onlylarge]{structurebold}
+\usefonttheme[onlymath]{serif}
+\setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}[triangle]
+\setbeamertemplate{footline}{}
+\setbeamertemplate{enumerate items}[default]
+\pagestyle{empty}
+\usetheme{Boadilla}
+\author{ECON 423: Pre-Econometrics}
+\date{Fall 2019}
+\title{Data and Statistics}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\begin{frame}[label=sec-1]{Statistics and Econometrics}
+\begin{itemize}
+\item Example: The August unemployment rate in Oregon was 4.0\%
+\item Where does this number come from?
+\begin{itemize}
+\item Unemployment = $\dfrac{\text{\# unemployed}}{\text{\# in labor force}}$
+\item Many of us are in the labor force. Did anyone ask you if you're employed?
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-2]{Example: Unemployment}
+\begin{itemize}
+\item The Bureau of Labor Statistics (BLS) conducts a \emph{survey} of 60,000 households
+\begin{itemize}
+\item Q29a: \emph{Did you work at a job or business at any time during 2018?}
+\item Q30: \emph{[If you] did not work in 2018, did you spend any time trying to find a job or on layoff?}
+\end{itemize}
+
+\item Unemployment \emph{estimate}:
+\end{itemize}
+$$\dfrac{\text{\# of people who answer no to Q29a}}{\text{\# of people who answer yes to Q30}}$$
+
+\begin{itemize}
+\item This is the unemployment rate of people who were surveyed
+\begin{itemize}
+\item But this is \alert{not} the true unemployment rate!
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-3]{Example: Unemployment}
+\begin{itemize}
+\item To get the true unemployment rate we would need to survey all 4.19 million Oregonians
+\item Use 4.0\% because we think it strongly resembles the true rate
+\begin{itemize}
+\item How strong is the resemblance?
+\item How do we know if it is a "good" figure to use?
+\end{itemize}
+\item We use \alert{statistics} to answer these questions
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-4]{Econometrics (Next term, 424 or 427)}
+\begin{itemize}
+\item Combine statistics with economic theory
+\begin{itemize}
+\item Quantify economic relationships
+\begin{itemize}
+\item Elasticities, impact of economic policies
+\end{itemize}
+\item Test economic theory
+\item Make statistical inference
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-5]{This term}
+\begin{itemize}
+\item Data and descriptive statistics
+\item Probability
+\item Random variables and probability distributions
+\item Estimation and hypothesis testing
+\end{itemize}
+
+Note: Statistics and econometrics gets much more difficult over time!
+\end{frame}
+
+\begin{frame}[label=sec-6]{Statistics}
+Two branches: 
+\begin{enumerate}
+\item Descriptive statistics
+\begin{itemize}
+\item Describe and summarize data
+\begin{itemize}
+\item Tables, graphs, numerical summaries
+\item Example: Christian Yelich's on-base percentage was 0.429 in 2019
+\end{itemize}
+\end{itemize}
+\item Statistical inference
+\begin{itemize}
+\item Draw conclusions about the \alert{population} of interest using information from a \alert{sample}
+\end{itemize}
+\end{enumerate}
+\end{frame}
+
+\begin{frame}[label=sec-7]{Definitions}
+\begin{itemize}
+\item \alert{Population}: The entire collection of individuals or objects about which we wish to obtain information
+\item \alert{Parameter}: A descriptive measure of the \emph{population} 
+\begin{itemize}
+\item Typically parameters are unknown
+\end{itemize}
+\item \alert{Sample}: Set of data drawn from the population of interest
+\item \alert{Statistic}: A descriptive measure of a \emph{sample}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-8]{Statistical inference}
+\begin{enumerate}
+\item Compute a \alert{statistic} from a sample
+\item Use the statistic to draw conclusions (inference) about the parameter of interest
+\begin{itemize}
+\item When used this way, a statistic is said to be an \emph{estimate} of the population parameter
+\end{itemize}
+\end{enumerate}
+\end{frame}
+
+\begin{frame}[label=sec-9]{Example: Unemployment}
+\begin{itemize}
+\item \alert{Population}: All adults in the United States
+\item \alert{Parameter}: The percentage of US adults who are not employed and are looking for work
+\begin{itemize}
+\item We don't know what this number is!
+\end{itemize}
+\item \alert{Sample}: A survey of 60,000 people conducted by the BLS
+\item \alert{Statistic}: The number of people in the sample who are not employed and are looking for work
+\begin{itemize}
+\item Observe 4.0\% unemployment in the sample
+\end{itemize}
+\item Use 4.0\% to estimate the population unemployment. We \emph{infer} that the true unemployment rate is approximately 4.0\%
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-10]{Definitions}
+\begin{itemize}
+\item \alert{Variable}: A characteristic that varies from one person (or object) to another
+\item \alert{Data}: Values of a variable
+\item \alert{Data set}: A collection of data, organized in a rectangular matrix (see example)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-11]{Types of data}
+\begin{center}
+\small
+\begin{tabular}{r|cccccccc}
+& & \multicolumn{7}{c}{Variable} \\
+\cline{5-8} \\[.05em]
+\textbf{Type:} & & \multicolumn{3}{c}{Qualitative} & & \multicolumn{3}{c}{Quantitative} \\
+\cline{3-5} \cline{7-9} \\[.05em]
+\textbf{Scale:} & & \underline{Nominal} & & \underline{Ordinal} & & \underline{Discrete} & & \underline{Continuous} \\
+\end{tabular}
+\end{center}
+\end{frame}
+
+\begin{frame}[label=sec-12]{Variable types}
+\begin{itemize}
+\item Qualitative 
+\begin{itemize}
+\item Categorical variables
+\item Examples: Gender, religion, caste
+\item Qualitative data with only two values is called \alert{binary}
+\end{itemize}
+\item Quantitative 
+\begin{itemize}
+\item Numerical
+\item Examples: Age, years of education, number of siblings
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-13]{Qualitative variable scales}
+\begin{itemize}
+\item Ordinal scale
+\begin{itemize}
+\item Natural ordering to the variable
+\item Example: Highest degree obtained
+\begin{itemize}
+\item High school=1, College = 2, Masters=3, PhD=4, \ldots{}
+\end{itemize}
+\end{itemize}
+\item Nominal scale
+\begin{itemize}
+\item Cannot be ordered (order does not matter)
+\item Example: Gender
+\begin{itemize}
+\item Male=0, Female=1, \ldots{}
+\end{itemize}
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-14]{Quantitative variables}
+\begin{itemize}
+\item Quantitative variables can be measured on a \emph{cardinal} scale
+\begin{itemize}
+\item Magnitude (the size of the number) matters
+\item Comparisons of numbers are possible
+\item Example: Age
+\begin{itemize}
+\item A 20 year old is twice as old as a 10 year old
+\item The difference between 8 and 10 is the same as the difference between 10 and 12
+\end{itemize}
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-15]{Scales of quantitative variables}
+\begin{itemize}
+\item Continuous
+\begin{itemize}
+\item Can take any possible value in a given interval
+\item Example: Income, prices
+\end{itemize}
+\item Discrete
+\begin{itemize}
+\item Possible values can be listed (or "counted")
+\item Example: Years of schooling, number of people in the room
+\end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[label=sec-16]{Indicator variables}
+\begin{itemize}
+\item Also called \emph{dummy variables}
+\item Only takes the value of zero or one
+\item Can be constructed from any other type of variable by imposing logical conditions
+\item Example: Religion indicator
+\end{itemize}
+$$\text{indicator} = \begin{cases} 1 \text{ if religion = Hindu} \\ 0 \text{ otherwise} \end{cases}$$
+\begin{itemize}
+\item Example: High school education indicator
+\end{itemize}
+$$\text{indicator} = \begin{cases} 1 \text{ if years of schooling } \geq 12 \\ 0 \text{ otherwise} \end{cases}$$
+\begin{itemize}
+\item Example: Female indicator
+\end{itemize}
+$$\text{indicator} = \begin{cases} 1 \text{ sex is female } \\ 0 \text{ otherwise} \end{cases}$$
+\end{frame}
+
+\begin{frame}[label=sec-17]{Random samples}
+A sample from a population is a \alert{random sample} if each member of the population is equally likely to be chosen.
+\begin{itemize}
+\item Easy to conceptualize, difficult to implement in practice
+\item Statistical inference is much easier when samples are random
+\item Examples: Phone surveys, siblings question
+\end{itemize}
+\end{frame}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
