@@ -1,0 +1,122 @@
+% Created 2019-09-25 Wed 09:14
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\usepackage{fullpage}
+\author{ECON 424}
+\date{September 25, 2019}
+\title{Lab 1: Using Stata and Statistics Review}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+Goals for this lab:
+\begin{itemize}
+\item Learn how to load data into Stata and create log- and do-files
+\item Learn how to summarize data in Stata
+\item Learn how to create new variables in Stata
+\item Learn how to conduct hypothesis tests using Stata
+\end{itemize}
+
+\section*{Opening and using Stata}
+\label{sec-1}
+\begin{enumerate}
+\item Open Stata: if the program is available directly on the computer, open it. Otherwise, go to apps.oregonstate.edu. (If using this website for  the first time, see \url{http://oregonstate.edu/helpdocs/book/export/html/1038} for instructions.)  Sign in using your ONID account and open the Stata app.
+\item Open the do-file editor.
+\item Practice loading the dataset \texttt{GPA1} in various ways:
+\begin{itemize}
+\item using the menu
+\item using the \texttt{cd} and \texttt{use}
+\item commands in the command window and do-file
+\item pasting the data into the Data Editor from an Excel spreadsheet
+\end{itemize}
+\item Open the help file for the use command by typing \texttt{help use}
+\item Open a log file called \texttt{lastname\_lab1}. Be sure to close the log file at the end of your do-file with the command log close
+\end{enumerate}
+
+\section*{Summarizing data}
+\label{sec-2}
+\begin{enumerate}
+\item Using the dataset \texttt{GPA1.dta}, explore the data by using the following commands:
+\begin{itemize}
+\item \texttt{describe}
+\item \texttt{browse}
+\item \texttt{count}
+\item \texttt{summarize}
+\end{itemize}
+\item For the variables \texttt{male}, \texttt{colGPA}, and \texttt{ACT}, run the following commands:
+\begin{itemize}
+\item \texttt{summarize [varname], detail}
+\item \texttt{tabulate [varname]}
+\item \texttt{histogram [varname]}
+\end{itemize}
+\end{enumerate}
+
+\section*{Creating new variables}
+\label{sec-3}
+\begin{enumerate}
+\item Use the following command to create a new variable indicating whether a student is an upperclassman (junior or senior):
+\begin{itemize}
+\item \texttt{generate upperclass=(junior==1|senior==1|senior5==1)}
+\end{itemize}
+\item Use the following command to create a new variable for the ratio of high school to college GPA:
+\begin{itemize}
+\item \texttt{generate gparatio=hsGPA/colGPA}
+\end{itemize}
+\end{enumerate}
+
+\section*{Exploring relationships between variables}
+\label{sec-4}
+\begin{enumerate}
+\item Use  the  command \texttt{tabulate colGPA male} to  get  the  distribution  of  college  grades, conditional on gender.
+\item Use the command \texttt{correlate colGPA hsGPA} to find the correlation coefficient between college and high school GPA.
+\item Use the command \texttt{summarize [varname] if [varname]==x} to find the average college GPA of students who drink alcohol 0, 1 and 2 times per week.
+\end{enumerate}
+\section*{Testing hypotheses}
+\label{sec-5}
+\begin{enumerate}
+\item Use the command \texttt{ttest colGPA==3} to test if mean college GPA is significantly different from 3.
+\item Use  the  command \texttt{ttest colGPA, by(male)} to  test  if  mean  college  GPA  is  significantly different between male and female students.
+\item Use the command \texttt{ttest hsGPA==colGPA} to test if mean high school GPA is significantly different from mean college GPA.
+\end{enumerate}
+
+\section*{Finishing up}
+\label{sec-6}
+\begin{enumerate}
+\item Be sure to save your work.  Save your do-file as \texttt{lastname\_lab1.do}.
+\item Make sure your log file is closed by running the command \texttt{log close} at the end of your do-file.
+\end{enumerate}
+
+\section*{Complete and submit the following questions to Canvas along with your do-file by Wednesday 4pm:}
+\label{sec-7}
+\begin{enumerate}
+\item What is the standard deviation of the variable \texttt{hsGPA}?
+\item What is the median college GPA in the sample?
+\item What percentage of the sample has an ACT score below 25?
+\item What is the standard deviation of the \texttt{gparatio} variable that you created?
+\item What  is  the  correlation  coefficient  between  number  of  skipped  lectures  and  college GPA? Is skipping class associated with lower GPA?
+\item What is the average college CPA of students whose fathers went to college?
+\item What is the p-value of the test that the mean ACT score is 22?
+\item Are students with cars more likely to have a boy- or girlfriend?  Is the difference statistically significant?
+\item Are male students with cars more likely to have a boy- or girlfriend?  Is the difference statistically significant?
+\end{enumerate}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
