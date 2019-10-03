@@ -1,0 +1,135 @@
+#+latex_header: \usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+#+options: toc:nil num:nil 
+#+title: Homework 8
+#+date: Due Sunday, September 1st at 11:59PM Pacific Time
+#+author: ECON 424
+
+*Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due dat  5.You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.* 
+
+1. Heteroskedasticity is a violation of which assumption of the Multiple Regression Model?
+  1.  The values of each X are not random and are not exact linear functions of the other explanatory variables
+  2.  $var(Y) = var(e) = \sigma^2$
+  3.  $E(e) = 0$
+  4.  $cov(Y_i, Y_j) = cov(e_i, e_j) = 0, ~(i\neq j)$
+
+2. [@2] True or False: In the presence of heteroskedasticity, the OLS estimator is still BLUE (best linear unbiased estimator).  
+  1.  True
+  2.  False
+
+3. [@3] True or False: In the presence of heteroskedasticity, the standard errors usually computed for the OLS estimator are incorrect.  
+  1.  True
+  2.  False
+
+Consider the econometric model $Food Expenditure = \beta_1+ \beta_2 Income + e$ and the below residual plot:
+
+[[./4.png]]
+
+4. [@4] Does the plot suggest the presence of heteroskedasticity in the data?
+  1.  Yes
+  2.  No
+
+Consider the below figure: 
+
+[[./5.png]]
+
+5. [@5] It depicts errors that are:
+  1.  homoskedastic
+  2.  heteroskedastic
+
+6. [@6] Why are White’s heteroskedasticity-consistent standard errors also known as robust standard errors?
+  1.  Because they are valid in large samples for just heteroskedastic errors
+  2.  Because they are valid in both small and large samples
+  3.  Because they are valid in small samples for both heteroskedastic and homoskedastic errors
+  4.  Because they are valid in large samples for both heteroskedastic and homoskedastic errors
+
+7. [@7] The White Test is a specific application of a
+  1. z-test
+  2. $\chi^2$ test
+  3. $\theta$ test
+  4. t-test
+
+8. [@8] Robust standard errors are typically _\phantom{aaaaaaa}_ non-robust standard errors.
+  1.  smaller than
+  2.  the same size as
+  3.  largerthan
+
+9. [@9] In the presence of heteroskedasticity, the OLS estimator is no longer best.  Hence, we rely on a different estimator, known as the _\phantom{aaaaaaa}_ estimator.
+  1.  difference-in-differences (DD)
+  2.  two stage least squares (2SLS)
+  3.  three stage least squares (3SLS)
+  4.  generalized least squares (GLS)
+
+10. [@10] We don’t observe the error term and so we cannot calculate the variance of the error term.  For practical purposes, what do we use in place of the variance of the error term?
+  1.  the least squares residuals
+  2.  the square of the least squares residuals
+  3.  the error term squared
+  4.  $R^2$
+
+11. [@11] Given the heteroskedastic econometric model $Y = \beta_1 + \beta_2 X + e$, if I think that the error variance $\sigma_i^2$ changes with each observation as follows: $var(e) = \sigma_i^2 = cX^2$, then I would estimate the sample regression function using generalized least squares by dividing both sides of the regression model by
+  1.  $X^{1/2}$
+  2.  $X^2$
+  3.  $X$
+  4.  $X^4$
+
+*Answer questions 12 through 22 using the below “Tipping Data” data set.*
+
+12. [@12] Regress Percent Tip on Service Quality.  What is your estimated regression equation?
+  1.  $\widehat{PercentTip} = 14.78 + 0.78*Service Quality$
+  2.  $\widehat{PercentTip} = 0.78 + 14.78*Service Quality$
+  3.  $\widehat{PercentTip} = 1.92 + 0.33*Service Quality$
+  4.  $\widehat{PercentTip} = 0.33 + 1.92*Service Quality$
+
+13. [@13] Refer to question 12.  Test for the presence of heteroskedasticity using White’s Test.  Compute the White Test Statistic.
+  1.  0.2728
+  2.  2.60
+  3.  4.23
+  4.  8.90
+
+14. [@14] Refer to question 13.  Compute the p-value associated with the White Test Statistic.
+  1.  0.0157
+  2.  0.0190
+  3.  0.0191
+  4.  0.0635
+  5.  0.2728
+
+15. [@15] Refer to question 14.  Using a 5% level of significance, what is your conclusion?
+  1.  the error term is homoskedastic
+  2.  the error term is heteroskedastic
+
+16. [@16] Regress Percent Tip on Service Quality and Server Beauty.  What is your estimated regression equation?
+  1.  $\widehat{PercentTip} = 11.19 + 0.57*Service Quality + 1.38*Server Beauty$
+  2.  $\widehat{PercentTip} = 2.48 + 0.34*Service Quality + 0.61*Server Beauty$
+  3.  $\widehat{PercentTip} = 0.57 + 11.19*Service Quality + 1.38*Server Beauty$
+  4.  $\widehat{PercentTip} = 1.38 + 11.19*Service Quality + 0.57*Server Beauty$
+
+17. [@17] Refer to question 16.  Test for the presence of heteroskedasticity using White’s Test.  Compute the White Test Statistic.
+  1.  2.19
+  2.  11.10
+  3.  16.76
+  4.  30.04
+
+18. [@18] Refer to question 17.  Compute the p-value associated with the White Test Statistic.
+  1.  0.0002
+  2.  0.0039
+  3.  0.0050
+  4.  0.1392
+
+19. [@19] Refer to question 18.  Using a 5% level of significance, what is your conclusion?
+  1.  the error term is homoskedastic
+  2.  the error term is heteroskedastic
+
+20. [@20] Regress Percent Tip on Service Quality and Server Beauty using Generalized Least Squares (Structure #2) (I say in the notes how to obtain weights when dealing with multiple independent variables.  Your starting point will be to regress the natural log of the squared residuals on the natural log of Service Quality and the natural log of Server Beauty).  What is your estimated regression equation?
+  1.  $\widehat{PercentTip} = 0.58 + 2.12*Service Quality + 0.28*Server Beauty$
+  2.  $\widehat{PercentTip} = 0.72 + 10.60*Service Quality + 1.31*Server Beauty$
+  3.  $\widehat{PercentTip} = 2.12 + 0.28*Service Quality + 0.58*Server Beauty$
+  4.  $\widehat{PercentTip} = 10.60 + 0.72*Service Quality + 1.31*Server Beauty$
+
+21. [@21] Refer to question 20.  Test for the presence of heteroskedasticity using White’s Test and using a 5% level of significance. What is your conclusion?
+  1.  the error term is homoskedastic
+  2.  the error term is heteroskedastic
+
+22. [@22] Regress Percent Tip on Server Beauty.  What is the robust standard error associated with the coefficient on Server Beauty?
+  1.  0.59
+  2.  0.89
+  3.  2.07
+  4.  2.92

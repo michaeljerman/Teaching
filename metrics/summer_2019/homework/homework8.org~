@@ -1,0 +1,152 @@
+#+latex_header: \usepackage{fullpage} \setlength\parindent{0pt} \usepackage{amsmath}
+#+options: toc:nil num:nil 
+#+title: Homework 7
+#+date: Due Sunday, August 25th at 11:59PM Pacific Time
+#+author: ECON 424
+
+*Instructions: The problems are based on the week 5 course material. Enter your answers on Canvas by the due date.You only have one chance to enter an answer for each question, so make sure to double check your work before submitting the assignment.* 
+
+1.  Which of the following terms is NOT commonly used to refer to an indicator variable?
+  1. dummy
+  2. binary
+  3. dichotomous
+  4. digital
+
+2. [@2] Which of the following variables is modeled with an indicator variable that shifts the intercept?
+  1. height in inches
+  2. gender
+  3. years of education
+  4. weight in pounds
+
+3. [@3] The Chow test is a specific application of a(n)
+  1. z-test
+  2. $\chi^2$ test
+  3. F-test
+  4. t-test
+
+4. [@4] The following econometric model is considered to estimate earnings:  
+  $$Y=\beta_1+\beta_2 EDU + \beta_3 EXPER + e$$
+4. [ ] Y is earnings, $EDU$ is years of education, and $EXPER$ is years of work experience. If you suspect that males earn higher wages than females and that the wage difference increases with education how would you adjust the above econometric model?
+  1. include a binary variable for gender, $MALE$
+  2. include an interaction term equal to $MALE*EDU$
+  3. include an indicator variable for $MALE$ and one for $FEMALE$
+  4. include a binary variable for MALE and an interaction term equal to $MALE*EDU$
+
+5. [@5] A large company is accused of gender discrimination in wages.  The following model has been estimated from the company’s human resources information:
+$$\widehat{\ln(WAGE)}= 1.439 + 0.0834EDU+ 0.0512 EXPER + 0.1932MALE$$
+5. [ ] Where $WAGE$ is hourly wage, $EDU$ is years of education, $EXPER$ is years of relevant experience, and $MALE$ indicates the employee is male.  How much more do men at the firm earn, on average?
+  1. $1.21 per hour more than females
+  2. 19.32% per hour more than females
+  3. $19.32 per hour more than females
+  4. $19,320 more per year than females
+
+6. [@6] If you perform a Chow test to compare two regressions and reject the null hypothesis, what should you conclude?
+  1. the regressions are significantly different
+  2. the regressions are not statistically different
+  3. the regressions are equivalent
+  4. the regressions are unit root stationary
+
+7. [@7] The following econometric model is considered to estimate earnings:  
+$$Y = \beta_1+ \beta_2EDU + \beta_3EXPER + \beta_4MALE + \beta_5FEMALE + e$$
+7. [ ] $Y$ is earnings, $EDU$ is years of education, $EXPER$ is years of work experience, $MALE$ is a dummy equal to one if the earner is male and 0 otherwise, and $FEMALE$ is a dummy equal to one if the earner is a female and 0 otherwise.  The problem with this econometric model is that (remember that the intercept, or constant, variable equals 1):
+  1. $MALE + FEMALE = EDU$
+  2. $EDU + EXPER = 1$
+  3. $MALE = 1$
+  4. $MALE + FEMALE = 1$
+  5. There is no problem with this econometric model
+
+8. [@8] Refer to question 7.  This is an illustration of
+  1. the Chow Test
+  2. heteroskedasticity
+  3. the dummy variable trap
+  4. cointegration
+  5. instrumental variables
+
+9. [@9] Refer to question 7.  One way in which to avoid the problem with this econometric model is to
+  1. include either $EDU$ or $EXPER$ but not both
+  2. not include a constant (intercept) in the regression
+  3. include two constants (intercepts) in the regression
+  4. include either MALE or FEMALE but not both
+  5. b or d
+
+10. [@10] The following, abridged sample regression function was estimated in a paper I published in 2011 in the Journal of Labor Research that looked at gender differences in tip earnings using survey data collected outside of five Virginia restaurants in Summer 2002 and 2003:
+\begin{align*} \widehat{\ln(TIP)} = &0.9 + 0.06SERVICE QUALITY + 0.539MALE SERVER - \\ &0.078MALESERVER*SERVICE QUALITY
+\end{align*}
+10. [ ] $TIP$ is the dollar amount of the customer’s tip, $SERVICE QUALITY$ is the customer’s rating of service quality on a 7 point scale (1 worst, 7 best), and $MALE SERVER$ is a dummy equal to one if the server was a male and 0 otherwise. $Male$ servers earn \rule{1cm}{0.01cm} more in tips than female servers  when service quality is zero (plug in $SERVICE QUALITY = 0$ and then evaluate--make sure that you remember that the dependent variable is the natural log of $TIP$).  
+  1. 7.8%
+  2. 46.1%
+  3. 0.461%
+  4. 0.539
+  5. 53.9%
+
+11. [@11] Refer to question 10.  True or False:  The sample regression function specification is such that the effect of server gender on tip earnings varies by service quality.
+  1. True
+  2. False
+
+12. [@12] Refer to question 10.  What is $\widehat{ln(TIP)}_{Male Server = 1} - \widehat{ln(TIP)}_{Male Server = 0}$ (evaluate the sample regression function  separately for $MALE SERVER = 1$ and $MALE SERVER = 0$ and take the difference)?
+  1. $0.539 - 0.078SERVICE QUALITY$
+  2. $0.9 - 0.06SERVICE QUALITY$
+  3. $0.9 + 0.06SERVICE QUALITY + 0.539MALE SERVER - 0.078MALESERVER*SERVICE QUALITY$
+  4. $0.078SERVICE QUALITY$
+
+13. [@13] Refer to question 10.  The effect of server gender on tip earnings would be stated as such--male servers earn more in tips than female servers when the service quality provided by both is \rule{1cm}{0.01cm} (your response to question 12 could be of assistance in answering this).  
+  1. 7
+  2. Less than $7$
+  3. $6.91$
+  4. Less than $6.91$
+  5. Greater than $6.91$
+
+*Answer questions 14 through 20 using the below “Tipping Data” data set.*
+
+14. [@14] True or False: Including in a regression model a server gender indicator variable $MALE SERVER$, a customer gender indicator variables $FEMALE CUSTOMER$, and a constant, is an illustration of the dummy variable trap.
+  1. True
+  2. False
+
+15. [@15] Regress the natural log of Percent Tip on the indicator variable Attractive Server, which equals 1 if Server Beauty is 4 or 5 and equals 0 otherwise. What does the coefficient on Attractive Server equal?
+  1. 0.037
+  2. 0.055
+  3. 0.067
+  4. 1.20
+  5. 1.66
+
+16. [@16] Refer to question 15.  The coefficient on Attractive Server is statistically significant, using a two-tailed test of significance, at the \rule{1cm}{0.01cm} level.
+  1. 1%
+  2. 5%
+  3. 10%
+  4. It is not statistically significant
+
+17. [@17] Regress the natural log of Percent Tip on Service Quality, Attractive Server (defined in question 15), and the interaction variable Attractive Server $*$ Service Quality.  The coefficients on Attractive Server and Attractive Server $*$ Service Quality, respectively, are:
+  1. $0.176$, $-0.024$
+  2. $0.041$, $0.176$
+  3. $0.169$, $-0.020$
+  4. $1.55$, $-0.125$
+
+18. [@18] Refer to question 17. The coefficients on Attractive Server and Attractive Server $*$ Service Quality are statistically significant, using a two-tailed test of significance, at the \rule{1cm}{0.01cm} level.
+  1. 1%
+  2. 5%
+  3. 10%
+  4. Neither is statistically significant
+
+19. [@19] Attractive Server, defined in question 15, is an example of a(n) \rule{1cm}{0.01cm} indicator variable.
+  1. intercept
+  2. slope
+  3. DD
+  4. dummy variable trap
+
+20. [@20] Attractive Server*Service Quality is an example of a(n) \rule{1cm}{0.01cm} indicator variable.  
+  1. intercept
+  2. slope
+  3. DD
+  4. dummy variable trap
+
+21. [@21] Indicator variables for Fall, Winter, and Spring are examples of \rule{1cm}{0.01cm} indicator variables.
+  1. Year
+  2. Regime
+  3. Seasonal
+  4. DD
+
+22. [@22] Indicator variables for 2007, 2008, and 2009 are examples of \rule{1cm}{0.01cm} indicator variables.
+  1. Year
+  2. Regime
+  3. Seasonal
+  4. DD
