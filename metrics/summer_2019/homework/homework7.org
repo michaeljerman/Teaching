@@ -91,10 +91,10 @@ $$Y = \beta_1+ \beta_2EDU + \beta_3EXPER + \beta_4MALE + \beta_5FEMALE + e$$
 
 13. [@13] Refer to question 10.  The effect of server gender on tip earnings would be stated as such--male servers earn more in tips than female servers when the service quality provided by both is \rule{1cm}{0.01cm} (your response to question 12 could be of assistance in answering this).  
   1. 7
-  2. $0 < 7$
+  2. Less than $7$
   3. $6.91$
-  4. $0 < 6.91$
-  5. $0 > 6.91$
+  4. Less than $6.91$
+  5. Greater than $6.91$
 
 *Answer questions 14 through 20 using the below “Tipping Data” data set.*
 

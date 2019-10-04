@@ -61,7 +61,7 @@
 \setcounter{enumi}{3}
 \item The following econometric model is considered to estimate earnings:  
 $$Y=\beta_1+\beta_2 EDU + \beta_3 EXPER + e$$
-\item[{$\square$}] Y is earnings, \(EDU\) is years of education, and \(EXPER\) is years of work experience. If you suspect that males earn higher wages than females and that the wage difference increases with education how would you adjust the above econometric model?
+$Y$ is earnings, \(EDU\) is years of education, and \(EXPER\) is years of work experience. If you suspect that males earn higher wages than females and that the wage difference increases with education how would you adjust the above econometric model?
 \begin{enumerate}
 \item include a binary variable for gender, \(MALE\)
 \item include an interaction term equal to \(MALE*EDU\)
@@ -71,10 +71,8 @@ $$Y=\beta_1+\beta_2 EDU + \beta_3 EXPER + e$$
 
 \setcounter{enumi}{4}
 \item A large company is accused of gender discrimination in wages.  The following model has been estimated from the company’s human resources information:
-\end{enumerate}
 $$\widehat{\ln(WAGE)}= 1.439 + 0.0834EDU+ 0.0512 EXPER + 0.1932MALE$$
-\begin{enumerate}
-\item[{$\square$}] Where \(WAGE\) is hourly wage, \(EDU\) is years of education, \(EXPER\) is years of relevant experience, and \(MALE\) indicates the employee is male.  How much more do men at the firm earn, on average?
+ Where \(WAGE\) is hourly wage, \(EDU\) is years of education, \(EXPER\) is years of relevant experience, and \(MALE\) indicates the employee is male.  How much more do men at the firm earn, on average?
 \begin{enumerate}
 \item \$1.21 per hour more than females
 \item 19.32\% per hour more than females
@@ -93,10 +91,10 @@ $$\widehat{\ln(WAGE)}= 1.439 + 0.0834EDU+ 0.0512 EXPER + 0.1932MALE$$
 
 \setcounter{enumi}{6}
 \item The following econometric model is considered to estimate earnings:
-\end{enumerate}
+
 $$Y = \beta_1+ \beta_2EDU + \beta_3EXPER + \beta_4MALE + \beta_5FEMALE + e$$
-\begin{enumerate}
-\item[{$\square$}] \(Y\) is earnings, \(EDU\) is years of education, \(EXPER\) is years of work experience, \(MALE\) is a dummy equal to one if the earner is male and 0 otherwise, and \(FEMALE\) is a dummy equal to one if the earner is a female and 0 otherwise.  The problem with this econometric model is that (remember that the intercept, or constant, variable equals 1):
+
+\(Y\) is earnings, \(EDU\) is years of education, \(EXPER\) is years of work experience, \(MALE\) is a dummy equal to one if the earner is male and 0 otherwise, and \(FEMALE\) is a dummy equal to one if the earner is a female and 0 otherwise.  The problem with this econometric model is that (remember that the intercept, or constant, variable equals 1):
 \begin{enumerate}
 \item \(MALE + FEMALE = EDU\)
 \item \(EDU + EXPER = 1\)
@@ -127,11 +125,9 @@ $$Y = \beta_1+ \beta_2EDU + \beta_3EXPER + \beta_4MALE + \beta_5FEMALE + e$$
 
 \setcounter{enumi}{9}
 \item The following, abridged sample regression function was estimated in a paper I published in 2011 in the Journal of Labor Research that looked at gender differences in tip earnings using survey data collected outside of five Virginia restaurants in Summer 2002 and 2003:
-\end{enumerate}
 \begin{align*} \widehat{\ln(TIP)} = &0.9 + 0.06SERVICE QUALITY + 0.539MALE SERVER - \\ &0.078MALESERVER*SERVICE QUALITY
 \end{align*}
-\begin{enumerate}
-\item[{$\square$}] \(TIP\) is the dollar amount of the customer’s tip, \(SERVICE QUALITY\) is the customer’s rating of service quality on a 7 point scale (1 worst, 7 best), and \(MALE SERVER\) is a dummy equal to one if the server was a male and 0 otherwise. \(Male\) servers earn \rule{1cm}{0.01cm} more in tips than female servers  when service quality is zero (plug in \(SERVICE QUALITY = 0\) and then evaluate--make sure that you remember that the dependent variable is the natural log of \(TIP\)).  
+\(TIP\) is the dollar amount of the customer’s tip, \(SERVICE QUALITY\) is the customer’s rating of service quality on a 7 point scale (1 worst, 7 best), and \(MALE SERVER\) is a dummy equal to one if the server was a male and 0 otherwise. \(Male\) servers earn \rule{1cm}{0.01cm} more in tips than female servers  when service quality is zero (plug in \(SERVICE QUALITY = 0\) and then evaluate--make sure that you remember that the dependent variable is the natural log of \(TIP\)).  
 \begin{enumerate}
 \item 7.8\%
 \item 46.1\%
