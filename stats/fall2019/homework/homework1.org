@@ -18,7 +18,7 @@ b. Compute $\left(\sum\limits_{i=1}^5x_i\right)^2 \text{ and } \sum\limits_{i=1}
 
 c. Compute $\sum\limits_{i=1}^5\dfrac{x_i}{y_i} \text{ and } \dfrac{\sum\limits_{i=1}^5x_i}{\sum\limits_{i=1}^5y_i}$
 
-d. Compute $\sum\limits_{i=1}^5 |x_i - 2x_i|$ and $\left\lvert\sum\limits_{i=1}^5(x_i - 2y_i)\right\rvert$
+d. Compute $\sum\limits_{i=1}^5 |x_i - 2y_i|$ and $\left\lvert\sum\limits_{i=1}^5(x_i - 2y_i)\right\rvert$
 
 
 * Question 2
