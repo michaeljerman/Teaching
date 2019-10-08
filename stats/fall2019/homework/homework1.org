@@ -30,7 +30,7 @@ Compute:
 
 a. $\sum\limits_{i=1}^5(v_i+w_i)$
 
-b. $\sum\limits_{i=1}^5\sum\limits_{j=1}^5v_iw_i$
+b. $\sum\limits_{i=1}^5\sum\limits_{j=1}^5v_iw_j$
 
 c. $\sum\limits_{i=1}^5|v_i - w_i|$
 

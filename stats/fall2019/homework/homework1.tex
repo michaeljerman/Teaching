@@ -1,70 +1,69 @@
-% Created 2019-10-06 Sun 13:52
-% Intended LaTeX compiler: pdflatex
+% Created 2019-10-07 Mon 08:32
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
 \usepackage{graphicx}
-\usepackage{grffile}
 \usepackage{longtable}
+\usepackage{float}
 \usepackage{wrapfig}
 \usepackage{rotating}
 \usepackage[normalem]{ulem}
 \usepackage{amsmath}
 \usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
 \usepackage{amssymb}
-\usepackage{capt-of}
 \usepackage{hyperref}
+\tolerance=1000
 \usepackage{fullpage}
 \usepackage{fullpage}
 \author{ECON 423}
 \date{Due in Class Wednesday, 10/9}
 \title{Homework 1}
 \hypersetup{
- pdfauthor={ECON 423},
- pdftitle={Homework 1},
- pdfkeywords={},
- pdfsubject={},
- pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
- pdflang={English}}
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
 \begin{document}
 
 \maketitle
 
 \section*{Instructions}
-\label{sec:org48277c9}
+\label{sec-1}
 Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
 
 \section*{Question 1}
-\label{sec:org4c550ff}
-Refer to the example survey data from class (posted on Canvas as "Data example"). Label the education variable \(x\), and mother's education \(y\). That is, 
+\label{sec-2}
+Refer to the example survey data from class (posted on Canvas as "Data example"). Label the education variable $x$, and mother's education $y$. That is, 
 $$x_1 = 8~~~x_2 = 9 ~~~ x_3 = 8~~~x_4=10~~~x_5 = 15$$
 $$y_1 = 5~~~y_2 = 4 ~~~ y_3 = 4~~~y_4=12~~~y_5 = 3$$
 
-a. Compute \(\sum\limits_{i=1}^5(x_i - y_i) \text{ and } \sum\limits_{i=1}^5x_i - \sum\limits_{i=1}^5y_i\). 
+a. Compute $\sum\limits_{i=1}^5(x_i - y_i) \text{ and } \sum\limits_{i=1}^5x_i - \sum\limits_{i=1}^5y_i$. 
 
-b. Compute \(\left(\sum\limits_{i=1}^5x_i\right)^2 \text{ and } \sum\limits_{i=1}^5x_i^2\)
+b. Compute $\left(\sum\limits_{i=1}^5x_i\right)^2 \text{ and } \sum\limits_{i=1}^5x_i^2$
 
-c. Compute \(\sum\limits_{i=1}^5\dfrac{x_i}{y_i} \text{ and } \dfrac{\sum\limits_{i=1}^5x_i}{\sum\limits_{i=1}^5y_i}\)
+c. Compute $\sum\limits_{i=1}^5\dfrac{x_i}{y_i} \text{ and } \dfrac{\sum\limits_{i=1}^5x_i}{\sum\limits_{i=1}^5y_i}$
 
-d. Compute \(\sum\limits_{i=1}^5 |x_i - 2y_i|\) and \(\left\lvert\sum\limits_{i=1}^5(x_i - 2y_i)\right\rvert\)
+d. Compute $\sum\limits_{i=1}^5 |x_i - 2y_i|$ and $\left\lvert\sum\limits_{i=1}^5(x_i - 2y_i)\right\rvert$
 
 
 \section*{Question 2}
-\label{sec:org045cf12}
+\label{sec-3}
 Refer to the example survey data from class (posted on Canvas as "Data example"). Define the indicator variables
 
 $$v_i = \begin{cases} 1 \text{ if Gender=male} \\ 0 \text{ otherwise} \end{cases}~~~~ \text{and}~~~~ w_i = \begin{cases} 1 \text{ if Education $\geq$ 10} \\ 0 \text{ otherwise} \end{cases}$$
 
 Compute: 
 
-a. \(\sum\limits_{i=1}^5(v_i+w_i)\)
+a. $\sum\limits_{i=1}^5(v_i+w_i)$
 
-b. \(\sum\limits_{i=1}^5\sum\limits_{j=1}^5v_iw_i\)
+b. $\sum\limits_{i=1}^5\sum\limits_{j=1}^5v_iw_j$
 
-c. \(\sum\limits_{i=1}^5|v_i - w_i|\)
+c. $\sum\limits_{i=1}^5|v_i - w_i|$
 
 \section*{Question 3}
-\label{sec:orgb6db82f}
+\label{sec-4}
 A Manufacturer of computer chips claims that fewer than 10\% of his products are defective. When 1,000 chips were drawn from a large production run, 7.5\% were found to be defective.
 
 a. What is the population of interest?
@@ -82,18 +81,19 @@ f. Does the value 7.5\% refer to a parameter or a statistic?
 g. Explain how the statistic can be used to make inferences about the parameter to test the claim.
 
 \section*{Question 4}
-\label{sec:org628260e}
-Consider a sample of size \(n=5\) of respondent's education (\(x\)) and mother's education (\(y\)):
+\label{sec-5}
+Consider a sample of size $n=5$ of respondent's education ($x$) and mother's education ($y$):
 $$x_1 = 8~~~x_2 = 9 ~~~ x_3 = 8~~~x_4=10~~~x_5 = 15$$
 $$y_1 = 5~~~y_2 = 4 ~~~ y_3 = 4~~~y_4=12~~~y_5 = 3$$
 
-a. Calculate the sample means \(\bar{x}\) and \(\bar{y}\) for both variables \(x\) and \(y\).
+a. Calculate the sample means $\bar{x}$ and $\bar{y}$ for both variables $x$ and $y$.
 
-b. Calculate the sample variances \(s_x^2\) and \(s_y^2\) for both variables \(x\) and \(y\).
+b. Calculate the sample variances $s_x^2$ and $s_y^2$ for both variables $x$ and $y$.
 
-c. Calculate the sample standard deviations \(s_x\) and \(s_y\) for both variables \(x\) and \(y\).
+c. Calculate the sample standard deviations $s_x$ and $s_y$ for both variables $x$ and $y$.
 
-d. Calculate the median (the value associated with \(q=0.5\)) for both \(x\) and \(y\).
+d. Calculate the median (the value associated with $q=0.5$) for both $x$ and $y$.
 
-e. Calculate the range of \(x\) and the range of \(y\).
+e. Calculate the range of $x$ and the range of $y$.
+% Emacs 25.2.2 (Org mode 8.2.10)
 \end{document}
