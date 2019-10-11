@@ -1,0 +1,76 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 1
+#+date: Solutions
+#+author: ECON 311
+
+* Question 1
+Calculate the derivative of each of the following functions:
+
+a. $f(x) = 3x^3$
+  - /Solution:/ $f'(x) = 9x^2$
+
+b. $u(x) = x^2$
+  - /Solution:/ $u'(x) = 2x$
+
+c. $f(L) = L$
+  - /Solution:/ $f'(L) = 1$
+
+d. $y(p) = p^{1/2}$
+  - /Solution:/ $y'(p) = \dfrac{1}{2}p^{-1/2} = \dfrac{1}{\sqrt{p}}$
+
+e. $g(z) = \frac{1}{3} z^{-2/5}$
+  - /Solution:/ $g'(z) = -\dfrac{2}{15} z^{-7/5}$
+
+* Question 2 
+Calculate *all* of the partial derivatives for each of the following functions:
+
+a. $f(x,y) = 2x^4y^2$
+  - /Solution:/ $f_x(x,y) = 8x^3y^2$
+  - $f_y(x,y) = 4x^4y$
+
+b. $u(x_1, x_2) = x_1^{1/3}x_2^{2/3}$
+  - /Solution:/ $u_1(x_1, x_2) = \dfrac{1}{3}x_1^{-2/3}x_2^{2/3} = \dfrac{1}{3}\left(\dfrac{x_2}{x_1}\right)^{2/3}$
+  - $u_2(x_1, x_2) = \dfrac{2}{3}x_1^{1/3}x_2^{-1/3} = \dfrac{2}{3}\left(\dfrac{x_1}{x_2}\right)^{1/3}$
+
+c. $f(K,L) = K^2L^3$
+  - /Solution:/ $f_K(K,L) = 2KL^3$
+  - $f_L(K,L) = 3K^2L^2$
+
+d. $z(q,w) = 3q^7 + 2w^{-1}$
+  - /Solution:/ $z_q(q,w) = 21q^6$
+  - $z_w(q,w) = -2w^{-2}$
+
+* Question 3
+The amount of coffee that Michael consumes each day (in ounces) is a function of the price $p$. The total quantity that he consumes is $D(p) = 10-2p$ (this is a /demand function/). In words (not math), describe the meaning of the derivative of Michael's demand function.
+
+- /Solution:/ The derivative of the demand function is the additional coffee that Michael will consume as a result of the price change. In this case, the derivative is negative (-2), so Michael will consume less coffee as the price increases.
+
+
+* Question 4 
+Consider the following graph of a consumer's budget set:
+#+begin_center
+#+attr_latex: :width .4\textwidth
+[[../images/rationing.png]]
+#+end_center
+Explain what might cause the budget set to be shaped this way.
+
+- /Solution:/ The budget set would be shaped like this if the x1 good were rationed. In other words, consumers are limited in the amount of x1 that they are able to purchase.
+
+* Question 5 
+Consider an economy that consists of just two goods, butter ($b$) and chocolate ($c$). The price of butter is $2.00 per pound and the price of chocolate is $6.00 per pound. A consumer in the economy has an income of $I = 30$.
+
+a. Write the equation for the budget line for this consumer.
+  - /Solution:/ $2b + 6c = 30$
+
+b. Rearrange the equation you wrote above to express $b$ as a function of $c$, $b = f(c)$. What is the slope of this function? What is the economic interpretation of this slope?
+  - /Solution:/ $b = -3c + 30$. The slope is $-3$, which is the amount of $b$ that the consumer would have to give up in order to consume one more unit of $c$ (it is the opportunity cost of $c$ in terms of $b$).
+
+c. Plot the budget constraint graph where $b$ is on the vertical axis and $c$ is on the horizontal axis. Label the intercepts and identify the budget set. 
+
+[[../images/hw_butter.png]]
+
+* Question 6 
+/Rudy's Rice Shop/ is a store that sells rice. Rudy prices the rice such that the first 10 pounds purchased cost $2.00 per pound, and $1.00 for each pound greater than 10. Assume that consumers are deciding between rice $r$ and a composite good $c$. Draw the budget line for a consumer with an income of $m=30$ on a graph where $c$ is on the vertical axis. Label the slope(s) and intercepts of the budget line.
+
+[[../images/hw_rice.png]]
