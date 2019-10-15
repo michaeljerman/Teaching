@@ -1,0 +1,37 @@
+#+OPTIONS: toc:nil num:nil 
+#+REVEAL_TRANS: none 
+ 
+#+startup: beamer 
+#+LaTeX_CLASS: beamer 
+#+latex_class_options: [12pt] 
+#+beamer_theme: Boadilla 
+#+beamer_header: \usecolortheme{seagull} 
+#+beamer_header: \usefonttheme[onlylarge]{structurebold} 
+#+beamer_header: \usefonttheme[onlymath]{serif} 
+#+beamer_header: \setbeamerfont*{frametitle}{size=\normalsize,series=\bfseries} 
+#+beamer_header: \setbeamertemplate{navigation symbols}{} 
+#+beamer_header: \setbeamertemplate{itemize item}[triangle] 
+#+beamer_header: \setbeamertemplate{footline}{} 
+#+beamer_header: \setbeamertemplate{enumerate items}[default]
+#+beamer_header: \pagestyle{empty}
+
+#+TITLE: Conditional Probability
+#+AUTHOR: ECON 423: Pre-Econometrics
+#+DATE: Fall 2019 
+
+* Conditional Probability
+
+- Knowing that one event has occurred often allows us to update or recalculate the probability of another event
+
+- Example: Unemployment in the U.S.
+  - Overall: 4.1%
+  - Among people with a Bachelor's degree: 2.7%
+  - Among high-school dropouts: 7.3%
+
+* Definition
+- The *conditional probability* is the probability that event $B$ occurs /given/ event $A$ occurs
+
+- Notation: $P(A|B)$ 
+  - "Probability of A given B"
+
+$$P(A|B) = \dfrac{P(B\cap A)}{P(A)}$$
