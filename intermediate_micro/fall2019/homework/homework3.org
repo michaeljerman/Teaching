@@ -1,0 +1,54 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 3
+#+date: Due in Class Monday, 10/21
+#+author: ECON 311
+
+* Instructions 
+Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+
+* Question 1
+Suppose an agent has preferences represented by the utility function $u(x_1, x_2) = x_1^5 x_2^2$. In the current market, the price of good 1 is 8 and the price of good 2 is 2. The consumer has an income of 20.
+
+a. Calculate this consumer's demand curve for good 1.
+   # - /Solution:/ 
+   # \begin{align*}
+   # \text{Two equations must hold:}& \\
+   # p_1x_1 + 2x_2 &= 20 \\
+   # \dfrac{5x_2}{2x_1} &= \dfrac{p_1}{2} \\
+   # \text{solving the second equation for } x_2& \\
+   # x_2 &= \dfrac{p_1x_1}{5} \\
+   # \text{Plug into budget line equation:}& \\
+   # p_1 x_1 + 2\dfrac{p_1x_1}{5} &= 20 \\
+   # \dfrac{7}{5} p_1x_1 &= 20 \\
+   # x_1(p_1) &= \dfrac{100}{7p_1}
+   # \end{align*}
+b. Calculate this consumer's Engel curve.
+   # - /Solution:/ 
+   # \begin{align*}
+   # \text{Two equations must hold:}& \\
+   # 8x_1 + 2x_2 &= m \\
+   # \dfrac{5x_2}{2x_1} &= \dfrac{8}{2} \\
+   # \text{solving the second equation for } x_2& \\
+   # x_2 &= \dfrac{8x_1}{5} \\
+   # \text{Plug into budget line equation:}& \\
+   # 8 x_1 + 2\dfrac{8x_1}{5} &= m \\
+   # \dfrac{56}{5} x_1 &= m \\
+   # x_1(m) &= \dfrac{5m}{56}
+   # \end{align*}
+
+c. Is good 1 a Giffen good? How do you know?
+   # - /Solution:/ No. As price increases, $x_1$ decreases.
+
+d. Is good 2 an inferior good? How do you know?
+   # - /Solution:/ No. As income increases, $x_1$ increases.
+
+* Question 2
+Consider an agent with preferences represented by the utility function $u(x_1,x_2)$. What is the /economic/ interpretation of $\frac{\partial u(x_1,x_2)}{\partial x_1} = u_1(x_1, x_2)$?
+
+* Question 3
+Michael and Ryan each have preferences over cats $c$ and dogs $d$. Michael's preferences are represented by the function $u_M(c,d) = c^2d^2$ and Ryan's preferences are represented by the function $u_R(c,d) = ln(cd)$. Who prefers the bundle $(c,d) = (1,1)$ more? Explain.
+
+* Question 4
+Using two graphs (one on top of the other), graphically derive an Engel curve for an inferior good.

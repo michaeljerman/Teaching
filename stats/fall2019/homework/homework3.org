@@ -1,0 +1,126 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 3
+#+date: Due in Class Wednesday, 10/23
+#+author: ECON 423
+
+* Instructions 
+Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+* Question 1
+A balanced coin is tossed twice. The four possible, equally likely outcomes are HH, HT, TH, TT. Let:
+
+- $A=$ event the first toss is heads
+- $B=$ event the second toss is heads
+- $C=$ event at least one toss is heads
+
+Determine the following probabilities and express your results in words. Compute the conditional probabilities directly; do not use the conditional probability formula. /Example: $P(A)=$ the probability that the first toss is heads. This event includes two outcomes, HH and HT, out of four possible outcomes, so $P(A) = 2/4 = 1/2$. Suppose $D$=event the second toss is tails. $P(D|A)$ is the probability that the second toss is tails given that the first toss is heads. A contains two outcomes, and D is true for one of them, $so P(D|A) = 1/2$./
+
+a. $P(B)$
+
+b. $P(B|A)$
+
+c. $P(B|C)$
+
+d. $P(C)$
+
+e. $P(C|A)$
+
+f. $P(C\cap B^c)$
+
+* Question 2
+Consider the following contingency table for education attainment and smartphone ownership for U.S. adults:
+
+\begin{tabular}{c|c|c||c}
+& Yes & No & \\
+& $S_1$ & $S_2$ & $P(E_i)$ \\
+\hline
+$E_1$ & 0.046 & 0.083 & 0.129 \\
+(Not HS Grad) & & & \\
+\hline
+$E_2$ & 0.144 & 0.168 & 0.312 \\
+(HS Grad) & & & \\
+\hline
+$E_3$ & 0.101 & 0.067 & 0.168 \\
+(Some college) & & & \\
+\hline
+$E_4$ & 0.274 & 0.117 & 0.391 \\
+(College grad) & & & \\
+\hline
+\hline
+$P(S_j))$ & 0.564 & 0.436 & 1.000
+\end{tabular}
+
+\bigskip
+
+A U.S. adult is selected at random. By reading off the table and/or applying the rules of probability, determine the probability that the person selected:
+
+a. owns a smartphone
+
+b. is a college grad
+
+c. owns a smartphone and is a college grad
+
+d. owns a smartphone, given that the person is a college grad
+
+e. is a college grad, given that the person owns a smartphone
+
+* Question 3
+According to an Opinion Dynamics Poll published in USA Today, roughly 54% of U.S. men and 33% of U.S. Women believe in aliens. Of U.S. adults, roughly 48% are men and 52% are women. 
+
+a. Write out the above facts using probability notation. Draw a probability tree depicting the facts.
+
+b. What is the probability that U.S. adult believes in aliens?
+
+c. What is the probability that a U.S. adult is a woman who believes in aliens?
+
+d. What is the probability that a U.S. adult is a woman who does not believe in aliens?
+
+* Question 4
+The World Series in baseball is won by the first team to win four games. Thus it takes at least four games and no more than seven games to establish a winner. As of November 2013, the lengths of World Series are given in the following table:
+
+\bigskip
+
+\begin{tabular}{c|c|c}
+Number of games & Frequency & Relative frequency \\
+\hline
+4 & 21 & 0.200 \\
+5 & 24 & 0.229 \\
+6 & 24 & 0.229 \\
+7 & 36 & 0.343 \\
+\hline
+\end{tabular}
+
+\bigskip
+
+a. If $X$ denotes the number of games to complete the World Series, identify the possible values of the random variable $X$
+
+b. Do the first and third columns of the table provide a valid probability distribution for the random variable $X$? Why or why not?
+
+c. Historically, what is the most likely number of games it takes to complete the series?
+
+d. Historically, for a randomly chosen World Series, what is the probability that it ends in five games?
+
+e. Historically, for a randomly chosen World Series, what is the probability that it ends in five or more games?
+
+f. Compute the mean and variance of the random variable $X$.
+
+* Question 5
+The random variable $X$ is the number of persons living in a randomly selected occupied housing unit. Its probability distribution is as follows:
+
+\bigskip
+
+\begin{tabular}{|c|c|c|c|c|c|c|c|}
+\hline
+$x$ & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\
+$f(x)$ & 0.265 & 0.327 & 0.161 & 0.147 & 0.065 & 0.022 & 0.013 \\
+\hline
+\end{tabular}
+
+\bigskip
+
+a. Find and interpret the expected value of $X$, $E(X)$.
+
+b. Calculate the standard deviation of $X$. (Recall that standard deviation is the positive square root of the variance).
+
+c. On a graph, plot the distribution of $X$. On the horizontal axis, mark $E(X)$. 
