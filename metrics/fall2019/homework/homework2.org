@@ -1,0 +1,107 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Midterm Review Questions
+#+date: 
+#+author: ECON 424
+
+* Question 1
+Prove the following:
+
+a. $\sum\limits_{i=1}^n (x_i - \bar{x})(y_i - \bar{y}) = \sum\limits_{i=1}^n (x_i y_i - \bar{x}\bar{y})$.
+
+b. $\sum\limits_{i=1}^n (y_i - \bar{y})x_i = \sum\limits_{i=1}^n (y_i - \bar{y})(x_i - \bar{x})$.
+
+* Question 2
+Consider the model $Y = \beta_0 + \beta_1X_1 + \beta_2X_2 + u$. What is the proper interpretation of $\beta_2$?
+
+* Question 3
+Suppose you regress $Y$ on $X_1$ and obtain an $R^2$ of $0.2$. Then you regress $Y$ on $X_1$ and $X_2$ and obtain an $R^2$ of $0.3$. What can you conclude about the statistical significance of $\beta_2$, the coefficient on $X_2$?
+
+a. $\beta_2$ is statistically significantly different from zero at the 1% level
+
+b. $\beta_2$ is not statistically significantly different from zero
+
+c. $\beta_2$ is statistically significantly different from zero at the 5% level
+
+d. there is not enough information to answer this question
+
+* Question 3
+Suppose you have the following data on the population mean and variance of wages for college dropouts and college graduates:
+
+    \begin{center}
+      \begin{tabular}{r|cc}
+        \hline
+      & \multicolumn{2}{c}{wages} \\
+      & mean & varaince \\
+      \hline
+      College dropout & $33,000 & $64,000 \\
+      College graduate & $50,000 & $144,000 \\
+      \hline
+    \end{tabular}
+    \end{center}
+    
+    You code the data so that $schooling$ measures years of completed schooling ($12-15$ for a college dropout, and 16 for a college graduate). If you were to run a regression of wages on years of completed schooling using this data, what sign would you obtain on the regression coefficient?
+
+a. negative
+
+b. positive
+
+c. zero
+
+d. there is not enough information to answer this question
+
+* Question 4
+Continue with the table from the previous question. Denote the regression error term as $u$. In the assumption MLR5 that $V(u|schooling)=\sigma^2$ (homoskedasticiy) satisfied?
+
+* Question 5
+Suppose you use an estimator other than OLS called
+    $\tilde{\beta}$. You derive the following formula for its expected
+    value:
+    $$\tilde{\beta} = \beta+4$$
+    What can you conclude about the properties of $\tilde{\beta}$?
+
+a. $\tilde{\beta}$ is biased for $\beta$.
+
+b. $\tilde{\beta}$ is unbiased for $\beta$.
+
+c. $\tilde{\beta}$ is efficient.
+
+d. $\tilde{\beta}$ is BLUE.
+
+* Question 6
+You are a university instructor interested in explaining the determinants of student performance on your most recent final exam. Using data from your class, you estimate the following model:
+
+$$final = \beta_0 + \beta_1hwrte + u$$
+
+where $final$ is final exam score (0-100) and $hwrte$ is the rate at which a student submitted homework assignments (from 0-100%). You obtain the following results: 
+
+        \begin{center}
+          \includegraphics[scale=.75]{fig1.png}
+        \end{center}
+
+a. Interpret the coefficient on $hwrte$. By how much is a student’s final exam score predicted to change if they increase their homework submission rate by 10 percentage points?
+
+b. Is the coefficient on hwrte statistically significantly different from zero at the 5% level? Explain how you reached your conclusion.
+
+c. Do you think your estimate of $\beta_1$ accurately measures the causal effect of submitting homework on final exam score? Why or why not?
+
+d. You decide to augment the model to include a student’s grade point average
+prior to taking your course, denoted $priGPA$:
+
+$$final = \beta_0 + \beta_1hwrte + \beta_2priGPA + u$$
+
+You obtain the following results:
+
+        \begin{center}
+          \includegraphics[scale=.75]{fig2.png}
+        \end{center}
+
+Suppose you wished to test whether, conditional on $hwrte$, the association between prior GPA and final exam score is statistically significantly different from 5 at the 5\% significance level. State the null and alternative hypotheses for this test (use a two-sided alternative).
+
+e. Based on your results, what can you conclude about this test?
+
+f. Compare the coefficient on hwrte between the first model you estimated and the second.
+
+g. Comment on the change in the magnitude of the coefficient.
+
+h. What does the change in coefficients suggest about the correlation between $hwrte$ and $priGPA$?

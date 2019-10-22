@@ -1,0 +1,82 @@
+% Created 2019-10-22 Tue 12:07
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\usepackage{fullpage}
+\author{ECON 424}
+\date{}
+\title{Midterm Review Questions}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\section*{Question 1}
+\label{sec-1}
+Prove the following:
+
+a. $\sum\limits_{i=1}^n (x_i - \bar{x})(y_i - \bar{y}) = \sum\limits_{i=1}^n (x_i y_i - \bar{x}\bar{y})$.
+
+b. $\sum\limits_{i=1}^n (y_i - \bar{y})x_i = \sum\limits_{i=1}^n (y_i - \bar{y})(x_i - \bar{x})$.
+
+\section*{Question 2}
+\label{sec-2}
+Consider the model $Y = \beta_0 + \beta_1X_1 + \beta_2X_2 + u$. What is the proper interpretation of $\beta_2$?
+
+\section*{Question 3}
+\label{sec-3}
+Suppose you regress $Y$ on $X_1$ and obtain an $R^2$ of $0.2$. Then you regress $Y$ on $X_1$ and $X_2$ and obtain an $R^2$ of $0.3$. What can you conclude about the statistical significance of $\beta_2$, the coefficient on $X_2$?
+
+a. $\beta_2$ is statistically significantly different from zero at the 1\% level
+
+b. $\beta_2$ is not statistically significantly different from zero
+
+c. $\beta_2$ is statistically significantly different from zero at the 5\% level
+
+d. there is not enough information to answer this question
+
+\section*{Question 3}
+\label{sec-4}
+Suppose you have the following data on the population mean and variance of wages for college dropouts and college graduates:
+
+\begin{center}
+  \begin{tabular}{r|cc}
+    \hline
+  & \multicolumn{2}{c}{wages} \\
+  & mean & varaince \\
+  \hline
+  College dropout & $33,000 & $64,000 \\
+  College graduate & $50,000 & $144,000 \\
+  \hline
+\end{tabular}
+\end{center}
+
+You code the data so that $schooling$ measures years of completed schooling ($12-15$ for a college dropout, and 16 for a college graduate). If you were to run a regression of wages on years of completed schooling using this data, what sign would you obtain on the regression coefficient?
+
+a. negative
+
+b. positive
+
+c. zero
+
+d. there is not enough information to answer this question
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

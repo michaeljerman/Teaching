@@ -39,7 +39,7 @@ c. Interpret $\hat{\beta}_0$ in words.
 d. Interpret $\hat{\beta}_1$ in words.
 
 * Question 4
-Applying OLS to our data gives us the following estimated regression equation: $$\hat{y} = 3.41 + 12.89 x,$$ where $\hat{\beta_0} = 3.41$ and $\hat{\beta_1} = 12.89$. Suppose that for some observation $i$ we observe $(x_i, y_i) = (15.0, 183.5)$.
+Applying OLS to our data gives us the following estimated regression equation: $$\hat{y} = 3.41 + 12.89 x$$, where $\hat{\beta_0} = 3.41$ and $\hat{\beta_1} = 12.89$. Suppose that for some observation $i$ we observe $(x_i, y_i) = (15.0, 183.5)$.
 
 a. What would the forecast value $\hat{y}_i$?
 
