@@ -1,0 +1,110 @@
+% Created 2019-10-16 Wed 14:04
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\usepackage{fullpage}
+\author{ECON 424}
+\date{\today}
+\title{Lab 3: Multiple Regression}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\section*{Goals for this lab:}
+\label{sec-1}
+\begin{itemize}
+\item Learn how to handle missing or inconsistent data in Stata
+\item Learn how to estimate and interpret a multivariate regression
+\item Understand the consequences of irrelevant and omitted variables
+\end{itemize}
+
+\section*{Setup}
+\label{sec-2}
+In this section, you will learn how to identify and work with missing and inconsistent data in Stata. You will gain practice with:
+\begin{itemize}
+\item Using the , missing option of the command tabulate.
+\item Using the assert command to look for inconsistent data patterns.
+\item Using the replace command to recode variable values.
+\item Using the if operator.
+
+\item Open Stata and open a new do-file.
+\item Open the dataset \texttt{WAGE2.dta.}
+\item Examine the data using the commands \texttt{describe} and \texttt{summarize}.
+\item Note that the variables \texttt{brthord}, \texttt{meduc} and \texttt{feduc} have fewer observations than the full dataset. To investigate this, for the variables \texttt{brthord}, \texttt{meduc}, \texttt{feduc} run the following commands:
+\begin{itemize}
+\item \texttt{tabulate X}
+\item \texttt{tabulate X, missing}
+\end{itemize}
+\item In Stata, missing variables are coded as “.” Suppose we learned that all of the missing observations for brthord were first-born children. Then we could create a new version of \texttt{brthord} as follows:
+\begin{itemize}
+\item \texttt{generate brthordnew = brthord}
+\item \texttt{replace brthordnew = 1 if brthord==.}
+\end{itemize}
+\item Sometimes we get data that are not consistent. Consider the variables \texttt{exper} and \texttt{tenure}. Logically, we should not observe values of \texttt{tenure} that exceed \texttt{exper}. To investigate this, type the following:
+\begin{itemize}
+\item \texttt{assert tenure<=exper}
+\item \texttt{count if tenure<=exper}
+\end{itemize}
+\item Using a procedure similar to that for the variable \texttt{brthord} above, generate a new variable \texttt{tenurenew} that is the same as the original tenure, but recoded so that \texttt{tenurenew = exper} when \texttt{tenure > exper.}
+\end{itemize}
+
+\section*{Multiple regression}
+\label{sec-3}
+In this section, you will learn how to estimate multiple linear regression by OLS, and explore the consequences of omitting an important variable.
+
+\begin{enumerate}
+\item Generate a variable called \texttt{twoage} that equals two times \texttt{age}.
+\item Regress log wage on \texttt{age} and the \texttt{twoage} variable created above.
+\item Regress log wages on education.
+\begin{itemize}
+\item Save the coefficient on education by typing \texttt{scalar define btilde= \_b[educ]}.
+\item Verify that you have saved the coefficient by typing \texttt{display btilde}.
+\end{itemize}
+\item Regress log wages on education and IQ.
+\begin{itemize}
+\item Save the coefficients on education and IQ by typing \texttt{scalar define bhat educ=\_b[educ]} and \texttt{scalar define bhat\_IQ= \_b[IQ].}
+\item Verify that you have saved the coefficients by typing \texttt{display bhat educ} and \texttt{display bhat IQ.}
+\end{itemize}
+\item Regress IQ on education.
+\begin{itemize}
+\item Save the coefficient on education by typing \texttt{scalar define delta= \_b[educ]}.
+\item Verify that you have saved the coefficient by typing \texttt{display delta}.
+\end{itemize}
+\item Calculate the omitted variable bias by typing \texttt{display bhat IQ*delta.}
+\item Verify that $\tilde{\beta}_{educ} = \tilde{\beta}_{educ} + \tilde{\beta}_{IQ}\delta_{educ}$ by typing \texttt{display bhat educ + bhat\_IQ*delta}. Compare the result with \texttt{display btilde}.
+\end{enumerate}
+
+\newpage 
+
+\section*{Problems}
+\label{sec-4}
+Complete and submit your answers along with your do-file by Wednesday, 10/23.
+\begin{enumerate}
+\item How many missing values are there of the variables \texttt{brthord}, \texttt{meduc} and \texttt{feduc}?
+\item What is the mean of \texttt{tenure}? What is the mean of \texttt{tenurenew}?
+\item What happens when you try to include \texttt{age} and \texttt{twoage} in the same regression? Why?
+\item Interpret the slope coefficient in the simple regression of log wages on education.
+\item Interpret the slope coefficient on educ in the multiple regression of log wages on education and IQ.
+\item Comparing the two coefficients reported in the previous two questions, does the simple regression suffer from omitted variable bias? Comment on the sign and magnitude of the omitted variable bias, if any.
+\end{enumerate}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
