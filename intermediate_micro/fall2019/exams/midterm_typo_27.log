@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019/Arch Linux) (preloaded format=pdflatex 2019.7.8)  23 OCT 2019 12:22
+This is pdfTeX, Version 3.14159265-2.6-1.40.20 (TeX Live 2019/Arch Linux) (preloaded format=pdflatex 2019.7.8)  23 OCT 2019 12:29
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -280,8 +280,8 @@ File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
 ) [1{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}
 
 ]
-This exam contains 1 questions with 0 parts, 0 subparts, and 0 subsubparts.
-This exam has a total of 2 points.
+This exam contains 2 questions with 0 parts, 0 subparts, and 0 subsubparts.
+This exam has a total of 4 points.
 This exam has a total of 0 bonus points.
 
 Class exam Warning: Point totals have changed. Rerun to get point totals right.
@@ -293,19 +293,19 @@ LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
 
  ) 
 Here is how much of TeX's memory you used:
- 3195 strings out of 492623
- 43380 string characters out of 6135670
- 124715 words of memory out of 5000000
- 7090 multiletter control sequences out of 15000+600000
+ 3198 strings out of 492623
+ 43442 string characters out of 6135670
+ 126722 words of memory out of 5000000
+ 7093 multiletter control sequences out of 15000+600000
  4897 words of font info for 20 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 41i,9n,25p,282b,207s stack positions out of 5000i,500n,10000p,200000b,80000s
+ 41i,9n,25p,282b,218s stack positions out of 5000i,500n,10000p,200000b,80000s
 </usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/share/
 texmf-dist/fonts/type1/public/amsfonts/cm/cmmi10.pfb></usr/share/texmf-dist/fon
 ts/type1/public/amsfonts/cm/cmr10.pfb></usr/share/texmf-dist/fonts/type1/public
 /amsfonts/cm/cmr7.pfb></usr/share/texmf-dist/fonts/type1/public/amsfonts/cm/cms
 y7.pfb>
-Output written on midterm_typo_27.pdf (1 page, 55139 bytes).
+Output written on midterm_typo_27.pdf (1 page, 55824 bytes).
 PDF statistics:
  28 PDF objects out of 1000 (max. 8388607)
  19 compressed objects within 1 object stream
