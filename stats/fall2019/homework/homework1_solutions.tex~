@@ -1,0 +1,83 @@
+% Created 2019-10-24 Thu 11:03
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\usepackage{fullpage}
+\author{ECON 423}
+\date{Solutions}
+\title{Homework 1}
+\hypersetup{
+ pdfauthor={ECON 423},
+ pdftitle={Homework 1},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\section*{Question 1}
+\label{sec:org1d448df}
+
+\begin{center}
+\includegraphics[width=.9\linewidth]{./img/1_q1s.png}
+\end{center}
+\begin{center}
+\includegraphics[width=.9\linewidth]{./img/1_q1sb.png}
+\end{center}
+
+\section*{Question 2}
+\label{sec:orgd249c42}
+
+\begin{center}
+\includegraphics[width=.9\linewidth]{./img/1_q2s.png}
+\end{center}
+
+\section*{Question 3}
+\label{sec:orgb3f3c4b}
+A Manufacturer of computer chips claims that fewer than 10\% of his products are defective. When 1,000 chips were drawn from a large production run, 7.5\% were found to be defective.
+
+a. What is the population of interest?
+
+b. What is the sample?
+
+c. What is the parameter?
+
+d. What is the statistic?
+
+e. Does the value 10\% refer to the parameter or a statistic?
+
+f. Does the value 7.5\% refer to a parameter or a statistic?
+
+g. Explain how the statistic can be used to make inferences about the parameter to test the claim.
+
+\section*{Question 4}
+\label{sec:org289b02c}
+Consider a sample of size \(n=5\) of respondent's education (\(x\)) and mother's education (\(y\)):
+$$x_1 = 8~~~x_2 = 9 ~~~ x_3 = 8~~~x_4=10~~~x_5 = 15$$
+$$y_1 = 5~~~y_2 = 4 ~~~ y_3 = 4~~~y_4=12~~~y_5 = 3$$
+
+a. Calculate the sample means \(\bar{x}\) and \(\bar{y}\) for both variables \(x\) and \(y\).
+
+b. Calculate the sample variances \(s_x^2\) and \(s_y^2\) for both variables \(x\) and \(y\).
+
+c. Calculate the sample standard deviations \(s_x\) and \(s_y\) for both variables \(x\) and \(y\).
+
+d. Calculate the median (the value associated with \(q=0.5\)) for both \(x\) and \(y\).
+
+e. Calculate the range of \(x\) and the range of \(y\).
+\end{document}

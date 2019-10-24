@@ -1,0 +1,23 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 2
+#+date: Solutions
+#+author: ECON 423
+
+# Teaching/stats/fall2019/homework/img/2_q1s.png
+* Question 1
+See class notes.
+
+* Question 2
+[[./img/2_q1s.png]]
+
+* Question 3
+[[./img/2_q3s.png]]
+
+* Question 4
+
+[[./img/2_q4s.png]]
+
+* Question 5
+
+[[./img/2_q5s.png]]
