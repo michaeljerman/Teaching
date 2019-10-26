@@ -12,12 +12,18 @@ Answer each of the following questions. You may work together with your classmat
 * Question 1
 Consider the model $Y = \beta_0 + \beta_1X_1+ u$. How do you interpret the parameter $\beta_1$?
 
+- /Solution:/ $\beta_2$ is the marginal effect of $X_1$ on $Y$. It is the amount that $Y$ changes as a result of a 1 unit change in $X_1$.
+
 * Question 2
 Consider the regression model $Y = \beta_0 + \beta_1X + u$. Suppose the sample covariance between $X$ and $Y$ is 3 and the sample variance of $X$ is 6. 
 
 a. In an OLS regression of $Y$ on $X$, what will be the sign of the estimated coefficient $\hat{\beta}_1$?
 
+- /Solution:/ Positive
+
 b. What will be the OLS estimate of $\hat{\beta}_1$?
+
+- /Solution:/ $1/2$
 
 * Question 3
 You work for a company that wants to evaluate the effectiveness of
@@ -32,11 +38,19 @@ Consider the following two equations relating sales to advertising:
 
 a. Name the dependent variables and the independent variables in these models.
 
+- /Solution:/ The dependent variable is $sales$ and the independent variable is $ads$.
+
 b. Explain the role of the term $u_i$ in the second equation. Why is this term necessary in an econometrics model?
+
+- /Solution:/ The first equation is deterministic; increasing $ads$ by one dollar must correspond to a change in $sales$ of $\beta_1$ dollars in all cities.  Because this is not realistic, econometricians prefer to include the error term $u$ to account for discrepancies in outcomes around the average.
 
 c. Interpret $\hat{\beta}_0$ in words.
 
+- /Solution:/ In the population, sales are \$$\beta_0$, on average, in a city with no ad expenditure.
+
 d. Interpret $\hat{\beta}_1$ in words.
+
+- /Solution:/ A one-dollar increase in ad expenditure is associated with a change of \$\beta_1$ in sales, on average.
 
 * Question 4
 Applying OLS to our data gives us the following estimated regression equation: $$\hat{y} = 3.41 + 12.89 x$$, where $\hat{\beta_0} = 3.41$ and $\hat{\beta_1} = 12.89$. Suppose that for some observation $i$ we observe $(x_i, y_i) = (15.0, 183.5)$.

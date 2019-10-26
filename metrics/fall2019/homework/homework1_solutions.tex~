@@ -1,0 +1,126 @@
+% Created 2019-10-24 Thu 11:41
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\usepackage{fullpage}
+\author{ECON 424}
+\date{Due in Class Wednesday, 10/9}
+\title{Homework 1}
+\hypersetup{
+ pdfauthor={ECON 424},
+ pdftitle={Homework 1},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\section*{Instructions}
+\label{sec:orgb65502e}
+Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+
+
+\section*{Question 1}
+\label{sec:org01cbe57}
+Consider the model \(Y = \beta_0 + \beta_1X_1+ u\). How do you interpret the parameter \(\beta_1\)?
+
+\begin{itemize}
+\item \emph{Solution:} \(\beta_2\) is the marginal effect of \(X_1\) on \(Y\). It is the amount that \(Y\) changes as a result of a 1 unit change in \(X_1\).
+\end{itemize}
+
+\section*{Question 2}
+\label{sec:orgde13cec}
+Consider the regression model \(Y = \beta_0 + \beta_1X + u\). Suppose the sample covariance between \(X\) and \(Y\) is 3 and the sample variance of \(X\) is 6. 
+
+a. In an OLS regression of \(Y\) on \(X\), what will be the sign of the estimated coefficient \(\hat{\beta}_1\)?
+
+\begin{itemize}
+\item \emph{Solution:} Positive
+\end{itemize}
+
+b. What will be the OLS estimate of \(\hat{\beta}_1\)?
+
+\begin{itemize}
+\item \emph{Solution:} \(1/2\)
+\end{itemize}
+
+\section*{Question 3}
+\label{sec:org59cfae1}
+You work for a company that wants to evaluate the effectiveness of
+its advertising budget. The company sells its product in multiple cities, indexed by \(i\). Your goal is to explain the extent to which advertising expenditures translate into sales in each city.
+
+Consider the following two equations relating sales to advertising:
+
+\begin{align}
+  sales_i &= \beta_0 + \beta_1 ads_i \\
+  sales_i &= \beta_0 + \beta_1 ads_i + u_i
+\end{align}
+
+a. Name the dependent variables and the independent variables in these models.
+
+\begin{itemize}
+\item \emph{Solution:} The dependent variable is \(sales\) and the independent variable is \(ads\).
+\end{itemize}
+
+b. Explain the role of the term \(u_i\) in the second equation. Why is this term necessary in an econometrics model?
+
+\begin{itemize}
+\item \emph{Solution:} The first equation is deterministic; increasing \(ads\) by one dollar must correspond to a change in \(sales\) of \(\beta_1\) dollars in all cities.  Because this is not realistic, econometricians prefer to include the error term \(u\) to account for discrepancies in outcomes around the average.
+\end{itemize}
+
+c. Interpret \(\hat{\beta}_0\) in words.
+
+\begin{itemize}
+\item \emph{Solution:} In the population, sales are $\backslash$$\$\(\beta_{\text{0}}\)\$, on average, in a city with no ad expenditure.
+\end{itemize}
+
+d. Interpret \(\hat{\beta}_1\) in words.
+
+\begin{itemize}
+\item \emph{Solution:} A one-dollar increase in ad expenditure is associated with a change of $\backslash$\(\beta_1\) in sales, on average.
+\end{itemize}
+
+\section*{Question 4}
+\label{sec:org7120562}
+Applying OLS to our data gives us the following estimated regression equation: $$\hat{y} = 3.41 + 12.89 x$$, where \(\hat{\beta_0} = 3.41\) and \(\hat{\beta_1} = 12.89\). Suppose that for some observation \(i\) we observe \((x_i, y_i) = (15.0, 183.5)\).
+
+a. What would the forecast value \(\hat{y}_i\)?
+
+\begin{itemize}
+\item \emph{Solution:} \(\hat{y}_i = 3.41 + (12.89)(15) = 196.76\)
+\end{itemize}
+
+b. What is the estimated residual \(\hat{u}_i\)?
+
+\begin{itemize}
+\item \emph{Solution:} u\(_{\text{i}}\) = y\(_{\text{i}}\) - \(\hat{y}_i = 183.5 - 196.76 = -13.16\)
+\end{itemize}
+
+\section*{Question 5}
+\label{sec:org311b146}
+(Multiple choice) Which of the following non-linear adjustments CANNOT be accommodated using OLS?
+
+a. Including an independent variable that has been squared
+
+b. Taking the natural log of the dependent variable
+
+c. (\emph{Correct Choice:}) Raising parameters to a power
+
+d. Including an independent variable that has been cubed
+\end{document}
