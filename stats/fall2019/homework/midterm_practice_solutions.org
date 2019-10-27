@@ -1,0 +1,67 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Midterm Practice Problems
+#+date: Solutions
+#+author: ECON 423
+
+* Question 1
+
+[[./q1s.png]]
+
+* Question 2
+
+[[./q2s.png]]
+
+* Question 3
+
+[[./q3s.png]]
+
+
+* Question 4
+
+[[./q4s.png]]
+
+
+* Question 5
+
+[[./q5s.png]]
+
+
+* Question 6
+
+[[./q6s.png]]
+
+
+* Question 7
+
+[[./q7s.png]]
+
+
+* Question 8
+
+[[./q8s.png]]
+
+
+* Question 9
+
+[[./q9s.png]]
+
+
+* Question 10
+[[./q10s.png]]
+
+
+* Question 11
+
+[[./q11s.png]]
+
+* Question 12
+
+[[./q12s.png]]
+
+
+* Question 13
+
+[[./q13s.png]]
+
+
