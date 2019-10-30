@@ -1,0 +1,59 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Lab 3: Multiple Regression
+#+date: \today
+#+author: ECON 424
+
+* Goals for this lab:
+- Learn how to handle missing or inconsistent data in Stata
+- Learn how to estimate and interpret a multivariate regression
+- Understand the consequences of irrelevant and omitted variables
+
+* Setup
+In this section, you will learn how to identify and work with missing and inconsistent data in Stata. You will gain practice with:
+- Using the , missing option of the command tabulate.
+- Using the assert command to look for inconsistent data patterns.
+- Using the replace command to recode variable values.
+- Using the if operator.
+
+1. Open Stata and open a new do-file.
+2. Open the dataset \texttt{WAGE2.dta.}
+3. Examine the data using the commands \texttt{describe} and \texttt{summarize}.
+4. Note that the variables \texttt{brthord}, \texttt{meduc} and \texttt{feduc} have fewer observations than the full dataset. To investigate this, for the variables \texttt{brthord}, \texttt{meduc}, \texttt{feduc} run the following commands:
+  - \texttt{tabulate X}
+  - \texttt{tabulate X, missing}
+5. In Stata, missing variables are coded as “.” Suppose we learned that all of the missing observations for brthord were first-born children. Then we could create a new version of \texttt{brthord} as follows:
+  - \texttt{generate brthordnew = brthord}
+  - \texttt{replace brthordnew = 1 if brthord==.}
+6. Sometimes we get data that are not consistent. Consider the variables \texttt{exper} and \texttt{tenure}. Logically, we should not observe values of \texttt{tenure} that exceed \texttt{exper}. To investigate this, type the following:
+  - \texttt{assert tenure<=exper}
+  - \texttt{count if tenure<=exper}
+7. Using a procedure similar to that for the variable \texttt{brthord} above, generate a new variable \texttt{tenurenew} that is the same as the original tenure, but recoded so that \texttt{tenurenew = exper} when \texttt{tenure > exper.}
+
+* Multiple regression
+In this section, you will learn how to estimate multiple linear regression by OLS, and explore the consequences of omitting an important variable.
+
+1. Generate a variable called \texttt{twoage} that equals two times \texttt{age}.
+2. Regress log wage on \texttt{age} and the \texttt{twoage} variable created above.
+3. Regress log wages on education.
+  - Save the coefficient on education by typing \texttt{scalar define btilde= \_b[educ]}.
+  - Verify that you have saved the coefficient by typing \texttt{display btilde}.
+4. Regress log wages on education and IQ.
+  - Save the coefficients on education and IQ by typing \texttt{scalar define bhat educ=\_b[educ]} and \texttt{scalar define bhat\_IQ= \_b[IQ].}
+  - Verify that you have saved the coefficients by typing \texttt{display bhat educ} and \texttt{display bhat IQ.}
+5. Regress IQ on education.
+  - Save the coefficient on education by typing \texttt{scalar define delta= \_b[educ]}.
+  - Verify that you have saved the coefficient by typing \texttt{display delta}.
+6. Calculate the omitted variable bias by typing \texttt{display bhat IQ*delta.}
+7. Verify that $\tilde{\beta}_{educ} = \tilde{\beta}_{educ} + \tilde{\beta}_{IQ}\delta_{educ}$ by typing \texttt{display bhat educ + bhat\_IQ*delta}. Compare the result with \texttt{display btilde}.
+
+\newpage 
+
+* Problems
+Complete and submit your answers along with your do-file by Wednesday, 10/23.
+1. How many missing values are there of the variables \texttt{brthord}, \texttt{meduc} and \texttt{feduc}?
+2. What is the mean of \texttt{tenure}? What is the mean of \texttt{tenurenew}?
+3. What happens when you try to include \texttt{age} and \texttt{twoage} in the same regression? Why?
+4. Interpret the slope coefficient in the simple regression of log wages on education.
+5. Interpret the slope coefficient on educ in the multiple regression of log wages on education and IQ.
+6. Comparing the two coefficients reported in the previous two questions, does the simple regression suffer from omitted variable bias? Comment on the sign and magnitude of the omitted variable bias, if any.

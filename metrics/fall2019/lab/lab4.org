@@ -1,0 +1,67 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Lab 4: Hypothesis Testing
+#+date: \today
+#+author: ECON 424
+
+* Goals for this lab:
+- Learn how to conduct hypothesis tests of individual regression coefficients
+- Learn how to conduct joint hypothesis tests involving multiple regression coefficients
+
+* Setup
+1. Open Stata and open a new do-file.
+2. Open the dataset $LAWSCH85.dta$.
+3. Examine the data by typing \texttt{describe} and \texttt{summarize}.
+
+* Regressions and Hypothesis Testing
+1. Run the following regression: 
+  - $log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$
+  - The command to do so is \texttt{reg lsalary LSAT GPA rank}. Note that we are regressing a dependent variable in log form on independent variables that are not in log form. Recall that in this case, we may interpret the coefficient on independent variable $j$ as:
+  - $\hat{\beta}_j = \dfrac{ \%\Delta Y}{\Delta X} *\dfrac{1}{100}$
+  - In other words, $100\hat{\beta}_j$ is the predicted percentage change in $Y$ for a one-unit increase in $X$.
+
+2. In the regression output, note how Stata reports the t-statistic, p-value, and 95% confidence interval for the test
+  - $H_0: \beta = 0$ for each coefficient.
+
+3. Verify that the t-statistic is correct for $LSAT$ by typing:
+  - display $\_ \text{b[LSAT]}$ / $\_ \text{se[LSAT]}$
+  - Repeat this for $GPA$ and $rank$.
+
+4. Conduct a one-tailed test at the 5% significance level for the hypothesis test:
+  - $H_0: \beta_{LSAT} = 0,~~ H_1: \beta_{LSAT} > 0$
+  - First, get the critical value $c$ for the test by typing
+  - \texttt{display invttail(df ,0.05)}, where $df=n-k-1$ is the degrees of freedom, where $n$ is the sample size and $k$ is the number of variables included in the regression. The "0.05" in this command refers to the significance level. Then use the t-statistic to conduct the test using the regression output and the critical value.
+
+5. Conduct the following test at the 5% significance level:
+  - $H_0: \beta_{LSAT}=\beta_{GPA},~~H_1: \beta_{LSAT}\neq\beta_{GPA}$ by typing \texttt{test LSAT=GPA} after running the regression above. Use the reported p-value to make your conclusion.
+
+6. Conduct the following test at the 5% significance level:
+  - $H_0: \beta_{GPA} = 1,~~H_1: \beta_{GPA}\neq 1$ by typing \texttt{test GPA=1} after running the regression above. Use the reported p-value to make your conclusion.
+
+7. Let’s consider whether to augment the model to include the variables $log(cost)$ and $log(libvol)$ in the model (denoted \texttt{lcost} and \texttt{llibvol} in the dataset).  In other words, we want to compare the following models:
+  - $log(salary) = \beta_0 +\beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$ (restricted model)
+  - $log(salary) = \beta_0 +\beta_1 LSAT + \beta_2 GPA + \beta_3 rank + \beta_4 lcost + \beta_5 llibvol + u$ (unrestricted model)
+  - Estimate these models using the \texttt{regress} command.
+
+8. Continuing with our comparison of the models above, conduct the following joint hypothesis test at the 5% significance level:
+  - $H_0: \beta_{lcost} = 0,~~\beta_{llibvol} = 0$
+  - $H_1: \beta_{lcost} \neq 0$ or $\beta_{llibvol} \neq 0$
+  - To do this, estimate the unrestricted model, then type \texttt{test lcost llibvol}. Use the reported p-value to make your conclusion.
+
+
+\newpage 
+
+* Problems
+Complete and submit your answers along with your do-file by Wednesday, 11/06.
+- Problems 1-6 below refer to the regression model you estimated in (1).
+  1. Interpret the coefficients on $LSAT$ and $GPA$ in words.
+  2. Is the coefficient on $LSAT$ statistically significant at the 5% level (two-tailed test reported in regression output)?
+  3. What is the lowest significance level at which the coefficient on $GPA$ is statistically significant?
+  4. In the one-tailed test of $H_1: \beta_{LSAT} > 0$ that you conducted in (4), what do you conclude? What would you conclude at the 1% significance level?
+  5. In the test of $H_0:\beta_{LSAT}=\beta_{GPA}$ that you conducted in (5), what do you conclude? What would you conclude at the 1% significance level?
+  6. In the test of $H_0: \beta_{GPA} = 1$ that you conducted in (6), what do you conclude?
+
+- Problems 7-8 below refer to the regression models you estimated in (7).
+  7. [@7] Compare the residual sum of squares (SSR, found in the "SS - residual" cell of the regression output) and $R^2$ of the restricted and unrestricted models.  From these values, which model do you prefer?
+  8. In the test of $H_0: \beta_{lcost}= 0,~~\beta_{llibvol} =  0$  that  you  conducted  in  (8),  what  do  you conclude?  Based on this test, which model do you prefer?
+
