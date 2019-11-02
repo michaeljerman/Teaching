@@ -1,4 +1,4 @@
-% Created 2019-10-18 Fri 11:24
+% Created 2019-11-02 Sat 14:09
 % Intended LaTeX compiler: pdflatex
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
@@ -17,11 +17,11 @@
 \usepackage{fullpage}
 \usepackage{fullpage}
 \author{ECON 423}
-\date{Due in Class Wednesday, 10/23}
-\title{Homework 3}
+\date{Due in Class Wednesday, 11/6}
+\title{Homework 4}
 \hypersetup{
  pdfauthor={ECON 423},
- pdftitle={Homework 3},
+ pdftitle={Homework 4},
  pdfkeywords={},
  pdfsubject={},
  pdfcreator={Emacs 26.2 (Org mode 9.1.9)}, 
@@ -31,127 +31,86 @@
 \maketitle
 
 \section*{Instructions}
-\label{sec:org549b90f}
+\label{sec:orgdafa4e8}
 Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
 
 \section*{Question 1}
-\label{sec:org2cfb3fd}
-A balanced coin is tossed twice. The four possible, equally likely outcomes are HH, HT, TH, TT. Let:
+\label{sec:org8b5edc4}
+Let \(X\) be a discrete random variable with the following distribution:
 
-\begin{itemize}
-\item \(A=\) event the first toss is heads
-\item \(B=\) event the second toss is heads
-\item \(C=\) event at least one toss is heads
-\end{itemize}
+\bigskip
 
-Determine the following probabilities and express your results in words. Compute the conditional probabilities directly; do not use the conditional probability formula. \emph{Example: \(P(A)=\) the probability that the first toss is heads. This event includes two outcomes, HH and HT, out of four possible outcomes, so \(P(A) = 2/4 = 1/2\). Suppose \$D\$=event the second toss is tails. \(P(D|A)\) is the probability that the second toss is tails given that the first toss is heads. A contains two outcomes, and D is true for one of them, \(so P(D|A) = 1/2\).}
+\begin{tabular}{c|c|c|c}
+$X$ & $X=0$ & $X=1$ & $X-2$ \\
+\hline
+$f(x)$ & 0.25 & 0.5 & 0.25
+\end{tabular}
 
-a. \(P(B)\)
+\bigskip
 
-b. \(P(B|A)\)
+a. Find \(E(X)\)
 
-c. \(P(B|C)\)
+b. Find \(E(X^2)\)
 
-d. \(P(C)\)
+c. Find \(Var(X)\)
 
-e. \(P(C|A)\)
-
-f. \(P(C\cap B^c)\)
+d. Find the expected value and variance of \(Y\), where \(Y = 3X + 2\).
 
 \section*{Question 2}
-\label{sec:org9fb4f61}
-Consider the following contingency table for education attainment and smartphone ownership for U.S. adults:
+\label{sec:orgb1f507c}
+Suppose Microeconomic Principles and Macroeconomic Principles both have two recommended textbooks. The bivariate distribution of the number of micro and macro textbooks actually purchased by economics students is:
 
-\begin{tabular}{c|c|c||c}
-& Yes & No & \\
-& $S_1$ & $S_2$ & $P(E_i)$ \\
+\bigskip
+
+\begin{tabular}{|c|c|c|c|}
 \hline
-$E_1$ & 0.046 & 0.083 & 0.129 \\
-(Not HS Grad) & & & \\
+& \multicolumn{3}{c}{Micro, $X$} \\
 \hline
-$E_2$ & 0.144 & 0.168 & 0.312 \\
-(HS Grad) & & & \\
+Macro, $Y$ & $X=0$ & $X=1$ & $X=2$ \\
 \hline
-$E_3$ & 0.101 & 0.067 & 0.168 \\
-(Some college) & & & \\
+$Y=0$ & 0.15 & 0.15 & 0.05 \\
 \hline
-$E_4$ & 0.274 & 0.117 & 0.391 \\
-(College grad) & & & \\
+$Y=1$ & 0.15 & 0.10 & 0.05 \\
 \hline
+$Y=2$ & 0 & 0.05 & 0.30 \\
 \hline
-$P(S_j))$ & 0.564 & 0.436 & 1.000
 \end{tabular}
 
 \bigskip
 
-A U.S. adult is selected at random. By reading off the table and/or applying the rules of probability, determine the probability that the person selected:
+a. Find the marginal distributions for the number of micro and macro textbooks purchased for each student.
 
-a. owns a smartphone
+b. Compute \(E(X)\), \(E(Y)\), \(Var(X)\), \(Var(Y)\), and \(Cov(X, Y)\).
 
-b. is a college grad
+c. Compute \(Var(X + Y)\).
 
-c. owns a smartphone and is a college grad
+d. Are the number of micro books purchased and the number of macro books purchased by each student independent?
 
-d. owns a smartphone, given that the person is a college grad
+e. Write down the probability distribution of \(X\) conditional on \(Y=0\).
 
-e. is a college grad, given that the person owns a smartphone
+f. Compute \(E(X|Y=0)\) and \(Var(X|Y=0)\).
 
 \section*{Question 3}
-\label{sec:orgae64eb6}
-According to an Opinion Dynamics Poll published in USA Today, roughly 54\% of U.S. men and 33\% of U.S. Women believe in aliens. Of U.S. adults, roughly 48\% are men and 52\% are women. 
-
-a. Write out the above facts using probability notation. Draw a probability tree depicting the facts.
-
-b. What is the probability that U.S. adult believes in aliens?
-
-c. What is the probability that a U.S. adult is a woman who believes in aliens?
-
-d. What is the probability that a U.S. adult is a woman who does not believe in aliens?
-
-\section*{Question 4}
-\label{sec:org553704d}
-The World Series in baseball is won by the first team to win four games. Thus it takes at least four games and no more than seven games to establish a winner. As of November 2013, the lengths of World Series are given in the following table:
+\label{sec:orge90f4e7}
+Suppose \(X\) and \(Y\) are discrete random variables with the following bivariate distribution:
 
 \bigskip
 
-\begin{tabular}{c|c|c}
-Number of games & Frequency & Relative frequency \\
+\begin{tabular}{|c|c|c|c|}
 \hline
-4 & 21 & 0.200 \\
-5 & 24 & 0.229 \\
-6 & 24 & 0.229 \\
-7 & 36 & 0.343 \\
+ & $X=1$ & $X=2$ & $X=3$ \\
+\hline
+$Y=1$ & 0.4 & 0.2 & 0.1 \\
+\hline
+$Y=2$ & 0.2 & 0.1 & 0 \\
 \hline
 \end{tabular}
 
 \bigskip
 
-a. If \(X\) denotes the number of games to complete the World Series, identify the possible values of the random variable \(X\)
+a. Compute \(E(X)\) and \(E(Y)\).
 
-b. Do the first and third columns of the table provide a valid probability distribution for the random variable \(X\)? Why or why not?
+b. Compute \(E\left(\frac{X}{Y}\right)\) and show \$E\left(\frac{X}{Y}\right) \(\neq\) \(\frac{E(X)}{E(Y)}\).
 
-c. Historically, what is the most likely number of games it takes to complete the series?
-
-d. Historically, for a randomly chosen World Series, what is the probability that it ends in five games?
-
-e. Historically, for a randomly chosen World Series, what is the probability that it ends in five or more games?
-
-f. Compute the mean and variance of the random variable \(X\).
-
-\section*{Question 5}
-\label{sec:org54e2c20}
-The random variable \(X\) is the number of persons living in a randomly selected occupied housing unit. Its probability distribution is as follows:
-
-\begin{tabular}{|c|c|c|c|c|c|c|c|}
-\hline
-$x$ & 1 & 2 & 3 & 4 & 5 & 6 & 7 \\
-$f(x)$ & 0.265 & 0.327 & 0.161 & 0.147 & 0.065 & 0.022 & 0.013 \\
-\hline
-\end{tabular}
-
-a. Find and interpret the expected value of \(X\), \(E(X)\).
-
-b. Calculate the standard deviation of \(X\). (Recall that standard deviation is the positive square root of the variance).
-
-c. On a graph, plot the distribution of \(X\). On the horizontal axis, mark \(E(X)\). 
+c. Compute \(E(X+Y)\) and show that \(E(X+Y) = E(X) + E(Y)\).
 \end{document}
