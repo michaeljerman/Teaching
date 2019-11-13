@@ -12,7 +12,7 @@
 1. Open Stata and open a new do-file.
 2. Open the dataset $LAWSCH85.dta$.
 3. Examine the data by typing \texttt{describe} and \texttt{summarize}.
-
+   
 * Regressions and Hypothesis Testing
 1. Run the following regression: 
   - $log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$
@@ -52,7 +52,7 @@
 \newpage 
 
 * Problems
-Complete and submit your answers along with your do-file by Wednesday, 11/06.
+Complete and submit your answers along with your do-file by Wednesday, 11/13.
 - Problems 1-6 below refer to the regression model you estimated in (1).
   1. Interpret the coefficients on $LSAT$ and $GPA$ in words.
   2. Is the coefficient on $LSAT$ statistically significant at the 5% level (two-tailed test reported in regression output)?
