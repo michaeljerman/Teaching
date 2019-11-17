@@ -1,0 +1,80 @@
+% Created 2019-11-16 Sat 17:36
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\usepackage{fullpage}
+\author{ECON 423}
+\date{Due in Class Wednesday, 11/20}
+\title{Homework 5}
+\hypersetup{
+ pdfauthor={ECON 423},
+ pdftitle={Homework 5},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.3 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\section*{Instructions}
+\label{sec:org8ce5414}
+Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+\section*{Question 1}
+\label{sec:org0070387}
+Consider a random variable \(X\) that has a Uniform distribution: \(X\sim U(1,5)\). The p.d.f. of \(X\) is therefore:
+
+\[  f(x) = \begin{cases} \dfrac{1}{4} &\text{ if $1\leq x\leq 5$} \\[.2em] 0 &\text{ otherwise} \end{cases} \]
+
+a. Sketch the p.d.f. of \(X\).
+
+b. Find \(P(2 \leq X \leq 4)\).
+
+c. Find \(P(X \leq 4 | X \geq 3)\).
+
+\section*{Question 2}
+\label{sec:org5ff7146}
+Suppose \(Y\) follows a standard normal distribution, \(Y\sim N(0,1)\). Use the standard normal table to obtain each of the following:
+
+a. \(P(-1.28 \leq Y \leq 1.28)\).
+
+b. \(P(-1.64 \leq Y \leq 1.64)\).
+
+c. \(P(Y \leq -1.98 \cup 1.98 \leq Y)\).
+
+d. \(P(Y \leq -2.33 \cup 2.33 \leq Y)\).
+
+\section*{Question 3}
+\label{sec:org02da217}
+As reported in Runner's World Magazine, the times of the finishers of the New York City 10km run are Normally distributed with mean 61 minutes and standard deviation 9 minutes.
+
+a. Determine the percentage of finishers with times between 50 and 70 minutes.
+
+b. Determine the percentage of finishers with times less than 75 minutes.
+
+c. Obtain and interpret the 40th percentile for the finishing times.
+
+\section*{Question 4}
+\label{sec:org092a86c}
+The weight of adult green sea urchins is Normally distributed with mean 52.0g and standard deviation 17.2g. 
+
+a. Find the probability that a randomly selected green sea urchin weights between 5g and 60g.
+
+b. Find the probability that a randomly selected green sea urchin weighs above 40g. 
+
+c. Determine and interpret the 90th percentile for the weights.
+\end{document}
