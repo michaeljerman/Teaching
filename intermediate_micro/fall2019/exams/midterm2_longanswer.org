@@ -1,0 +1,32 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+latex_class_options: [10pt]
+#+title: Midterm Long Answer Question
+#+date: Due in Class Wednesday, 11/20
+#+author: ECON 311
+
+* Instructions 
+The following question will appear on the midterm exam on Wednesday, November 22. If you choose, you can complete this question and turn it in separately before the exam on Wednesday. If you choose not to complete the question before the exam, you will have to complete this question during the exam period in class.
+
+* Question
+The Trail Blazers are a professional basketball team in Portland, Oregon. Neil Olshey, the general manager of the Trail Blazers, is tasked with assembling a team in order to compete against other teams for a place in the postseason tournament. Olshey expects that the team will have to win 48 games to go to the postseason, and the owners have tasked Olshey to win at least this many games while minimizing the amount of money spent on players. 
+
+Suppose there are two types of players that Olshey can add to the team: Superstars and less talented (but still effective) role-players (the rest of the roster can be filled costlessly with G-League players). The number of games that the team will win is a function of the number of each type of player chosen, and is determined by the win function
+
+\[ w = S^2 R^{3/2} \]
+
+\noindent where $w$ is the number of wins, $S$ is the number of superstar players, and $R$ is the number of role-players. Since players can be traded midseason, it is possible for the team to employ non-integer values of each type of player. The market rate for superstar player is $25 million, while role-players cost $10 million. 
+
+a. Suppose the team currently has 2 superstars and 3 role-players. How many wins would the team expect to have?
+
+b. If Olshey were to double the number of superstars and role-players to 4 and 6 respectively, how many wins would the team expect to have?
+
+c. Does the team's win function have increasing, decreasing, or constant returns to scale? How do you know?
+
+d. Now suppose that Olshey can choose any number of players for the team. What is the cost minimizing combination of superstars and role-players that he will choose?
+
+e. How much will it cost to produce 48 wins?
+
+f. What will be the average cost per win?
+
+g. Now suppose that Olshey has some uncertainty about how many wins the team will need to reach the playoffs. Find the team's cost function $c(w)$ where $w$ is the unknown number of wins needed to reach the playoffs.
