@@ -1,0 +1,5 @@
+[1] Config.pm:302> INFO - This is Biber 2.9
+[1] Config.pm:305> INFO - Logfile is 'homework4.blg'
+[38] biber:313> INFO - === Tue Nov 26, 2019, 14:11:43
+[140] Utils.pm:185> ERROR - Cannot find control file 'homework4.bcf'! - did you pass the "backend=biber" option to BibLaTeX?
+[141] Biber.pm:114> INFO - ERRORS: 1

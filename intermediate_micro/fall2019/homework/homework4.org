@@ -1,7 +1,7 @@
 #+latex_header: \usepackage{fullpage} 
 #+options: toc:nil num:nil 
-#+title: Homework 4
-#+date: Due in Class Wednesday, 11/13
+#+title: Homework 5
+#+date: Due in Class Wednesday, 12/4
 #+author: ECON 311
 
 * Instructions 
@@ -9,36 +9,35 @@ Answer each of the following questions. You may work together with your classmat
 
 
 * Question 1
-Using a diagram, show that a Giffen good is necessarily an inferior good.
+
+Two firms are competing in a duopoly market. Firm 1's best response function is
+\[ y_1(y_2) = 10 - \frac{y_2}{3} \]
+and firm 2's best response function is
+\[ y_2(y_1) = 15 - \frac{y_1}{2} \]
+
+a. Calculate the Nash equilibrium outputs for both firms.
+
+b. Suppose both firms are producing at their equilibrium outputs when firm 1 suddenly decides to increase their production. Will firm 1's profits increase or decrease? How do you know?
 
 * Question 2
-A firm has Cobb Douglas technology given by the function $f(K,L) = K^{1/2}L^{1/2}$. 
 
-a. Suppose the firm is using 4 units of capital and 9 units of labor. How much output can the firm produce?
+The following questions are based on the paper /Universal Basic Incomes versus Targeted Transfers: Anti-Poverty Programs in Developing Countries/ by Hanna and Olken (Journal of Economic Perspectives, 2018). Note that some sections of the article cover subjects that are more advanced than anything you have likely seen in your economics classes so far, so do not try to understand each detail and instead focus on the "big picture" ideas from these sections. 
 
-b. Now suppose that the quantity of factors used by the firm doubles to 8 units of capital and 18 units of labor. How much can the firm produce?
+a. First watch the brief Khan Academy video [[https://www.khanacademy.org/economics-finance-domain/microeconomics/micro-factor-markets/micro-introduction-to-factor-markets/v/labor-leisure-tradeoff][Labor-leisure tradeoff and the labor supply curve]]. The opportunity cost of "leisure time" (hours spent not working) is the wage rate (you are giving up pay when you don't work). Since the amount of time in a day is fixed, a consumer's labor-leisure decision is a function only of the opportunity cost of leisure (the wage rate). Since a universal basic income does not directly affect the wage rate, many people argue that it will not affect labor supply. According to Hanna and Olken, why might this explanation be incorrect? In other words, why would a universal basic income affect labor supply decisions? 
 
-c. Compare your answers from part (a) and (b). How has output responded to the quantity of outputs doubling?
+b. "Means tested" transfers are payments (or taxes) that are given to people based on some criteria---usually income (people with low income will get higher payments than people with high income). Why is it difficult for governments in developing countries to implement means tested programs?
 
-d. Repeat parts (a), (b), and (c) for the production function $f(K,L) = K^2L^2$.
+c. Figure 4 (page 212) describes a tradeoff between narrowly targeted and widely targeted programs with a fixed budget. Briefly describe this tradeoff.
 
-* Question 4
-Michael is hosting Thanksgiving dinner at his house this year. Based on the number of guests he expects
-to have, he must cook 20 pounds of food. In order to make that much food, he must employ various
-productive factors. In particular, he can bribe his family and friends to help out for $L$ hours and utilize
-his kitchen appliances (oven and stove) for $A$ hours (turkey and pie are cooked in the oven, while side
-dishes require more labor input to create). Labor and appliance hours create food according to the
-production function
-\[ F = 3A^{1/2} L^{1/2} \] 
-where $F$ is the total amount of food produced (in pounds).
-In order to induce family and friends to cook, he must pay them in the form of one beverage per hour
-($2.00 per hour). Appliance time requires electricity, and for each hour that an appliance is utilized it
-increases his electric bill by $1.00.
+d. Research by economist Janet Currie shows that many social programs suffer from "imperfect take-up," where eligible people choose not to participate in some programs. How might imperfect take-up be beneficial to a social program? How can policymakers use imperfect take-up as a mechanism to make social programs more beneficial to low-income individuals?
 
-a. Find the cost-minimizing combination of labor $L$ and appliance time $A$ that Michael should utilize in order to produce $F=20$ pounds of food.
+* Question 3
 
-b. How much will it cost for Michael to make 20 pounds of food (assuming he is minimizing costs)?
+The following questions are based on the blog post [[http://archive.economonitor.com/dolanecon/2014/01/13/could-we-afford-a-universal-basic-income/][Could We Afford a Universal Basic Income?]] by economist Ed Dolan. 
 
-c. Now suppose Michael is uncertain about how many guests will show up at his house, and therefore doesn't know how much food to prepare. Find Michael's cost function for some unknown quantity of food $F$.
+a. Dolan estimates that the United States could afford a basic income of $4,452 per year without raising total government expenditures. Which social programs would need to be eliminated for this to happen?
 
-d. What is Michael's average cost of production $F$ pounds of food?
+b. Given the tradeoffs identified in part (a), do you believe that you would /personally/ benefit from basic income?
+
+c. Given the tradeoffs identified in part (a), do you believe that low income households in the United States in general would benefit from a basic income?
+

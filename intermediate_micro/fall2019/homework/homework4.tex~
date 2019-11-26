@@ -1,4 +1,4 @@
-% Created 2019-11-07 Thu 17:35
+% Created 2019-11-07 Thu 17:36
 % Intended LaTeX compiler: pdflatex
 \documentclass[11pt]{article}
 \usepackage[utf8]{inputenc}
@@ -31,16 +31,16 @@
 \maketitle
 
 \section*{Instructions}
-\label{sec:org97bd459}
+\label{sec:org4dfec3e}
 Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
 
 
 \section*{Question 1}
-\label{sec:org81e170c}
+\label{sec:orge6c48cc}
 Using a diagram, show that a Giffen good is necessarily an inferior good.
 
 \section*{Question 2}
-\label{sec:org6522f42}
+\label{sec:org6709b1e}
 A firm has Cobb Douglas technology given by the function \(f(K,L) = K^{1/2}L^{1/2}\). 
 
 a. Suppose the firm is using 4 units of capital and 9 units of labor. How much output can the firm produce?
@@ -52,16 +52,14 @@ c. Compare your answers from part (a) and (b). How has output responded to the q
 d. Repeat parts (a), (b), and (c) for the production function \(f(K,L) = K^2L^2\).
 
 \section*{Question 4}
-\label{sec:org29c8048}
+\label{sec:org2653246}
 Michael is hosting Thanksgiving dinner at his house this year. Based on the number of guests he expects
 to have, he must cook 20 pounds of food. In order to make that much food, he must employ various
 productive factors. In particular, he can bribe his family and friends to help out for \(L\) hours and utilize
 his kitchen appliances (oven and stove) for \(A\) hours (turkey and pie are cooked in the oven, while side
 dishes require more labor input to create). Labor and appliance hours create food according to the
 production function
-
 \[ F = 3A^{1/2} L^{1/2} \] 
-
 where \(F\) is the total amount of food produced (in pounds).
 In order to induce family and friends to cook, he must pay them in the form of one beverage per hour
 (\$2.00 per hour). Appliance time requires electricity, and for each hour that an appliance is utilized it

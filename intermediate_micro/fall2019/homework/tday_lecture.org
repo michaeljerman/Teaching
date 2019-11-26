@@ -1,0 +1,10 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Week 9 Material
+#+date: November 27, 2019
+#+author: ECON 311
+
+** Tasks to complete
+
+- Read the paper /Universal Basic Incomes versus Targeted Transfers: Anti-Poverty Programs in Developing Countries/ by Rema Hanna and Benjamin Olken (Journal of Economic Perspectives, Fall 2018)
+- Complete the homework assignment by Wednesday, December 4. 

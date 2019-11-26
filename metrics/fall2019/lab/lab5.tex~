@@ -1,0 +1,172 @@
+% Created 2019-11-20 Wed 15:15
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\usepackage{fullpage}
+\author{ECON 424}
+\date{\today}
+\title{Lab 5: Dummy Variables}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\section{Goals for this lab:}
+\label{sec-1}
+\begin{itemize}
+\item Learn how to estimate and interpret models with dummy variables.
+\item Learn how to estimate and interpret linear probability models.
+\end{itemize}
+
+\section{Setup}
+\label{sec-2}
+\subsection{}
+\label{sec-2-1}
+Open the dataset \texttt{BEAUTY.dta}.
+\subsection{}
+\label{sec-2-2}
+Examine the data by typing \texttt{describe} and \texttt{summarize}.
+\subsection{}
+\label{sec-2-3}
+Examine the distribution of the variable \texttt{looks} by typing \texttt{tabulate looks}.
+
+\section{Using Looks to Explain Wages}
+\label{sec-3}
+First, we will estimate a regression of log wages on education, experience and looks in which we restrict the effect of looks to be linear. Then, we will re-estimate the model and allow the effect of looks to be non-linear.  Finally, we will again restrict the effect of looks to be linear, but allow the effect of looks for females to differ from that for males. (The variable looks represents the judgment of an interviewer of subjects in a household survey; looks are rated on a 5-point scale, where 1 is ugliest and 5 is best-looking).
+
+\subsection{}
+\label{sec-3-1}
+Estimate the following regression:
+$$log(wage) = \beta_0+\beta_1 educ + \beta_2 exper+\beta_3exper^2 +\beta_4looks + u ~~~(1)$$
+The command to do so is: \texttt{regress lwage educ exper expersq looks}
+\subsection{}
+\label{sec-3-2}
+Create dummy variables for each level of looks by typing:
+
+\texttt{tabulate looks, generate(looks)}
+
+\subsection{}
+\label{sec-3-3}
+To check that you have generated the dummy variables correctly, compare the proportions in each category of looks under the following two commands:
+
+\texttt{tabulate looks}
+
+\texttt{summarize looks1 looks2 looks3 looks4 looks5}
+
+\subsection{}
+\label{sec-3-4}
+Re-estimate the model allowing for a non-linear effect of looks on wages, with \texttt{looks} as the base group:
+
+$$log(wage) =\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4looks_2 +\beta_5looks_3 +\beta_6looks_4 +\beta_7looks_5 + u ~~~(2)$$
+
+\subsection{}
+\label{sec-3-5}
+Create an interaction term between looks and female by typing:
+\texttt{generate femlooks=female*looks}
+\subsection{}
+\label{sec-3-6}
+Estimate a new version of the original model in which the intercept and return to looks can differ for females:
+$$log(wage) =\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4female+\beta_5looks+\beta_6femlooks+u~~~(3)$$
+\section{A Linear Probability Model of Marriage}
+\label{sec-4}
+In this section, we will estimate and analyze a linear probability model of marriage.
+\subsection{}
+\label{sec-4-1}
+Estimate the following linear probability model by OLS:
+
+$$married=\beta_0+\beta_1lwage+\beta_2exper+\beta_3looks+u ~~~ (4)$$
+
+\subsection{}
+\label{sec-4-2}
+Check for heteroskedasticity by calculating the residuals for the regression, then plotting them against the independent variables:
+
+\texttt{predict lpm\_resid, residuals}
+
+\texttt{scatter lpm\_resid lwage}
+
+\texttt{scatter lpm\_resid exper}
+
+\texttt{scatter lpm\_resid looks}
+
+
+\subsection{}
+\label{sec-4-3}
+Obtain the predicted probability of being married conditional on log wages, experience and looks by typing:
+
+\texttt{predict marriedprob, xb}
+
+
+\subsection{}
+\label{sec-4-4}
+Check if the predicted probability of being married is ever outside the unit interval (i.e., less than0 or greater than 1) by typing:
+
+\texttt{summarize marriedprob} (check the min/max values here)
+
+\texttt{count if marriedprob<0}
+
+\texttt{count if marriedprob>1}
+
+\subsection{}
+\label{sec-4-5}
+Create a new variable called \texttt{marriedpred} that predicts whether someone will be married or notbased on their predicted probability of marriage from our model.  If their predicted probability of marriage is at least 50\%, we will predict that they are married (\texttt{marriedpred} = 1); if their predicted probability of marriage is less than 50\%, we will predict that they are not married (\texttt{marriedpred} = 0). To do so, type:
+
+\texttt{generate marriedpred=0}
+
+\texttt{replace marriedpred=1 if marriedprob>=.5} 
+
+\subsection{}
+\label{sec-4-6}
+Now, check how many of your predictions from the previous step are correct. Type:
+
+\texttt{generate correct=0}
+
+\texttt{replace correct=1 if married==1 \& marriedpred==1}
+
+\texttt{replace correct=1 if married==0 \& marriedpred==0}
+
+Use \texttt{summarize correct} or \texttt{tabulate correct} to see how many of your predictions were correct.
+
+\section{Problems}
+\label{sec-5}
+
+Complete and submit the following sheet along with your do-file by Wednesday, 11/27 
+
+\begin{enumerate}
+\item This question refers to model (1). Suppose an additional year of schooling costs the sameamount as plastic surgery that would increase your looks rating by 1 point. Which investment would generate the higher wage return, according to the model?
+
+\item Continuing with the question above, is this difference in returns statistically significant at the 5\% level? (Recall that the command to test for equality of the coefficients on two explanatory variables x1 and x2 is \texttt{test x21=x2}.)
+
+\item This question refers to model (2).  Interpret the coefficients on the variables \texttt{looks2} and \texttt{looks3}.
+
+\item This question refers to model (3). What is the estimated difference in returns to looks betweenmen and women? Is this difference statistically significantly different from zero at the 5\% level?
+
+\item Again with reference to model (3), consider a man and woman with the same looks rating.On average, do they earn different amounts? (Recall that the command for a joint hypothesistest that the coefficients on two explanatory variables x1 and x2 have no association with theoutcome is: \texttt{test x1 x2}. For three explanatory variables x1, x2, and x3 the command is: \texttt{test x1 x2 x3}, etc\dots{}
+
+\item This and all remaining questions refer to model (4). Interpret the coefficients on the variables \texttt{lwage} and \texttt{looks}. Consider the marginal effects of a 10\% increase in wages and a 1-point increase in looks, respectively.
+
+\item Is there evidence of heteroskedasticity?
+
+\item How many of your predicted probabilities fall outside the unit interval? Is this number largerelative to the sample size?
+
+\item What proportion of your predictions are correct?  How does this goodness-of-fit measurecompare to theR2of the model?
+\end{enumerate}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}
