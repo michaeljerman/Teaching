@@ -1,0 +1,94 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 6
+#+date: Due in Class Wednesday, 12/4
+#+author: ECON 423
+
+* Instructions 
+Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+
+* Question 1
+Suppose $X \sim N(\mu, \sigma)$, and let $X_i$ be a random sample from $X$ (each $X_i$ follows the same distribution as $X$). Define the statistic $\theta$ as:
+\[ \theta = \dfrac{1}{n-1} \sum_{i=1}^n X_i \]
+where $n$ is the number of random samples. 
+
+\bigskip
+
+*a.* Calculate $E(\theta)$.
+
+*b.* Is $\theta$ an unbiased estimator of $\mu$? Explain.
+
+*c.* Is $\theta$ a consistent estimator of $\mu$? Explain.
+
+* Question 2
+Suppose you have a fair coin (a coin is considered fair if there is an equal probability of being heads or tails after a flip). In other words, each coin flip $i$ follows an independent Bernoulli distribution $X_i \sim Ber(1/2)$. Define the random variable $X_i$ as:
+
+\[ X_i = \begin{cases} 1 &\text{ if coin flip $i$ results in heads} \\ 
+0 &\text{ if coin flip $i$ results in tails} \end{cases} \]
+
+*a.* Suppose you flip the coin $n=10$ times. Define the number of heads you observe as the random variable 
+\[ Y_{10} = \sum_{i=1}^{10} X_i, \]
+and note that $Y_{10}$ follows a Binomial distribution:
+\[ Y_{10} \sim Bin(10, 1/2) \]
+with 
+\[ f(y) = P(Y_n = y) = {n \choose y} p^y (1-p)^{(n-y)}. \]
+Calculate the cumulative probability that you will observe a total 0, 1, or 2 heads in the 10 coin flips.
+
+\bigskip
+
+*b.* Now suppose that you don't know if the coin is fair or not, but you would like to find out. To do this, you will form a /hypothesis/ about the true nature of the coin (the probability that it will be heads) and look to see if there is enough evidence to /reject/ that hypothesis. Specifically, we want to test the hypothesis that $p = 1/2$ (the coin is fair). We will call this the /null hypothesis/. 
+
+Next we need to consider what kind of evidence will lead us to reject this null hypothesis. We do this by defining an /alternative hypothesis/, which is what we would expect to be true if the null hypothesis is false. In this case, we will define the alternative hypothesis as $p < 1/2$. In other words, we will decide that the null hypothesis is false if we determine that there is enough evidence that the alternative is correct.
+
+We can express our hypothesis as:
+\begin{align*}
+&H_0: p = 1/2 \\
+&H_1: p < 1/2
+\end{align*}
+where $H_0$ and $H_1$ signify our null and alternative hypotheses, respectively. 
+
+You test the hypothesis by performing an experiment: Flip the coin ten times and count the number of heads that occur. Suppose that the outcome of this experiment is that you observe two heads out of ten flips ($Y_{10} = 2$). Given your answer to part (a) above, which hypothesis do you believe is true, $H_0$ or $H_1$? Explain how you reached your conclusion. 
+
+* Question 3
+
+Worldwide, runners of competitive 10-kilometer races finish the race in an average $\mu = 57$ minutes, with a standard deviation of $\sigma = 9$ minutes. 
+
+\bigskip
+
+*a.* Suppose we take a random sample of $n$ runners and calculate their average race time 
+\[ \bar{X}_n = \dfrac{1}{n}\sum_{i=1}^n X_i, \] 
+where $X_i$ is the 10km time for runner $i$ in the sample. According to the law of large numbers, what can we say about the relationship between $\bar{X}_n$ and $\mu$?
+
+\bigskip
+
+*b.* What can we say about he relationship between $var(\bar{X}_n)$ and $\sigma$? 
+
+\bigskip
+
+*c.* According to the central limit theorem, what can we say about the distribution of $\bar{X}_n$?
+
+\bigskip
+
+*d.* Suppose the officials of the New York City 10km race are worried that their course is too difficult, and are considering a course change for next year. The reason for their concern is that they observed that the runners finished with an average time of 61 minutes, which is greater than the $\mu = 57$ minute worldwide average. However, the officials understand that the difference may have been caused by sampling error, and that the runners may have finished slower due to random factors unrelated to the race conditions. 
+
+The officials are therefore interested in performing the /hypothesis test/:
+\begin{align*}
+&H_0: \mu_{nyc} = 57 \\
+&H_1: \mu_{nyc} > 57
+\end{align*}
+where $\mu_{nyc}$ is the expected completion time of the New York race for a randomly selected runner. 
+
+Suppose $n=25$ runners participated in last year's New York City race, and that these runners are representative of all 10km runners in the world (this allows us to think of the New York City runners as a random sample of runners). By the central limit theorem, we know that the mean times for the New York City runners has the distribution
+\[ \bar{X} \sim N\left(\mu_{nyc}, \dfrac{\sigma}{\sqrt{n}}\right) \]
+If the true expected New York City time is $\mu_{nyc} = 57$, what is the probability that we would observe an $\bar{X}$ greater than or equal to 61 minutes? In other words, calculate $P(\bar{X} \geq 61)$ assuming that:
+\[ \bar{X} \sim N(57, 1.8) \]
+
+\bigskip
+
+*e.* Given your answer to part (d), which hypothesis do you think is more likely to be correct, $H_0$ or $H_1$?
+
+
+
+
+

@@ -1,0 +1,299 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries Economics 424}{\bfseries Final Exam}{\bfseries December 4, 2018}
+\runningheader{\bfseries Economics 424}{\bfseries Final Exam}{\bfseries December 4, 2018}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em]
+Write your name in the space provided below. \\[.5em] There are 10 multiple choice questions worth 3 points each and a section of long-answer question worth a total of 90 points. \\[.5em] You will have until 8:00PM to complete the exam, which translates to 1 point per minute. It is likely that you will run out of time, so budget accordingly. }}}
+\end{center}
+
+\vspace{\stretch{1}}
+
+\centering \makebox[.7\textwidth]{Name:\enspace\hrulefill}
+
+
+\vspace{\stretch{1}}
+
+\centering \makebox[.2\textwidth]{Score:\enspace\hrulefill /120}
+
+\newpage
+
+\vspace{\stretch{1}}
+\begin{center}
+  Critical Values of the $t$ Distribution \\
+  \includegraphics[scale=.55]{ttable.png}
+\end{center}
+\vspace{\stretch{1}}
+
+\newpage
+
+
+\fbox{\parbox{5.5in}{\centering \textbf{PART I: MULTIPLE CHOICE QUESTIONS} \\ Mark the circle that corresponds to the correct answer. There is only 1 correct answer per question. Each question is worth 3 points.}}
+
+\begin{questions}
+
+  \vspace{\stretch{1}}
+  
+  \question[3] You are a park manager with a team of employees who clean a city’s parks.  You collect data on the amount of trash collected by your employees based on the number of hours they work in a day.  Let $trash$ measure trash collected (in pounds) and hours measure labor  hours.   Which  of  the  following  models  would  allow  for diminishing  marginal returns to trash collection as a function of labor hours?
+  \begin{checkboxes}
+    \choice $trash = \beta_0 + \beta_1 hours + u$
+    \choice $hours = \beta_0 + \beta_1 trash + u$
+    \choice $trash = \beta_0 + \beta_1 hours + \beta_2 hours^2 + u$
+    \choice $hours = \beta_0 + \beta_1 trash + \beta_2 trash^2 + u$
+  \end{checkboxes}
+
+  \vspace{\stretch{1}}
+
+  \question[3] Which of the following expressions for the conditional variance of the regression error term $V(u|X)$ reflects heteroskedasticiy?
+  \begin{checkboxes}
+    \choice $V(u|X)=\sigma^2$
+    \choice $V(u|X)=7\sigma^2$
+    \choice $V(u|X) = 7\beta_1\sigma^2$
+    \choice $V(u|X) = 7X\sigma^2$
+  \end{checkboxes}
+  
+  \vspace{\stretch{1}}
+
+  \question[3] An art museum has three galleries, one for ancient, Renaissance, and impressionist art. The museum collects data on the number of visitors per day that pass through each of its galleries. Consider the following model:
+
+  \[ visitors = \beta_0 + \beta_1 Renaissance + \beta_2 impressionist + u \]
+  where $visitors$ is the count of people who pass through a gallery in a day, and all explanatory variables are dummies for the type of gallery. If you wanted to test whether the impressionist and Renaissance galleries have the same average number of visitors, what is the corresponding hypothesis test?
+  \begin{checkboxes}
+    \choice $H_0: \beta_1=\beta_2$
+    \choice $H_0: \beta_1=\beta_2=0$
+    \choice $H_0: \beta_1 = 0$
+    \choice $H_0: \beta_2 = 0$
+  \end{checkboxes}
+
+    \vspace{\stretch{1}}
+
+    \question[3] Continue with the model from the previous question. Let $D$ be a dummy variable that equals 1 if the museum offered a ticket discount on that day, 0 otherwise. Consider te augmented model:
+    \[visitors = \beta_0 + \beta_1 Renaissance + \beta_2 impressionist + \beta_3 Renaissance * D + \beta_4 impressionist * D + u\]
+    If you wanted to test whether discounted tickets increase visitors differently between the impressionist and Renaissance galleries, what is the corresponding hypothesis test?
+  \begin{checkboxes}
+    \choice $H_0: \beta_1 = \beta_2$
+    \choice $H_0: \beta_3=\beta_4$
+    \choice $H_0: \beta_1 + \beta_3 = \beta_2 + \beta_4$
+    \choice $H_0: \beta_3 + \beta_4 = 0$
+  \end{checkboxes}
+
+  \vspace{\stretch{1}}
+
+    \question[3] To explore the relationship between college grades and SAT scores,  you collect data on these variables among Oregon State University and University of Oregon students. Consider the model:
+\[ colGPA = \beta_0 + \beta_1 SAT+\beta_2OSU+u\]
+where $colGPA$ is college GPA, $SAT$ is SAT score, and $OSU$ is a dummy variable that equals 1 if the student is from Oregon State and 0 if the student is from University of Oregon.  What is the intercept term for OSU students?
+\begin{checkboxes}
+  \choice $\beta_0 + \beta_1$
+  \choice $\beta_0 + \beta_2$
+  \choice $\beta_0$
+  \choice $\beta_2$
+\end{checkboxes}
+
+    \vspace{\stretch{1}}
+
+\question[3] Continue  with  the  model  from  the previous question.   Suppose  you  change  the  outcome  variable  to $graduate$, which is a dummy variable that equals 1 if the student graduates, 0 otherwise, so that the model is now:
+\[ graduate = \beta_0 + \beta_1 SAT + \beta_2 OSU + u\]
+In this model, what is the interpretation of $\beta_1$?
+  \begin{checkboxes}
+    \choice $\beta_1$ is the elasticity of graduation with respect to SAT score
+    \choice $\beta_1$ is the marginal effect of SAT score for OSU students
+    \choice $\beta_1$ is the marginal effect of a 1-point increase in SAT score on the probability of graduating
+    \choice $\beta_1$ is the marginal effect of a 1-point increase in SAT score on the number of students who graduate
+  \end{checkboxes}
+
+      \vspace{\stretch{1}}
+
+  \question[3] Which of the following is \textit{not} a consequence of heteroskedasticiy when using the OLS estimator?
+  \begin{checkboxes}
+    \choice bias
+    \choice invalid statistical inference if standard errors are uncorrected
+    \choice OLS is no longer BLUE
+    \choice All of the above are consequences of heteroskedasticity
+  \end{checkboxes}
+
+
+  \vspace{\stretch{1}}
+
+  \question[3] Which of the following is an asymptotic property of OLS?
+  \begin{checkboxes}
+    \choice consistency
+    \choice BLUE
+    \choice homoskedasticity
+    \choice unbiasedness
+  \end{checkboxes}
+
+  \vspace{\stretch{1}}
+
+  \newpage
+
+          \question[3] Consider the model $Y = \beta_0 + \beta_1X_1 + \beta_2X_2 + u$. How would you test whether $\beta_1$ and $\beta_2$ are jointly statistically significantly different from 0?
+        \begin{checkboxes}
+          \choice You would run a t test on the sum $\beta_1 + \beta_2$.
+          \choice You would run a t test on the difference $\beta_1 − \beta_2$.
+          \choice You would run an F test on $\beta_1$ and $\beta_2$ jointly.
+          \choice You can't conduct this test.
+          \end{checkboxes}
+
+          \bigskip
+          \bigskip
+
+                \question[3] Suppose you regress $Y$ on $X_1$ and obtain an $R^2$ of $0.2$. Then you regress $Y$ on $X_1$ and $X_2$ and obtain an $R^2$ of $0.3$. What can you conclude about the statistical significance
+of $\beta_2$, the coefficient on $X_2$?
+    \begin{checkboxes}
+      \choice $\beta_2$ is statistically significantly different from zero at the 1\% level
+      \choice $\beta_2$ is not statistically significantly different from zero
+      \choice $\beta_2$ is statistically significantly different from zero at the 5\% level
+      \choice there is not enough information to answer this question
+    \end{checkboxes}
+
+         
+    \end{checkboxes}
+
+
+\end{questions}
+
+\pagebreak
+
+\fbox{\parbox{5.5in}{\centering \textbf{PART II: LONG ANSWER QUESTIONS} \\ Write the answer to each question in the space provided. }}
+
+\begin{questions}
+	
+
+  \question[20] You  are  an  analyst  for  a  retail  company.   Your  boss  asks  you  to determine if access to public transportation is associated with customer spending.  As a first step, you formulate the following model:
+  \[ \log(spend_i) = \beta_0 + \beta_1 \log(income_i) + \beta_2 hhsize_i + \beta_3 public_i + u_i\]
+  where $i$ indexes customers; $spend$ is customer spending at the nearest company store; $income$ is household income; $hhsize$ is household size; and $public$ is a dummy variable
+that  equals  1  if  the  customer  used  public  transportation  to  arrive  at  the  store,  0
+otherwise.
+        \begin{parts}
+          \part[10] Interpret $\beta_3$ in words.
+
+          \vspace{\stretch{1}}
+
+          \part[10] Consider this augmented version of the original model:
+          \[ \log(spend_i) = \beta_0 + \beta_1 \log(income_i) + \beta_2 hhsize_i + \beta_3 public_i + \beta_4 \log(income_i)*public_i + \beta_5 hhsize_i*public_i + u_i\]
+          In this model, what is the elasticity of customer spending with respect to household income for customers who do not use public transportation?  What is the
+elasticity of customer spending with respect to household income for customers
+who do use public transportation?  Explain how you arrived at your answers.
+
+\vspace{\stretch{2}}
+
+        \end{parts}
+        
+
+        \newpage
+
+
+
+          
+        \question[50] Consider the following model:
+        \[ colGPA = \beta_0 + \beta_1skipped + u\]
+        where $colGPA$ is undergraduate grade point average and
+$skipped$ is average number of classes skipped per week.  You collect data on these variables from a sample of undergraduates.  The following figure shows the scatterplot of the data, along with the OLS regression
+        line.
+
+        \includegraphics[.25\textwidth]{/home/mj/Downloads/fig1.png}
+
+        \begin{parts}
+          \part[10] Based on the figure, what assumption of the OLS regression model (if any) appears to be violated? Explain.
+
+          \newpage
+          \part[10] You want to estimate the model using OLS without any additional explanatory variables.  What modification (if any) would you make to your estimation
+procedure?  Why would you make this modification?  In other words, explain what
+might go wrong if you fail to make the modification you propose.
+\vspace{\stretch{1}}
+
+\newpage
+
+\part You augment the model to the following specification:
+\[ colGPA = \beta_0 + \beta_1 skipped + \beta_2 HSGPA + \beta_3 parcoll + u \]
+where $HSGPA$ is high school grade point average and $parcoll$ is the number of parents who graduated college.
+
+To  test  for  the  presence  of  heteroskedasticity  in  your  data,  you  obtain  the  regression  residuals $\hat{u}$,  square  them,  and  regress  these  squared  residuals  on  the
+explanatory variables from the model.  You then test the joint hypothesis that all the coefficients from this regression equal zero.  You obtain the following results:
+
+\includegraphics[width=.8\textwidth]{/home/mj/Downloads/fig2.png}
+
+\begin{subparts}
+  \subpart[10] Explain the idea behind this procedure. What is being tested for?
+
+
+  \newpage
+  
+  \subpart[10] Based on the results of this test, what do you conclude about the distribution of the errors in the model? (Use a 10\% significance level for any test you conduct). Explain how you arrived at your conclusion.
+
+  
+ \vspace{\stretch{1}}
+
+   \subpart[10] What limitations (if any) does this test have? Are there other tests that overcome these limitations?
+
+   \vspace{\stretch{1}}
+
+ \end{subparts}
+
+        \end{parts}
+  \newpage
+
+  \question[30] In the 1950s, the economist Simon Kunzets hypothesized that in capitalist economies income inequality will first increase as a society climbs out of poverty, level off at intermediate levels of wealth, and then decline as the economy reaches maturity. Recent research by economist Thomas Piketty challenges this view, by claiming that capitalist economies tend to increase inequality over time.
+  \begin{parts}
+    \part[10] An empirical test of Kuznets vs Piketty's views could take the form:
+    \[ inequality = \beta_0 + \beta_1 GDPpc + \beta_2 GDP pc^2 + u\]
+
+    where $inequality$ is a measure of income inequality, such as the Gini coefficient, with higher values denoting greater inequality, and $GDPpc$ is GDP per capita (thousands of dollars).
+
+    What signs for $\beta_1$ and $\beta_2$ does Kuznets's hypothesis predict? What signs for $\beta_1$ and $\beta_2$ does Piketty's hypothesis predict? Draw two graphs depecting each economist's view about the relationship between GDP per capita and inequality, with inequality on the vertical axis and GDP per capita on the horizontal axis.
+
+    \newpage
+
+    \part[10] Using a sample of countries, you estimate the model and find
+
+    \begin{tabular}{lllllll}
+      $\widehat{inequality}$ & $=$ & $0.10$ & $+$ & $0.02GDPpc$ & $-$ & $0.0005GDPpc^2$ \\
+      & & $(0.02)$& &$(0.01)$& &$(0.0011)$
+    \end{tabular}
+    where standard errors are reported in parentheses.  According to your estimates, is there a ``turning point'' at which the relationship between inequality and GDP per capita changes signs?  If so, at what level of GDP per capita is this turning point?
+
+    \vspace{\stretch{1}}
+
+    \part[10] Some researchers claim that the relationship between GDP per capita and inequality will be different in countries that are former colonies because colonialism was usually associated with extraction of a country’s resources to benefit elites. Define a new variable
+$colony$ that equals 1 if a country is a former colony and
+0  otherwise.   Propose  a  modification  to  the  model  in  part  (a)  that  allows  the
+relationship between GDP per capita and inequality to differ in former colonies.
+
+    \vspace{\stretch{1}}
+
+    \end{parts}
+          
+                   
+\end{questions}
+
+              \newpage
+
+\fbox{\parbox{5.5in}{\centering \textbf{EXTRA CREDIT} \\ Up to 10
+points available.}}
+
+\vspace{2em}
+
+\begin{questions}
+
+  \question In a famous 1994 paper, Alan Krueger and David Card estimated the effects of minimum wage on employment using a \textit{differeces in differences} design. They collected data from two states, New Jersey and Pennsylvania, before and after New Jersey increased their minimum wage (Pennsylvania did not change their minimum wage during this time).
+
+  Write down the model that you would estimate to test whether the minimum wage increase in New Jersey had an affect on employment and clearly define what each variable means. What is the hypothesis test you would perform?
+
+\end{questions}
+
+	
+
+\end{document}
