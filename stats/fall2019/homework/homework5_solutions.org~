@@ -1,0 +1,48 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 5
+#+date: Due in Class Wednesday, 11/20
+#+author: ECON 423
+
+* Instructions 
+Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+* Question 1
+Consider a random variable $X$ that has a Uniform distribution: $X\sim U(1,5)$. The p.d.f. of $X$ is therefore:
+
+\[  f(x) = \begin{cases} \dfrac{1}{4} &\text{ if $1\leq x\leq 5$} \\[.2em] 0 &\text{ otherwise} \end{cases} \]
+
+a. Sketch the p.d.f. of $X$.
+
+b. Find $P(2 \leq X \leq 4)$.
+
+c. Find $P(X \leq 4 | X \geq 3)$.
+
+* Question 2
+Suppose $Y$ follows a standard normal distribution, $Y\sim N(0,1)$. Use the standard normal table to obtain each of the following:
+
+a. $P(-1.28 \leq Y \leq 1.28)$.
+
+b. $P(-1.64 \leq Y \leq 1.64)$.
+
+c. $P(Y \leq -1.98 \cup 1.98 \leq Y)$.
+
+d. $P(Y \leq -2.33 \cup 2.33 \leq Y)$.
+
+* Question 3
+As reported in Runner's World Magazine, the times of the finishers of the New York City 10km run are Normally distributed with mean 61 minutes and standard deviation 9 minutes.
+
+a. Determine the percentage of finishers with times between 50 and 70 minutes.
+
+b. Determine the percentage of finishers with times less than 75 minutes.
+
+c. Obtain and interpret the 40th percentile for the finishing times.
+
+* Question 4
+The weight of adult green sea urchins is Normally distributed with mean 52.0g and standard deviation 17.2g. 
+
+a. Find the probability that a randomly selected green sea urchin weights between 5g and 60g.
+
+b. Find the probability that a randomly selected green sea urchin weighs above 40g. 
+
+c. Determine and interpret the 90th percentile for the weights.

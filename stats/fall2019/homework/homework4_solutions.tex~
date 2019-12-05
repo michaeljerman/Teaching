@@ -1,0 +1,59 @@
+% Created 2019-12-03 Tue 11:29
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{fixltx2e}
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{float}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{marvosym}
+\usepackage{wasysym}
+\usepackage{amssymb}
+\usepackage{hyperref}
+\tolerance=1000
+\usepackage{fullpage}
+\usepackage{fullpage}
+\author{ECON 423}
+\date{Solutions}
+\title{Homework 4}
+\hypersetup{
+  pdfkeywords={},
+  pdfsubject={},
+  pdfcreator={Emacs 25.2.2 (Org mode 8.2.10)}}
+\begin{document}
+
+\maketitle
+
+\section*{Instructions}
+\label{sec-1}
+Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+\section*{Question 1}
+\label{sec-2}
+\texttt{
+./img/4\_q1.png}
+
+\section*{Question 2}
+\label{sec-3}
+
+\includegraphics[width=.9\linewidth]{./img/4_q2a.png}
+
+\includegraphics[width=.9\linewidth]{./img/4_q2b.png}
+
+\includegraphics[width=.9\linewidth]{./img/4_q2c.png}
+
+\section*{Question 3}
+\label{sec-4}
+
+\includegraphics[width=.9\linewidth]{./img/4_q4a.png}
+
+\includegraphics[width=.9\linewidth]{./img/4_q4b.png}
+
+\includegraphics[width=.9\linewidth]{./img/4_q4c.png}
+% Emacs 25.2.2 (Org mode 8.2.10)
+\end{document}

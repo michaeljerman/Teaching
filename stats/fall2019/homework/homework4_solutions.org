@@ -1,0 +1,28 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Homework 4
+#+date: Solutions
+#+author: ECON 423
+
+* Instructions 
+Answer each of the following questions. You may work together with your classmates, but each person must submit their own assignment. Your grade will depend primarily on effort and completion.
+
+* Question 1
+[[./img/4_q1.png]]
+
+* Question 2
+
+[[./img/4_q2a.png]]
+
+[[./img/4_q2b.png]]
+
+[[./img/4_q2c.png]]
+
+* Question 3
+
+[[./img/4_q4a.png]]
+
+[[./img/4_q4b.png]]
+
+[[./img/4_q4c.png]]
+
