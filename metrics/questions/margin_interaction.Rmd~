@@ -1,0 +1,20 @@
+Question
+========
+Consider the following regression:
+
+$$Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + \beta_3X_1 X_2 + u$$
+
+What is the marginal effect of $X_1$ on $Y$, holding $X_2$ fixed?
+
+Answerlist
+----------
+* $\beta_1$
+* $\beta_1 + 2\beta_2$
+* $\beta_1 + \beta_3$
+* $\beta_1 + \beta_3 X_2$
+
+Meta-information
+================
+exname: Marginal
+extype: schoice
+exsolution: 0001

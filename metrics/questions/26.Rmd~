@@ -1,0 +1,24 @@
+Question
+========
+
+Consider the following regression:
+
+$$tickets = \beta_0 + \beta_1 sales + \beta_2 pop + \beta_3 rock + u$$
+
+where $tickets$ is number of concert tickets sold by a musical artist, $sales$ is number
+of albums sold by that artist, and $pop$ and $rock$ are dummy variables for whether the
+artist makes pop or rock music. Hip-hop is the omitted category. What is the average
+number of ticket sales for a rock artist with zero album sales?
+
+Answerlist
+----------
+* $\beta_0$
+* $\beta_0 + \beta_1$
+* $\beta_0 + \beta_2$
+* $\beta_0 + \beta_3$
+
+Meta-information
+================
+exname: Dummy
+extype: schoice
+exsolution: 0001

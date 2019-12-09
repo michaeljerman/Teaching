@@ -1,0 +1,28 @@
+Question
+========
+
+Suppose you are interested in estimating the effects of a the minimum wage increase in New Jersey in 1993. You observe employment levels at restaurants in New Jersey before and after the wage increase, and you also observe employment levels in Pennsylvania (which did not increase their minimum wage) before and after the wage increase. You estimate the equation
+
+$$emp = \beta_0 + \beta_1 D_{NJ} + \beta_2 D_{post} + \beta_3 D_{NJ} D_{post} + u$$
+
+where $D_{NJ}$ is a dummy variable equal to 1 if a restaurant is in New Jersey, and $D_{post}$ is a dummy variable equal to 1 if the observation is made after the minimum wage has increased.
+
+What is the difference-in-differences estimate of the causal effect of the minimum wage increase on employment?
+
+
+Answerlist
+----------
+* $\beta_0$
+* $\beta_1$
+* $\beta_2$
+* $\beta_3$
+* $\beta_0 + \beta_1$
+* $\beta_0 + \beta_2$
+* $\beta_0 + \beta_1 + \beta_2$
+* $\beta_0 + \beta_1 + \beta_2 + \beta_3$
+
+Meta-information
+================
+extype: schoice
+exsolution: 00010000
+exshuffle: 4

@@ -1,0 +1,24 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+latex_class_options: [10pt]
+#+title: Final Exam Answer Question
+#+date: Due in Class Monday, 12/9
+#+author: ECON 311
+
+* Instructions 
+The following question will appear on the final exam on Monday, December 9. If you choose, you can complete this question and turn it in separately before the exam on Monday. If you choose not to complete the question before the exam, you will have to complete this question during the exam period in class. This problem will be 40% of your final exam score. 
+
+* Question
+
+In class we discussed the consumer's optimal choice problem in terms of maximizing utility given a level of income. Alternatively we can think of consumers as \textit{minimizing} their total expenditure in order to achieve some level of utility $u$. This is called the \textit{expenditure minimization problem}. 
+
+        Suppose the consumer has utility
+
+        \[ u(x_1, x_2) = 3x_1^{1/2}x_2^{1/2} \]
+        and faces prices $p_1 = 1$, and $p_2 = 2$. The consumer is trying to consume quantities $x_1$ and $x_2$ such that they are on the indifference curve that corresponds to a utility $u=20$.
+    
+*a.* Find the consumer's expenditure minimizing quantities of $x_1$ and $x_2$.
+                
+*b.* How much will it cost to consume the optimal quantities from part (a) given that the consumer is minimizing expenditure?
+                
+*c.* Now suppose the price of good 1 decreases to $p_1=2$. If the agent is minimizing expenditures, how much of good 1 would the agent be willing to give up in exchange for 1 unit of the second good?

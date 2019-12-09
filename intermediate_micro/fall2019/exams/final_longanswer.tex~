@@ -1,0 +1,51 @@
+% Created 2019-12-05 Thu 13:47
+% Intended LaTeX compiler: pdflatex
+\documentclass[10pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\author{ECON 311}
+\date{Due in Class Wednesday, 11/20}
+\title{Final Exam Answer Question}
+\hypersetup{
+ pdfauthor={ECON 311},
+ pdftitle={Final Exam Answer Question},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.3 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+
+\section*{Instructions}
+\label{sec:org5793d91}
+The following question will appear on the midterm exam on Wednesday, November 22. If you choose, you can complete this question and turn it in separately before the exam on Wednesday. If you choose not to complete the question before the exam, you will have to complete this question during the exam period in class.
+
+\section*{Question}
+\label{sec:org3a724ad}
+
+In class we discussed the consumer's optimal choice problem in terms of maximizing utility given a level of income. Alternatively we can think of consumers as \textit{minimizing} their total expenditure in order to achieve some level of utility \(u\). This is called the \textit{expenditure minimization problem}. 
+
+Suppose the consumer has utility
+
+\[ u(x_1, x_2) = 3x_1^{1/2}x_2^{1/2} \]
+and faces prices \(p_1 = 1\), and \(p_2 = 2\). The consumer is trying to consume quantities \(x_1\) and \(x_2\) such that they are on the indifference curve that corresponds to a utility \(u=20\).
+
+\textbf{a.} Find the consumer's expenditure minimizing quantities of \(x_1\) and \(x_2\).
+
+\textbf{b.} How much will it cost to consume the optimal quantities from part (a) given that the consumer is minimizing expenditure?
+
+\textbf{c.} Now suppose the price of good 1 decreases to \(p_1=2\). If the agent is minimizing expenditures, how much of good 1 would the agent be willing to give up in exchange for 1 unit of the second good?
+\end{document}

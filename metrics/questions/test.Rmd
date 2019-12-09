@@ -1,0 +1,24 @@
+Question
+========
+If OLS is used to estimate a regression in the presence of heteroskedasticity, which of
+the following will be the likely consequences?
+
+\begin{enumerate}
+\item[(i)] Coefficient estimates may be misleading
+\item[(ii)] Hypothesis tests could reach the wrong conclusions
+\item[(iii)] Predictions made from the model could be biased
+\item[(iv)] Standard errors may inappropriate
+\end{enumerate}
+
+Answerlist
+----------
+* i and iii only
+* ii and iv only
+* i, ii, and iii only
+* i, ii, iii, and iv
+
+Meta-information
+================
+exname: Heteroscedasticiy
+extype: schoice
+exsolution: 0100

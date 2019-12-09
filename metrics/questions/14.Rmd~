@@ -1,0 +1,24 @@
+Question
+========
+
+Researchers in many fields, such as transportation and energy, are interested in the determinants of household vehicle use. Consider the following model to explain the amount of automobile travel of a household: 
+
+$$miles = \beta_0 + \beta_1 dist + \beta_2 income + \beta_3 kids + \beta_4income\cdot kids + u$$
+
+where $miles$ is monthly amount of miles traveled by the household in an automobile; $dist$ is distance (in miles) to the head of household’s place of employment; $income$ is monthly household income; $kids$ is number of children in the household; $income\cdot kids$ is the interaction of these variables; and $u$ is the error term. 
+
+What is the purpose of including the interaction term $income\cdot kids$ in the regression?
+
+Answerlist
+----------
+* The interaction allows the association between income and miles to depend on the number of children in the household and allows the association between kids and miles to depend on household income
+* There are likely diminishing marginal miles driven for each additional child
+* There are likely diminishing marginal miles driven for each additional dollar of income
+* The interaction accounts for heteroscedasticity in miles driven
+* The interaction accounts for heteroscedasticity in number of children
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

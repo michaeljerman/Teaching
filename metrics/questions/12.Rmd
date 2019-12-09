@@ -1,0 +1,23 @@
+Question
+========
+
+Suppose you are interested in estimating the effects of a the minimum wage increase in New Jersey in 1993. You observe employment levels at restaurants in New Jersey before and after the wage increase, and you also observe employment levels in Pennsylvania (which did not increase their minimum wage) before and after the wage increase. You estimate the equation
+
+$$emp = \beta_0 + \beta_1 D_{NJ} + \beta_2 D_{post} + \beta_3 D_{NJ} D_{post} + u$$
+
+where $D_{NJ}$ is a dummy variable equal to 1 if a restaurant is in New Jersey, and $D_{post}$ is a dummy variable equal to 1 if the observation is made after the minimum wage has increased.
+
+What is the *identification assumption* needed for the difference-in-difference estimator to be an accurate estimate of the causal effect of minimum wage increases on employment?
+
+
+Answerlist
+----------
+* The change in employment observed in Pennsylvania before and after the minimum wage law went into effect is the same change in employment that would have happened in New Jersey had New Jersey not implemented the minimum wage
+* Employment in New Jersey would have stayed the same if they had not increased their minimum wage
+* The errors are homoscedastic
+* The change in employment observed in Pennsylvania before and after the minimum wage law went into effect was caused only by the minimum wage law and nothing else (all else is held equal)
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000

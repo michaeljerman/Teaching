@@ -1,0 +1,21 @@
+Question
+========
+
+Consider the following regression:
+
+$$grad = \alpha + \beta GPA + u$$
+
+where $grad$ is a dummy variable equal to 1 if a student graduates college and 0 otherwise, and $GPA$ is the student’s college GPA on a 0-4 scale. In other words, the regression is a linear probability model. Suppose you estimate the regression and obtain $\hat{\beta} = 0.17}. What is the proper interpretation of $\hat{\beta} = 0.17$ in this regression?
+
+Answerlist
+----------
+* A one point increase in GPA is associated with 17 more college graduates.
+* A one point increase in GPA is associated with a 17 percent increase in the probability that a student graduates college.
+* A one percent increase in GPA is associated with a 17 percent increase in the probability that a student graduates college.
+* A one point increase in GPA is associated with a 17 percentage-point increase in the probability that a student graduates college.
+
+Meta-information
+================
+exname: marginal2
+extype: schoice
+exsolution: 0001

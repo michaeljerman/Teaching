@@ -1,0 +1,22 @@
+Question
+========
+
+Consider the following regression model:
+
+$$Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + \beta_3X_3 + u$$
+
+You are concerned about the possibility of heteroskedasticity in the regression errors $u$ and want to test for its presence using the Breusch-Pagan test. What equation would estimate?
+
+Answerlist
+----------
+
+* $\hat{u}^2 = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+* $\hat{u} = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+* $u^2 = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+* $u = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
