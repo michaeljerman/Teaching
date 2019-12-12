@@ -1,0 +1,39 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+
+Let $X$ be the random variable associated with a runner's time in the race. From the question, we know
+
+$$X \sim N(61, 9)$$
+
+For part (a), we are interested in finding $P(50 \leq X \leq 70)$. Graphically, we want to know the area of the shaded region:
+
+[[./x.png]]
+
+Using algebra, we have:
+
+\begin{align*}
+P(50 \leq X \leq 70) &= P(50 - \mu \leq X - \mu \leq 70 - \mu) \\
+&= P\left(\frac{50 - \mu}{\sigma} \leq \frac{X - \mu}{\sigma} \leq \frac{70 - \mu}{\sigma}\right) \\
+&= P\left(\frac{50 - 61}{9} \leq Z \leq \frac{70 - 61}{9}\right) \\
+&= P\left(-1.22 \leq Z \leq 1\right) 
+\end{align*}
+
+Where $Z \sim N(0,1)$. Graphically:
+
+[[./z.png]]
+
+(The red regions in the previous two pictures have the same area). From the standard normal table, we can calculate the area of these regions:
+
+[[./z_1.png]]
+
+[[./z_n122.png]]
+
+The green region minus the blue region gives us the red region. From the table:
+
+$$P(Z \leq 1) = 0.841$$
+
+$$P(Z \leq -1.22) = 0.111$$
+
+So:
+
+$$P(-1.22 \leq Z \leq 1) = P(50 \leq X \leq 70) = 0.841 - 0.111 = 0.731$$

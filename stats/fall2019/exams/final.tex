@@ -18,17 +18,17 @@
 
 \begin{center}
 \fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em]
-Write your name in the space provided below and on the Scantron sheet (you do not need to enter your ID number or section number on the Scantron). \\[.5em] There are 35 multiple choice questions worth 2 points each. There is only one correct answer per question. Answers to the questions should be answered on the Scantron form. \\[.5em] You will have until 11:50AM to complete the exam. It is likely that you will run out of time, so budget accordingly. }}}
+Write your name on the Scantron sheet (you do not need to enter your ID number or section number on the Scantron). \\[.5em] There are 30 multiple choice questions. There is only one correct answer per question. Answers to the questions should be answered on the Scantron form. \\[.5em] You will have until 7:50PM to complete the exam. It is likely that you will run out of time, so budget accordingly. }}}
 \end{center}
 
 \vspace{\stretch{1}}
 
-\centering \makebox[.7\textwidth]{Name:\enspace\hrulefill}
+%% \centering \makebox[.7\textwidth]{Name:\enspace\hrulefill}
 
 
 \vspace{\stretch{1}}
 
-\centering \makebox[.2\textwidth]{Score:\enspace\hrulefill }
+%% \centering \makebox[.2\textwidth]{Score:\enspace\hrulefill }
 
 \newpage
 
@@ -57,7 +57,7 @@ Write your name in the space provided below and on the Scantron sheet (you do no
 
 \begin{align*}
   E(X) &= \sum_{\text{all x}} x f(x) \\[.2em]
-  Var(X) &= \sum_{\text{all x}} \left(x - E(X)\righ)^2 f(x) 
+  Var(X) &= \sum_{\text{all x}} \left(x - E(X)\right)^2 f(x) 
 \end{align*}
 \[ \text{$X$ and $Y$ are independent if and only if $f(x,y) = f(x)f(y)$ for all $x$ and $y$}\]
 
@@ -84,37 +84,11 @@ Write your name in the space provided below and on the Scantron sheet (you do no
 \includepdf[page={2}]{normal.pdf}
 
 
-
-
-\flushleft \textbf{Use the following information to answer questions 1--5:} \\
-The Bureau of Labor Statistics (BLS) estimated that 33\% of adults in the United States have a college degree. This number was computed by surveying 60,000 adults and recording their highest level of education.
-
 \begin{questions}
 
-
-
-  \question[2] Suppose the BLS recorded ``\textit{less than a college degree}'' or ``\textit{college degree or higher}'' for each person it talked to. The resulting data are:
-  \begin{choices}
-    \choice Quantitative
-    \choice Qualitative
-  \end{choices}
-
-  \vspace{\stretch{1}}
-
-  \question[2] Now suppose the BLS defined an indicator variable $X$ such that
-  \[ x_i = \begin{cases} 1 \text{ if person $i$ has a college degree or greater} \\ 0 \text{ if person $i$ has less than a college degree} \end{cases} \]
-
-  The resulting data are:
-  
-  \begin{choices}
-    \choice Continuous
-    \choice Discrete
-  \end{choices}
-
   \vspace{\stretch{1}}
   
-  \question[2] True or false: The population of interest is the 60,000 people who were surveyed.
-  
+  \question[1] Suppose we are interested in the average annual income of people living in the United States. True or false: If we estimate this parameter using a sample of students in ECON 423, my estimate will suffer from non-sampling error.
   \begin{choices}
     \choice True
     \choice False
@@ -122,8 +96,20 @@ The Bureau of Labor Statistics (BLS) estimated that 33\% of adults in the United
 
   \vspace{\stretch{1}}
 
-  \question[2] True or false: 33\% is a parameter.
-  
+  \question[1] You conduct a hypothesis test and fail to reject the null hypothesis, even though the null is actually true. This is an example of:
+  \begin{choices}
+    \choice Type I error
+    \choice Type II error
+  \end{choices}
+
+  \vspace{\stretch{1}}
+
+  \question[1] Suppose $\tilde{X}$ is an estimator of $\mu_x$ with the properties:
+  \begin{align*}
+    E\left[ \tilde{X} \right] &= \mu_x \\
+    Var\left[ \tilde{X} \right] &= 2\sigma^2_X
+  \end{align*}
+  True of false: $\tilde{X}$ is an unbiased estimate of $\mu_x$.
   \begin{choices}
     \choice True
     \choice False
@@ -131,450 +117,871 @@ The Bureau of Labor Statistics (BLS) estimated that 33\% of adults in the United
 
   \vspace{\stretch{1}}
 
-  \question[2] What is the interpretation of the population mean $\mu_x$?
-  
+  \question[1] Suppose $\tilde{X}$ is an estimator of $\mu_x$ with the properties:
+  \begin{align*}
+    E\left[ \tilde{X} \right] &= \mu_x \\
+    Var\left[ \tilde{X} \right] &= 2\sigma^2_X
+  \end{align*}
+  True of false: $\tilde{X}$ is a consistent estimate of $\mu_x$.
   \begin{choices}
-    \choice The percentage of adults in the sample with a college degree
-    \choice The percentage of adults in the sample without a college degree
-    \choice The percentage of adults in the United States with a college degree
-    \choice The percentage of adults in the United States without a college degree
-    \choice The mean educational attainment (in years) of the sampled adults
+    \choice True
+    \choice False
   \end{choices}
 
   \vspace{\stretch{1}}
 
-\end{questions}
-
-\newpage
-
-\flushleft \textbf{Use the following information to answer questions 6--10:} \\
-$X$ is a discrete random variable with probability distribution function:
-
-\begin{tabular}{|c|c|c|c|}
-  \hline
-  $x$ & 0 & 1 & 2 \\
-  \hline
-  $f(x)$ & 0.75 & 0.20 & 0.05 \\
-  \hline
-\end{tabular}
-
-\begin{questions}
-
-  \setcounter{question}{5}
-  
-  \question[2] Find $P(X \geq 1)$
-  
+  \question[1] True of false: A consistent, unbiased estimator is more efficient if it has a higher variance.
   \begin{choices}
-    \choice 0.20
-    \choice 0.95
-    \choice 0.05
-    \choice 0.25
-    \choice 0.1
+    \choice True
+    \choice False
   \end{choices}
 
   \vspace{\stretch{1}}
 
-    \question[2] Find $P(X = 1 | X \geq 1)$
-  
+  \vspace{\stretch{1}}
+
+  \question[1] If $X$ has an unknown distribution, we know that the sample mean $\bar{X}$ has a Normal distribution because of the:
   \begin{choices}
-    \choice 0.25
-    \choice 0.05
-    \choice 1
-    \choice 0.20
-    \choice 0.1
+    \choice Law of large numbers
+    \choice Consistency of $\bar{X}$
+    \choice Central limit theorem
+    \choice Gauss-Markov theorem
   \end{choices}
 
   \vspace{\stretch{1}}
 
-  \question[2] Find $P(X = 2 | (X=0 \text{ or } X = 2) )
+  \newpage
+
+  \vspace{\stretch{1}}
   
+  \question[1] Suppose $X \sim U(1,5)$. What is the pdf of $X$?
   \begin{choices}
-    \choice 0.06
-    \choice 0.75
-    \choice 0.16
-    \choice 0.20
-    \choice 0.1
+    \choice $f(x) = \begin{cases} \frac{1}{4} &\text{ if } 1\leq x\leq 5 \\ 0 &\text{ otherwise}\end{cases}$
+    \choice $f(x) = \begin{cases} \frac{1}{5} &\text{ if } 0\leq x\leq 5 \\ 0 &\text{ otherwise}\end{cases}$
+    \choice $f(x) = \frac{1}{4} \text{ for all } x$
+    \choice $X\sim N(1, 5)$
   \end{choices}
 
   \vspace{\stretch{1}}
 
-  \question[2] Find $E(X)$
-  
+  \question[1] Suppose $X \sim U(1,5)$. What is $P(X < 2)$?
   \begin{choices}
-    \choice 1
-    \choice 0.20
-    \choice 0.30
-    \choice 1.5
-    \choice 0.1
+    \choice $\frac{1}{4}$
+    \choice $\frac{1}{2}$
+    \choice $\frac{3}{4}$
+    \choice $\frac{4}{5}$
   \end{choices}
 
   \vspace{\stretch{1}}
 
-  \question[2] Find $Var(X)$
-  
+  \question[1] Suppose $X \sim U(1,5)$. What is $P(X \leq 2)$?
   \begin{choices}
-    \choice 0.31
-    \choice 0.56
-    \choice 0.05
-    \choice 0
-    \choice 0.1
+    \choice $\frac{1}{4}$
+    \choice $\frac{1}{2}$
+    \choice $\frac{3}{4}$
+    \choice $\frac{4}{5}$
   \end{choices}
 
   \vspace{\stretch{1}}
 
-  \end{questions}
-\newpage
-
-\flushleft \textbf{Use the following information to answer questions 11--20:} \\
-The data in the table below were obtained for a sample of 5 households. The variables $x$ and $y$ denote the number of siblings that a person has, and the number of children that a person has, respectively. For example, the first person ($i=1$) has 3 siblings and 2 children.
-
-\begin{tabular}{|c|c|c|}
-  \hline
-  Observation & $x=$ siblings & $y=$ children \\
-  \hline
-  $i=1$ & 3 & 2 \\
-  \hline
-  $i=2$ & 5 & 3 \\
-  \hline
-  $i=3$ & 1 & 1 \\
-  \hline
-  $i=4$ & 4 & 2 \\
-  \hline
-  $i=5$ & 2 & 2 \\  
-  \hline
-\end{tabular}
-
-\begin{questions}
-
-  \setcounter{question}{10}
-
-  \question[2] What is the number of observations?
-  
+  \question[1] Consider drawing a random sample of size $n=100$ from a random variable $X$, where $E[X] = \mu_x = 3$ and the standard deviation of $X$ is $\sigma_X = 10$. What is the probability that $\bar{X}$ computed from your sample is less than 4?
   \begin{choices}
-    \choice 1
-    \choice 2
-    \choice 3
-    \choice 4
-    \choice 5
-  \end{choices}
-
-  \vspace{\stretch{1}}
-  
-  \question[2] Compute the mean of $x$
-  
-  \begin{choices}
-    \choice 1
-    \choice 1.5
-    \choice 3
-    \choice 3.5
-    \choice 5.2
+    \choice $0.5398$
+    \choice $0.8413$
+    \choice $0.9772$
+    \choice $1$
   \end{choices}
 
   \vspace{\stretch{1}}
 
-  \question[2] Compute the median of $x$
-  
+  \question[1] Consider drawing a random sample of (unknown) size $n$ from a random variable $X$, where $E[X] = \mu_x = 12$ and the standard deviation of $X$ is unknown. Which of the following \textit{cannot} be the probability that $\bar{X}$ is greater than 13?
   \begin{choices}
-    \choice 1
-    \choice 2
-    \choice 3
-    \choice 4
-    \choice 5
+    \choice $0.5398$
+    \choice $0.3252$
+    \choice $0.0012$
+    \choice $0.4999$
   \end{choices}
 
-  \vspace{\stretch{1}}
-
-  \question[2] Compute the sample variance of $x$
-  
-  \begin{choices}
-    \choice 1.0
-    \choice 2.5
-    \choice 3.3
-    \choice 4.6
-    \choice 5.0
-  \end{choices}
-
-  \vspace{\stretch{1}}
-
-  \question[2] Suppose $z_i = x_i + 3$ for $i = 1,2,3,4,5$. Find the sample variance of $z$
-  
-  \begin{choices}
-    \choice 1.0
-    \choice 2.5
-    \choice 3.3
-    \choice 4.6
-    \choice 5.0
-  \end{choices}
-  
   \vspace{\stretch{1}}
 
   \newpage
   
+  \question[1] Consider the following estimator of the sample mean:
 
-  \question[2] Compute the sample standard deviation of $y$
-  
+  \[ \tilde{X} = \frac{1}{n-1} \sum_{i=1}^n X_i \]
+
+  Calculate $E(\tilde{X})$.
   \begin{choices}
-    \choice 0.10
-    \choice 0.43
-    \choice 0.50
-    \choice 0.71
-    \choice 1.23
+    \choice $\frac{n}{n-1} \mu_x$
+    \choice $\frac{1}{n-1} \mu_x$
+    \choice $\frac{1}{n} \mu_x$
+    \choice $\mu_x$
   \end{choices}
 
   \vspace{\stretch{1}}
 
-  \question[2] Compute the sample covariance between $x$ and $y$
-  
+  \question[1] Consider the following estimator of the sample mean:
+
+  \[ \tilde{X} = \frac{1}{n-1} \sum_{i=1}^n X_i \]
+
+  True or false: $\tilde{X}$ is an unbiased estimate of $\mu_x$
   \begin{choices}
-    \choice 1
-    \choice 2
-    \choice 3
-    \choice 4
-    \choice 5
+    \choice True
+    \choice False
+   \end{choices}
+  
+  \vspace{\stretch{1}}
+  
+\end{questions}
+
+\hrule
+
+  \vspace{\stretch{1}}
+
+  \flushleft \textbf{Use the following information to answer questions 14--21:} \\
+
+  Suppose the discrete random variables $X$ and $Y$ have the following bivariate distribution:
+  \begin{tabular}{|c|c|c|}
+    \hline
+    $f(x,y)$ & $X=1$ & $X=2$ \\
+    \hline
+    $Y=0$ & 0.20 & 0.60 \\
+    \hline
+    $Y=1$ & 0.20 & 0 \\
+    \hline
+  \end{tabular}
+  
+  \vspace{\stretch{1}}
+
+  \begin{questions}
+
+    \setcounter{question}{13}
+    
+\question[1] Calculate $P(X=1 \cap Y=1)$
+  \begin{choices}
+    \choice $0.20$
+    \choice $0.60$
+    \choice $0.40$
+    \choice $0$
+  \end{choices}
+
+  \vspace{\stretch{1}}
+
+\question[1] Calculate $P(X=2)$
+  \begin{choices}
+    \choice $0.20$
+    \choice $0.60$
+    \choice $0.40$
+    \choice $0$
+  \end{choices}
+
+  \vspace{\stretch{1}}
+
+\question[1] Calculate the marginal distribution of $Y$.
+  \begin{choices}
+    \choice \begin{tabular}{|c|c|c|} \hline $Y$ & $Y=0$ & $Y=1$ \\ \hline $f(y)$ & 0.20 & 0.20 \\ \hline \end{tabular}
+    \choice \begin{tabular}{|c|c|c|} \hline $Y$ & $Y=0$ & $Y=1$ \\ \hline $f(y)$ & 0.50 & 0.50 \\ \hline \end{tabular}
+    \choice \begin{tabular}{|c|c|c|} \hline $Y$ & $Y=0$ & $Y=1$ \\ \hline $f(y)$ & 0.80 & 0.20 \\ \hline \end{tabular}
+    \choice \begin{tabular}{|c|c|c|} \hline $Y$ & $Y=0$ & $Y=1$ \\ \hline $f(y)$ & 0.60 & 0.40 \\ \hline \end{tabular}
   \end{choices}
 
   \vspace{\stretch{1}}
 
 
-  \question[2] Compute the sample correlation between $x$ and $y$
-  
+  \question[1] Calculate $E(Y|X=1)$
   \begin{choices}
-    \choice 0.12
-    \choice 0.31
-    \choice 0.42
-    \choice 0.69
-    \choice 0.89
+    \choice $0.20$
+    \choice $0.50$
+    \choice $0.80$
+    \choice $0.4$
   \end{choices}
 
   \vspace{\stretch{1}}
 
-  \question[2] Suppose you decided to treat these data as a population rather than a sample. For which of the following statistics would your answer change?
-  
+  \question[1] Calculate $Var(Y|X=1)$
   \begin{choices}
-    \choice Mean and variance
-    \choice Variance and standard deviation
-    \choice Covariance, variance, and standard deviation
-    \choice Mean, covariance, variance, and standard deviation
+    \choice $0.40$
+    \choice $0.25$
+    \choice $0.16$
+    \choice $0.24$
   \end{choices}
 
   \vspace{\stretch{1}}
 
-  \question[2] How would you describe the relationship between number of siblings and children, in words?
-  
+  \question[1] What is the covariance of $X$ and $Y$?
   \begin{choices}
-    \choice People with more siblings tend to have more children
-    \choice People with fewer siblings tend to have more children
-    \choice None of the above
+    \choice $-0.12$
+    \choice $0.24$
+    \choice $0.20$
+    \choice $0.014$
   \end{choices}
-  
+
   \vspace{\stretch{1}}
+  
+
+  \question[1] True or false: $X$ and $Y$ are independent.
+  \begin{choices}
+    \choice True
+    \choice False
+  \end{choices}
+
+  \vspace{\stretch{1}}
+  
+  \question[1] How did you know the answer to the previous question?
+  \begin{choices}
+    \choice $P(X=2)P(Y=1) \neq P(X=2 \cap Y=1)$
+    \choice $Cov(X,Y) \neq 0$
+    \choice $E(Y|X=1) \neq E(Y)$
+    \choice All of the above
+  \end{choices}
+
+  \vspace{\stretch{1}}
+  
 
   \end{questions}
+
 \newpage
 
-\flushleft \textbf{Use the following information to answer questions 21--25:} \\
-A lottery game has balls numbered 1 through 10 (note that there are 5 even-numbered balls and five odd-numbered balls). One ball is randomly drawn.  
+  \flushleft \textbf{Use the following information to answer questions 22--24:} \\  
 
-\begin{questions}
-  \setcounter{question}{20}
+  Suppose $X$ has the following distribution:
+
+  \begin{tabular}{|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $X$ & $X=0$ & $X=3$ \\[.2em] \hline \rule{0pt}{1.2\normalbaselineskip} $f(x)$ & $\frac{2}{3}$ & $\frac{1}{3}$ \\[.2em] \hline \end{tabular}
+
+  \smallskip
   
-  \question[2] What is the probability of the event that the ball shows an even number or the number 5?
+  A random sample of size $n=2$ is drawn from the above distribution.
   
+  \begin{questions}
+
+    \setcounter{question}{21}
+
+  \vspace{\stretch{1}}
+  
+  \question[1] What is the sampling distribution of $\bar{X}$?
   \begin{choices}
-    \choice $5/100$
-    \choice $5/10$
-    \choice $6/10$
-    \choice $1/10$
-    \choice $1$
+    \choice \begin{tabular}{|c|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $\bar{X}$ & $\bar{X}=0$ & $\bar{X} = 3$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(\bar{X})$ & $\frac{4}{9}$ & $\frac{5}{9}$ \\ \hline \end{tabular}
+    \choice \begin{tabular}{|c|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $\bar{X}$ & $\bar{X}=0$ & $\bar{X} = 3$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(\bar{X})$ & $\frac{1}{2}$ & $\frac{1}{2}$ \\ \hline \end{tabular}
+    \choice \begin{tabular}{|c|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $\bar{X}$ & $\bar{X}=0$ & $\bar{X}=\frac{3}{2}$ & $\bar{X} = 3$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(\bar{X})$ & $\frac{4}{9}$ & $\frac{4}{9}$ & $\frac{1}{9}$ \\ \hline \end{tabular}    
+    \choice \begin{tabular}{|c|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $\bar{X}$ & $\bar{X}=0$ & $\bar{X}=\frac{3}{2}$ & $\bar{X} = 3$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(\bar{X})$ & $\frac{1}{9}$ & $\frac{1}{9}$ & $\frac{7}{9}$ \\ \hline \end{tabular}
   \end{choices}
 
   \vspace{\stretch{1}}
 
-  \question[2] What is the complement of the event described in the previous question?
-  
+  \question[1] What is the sampling distribution of $s_x^2$?
   \begin{choices}
-    \choice An odd number
-    \choice An odd number or the number 5
-    \choice An odd number and the number 5
-    \choice An odd number that is not the number 5
-    \choice The number 1
+    \choice \begin{tabular}{|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $s_x^2$ & $1$ & $2$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(s_x^2)$ & $\frac{1}{9}$ & $\frac{8}{9}$ \\ \hline \end{tabular}
+    
+    \choice \begin{tabular}{|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $s_x^2$ & $0$ & $1$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(s_x^2)$ & $\frac{1}{2}$ & $\frac{1}{2}$ \\ \hline \end{tabular}
+    
+    \choice \begin{tabular}{|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $s_x^2$ & $0$ & $\frac{9}{2}$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(s_x^2)$ & $\frac{5}{9}$ & $\frac{4}{9}$ \\ \hline \end{tabular}
+    
+    \choice \begin{tabular}{|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $s_x^2$ & $0$ & $\frac{1}{2}$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(s_x^2)$ & $\frac{1}{9}$ & $\frac{8}{9}$ \\ \hline \end{tabular}
   \end{choices}
 
   \vspace{\stretch{1}}
-
-  \question[2] Given that you know the ball you selected is even, what is the probability that the ball is the number 6?
   
+  \question[1] What is the distribution of the sampling error in estimating the mean, $|\bar{X} - \mu_x|$?
   \begin{choices}
-    \choice $1/20$
-    \choice $1/5$
-    \choice $1/10$
-    \choice $6/10$
-    \choice $1$
+    \choice \begin{tabular}{|c|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $|\bar{X} - \mu_x|$ & $0$ & $\frac{3}{2}$ & $3$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(|\bar{X} - \mu_x|)$ & $\frac{4}{9}$ & $\frac{4}{9}$ & $\frac{1}{9}$ \\ \hline \end{tabular}
+        \choice \begin{tabular}{|c|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $|\bar{X} - \mu_x|$ & $\frac{1}{2}$ & $1$ & $2$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(|\bar{X} - \mu_x|)$ & $0$ & $0$ & $1$ \\ \hline \end{tabular}
+
+        \choice \begin{tabular}{|c|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $|\bar{X} - \mu_x|$ & $\frac{1}{2}$ & $1$ & $2$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(|\bar{X} - \mu_x|)$ & $\frac{4}{9}$ & $\frac{4}{9}$ & $\frac{1}{9}$ \\ \hline \end{tabular}
+            \choice \begin{tabular}{|c|c|c|c|} \hline \rule{0pt}{1.2\normalbaselineskip} $|\bar{X} - \mu_x|$ & $0$ & $3$ \\ \hline \rule{0pt}{1.2\normalbaselineskip} $f(|\bar{X} - \mu_x|)$ & $\frac{1}{2}$ & $\frac{1}{2}$ \\ \hline \end{tabular}
+
+    
   \end{choices}
 
-  \vspace{\stretch{1}}
+ \vspace{\stretch{1}}
 
-  \question[2] Now consider drawing two balls instead of one. What is the probability that both balls are odd?
+ \hrule
+
+ \vspace{\stretch{1}}
+
+ \end{questions}
+
+   \flushleft \textbf{Use the following information to answer questions 25--30:} \\  
+
+ Suppose that you are a development economist studying income for a small, poor country. You are interested in $X$, annual income in urban areas. You know from previous research that $\sigma_X=400$ and you draw a sample of size $n=1600$. You compute an observed mean from that sample of $\bar{X} = 600$ dollars. 
+
   
-  \begin{choices}
-    \choice $2/9$
-    \choice $25/100$
-    \choice $2/10$
-    \choice $4/9$
-    \choice $1$
-  \end{choices}
+  \begin{questions}
 
-  \vspace{\stretch{1}}
+    \setcounter{question}{24}
 
-  \question[2] Continue to consider the case of drawing two balls instead of one. What is the probability that both balls are odd or both balls are even?
+    \vspace{\stretch{1}}
+
+    \question[1] Using a 5\% test size ($\alpha=0.05$), test the null hypothesis that the population mean income is 580 dollars, against the alternative that the population mean is greater than 580 dollars:
+    \begin{align*}
+      H_0: \mu_x &= 580 \\
+      H_1: \mu_x &> 580
+    \end{align*}
+    What is the critical value associated with this test?
+    \begin{choices}
+      \choice 1.645
+      \choice 1.960
+      \choice 0.784
+      \choice 2.124
+    \end{choices}
+
+    \vspace{\stretch{1}}
+    
+    \question[1] What is the result of the above hypothesis test?
+    \begin{choices}
+      \choice Reject $H_0$
+      \choice Fail to reject $H_0$
+      \choice $Z \neq H_0$
+      \choice $Z ~ U(a,b)$
+    \end{choices}
+    
+    \vspace{\stretch{1}}
+    
+    \question[1] Using a 5\% test size ($\alpha=0.05$), test the null hypothesis that the population mean income is 580 dollars, against the alternative that the population mean is not equal to 580 dollars:
+    \begin{align*}
+      H_0: \mu_x &= 580 \\
+      H_1: \mu_x &\neq 580
+    \end{align*}
+    What is the result of the above hypothesis test?
+    \begin{choices}
+      \choice Reject $H_0$
+      \choice Fail to reject $H_0$
+      \choice $Z \neq H_0$
+      \choice $Z ~ U(a,b)$
+    \end{choices}
+
+\vspace{\stretch{1}}
+    
+    \question[1] Now suppose that you only have a smaller sample of $n=100$ and that you know the standard deviation of $X$ is $\sigma_X = 400$. Calculate a 95\% confidence interval for $\mu_x$.
+    \begin{choices}
+      \choice $(497.0, 703.0)$
+      \choice $(585.58, 511.22)$
+      \choice $(521.60, 678.40)$
+      \choice $(100, 400)$
+    \end{choices}    
+
+    \vspace{\stretch{1}}
+    
+    \newpage
+
+    
+    \question[1] Continue to assume that you only have a smaller sample of $n=100$ and that you know the standard deviation of $X$ is $\sigma_X = 400$. Calculate a 99\% confidence interval for $\mu_x$.
+    \begin{choices}
+      \choice $(497.0, 703.0)$      
+      \choice $(585.58, 511.22)$
+      \choice $(521.60, 678.40)$      
+      \choice $(100, 400)$
+    \end{choices}    
+
+    \bigskip
+
+    \bigskip
+    
+    \question[1] What is the proper interpretation of a 95\% confidence interval for $\mu_x$?
+    \begin{choices}
+      \choice There is a 95\% chance that $\mu_x$ will lie inside the interval
+      \choice 95\% of confidence intervals constructed will contain $\mu_x$
+      \choice $H_0$ is true 95\% of the time
+      \choice $H_0$ is false 95\% of the time
+    \end{choices}    
+
+
   
-  \begin{choices}
-    \choice $50/100$
-    \choice $4/9$
-    \choice $16/81$
-    \choice $4/100$
-    \choice $1$
-  \end{choices}
 
-  \vspace{\stretch{1}}
-
-  \end{questions}
-\newpage
-
-\flushleft \textbf{Use the following information to answer questions 26--30:} \\
-A recent survey of ECON423 students revealed that $1/4$ are seniors. Of the seniors, $1/3$ plan to vote in the election. Of those who are not seniors, $1/4$ plan to vote.
-
-\begin{questions}
-  \setcounter{question}{25}
   
-  \question[2] What is the probability that a student in the class is not a senior?
-  
-  \begin{choices}
-    \choice $1/4$
-    \choice $1/16$
-    \choice $3/4$
-    \choice $3/16$
-    \choice $9/16$
-  \end{choices}
-
-  \vspace{\stretch{1}}
-
-  \question[2] What is the probability that a student is a senior and does not plan to vote?
-  
-  \begin{choices}
-    \choice $1/2$
-    \choice $1/3$
-    \choice $1/4$
-    \choice $1/5$
-    \choice $1/6$
-  \end{choices}
-
-  \vspace{\stretch{1}}  
-
-  \question[2] What is the probability that a student does not plan to vote?
-  
-  \begin{choices}
-    \choice $35/48$
-    \choice $1/2$
-    \choice $1/48$
-    \choice $21/24$
-    \choice $1$
-  \end{choices}
-
-  \vspace{\stretch{1}}  
-
-  \question[2] What is the probability that a student is a senior or does not plan to vote?
-  
-  \begin{choices}
-    \choice $35/48$
-    \choice $39/48$
-    \choice $1/48$
-    \choice $21/24$
-    \choice $0$
-  \end{choices}
-
-  \vspace{\stretch{1}}  
-
-  \question[2] Are the events ``being a senior'' and ``planning to vote'' independent?
-  
-  \begin{choices}
-    \choice Yes
-    \choice No
-  \end{choices}
-
-  \vspace{\stretch{1}}  
-
-    \end{questions}
-\newpage
-
-\flushleft \textbf{Use the following information to answer questions 31--35:} \\
-The unemployment rate among teenagers is $1/4$, or 25\%.
-
-\begin{questions}
-  \setcounter{question}{30}
-  
-  \question[2] Define a Bernoulli random variable $Y$ which indicates whether or not a randomly selected teenager is unemployed. What is $P(Y=0)$?
-  
-  \begin{choices}
-    \choice $1/4$
-    \choice $3/4$
-    \choice $1/2$
-    \choice $1$
-    \choice $0$
-  \end{choices}
-
-  \vspace{\stretch{1}}
-
-  \question[2] Calculate $E(Y)$.
-  
-  \begin{choices}
-    \choice $1/4$
-    \choice $3/4$
-    \choice $1/2$
-    \choice $1$
-    \choice $0$
-  \end{choices}
-
-  \vspace{\stretch{1}}
-
-  \question[2] Calculate $Var(Y)$.
-  
-  \begin{choices}
-    \choice $1/4$
-    \choice $3/4$
-    \choice $1/16$
-    \choice $3/16$
-    \choice $9/16$
-  \end{choices}
-
-  \vspace{\stretch{1}}
-
-  \question[2] Suppose three teenagers are selected at random. Define a random variable $X$, which is equal to the number of those three teenagers who are unemployed. Let the pdf $f(x)$ be defined as $f(x) = P(X = x)$. Calculate $f(2)$
-  
-  \begin{choices}
-    \choice $1/16$
-    \choice $3/16$
-    \choice $9/16$
-    \choice $3/64$    
-    \choice $9/64$
-  \end{choices}
-
-  \vspace{\stretch{1}}
-
-  \question[2] Calculate $E(X)$
-  
-  \begin{choices}
-    \choice $1/4$
-    \choice $3/4$
-    \choice $1/16$
-    \choice $3/16$
-    \choice $9/16$
-  \end{choices}
-
-  \vspace{\stretch{1}}
   
 
 \end{questions}
+
+    
+%% \flushleft \textbf{Use the following information to answer questions 1--5:} \\
+%% The Bureau of Labor Statistics (BLS) estimated that 33\% of adults in the United States have a college degree. This number was computed by surveying 60,000 adults and recording their highest level of education.
+
+%% \begin{questions}
+
+
+
+%%   \question[1] Suppose the BLS recorded ``\textit{less than a college degree}'' or ``\textit{college degree or higher}'' for each person it talked to. The resulting data are:
+%%   \begin{choices}
+%%     \choice Quantitative
+%%     \choice Qualitative
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Now suppose the BLS defined an indicator variable $X$ such that
+%%   \[ x_i = \begin{cases} 1 \text{ if person $i$ has a college degree or greater} \\ 0 \text{ if person $i$ has less than a college degree} \end{cases} \]
+
+%%   The resulting data are:
+  
+%%   \begin{choices}
+%%     \choice Continuous
+%%     \choice Discrete
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+  
+%%   \question[1] True or false: The population of interest is the 60,000 people who were surveyed.
+  
+%%   \begin{choices}
+%%     \choice True
+%%     \choice False
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] True or false: 33\% is a parameter.
+  
+%%   \begin{choices}
+%%     \choice True
+%%     \choice False
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] What is the interpretation of the population mean $\mu_x$?
+  
+%%   \begin{choices}
+%%     \choice The percentage of adults in the sample with a college degree
+%%     \choice The percentage of adults in the sample without a college degree
+%%     \choice The percentage of adults in the United States with a college degree
+%%     \choice The percentage of adults in the United States without a college degree
+%%     \choice The mean educational attainment (in years) of the sampled adults
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%% \end{questions}
+
+%% \newpage
+
+%% \flushleft \textbf{Use the following information to answer questions 6--10:} \\
+%% $X$ is a discrete random variable with probability distribution function:
+
+%% \begin{tabular}{|c|c|c|c|}
+%%   \hline
+%%   $x$ & 0 & 1 & 2 \\
+%%   \hline
+%%   $f(x)$ & 0.75 & 0.20 & 0.05 \\
+%%   \hline
+%% \end{tabular}
+
+%% \begin{questions}
+
+%%   \setcounter{question}{5}
+  
+%%   \question[1] Find $P(X \geq 1)$
+  
+%%   \begin{choices}
+%%     \choice 0.20
+%%     \choice 0.95
+%%     \choice 0.05
+%%     \choice 0.25
+%%     \choice 0.1
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%     \question[1] Find $P(X = 1 | X \geq 1)$
+  
+%%   \begin{choices}
+%%     \choice 0.25
+%%     \choice 0.05
+%%     \choice 1
+%%     \choice 0.20
+%%     \choice 0.1
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Find $P(X = 2 | (X=0 \text{ or } X = 2) )
+  
+%%   \begin{choices}
+%%     \choice 0.06
+%%     \choice 0.75
+%%     \choice 0.16
+%%     \choice 0.20
+%%     \choice 0.1
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Find $E(X)$
+  
+%%   \begin{choices}
+%%     \choice 1
+%%     \choice 0.20
+%%     \choice 0.30
+%%     \choice 1.5
+%%     \choice 0.1
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Find $Var(X)$
+  
+%%   \begin{choices}
+%%     \choice 0.31
+%%     \choice 0.56
+%%     \choice 0.05
+%%     \choice 0
+%%     \choice 0.1
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \end{questions}
+%% \newpage
+
+%% \flushleft \textbf{Use the following information to answer questions 11--20:} \\
+%% The data in the table below were obtained for a sample of 5 households. The variables $x$ and $y$ denote the number of siblings that a person has, and the number of children that a person has, respectively. For example, the first person ($i=1$) has 3 siblings and 2 children.
+
+%% \begin{tabular}{|c|c|c|}
+%%   \hline
+%%   Observation & $x=$ siblings & $y=$ children \\
+%%   \hline
+%%   $i=1$ & 3 & 2 \\
+%%   \hline
+%%   $i=2$ & 5 & 3 \\
+%%   \hline
+%%   $i=3$ & 1 & 1 \\
+%%   \hline
+%%   $i=4$ & 4 & 2 \\
+%%   \hline
+%%   $i=5$ & 2 & 2 \\  
+%%   \hline
+%% \end{tabular}
+
+%% \begin{questions}
+
+%%   \setcounter{question}{10}
+
+%%   \question[1] What is the number of observations?
+  
+%%   \begin{choices}
+%%     \choice 1
+%%     \choice 2
+%%     \choice 3
+%%     \choice 4
+%%     \choice 5
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+  
+%%   \question[1] Compute the mean of $x$
+  
+%%   \begin{choices}
+%%     \choice 1
+%%     \choice 1.5
+%%     \choice 3
+%%     \choice 3.5
+%%     \choice 5.2
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Compute the median of $x$
+  
+%%   \begin{choices}
+%%     \choice 1
+%%     \choice 2
+%%     \choice 3
+%%     \choice 4
+%%     \choice 5
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Compute the sample variance of $x$
+  
+%%   \begin{choices}
+%%     \choice 1.0
+%%     \choice 2.5
+%%     \choice 3.3
+%%     \choice 4.6
+%%     \choice 5.0
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Suppose $z_i = x_i + 3$ for $i = 1,2,3,4,5$. Find the sample variance of $z$
+  
+%%   \begin{choices}
+%%     \choice 1.0
+%%     \choice 2.5
+%%     \choice 3.3
+%%     \choice 4.6
+%%     \choice 5.0
+%%   \end{choices}
+  
+%%   \vspace{\stretch{1}}
+
+%%   \newpage
+  
+
+%%   \question[1] Compute the sample standard deviation of $y$
+  
+%%   \begin{choices}
+%%     \choice 0.10
+%%     \choice 0.43
+%%     \choice 0.50
+%%     \choice 0.71
+%%     \choice 1.23
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Compute the sample covariance between $x$ and $y$
+  
+%%   \begin{choices}
+%%     \choice 1
+%%     \choice 2
+%%     \choice 3
+%%     \choice 4
+%%     \choice 5
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+
+%%   \question[1] Compute the sample correlation between $x$ and $y$
+  
+%%   \begin{choices}
+%%     \choice 0.12
+%%     \choice 0.31
+%%     \choice 0.42
+%%     \choice 0.69
+%%     \choice 0.89
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Suppose you decided to treat these data as a population rather than a sample. For which of the following statistics would your answer change?
+  
+%%   \begin{choices}
+%%     \choice Mean and variance
+%%     \choice Variance and standard deviation
+%%     \choice Covariance, variance, and standard deviation
+%%     \choice Mean, covariance, variance, and standard deviation
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] How would you describe the relationship between number of siblings and children, in words?
+  
+%%   \begin{choices}
+%%     \choice People with more siblings tend to have more children
+%%     \choice People with fewer siblings tend to have more children
+%%     \choice None of the above
+%%   \end{choices}
+  
+%%   \vspace{\stretch{1}}
+
+%%   \end{questions}
+%% \newpage
+
+%% \flushleft \textbf{Use the following information to answer questions 21--25:} \\
+%% A lottery game has balls numbered 1 through 10 (note that there are 5 even-numbered balls and five odd-numbered balls). One ball is randomly drawn.  
+
+%% \begin{questions}
+%%   \setcounter{question}{20}
+  
+%%   \question[1] What is the probability of the event that the ball shows an even number or the number 5?
+  
+%%   \begin{choices}
+%%     \choice $5/100$
+%%     \choice $5/10$
+%%     \choice $6/10$
+%%     \choice $1/10$
+%%     \choice $1$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] What is the complement of the event described in the previous question?
+  
+%%   \begin{choices}
+%%     \choice An odd number
+%%     \choice An odd number or the number 5
+%%     \choice An odd number and the number 5
+%%     \choice An odd number that is not the number 5
+%%     \choice The number 1
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Given that you know the ball you selected is even, what is the probability that the ball is the number 6?
+  
+%%   \begin{choices}
+%%     \choice $1/20$
+%%     \choice $1/5$
+%%     \choice $1/10$
+%%     \choice $6/10$
+%%     \choice $1$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Now consider drawing two balls instead of one. What is the probability that both balls are odd?
+  
+%%   \begin{choices}
+%%     \choice $2/9$
+%%     \choice $25/100$
+%%     \choice $2/10$
+%%     \choice $4/9$
+%%     \choice $1$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Continue to consider the case of drawing two balls instead of one. What is the probability that both balls are odd or both balls are even?
+  
+%%   \begin{choices}
+%%     \choice $50/100$
+%%     \choice $4/9$
+%%     \choice $16/81$
+%%     \choice $4/100$
+%%     \choice $1$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \end{questions}
+%% \newpage
+
+%% \flushleft \textbf{Use the following information to answer questions 26--30:} \\
+%% A recent survey of ECON423 students revealed that $1/4$ are seniors. Of the seniors, $1/3$ plan to vote in the election. Of those who are not seniors, $1/4$ plan to vote.
+
+%% \begin{questions}
+%%   \setcounter{question}{25}
+  
+%%   \question[1] What is the probability that a student in the class is not a senior?
+  
+%%   \begin{choices}
+%%     \choice $1/4$
+%%     \choice $1/16$
+%%     \choice $3/4$
+%%     \choice $3/16$
+%%     \choice $9/16$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] What is the probability that a student is a senior and does not plan to vote?
+  
+%%   \begin{choices}
+%%     \choice $1/2$
+%%     \choice $1/3$
+%%     \choice $1/4$
+%%     \choice $1/5$
+%%     \choice $1/6$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}  
+
+%%   \question[1] What is the probability that a student does not plan to vote?
+  
+%%   \begin{choices}
+%%     \choice $35/48$
+%%     \choice $1/2$
+%%     \choice $1/48$
+%%     \choice $21/24$
+%%     \choice $1$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}  
+
+%%   \question[1] What is the probability that a student is a senior or does not plan to vote?
+  
+%%   \begin{choices}
+%%     \choice $35/48$
+%%     \choice $39/48$
+%%     \choice $1/48$
+%%     \choice $21/24$
+%%     \choice $0$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}  
+
+%%   \question[1] Are the events ``being a senior'' and ``planning to vote'' independent?
+  
+%%   \begin{choices}
+%%     \choice Yes
+%%     \choice No
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}  
+
+%%     \end{questions}
+%% \newpage
+
+%% \flushleft \textbf{Use the following information to answer questions 31--35:} \\
+%% The unemployment rate among teenagers is $1/4$, or 25\%.
+
+%% \begin{questions}
+%%   \setcounter{question}{30}
+  
+%%   \question[1] Define a Bernoulli random variable $Y$ which indicates whether or not a randomly selected teenager is unemployed. What is $P(Y=0)$?
+  
+%%   \begin{choices}
+%%     \choice $1/4$
+%%     \choice $3/4$
+%%     \choice $1/2$
+%%     \choice $1$
+%%     \choice $0$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Calculate $E(Y)$.
+  
+%%   \begin{choices}
+%%     \choice $1/4$
+%%     \choice $3/4$
+%%     \choice $1/2$
+%%     \choice $1$
+%%     \choice $0$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Calculate $Var(Y)$.
+  
+%%   \begin{choices}
+%%     \choice $1/4$
+%%     \choice $3/4$
+%%     \choice $1/16$
+%%     \choice $3/16$
+%%     \choice $9/16$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Suppose three teenagers are selected at random. Define a random variable $X$, which is equal to the number of those three teenagers who are unemployed. Let the pdf $f(x)$ be defined as $f(x) = P(X = x)$. Calculate $f(2)$
+  
+%%   \begin{choices}
+%%     \choice $1/16$
+%%     \choice $3/16$
+%%     \choice $9/16$
+%%     \choice $3/64$    
+%%     \choice $9/64$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+
+%%   \question[1] Calculate $E(X)$
+  
+%%   \begin{choices}
+%%     \choice $1/4$
+%%     \choice $3/4$
+%%     \choice $1/16$
+%%     \choice $3/16$
+%%     \choice $9/16$
+%%   \end{choices}
+
+%%   \vspace{\stretch{1}}
+  
+
+%% \end{questions}
 
 	
 

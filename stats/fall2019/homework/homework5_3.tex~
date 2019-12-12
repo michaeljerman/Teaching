@@ -1,0 +1,72 @@
+% Created 2019-12-11 Wed 10:05
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\author{mj}
+\date{\today}
+\title{}
+\hypersetup{
+ pdfauthor={mj},
+ pdftitle={},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.3 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+Let \(X\) be the random variable associated with a runner's time in the race. From the question, we know
+
+$$X \sim N(61, 9)$$
+
+For part (a), we are interested in finding \(P(50 \leq X \leq 70)\). Graphically, we want to know the area of the shaded region:
+
+\begin{center}
+\includegraphics[width=.9\linewidth]{./x.png}
+\end{center}
+
+Using algebra, we have:
+
+\begin{align*}
+P(50 \leq X \leq 70) &= P(50 - \mu \leq X - \mu \leq 70 - \mu) \\
+&= P\left(\frac{50 - \mu}{\sigma} \leq \frac{X - \mu}{\sigma} \leq \frac{70 - \mu}{\sigma}\right) \\
+&= P\left(\frac{50 - 61}{9} \leq Z \leq \frac{70 - 61}{9}\right) \\
+&= P\left(-1.22 \leq Z \leq 1\right) 
+\end{align*}
+
+Where \(Z \sim N(0,1)\). Graphically:
+
+\begin{center}
+\includegraphics[width=.9\linewidth]{./z.png}
+\end{center}
+
+(The red regions in the previous two pictures have the same area). From the standard normal table, I can calculate the area of these regions:
+
+\begin{center}
+\includegraphics[width=.9\linewidth]{./z_1.png}
+\end{center}
+
+\begin{center}
+\includegraphics[width=.9\linewidth]{./z_n122.png}
+\end{center}
+
+The green region minus the blue region gives us the red region. From the table:
+
+$$P(Z \leq 1) = 0.841$$
+
+$$P(Z \leq -1.22) = 0.111$$
+
+So \(P(-1.22 \leq Z \leq 1) = P(50 \leq X \leq 70) = 0.841 - 0.111 = 0.731\)
+\end{document}
