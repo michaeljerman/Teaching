@@ -2,9 +2,11 @@
 [[https://www.econometrics-with-r.org/]]
 [[https://bookdown.org/ccolonescu/RPoE4/][Principles of Econometrics with R]]
 [[https://scpoecon.github.io/ScPoEconometrics/index.html][Introduction to Econometrics with R]]
+Wooldridge, 5th Edition
 
 * Week 1 (Stats review)
 ** Reading
+- Wooldridge: Appendix B, C
 ** Lab
 ** Homework
 
