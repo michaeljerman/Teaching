@@ -1,0 +1,27 @@
+Question
+========
+
+
+
+Researchers in many fields, such as transportation and energy, are interested in the determinants of household vehicle use. Consider the following model to explain the amount of automobile travel of a household: 
+
+$$miles = \beta_0 + \beta_1 dist + \beta_2 income + \beta_3 kids + \beta_4income\cdot kids + u$$
+
+where $miles$ is monthly amount of miles traveled by the household in an automobile; $dist$ is distance (in miles) to the head of household’s place of employment; $income$ is monthly household income; $kids$ is number of children in the household; $income\cdot kids$ is the interaction of these variables; and $u$ is the error term. 
+
+Suppose you want to test whether an additional mile of distance from the head of household’s place of employment has a different association with vehicle miles than does $1000 more in household income. Which hypothesis test would you conduct?
+
+
+Answerlist
+----------
+* $H_0: \beta_1 = 1000\beta_2;~  H_1: \beta_1 \neq 1000\beta_2$
+* $H_0: \beta_1 = \beta_2 ;~ H_1: \beta_1 \neq 1000\beta_2$
+* $H_0: 1000\beta_1 = \beta_2 ;~ H_1: \beta_1 \neq 1000\beta_2$
+* $H_0: \beta_1 = \beta_2 = 0;~ H_1: \beta_1 \neq 1000\beta_2$
+* $H_0: \beta_1 = 1000\beta_2 = 0 ;~ H_1: \beta_1 \neq 1000\beta_2$
+
+Meta-information
+================
+extype: schoice
+exsolution: 10000
+exshuffle: 5

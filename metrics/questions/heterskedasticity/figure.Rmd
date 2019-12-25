@@ -1,0 +1,25 @@
+Question
+========
+
+Consider the following model:
+
+$$colGPA = \beta_0 + \beta_1skipped + u$$
+
+where $colGPA$ is undergraduate grade point average and $skipped$ is average number of classes skipped per week.  You collect data on these variables from a sample of undergraduates.  The following figure shows the scatterplot of the data, along with the OLS regression line.
+
+![](/home/mj/Teaching/metrics/questions/images/fig1.png)
+
+Based on the figure, what assumption of the OLS regression model (if any) appears to be violated? Explain.
+
+Answerlist
+----------
+* $E(u|X) = 0$
+* $V(u|X) = 0$
+* $\frac{\Delta colGPA}{\Delta skipped} = \beta_1$
+* $u$ is normally distributed
+
+Meta-information
+================
+exname: Dummy
+extype: schoice
+exsolution: 1000

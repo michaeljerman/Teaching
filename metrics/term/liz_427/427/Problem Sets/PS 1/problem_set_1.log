@@ -1,0 +1,233 @@
+------------------------------------------------------------
+      name:  <unnamed>
+       log:  \\Client\C$\Users\schroede\Box Sync\Teaching\Ec
+> onometrics II\data\problem_set_1.log
+  log type:  text
+ opened on:   8 Jan 2019, 15:08:57
+
+. // begins a new log file 
+. 
+. use surveyresults.dta
+
+. // opens the dataset
+. 
+. /******************** Problem Set 1, Problem 5 *******/ 
+. 
+. // Part a: frequency distribution table and frequency hist
+> ogram
+. 
+. tab study if study > -999
+
+      study |      Freq.     Percent        Cum.
+------------+-----------------------------------
+          2 |          2        3.45        3.45
+        2.5 |          1        1.72        5.17
+          3 |          4        6.90       12.07
+        3.5 |          2        3.45       15.52
+          4 |         11       18.97       34.48
+          5 |          9       15.52       50.00
+          6 |          5        8.62       58.62
+        6.5 |          1        1.72       60.34
+        7.5 |          1        1.72       62.07
+          8 |          7       12.07       74.14
+        8.5 |          1        1.72       75.86
+          9 |          1        1.72       77.59
+         10 |          5        8.62       86.21
+         12 |          2        3.45       89.66
+       13.5 |          1        1.72       91.38
+         14 |          2        3.45       94.83
+       17.5 |          1        1.72       96.55
+         20 |          1        1.72       98.28
+         25 |          1        1.72      100.00
+------------+-----------------------------------
+      Total |         58      100.00
+
+. 
+. histogram study if study > -999
+(bin=7, start=2, width=3.2857143)
+
+. 
+. // Part a: summary statistics. 
+. 
+. sum study if study > -999, detail
+
+                            study
+------------------------------------------------------------
+> -
+      Percentiles      Smallest
+ 1%            2              2
+ 5%          2.5              2
+10%            3            2.5       Obs                  5
+> 8
+25%            4              3       Sum of Wgt.          5
+> 8
+
+50%          5.5                      Mean           7.06896
+> 6
+                        Largest       Std. Dev.      4.49312
+> 2
+75%          8.5             14
+90%         13.5           17.5       Variance       20.1881
+> 4
+95%         17.5             20       Skewness       1.80577
+> 7
+99%           25             25       Kurtosis       6.80671
+> 6
+
+. 
+. sum study, detail   // forgetting to exclude non-response
+
+                            study
+------------------------------------------------------------
+> -
+      Percentiles      Smallest
+ 1%            2              2
+ 5%          2.5              2
+10%            3            2.5       Obs                  5
+> 8
+25%            4              3       Sum of Wgt.          5
+> 8
+
+50%          5.5                      Mean           7.06896
+> 6
+                        Largest       Std. Dev.      4.49312
+> 2
+75%          8.5             14
+90%         13.5           17.5       Variance       20.1881
+> 4
+95%         17.5             20       Skewness       1.80577
+> 7
+99%           25             25       Kurtosis       6.80671
+> 6
+
+. 
+. // Part b: create an indicator variable for being a junior
+. gen junior = 0
+
+. replace junior = 1 if class == "c"
+(25 real changes made)
+
+. 
+. // The mean of this variable will be the percentage of jun
+> iors in the class
+. sum junior
+
+    Variable |        Obs        Mean    Std. Dev.       Min
+>         Max
+-------------+----------------------------------------------
+> -----------
+      junior |         59    .4237288    .4983902          0
+>           1
+
+. 
+. // Part d: Correlation between income and study hours
+. corr income study if study > -999
+(obs=53)
+
+             |   income    study
+-------------+------------------
+      income |   1.0000
+       study |   0.1000   1.0000
+
+
+. 
+. save surveyresults_edited, replace  
+file surveyresults_edited.dta saved
+
+. // saving with a different name because added a variable
+. 
+. /******************** Problem Set 1, Problem 6 *******/ 
+. 
+. clear
+
+. 
+. use orings
+
+. 
+. sum failures if failures > 0
+
+    Variable |        Obs        Mean    Std. Dev.       Min
+>         Max
+-------------+----------------------------------------------
+> -----------
+    failures |          7    1.285714      .48795          1
+>           2
+
+. 
+. sum temp if failures > 0
+
+    Variable |        Obs        Mean    Std. Dev.       Min
+>         Max
+-------------+----------------------------------------------
+> -----------
+        temp |          7    63.71429    8.159132         53
+>          75
+
+. 
+. corr temp failures if failures > 0, cov
+(obs=7)
+
+             |     temp failures
+-------------+------------------
+        temp |  66.5714
+    failures |  .095238  .238095
+
+
+. 
+. corr temp failures if failures > 0
+(obs=7)
+
+             |     temp failures
+-------------+------------------
+        temp |   1.0000
+    failures |   0.0239   1.0000
+
+
+. 
+. sum failures
+
+    Variable |        Obs        Mean    Std. Dev.       Min
+>         Max
+-------------+----------------------------------------------
+> -----------
+    failures |         24        .375     .646899          0
+>           2
+
+. 
+. sum temp
+
+    Variable |        Obs        Mean    Std. Dev.       Min
+>         Max
+-------------+----------------------------------------------
+> -----------
+        temp |         24    69.79167    6.990547         53
+>          81
+
+. 
+. corr temp failures, cov
+(obs=24)
+
+             |     temp failures
+-------------+------------------
+        temp |  48.8678
+    failures | -2.35326  .418478
+
+
+. 
+. corr temp failures
+(obs=24)
+
+             |     temp failures
+-------------+------------------
+        temp |   1.0000
+    failures |  -0.5204   1.0000
+
+
+. 
+. log close
+      name:  <unnamed>
+       log:  \\Client\C$\Users\schroede\Box Sync\Teaching\Ec
+> onometrics II\data\problem_set_1.log
+  log type:  text
+ closed on:   8 Jan 2019, 15:08:59
+------------------------------------------------------------

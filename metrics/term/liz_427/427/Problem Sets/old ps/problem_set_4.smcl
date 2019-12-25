@@ -1,0 +1,151 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_4.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}23 Apr 2013, 14:00:37
+
+{com}. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\wage1.dta", clear
+
+. reg  wage educ exper tenure
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     526
+{txt}{hline 13}{char +}{hline 30}           F(  3,   522) ={res}   76.87
+    {txt}   Model {char |} {res}  2194.1116     3  731.370532           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 4966.30269   522  9.51398984           {txt}R-squared     = {res} 0.3064
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.3024
+    {txt}   Total {char |} {res} 7160.41429   525  13.6388844           {txt}Root MSE      = {res} 3.0845
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        wage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .5989651{col 26}{space 2} .0512835{col 37}{space 1}   11.68{col 46}{space 3}0.000{col 54}{space 4} .4982176{col 67}{space 3} .6997126
+{txt}{space 7}exper {c |}{col 14}{res}{space 2} .0223395{col 26}{space 2} .0120568{col 37}{space 1}    1.85{col 46}{space 3}0.064{col 54}{space 4}-.0013464{col 67}{space 3} .0460254
+{txt}{space 6}tenure {c |}{col 14}{res}{space 2} .1692687{col 26}{space 2} .0216446{col 37}{space 1}    7.82{col 46}{space 3}0.000{col 54}{space 4} .1267474{col 67}{space 3} .2117899
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}-2.872735{col 26}{space 2} .7289643{col 37}{space 1}   -3.94{col 46}{space 3}0.000{col 54}{space 4}-4.304799{col 67}{space 3}-1.440671
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. predict uhat_w, resid
+
+. hist uhat_w
+{txt}(bin={res}22{txt}, start={res}-7.6067705{txt}, width={res}1.011835{txt})
+{res}
+{com}. reg  lwage educ exper tenure
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     526
+{txt}{hline 13}{char +}{hline 30}           F(  3,   522) ={res}   80.39
+    {txt}   Model {char |} {res} 46.8741776     3  15.6247259           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 101.455574   522  .194359337           {txt}R-squared     = {res} 0.3160
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.3121
+    {txt}   Total {char |} {res} 148.329751   525   .28253286           {txt}Root MSE      = {res} .44086
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2}  .092029{col 26}{space 2} .0073299{col 37}{space 1}   12.56{col 46}{space 3}0.000{col 54}{space 4} .0776292{col 67}{space 3} .1064288
+{txt}{space 7}exper {c |}{col 14}{res}{space 2} .0041211{col 26}{space 2} .0017233{col 37}{space 1}    2.39{col 46}{space 3}0.017{col 54}{space 4} .0007357{col 67}{space 3} .0075065
+{txt}{space 6}tenure {c |}{col 14}{res}{space 2} .0220672{col 26}{space 2} .0030936{col 37}{space 1}    7.13{col 46}{space 3}0.000{col 54}{space 4} .0159897{col 67}{space 3} .0281448
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} .2843595{col 26}{space 2} .1041904{col 37}{space 1}    2.73{col 46}{space 3}0.007{col 54}{space 4} .0796756{col 67}{space 3} .4890435
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. predict uhat_lnw, resid
+
+. hist uhat_lnw
+{txt}(bin={res}22{txt}, start={res}-2.0580163{txt}, width={res}.15845945{txt})
+{res}
+{com}. reg lwage educ exper
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     526
+{txt}{hline 13}{char +}{hline 30}           F(  2,   523) ={res}   86.86
+    {txt}   Model {char |} {res} 36.9850396     2  18.4925198           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 111.344712   523  .212896199           {txt}R-squared     = {res} 0.2493
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2465
+    {txt}   Total {char |} {res} 148.329751   525   .28253286           {txt}Root MSE      = {res} .46141
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .0979356{col 26}{space 2} .0076224{col 37}{space 1}   12.85{col 46}{space 3}0.000{col 54}{space 4} .0829613{col 67}{space 3} .1129099
+{txt}{space 7}exper {c |}{col 14}{res}{space 2} .0103469{col 26}{space 2} .0015551{col 37}{space 1}    6.65{col 46}{space 3}0.000{col 54}{space 4} .0072919{col 67}{space 3}  .013402
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} .2168544{col 26}{space 2}  .108595{col 37}{space 1}    2.00{col 46}{space 3}0.046{col 54}{space 4} .0035183{col 67}{space 3} .4301904
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. corr  exper tenure
+{txt}(obs=526)
+
+             {c |}    exper   tenure
+{hline 13}{c +}{hline 18}
+       exper {c |}{res}   1.0000
+      {txt}tenure {c |}{res}   0.4993   1.0000
+
+
+{com}. clear
+
+. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\bwght.dta", clear
+
+. reg  bwght cigs faminc motheduc fatheduc male white
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}    1191
+{txt}{hline 13}{char +}{hline 30}           F(  6,  1184) ={res}    9.80
+    {txt}   Model {char |} {res} 22834.7518     6  3805.79197           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res}  459911.94  1184  388.439139           {txt}R-squared     = {res} 0.0473
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0425
+    {txt}   Total {char |} {res} 482746.692  1190  405.669489           {txt}Root MSE      = {res} 19.709
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       bwght{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}cigs {c |}{col 14}{res}{space 2}-.5908699{col 26}{space 2}  .110055{col 37}{space 1}   -5.37{col 46}{space 3}0.000{col 54}{space 4}-.8067945{col 67}{space 3}-.3749454
+{txt}{space 6}faminc {c |}{col 14}{res}{space 2}  .042053{col 26}{space 2}   .03709{col 37}{space 1}    1.13{col 46}{space 3}0.257{col 54}{space 4}-.0307164{col 67}{space 3} .1148225
+{txt}{space 4}motheduc {c |}{col 14}{res}{space 2}-.4022277{col 26}{space 2} .3178625{col 37}{space 1}   -1.27{col 46}{space 3}0.206{col 54}{space 4}-1.025864{col 67}{space 3} .2214089
+{txt}{space 4}fatheduc {c |}{col 14}{res}{space 2} .4360827{col 26}{space 2} .2817733{col 37}{space 1}    1.55{col 46}{space 3}0.122{col 54}{space 4} -.116748{col 67}{space 3} .9889134
+{txt}{space 8}male {c |}{col 14}{res}{space 2} 3.716468{col 26}{space 2} 1.145991{col 37}{space 1}    3.24{col 46}{space 3}0.001{col 54}{space 4} 1.468069{col 67}{space 3} 5.964868
+{txt}{space 7}white {c |}{col 14}{res}{space 2} 4.519183{col 26}{space 2} 1.611461{col 37}{space 1}    2.80{col 46}{space 3}0.005{col 54}{space 4} 1.357546{col 67}{space 3}  7.68082
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 113.0051{col 26}{space 2} 3.706304{col 37}{space 1}   30.49{col 46}{space 3}0.000{col 54}{space 4} 105.7334{col 67}{space 3} 120.2767
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. reg  bwght cigs faminc male white
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}    1388
+{txt}{hline 13}{char +}{hline 30}           F(  4,  1383) ={res}   16.84
+    {txt}   Model {char |} {res} 26691.3446     4  6672.83616           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 547920.375  1383  396.182484           {txt}R-squared     = {res} 0.0465
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0437
+    {txt}   Total {char |} {res}  574611.72  1387  414.283864           {txt}Root MSE      = {res} 19.904
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       bwght{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}cigs {c |}{col 14}{res}{space 2}-.4741599{col 26}{space 2} .0909174{col 37}{space 1}   -5.22{col 46}{space 3}0.000{col 54}{space 4}-.6525108{col 67}{space 3}-.2958091
+{txt}{space 6}faminc {c |}{col 14}{res}{space 2} .0600548{col 26}{space 2} .0304464{col 37}{space 1}    1.97{col 46}{space 3}0.049{col 54}{space 4} .0003287{col 67}{space 3}  .119781
+{txt}{space 8}male {c |}{col 14}{res}{space 2}  3.14524{col 26}{space 2}  1.07076{col 37}{space 1}    2.94{col 46}{space 3}0.003{col 54}{space 4}  1.04475{col 67}{space 3} 5.245729
+{txt}{space 7}white {c |}{col 14}{res}{space 2} 5.407262{col 26}{space 2} 1.365311{col 37}{space 1}    3.96{col 46}{space 3}0.000{col 54}{space 4} 2.728958{col 67}{space 3} 8.085566
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 112.0653{col 26}{space 2}  1.44266{col 37}{space 1}   77.68{col 46}{space 3}0.000{col 54}{space 4} 109.2352{col 67}{space 3} 114.8953
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. corr faminc fatheduc
+{txt}(obs=1192)
+
+             {c |}   faminc fatheduc
+{hline 13}{c +}{hline 18}
+      faminc {c |}{res}   1.0000
+    {txt}fatheduc {c |}{res}   0.4490   1.0000
+
+
+{com}. corr faminc  motheduc
+{txt}(obs=1387)
+
+             {c |}   faminc motheduc
+{hline 13}{c +}{hline 18}
+      faminc {c |}{res}   1.0000
+    {txt}motheduc {c |}{res}   0.4559   1.0000
+
+
+{com}. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_4.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}23 Apr 2013, 14:32:06
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

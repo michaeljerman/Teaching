@@ -1,0 +1,114 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427: Econometrics II
+
+Schroeder
+\end{flushright}
+
+\section{Things to know for the final}
+
+\begin{enumerate}
+\item How to interpret regression coefficients, in terms of sign, magnitude
+and statistical significance (significance includes t-tests using both the
+rejection-region and p-value methods).
+
+\item How to conduct and interpret tests about linear combinations of
+parameters and F-tests.
+
+\begin{enumerate}
+\item Linear combination:\ For example, $H_{0}:\beta _{1}=-\beta _{2},$
+which can be rewritten as $H_{0}:\,\beta _{1}+\beta _{2}=0$. Know the test
+statistic needed to conduct this test (you do not need to calculate it by
+hand, but know what it is) and how to interpret the results.
+
+\item F-test: This is a joint test of more than one hypothesis. For example: 
+$H_{0}:\,\beta _{1}=0$ and $\beta _{2}=0.$ Know what is meant by the
+restricted and unrestricted model, and how to use regression output from
+these two models to compute the F-statistic (you do not need to memorize the
+formulas for the F-statistic). Know how to interpret the results of the test
+(reject if your F-stat is larger than the critical value / p-value is lower
+than test size).
+\end{enumerate}
+
+\item Dummy variables. Know how to use dummies to change the intercept
+and/or slope effects for different groups in a regression. Be able to
+interpret Stata output that contains dummy variables.
+
+\pagebreak
+
+\item Asymptotics
+
+\begin{enumerate}
+\item Prove consistency or inconsistency of (1) the OLS estimator under
+MLR1-MLR4, or (2) the OLS estimator when a variable has been omitted. Know
+what determines the sign of omitted variable inconsistency. Example:
+
+\[
+\widehat{\beta }_{1}=\beta _{1}+\frac{\beta _{2}\sum\limits_{i=1}^{n}\left(
+x_{i1}-\overline{x}_{1}\right) \left( x_{i2}-\overline{x}_{2}\right) }{%
+\sum\limits_{i=1}^{n}\left( x_{i_{1}}-\overline{x}_{1}\right) ^{2}}+\frac{%
+\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) \left( u_{i}-%
+\overline{u}\right) }{\sum\limits_{i=1}^{n}\left( x_{i_{1}}-\overline{x}%
+_{1}\right) ^{2}}
+\]
+
+Gives an inconsistency of:%
+\[
+\frac{\beta _{2}cov(x_{1},x_{2})}{var(x_{1})}
+\]
+
+\item Asymptotic distribution of the OLS $\widehat{\beta }$ and t-statistic.
+The consequences of violating MLR 6, and that letting n go to infinity fixes
+this problem by using the Central Limit Theorem.
+\end{enumerate}
+
+\item Heteroskedasticity.\ The consequences of violating MLR 5, and how to
+correct for heteroskedasticity in two ways.
+
+1) Weighted Least Squares. If you know the form of the heteroskedasticity as
+a function of one of the x's, how to use this information to transform your
+regression equation into one that displays homoskedasticity.
+
+2) How to test hypotheses about the $\beta $s using White (robust) standard
+errors, and the intuition behind using these standard errors to test for
+heteroskedasticity (White Test).
+\end{enumerate}
+
+\end{document}

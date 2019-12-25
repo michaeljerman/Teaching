@@ -1,0 +1,229 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Monday, March 28, 2016 12:29:42}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+\end{flushright}
+
+\section{Problem Set 1}
+
+\begin{problem}
+Chapter 1, Problem 1
+\end{problem}
+
+Suppose that you are asked to conduct a study to determine whether smaller
+class sizes lead to improved student performance of fourth graders.
+
+(i) If you could conduct any experiment you want, what would you do? Be
+specific.
+
+(ii) More realistically, suppose you can collect observational data on
+several thousand fourth graders in a given state. You can obtain the size of
+their fourth-grade class and a standardized test score taken at the end of
+fourth grade. Why might you expect a negative correlation between class size
+and test score?
+
+(iii) Would a negative correlation necessarily show that smaller class sizes
+cause better
+
+performance? Explain.
+
+\begin{problem}
+Chapter 1, Problem 2
+\end{problem}
+
+A justification for job training programs is that they improve worker
+productivity. Suppose that you are asked to evaluate whether more job
+training makes workers more productive. However, rather than having data on
+individual workers, you have access to data on manufacturing firms in Ohio.
+In particular, for each firm, you have information on hours of job training
+per worker (training) and number of nondefective items produced per worker
+hour (output).
+
+(i) Carefully state the ceteris paribus thought experiment underlying this
+policy question.
+
+(ii) Does it seem likely that a firm's decision to train its workers will be
+independent of worker characteristics? What are some of those measurable and
+unmeasurable worker characteristics?
+
+(iii) Name a factor other than worker characteristics that can affect worker
+productivity.
+
+(iv) If you find a positive correlation between output and training, would
+you have convincingly established that job training makes workers more
+productive? Explain.
+
+\begin{problem}
+Chapter 2, Problem 1
+\end{problem}
+
+Let \textit{kids} denote the number of children ever born to a woman, and
+let \textit{educ} denote years of education for the woman. A simple model
+relating fertility to years of education is
+
+\[
+kids_{i}=\beta _{0}+\beta _{1}educ_{i}+u_{i} 
+\]
+
+where u is the unobserved error.
+
+(i) What kinds of factors are contained in u? Are these likely to be
+correlated with level of education?
+
+(ii) Will a simple regression analysis uncover the ceteris paribus effect of
+education on fertility? Explain.
+
+
+\begin{problem}
+\end{problem}
+
+Make the assumption that $E(u \vert x)=0$. Use the Law of Iterated
+Expectations to show that:
+
+1. E(u)=0
+
+2. Cov(x,u)=0
+
+\pagebreak
+
+\begin{problem}
+\textbf{Survey.}
+\end{problem}
+
+Refer to the survey distributed on the first day of 423 last term. The
+questionnaire is attached, and the dataset surveyresults.dta is available on
+Canvas. You should treat the survey data as sample information. Instances of
+non-response are denoted -999.
+
+(a)\ Use Stata to report a frequency distribution table, frequency
+histogram, the mean, the median, the variance, the standard deviation, the
+range, and the inter-quartile range for Q5, the study-hours question. Be
+sure to exclude instances of non-response when reporting these descriptive
+statistics.
+
+(b) Suppose you mistakenly included the instances of non-response in (a)
+above. Comment on why some descriptive statistics\ change very little, if at
+all, while others change a lot.
+
+(c)\ Use the Question 1 variable to create \textit{junior}, and indicator of a student
+being a Junior. That is
+
+\[
+junior_{i}=\left\{ 
+\begin{array}{l}
+1 \textit{  if $class_{i}$ = Junior} \\ 
+0 \textit{ otherwise}%
+\end{array}%
+\right. 
+\]
+
+What is $\overline{x}$? Suppose the population of interest is all OSU\
+students, and you use the statistic $\overline{x}$ to estimate the fraction
+of OSU students that are Juniors. Comment on the validity of the estimator $%
+\overline{x}$.
+
+(d) The variable \textit{income} represents the answer to Q6, the amount of income the 
+respondent expects to earn five years after graduation. What is the correlation between
+income and study hours?\ What is your interpretation of this result?
+(Note: be sure to exclude nonresponses.)
+
+(e) Now consider all 12 variables in the data set surveyresults.dta. Which,
+if any, of the observations for each variable are outliers?\ Comment on
+whether these outliers are likely valid observations, or invalid
+observations that should be deleted from the data set.
+
+\begin{problem}
+\bigskip \textbf{Challenger.}
+\end{problem}
+
+On January 28, 1986, the space shuttle Challenger exploded one minute after
+take off, killing all seven astronauts on board. The Rogers Commission
+report on the accident found the cause to be a combustion gas leak through a
+joint in one of the booster rockets. These joints are sealed by devices
+called O-rings. There are six O-rings (three each on both of the two rocket
+boosters). There was a debate on the night of the 27th about whether to
+cancel the launch because of the forecast temperature of 31 $^{o}$F for
+launch time the next morning, far lower than any previous launch
+temperature. Some scientists believed O-rings were more likely to suffer
+distress at lower launch-time temperatures and thus argued for the flight to
+be cancelled. Others, however, believed there was no relationship between
+O-ring distress and launch-time temperature. The \ latter view prevailed,
+leading to the (fatally wrong)\ decision to launch.
+
+There had been seven previous shuttle launches where at least one O-ring
+suffered some distress. The number of O-ring distresses, along with
+launch-time temperature, are contained in the dataset orings.dta (available
+on Blackboard).
+
+Let x denote launch-time temperature are y denote number of distressed
+O-rings.
+
+(a)\ Find $s_{x}^{2},s_{y}^{2},$ and $s_{xy}$ for those observations for
+which Failures $>$ 0.
+
+(b)\ Find $r_{xy}$ for those observations for which Failures $>$ 0.
+
+(c) Using the full sample of 24 flights, compute $s_{x}^{2},s_{y}^{2},$ and $%
+s_{xy}$.
+
+(d) Using the full sample of 24 flights, compute r$_{xy}$. Compare this with
+the value of $r_{xy}$ you computed in (b).
+
+(e) How would looking at data only from previous shuttle launches with
+O-ring failures lead to the wrong conclusion?
+
+\bigskip
+
+\end{document}

@@ -1,0 +1,114 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}\\Client\C$\Users\schroede\Box Sync\Teaching\Econometrics II\data\samplepaper.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res} 4 Mar 2018, 15:28:09
+{txt}
+{com}. 
+. // Open the dataset. Note that I'm using a dataset from the textbook, but
+. // students are not allowed to do that!
+. use wage1.dta, clear
+{txt}
+{com}. 
+. // Clean data
+. /* Here is where you will make any changes to your dataset
+>    before doing the regressions. */
+. 
+. gen lexper = ln(exper)
+{txt}
+{com}. gen ltenure = ln(tenure+1) 
+{txt}
+{com}. /* Added 1 because tenure has some zeros, and you cant ln(0)*/
+. 
+.    
+. /* You don't have to use interactions or dummy variables, if 
+> it's not appropriate to your project. But it could be interesting! */
+. gen educ_fem = educ*female
+{txt}
+{com}. gen educ_nonwhite = educ*nonwhite
+{txt}
+{com}. 
+. 
+. // Most general regression, using all the variables in my model
+. reg wage educ exper expersq tenure tenursq nonwhite female educ_nonwhite educ_fem married numdep northcen south west
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}       526
+{txt}{hline 13}{c +}{hline 34}   F(14, 511)      = {res}    26.46
+{txt}       Model {c |} {res} 3009.32777        14  214.951983   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 4151.08653       511    8.123457   {txt}R-squared       ={res}    0.4203
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.4044
+{txt}       Total {c |} {res} 7160.41429       525  13.6388844   {txt}Root MSE        =   {res} 2.8502
+
+{txt}{hline 14}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}         wage{col 15}{c |}      Coef.{col 27}   Std. Err.{col 39}      t{col 47}   P>|t|{col 55}     [95% Con{col 68}f. Interval]
+{hline 14}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}educ {c |}{col 15}{res}{space 2} .5727321{col 27}{space 2} .0671055{col 38}{space 1}    8.53{col 47}{space 3}0.000{col 55}{space 4} .4408954{col 68}{space 3} .7045688
+{txt}{space 8}exper {c |}{col 15}{res}{space 2} .1887608{col 27}{space 2} .0390142{col 38}{space 1}    4.84{col 47}{space 3}0.000{col 55}{space 4} .1121128{col 68}{space 3} .2654088
+{txt}{space 6}expersq {c |}{col 15}{res}{space 2}-.0038203{col 27}{space 2} .0008369{col 38}{space 1}   -4.56{col 47}{space 3}0.000{col 55}{space 4}-.0054646{col 68}{space 3} -.002176
+{txt}{space 7}tenure {c |}{col 15}{res}{space 2} .2106092{col 27}{space 2} .0491465{col 38}{space 1}    4.29{col 47}{space 3}0.000{col 55}{space 4} .1140552{col 68}{space 3} .3071632
+{txt}{space 6}tenursq {c |}{col 15}{res}{space 2}-.0030277{col 27}{space 2} .0016849{col 38}{space 1}   -1.80{col 47}{space 3}0.073{col 55}{space 4}-.0063378{col 68}{space 3} .0002824
+{txt}{space 5}nonwhite {c |}{col 15}{res}{space 2} 1.337423{col 27}{space 2} 1.620294{col 38}{space 1}    0.83{col 47}{space 3}0.410{col 55}{space 4}-1.845835{col 68}{space 3} 4.520681
+{txt}{space 7}female {c |}{col 15}{res}{space 2}-.3446714{col 27}{space 2} 1.208929{col 38}{space 1}   -0.29{col 47}{space 3}0.776{col 55}{space 4}-2.719754{col 68}{space 3} 2.030411
+{txt}educ_nonwhite {c |}{col 15}{res}{space 2}-.1216169{col 27}{space 2} .1302029{col 38}{space 1}   -0.93{col 47}{space 3}0.351{col 55}{space 4}-.3774157{col 68}{space 3} .1341819
+{txt}{space 5}educ_fem {c |}{col 15}{res}{space 2}-.1165361{col 27}{space 2} .0939803{col 38}{space 1}   -1.24{col 47}{space 3}0.216{col 55}{space 4}-.3011714{col 68}{space 3} .0680991
+{txt}{space 6}married {c |}{col 15}{res}{space 2} .1344504{col 27}{space 2} .2958888{col 38}{space 1}    0.45{col 47}{space 3}0.650{col 55}{space 4}-.4468579{col 68}{space 3} .7157587
+{txt}{space 7}numdep {c |}{col 15}{res}{space 2}-.0131445{col 27}{space 2} .1096435{col 38}{space 1}   -0.12{col 47}{space 3}0.905{col 55}{space 4}-.2285521{col 68}{space 3}  .202263
+{txt}{space 5}northcen {c |}{col 15}{res}{space 2}-.6019009{col 27}{space 2} .3633843{col 38}{space 1}   -1.66{col 47}{space 3}0.098{col 55}{space 4}-1.315812{col 68}{space 3} .1120101
+{txt}{space 8}south {c |}{col 15}{res}{space 2}-.7791125{col 27}{space 2} .3411491{col 38}{space 1}   -2.28{col 47}{space 3}0.023{col 55}{space 4} -1.44934{col 68}{space 3}-.1088852
+{txt}{space 9}west {c |}{col 15}{res}{space 2} .4119748{col 27}{space 2} .4030315{col 38}{space 1}    1.02{col 47}{space 3}0.307{col 55}{space 4}-.3798279{col 68}{space 3} 1.203777
+{txt}{space 8}_cons {c |}{col 15}{res}{space 2}-2.386959{col 27}{space 2} .9759929{col 38}{space 1}   -2.45{col 47}{space 3}0.015{col 55}{space 4}-4.304411{col 68}{space 3}-.4695061
+{txt}{hline 14}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. // Checking to see if logged x's produce a higher adjusted R-squared than polynomials
+. reg wage educ lexper ltenure nonwhite female educ_nonwhite educ_fem married numdep northcen south west
+
+{txt}      Source {c |}       SS           df       MS      Number of obs   ={res}       526
+{txt}{hline 13}{c +}{hline 34}   F(12, 513)      = {res}    28.71
+{txt}       Model {c |} {res}  2876.9069        12  239.742242   {txt}Prob > F        ={res}    0.0000
+{txt}    Residual {c |} {res} 4283.50739       513  8.34991694   {txt}R-squared       ={res}    0.4018
+{txt}{hline 13}{c +}{hline 34}   Adj R-squared   ={res}    0.3878
+{txt}       Total {c |} {res} 7160.41429       525  13.6388844   {txt}Root MSE        =   {res} 2.8896
+
+{txt}{hline 14}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}         wage{col 15}{c |}      Coef.{col 27}   Std. Err.{col 39}      t{col 47}   P>|t|{col 55}     [95% Con{col 68}f. Interval]
+{hline 14}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}educ {c |}{col 15}{res}{space 2} .6286567{col 27}{space 2} .0657217{col 38}{space 1}    9.57{col 47}{space 3}0.000{col 55}{space 4}   .49954{col 68}{space 3} .7577735
+{txt}{space 7}lexper {c |}{col 15}{res}{space 2}  .599276{col 27}{space 2} .1541468{col 38}{space 1}    3.89{col 47}{space 3}0.000{col 55}{space 4} .2964393{col 68}{space 3} .9021126
+{txt}{space 6}ltenure {c |}{col 15}{res}{space 2} .8255927{col 27}{space 2} .1401186{col 38}{space 1}    5.89{col 47}{space 3}0.000{col 55}{space 4} .5503158{col 68}{space 3}  1.10087
+{txt}{space 5}nonwhite {c |}{col 15}{res}{space 2} 1.242859{col 27}{space 2} 1.639329{col 38}{space 1}    0.76{col 47}{space 3}0.449{col 55}{space 4}-1.977765{col 68}{space 3} 4.463482
+{txt}{space 7}female {c |}{col 15}{res}{space 2}-.1022077{col 27}{space 2}  1.22647{col 38}{space 1}   -0.08{col 47}{space 3}0.934{col 55}{space 4} -2.51173{col 68}{space 3} 2.307315
+{txt}educ_nonwhite {c |}{col 15}{res}{space 2}-.1218669{col 27}{space 2} .1316051{col 38}{space 1}   -0.93{col 47}{space 3}0.355{col 55}{space 4}-.3804182{col 68}{space 3} .1366844
+{txt}{space 5}educ_fem {c |}{col 15}{res}{space 2}-.1432606{col 27}{space 2} .0952969{col 38}{space 1}   -1.50{col 47}{space 3}0.133{col 55}{space 4}-.3304808{col 68}{space 3} .0439596
+{txt}{space 6}married {c |}{col 15}{res}{space 2} .0874143{col 27}{space 2} .3066224{col 38}{space 1}    0.29{col 47}{space 3}0.776{col 55}{space 4}-.5149757{col 68}{space 3} .6898043
+{txt}{space 7}numdep {c |}{col 15}{res}{space 2} .1350542{col 27}{space 2} .1056107{col 38}{space 1}    1.28{col 47}{space 3}0.202{col 55}{space 4}-.0724283{col 68}{space 3} .3425368
+{txt}{space 5}northcen {c |}{col 15}{res}{space 2}-.6435508{col 27}{space 2}  .367465{col 38}{space 1}   -1.75{col 47}{space 3}0.080{col 55}{space 4}-1.365472{col 68}{space 3} .0783707
+{txt}{space 8}south {c |}{col 15}{res}{space 2}-.7598249{col 27}{space 2} .3444027{col 38}{space 1}   -2.21{col 47}{space 3}0.028{col 55}{space 4}-1.436438{col 68}{space 3}-.0832116
+{txt}{space 9}west {c |}{col 15}{res}{space 2}  .422996{col 27}{space 2} .4071721{col 38}{space 1}    1.04{col 47}{space 3}0.299{col 55}{space 4}-.3769339{col 68}{space 3} 1.222926
+{txt}{space 8}_cons {c |}{col 15}{res}{space 2}-3.375737{col 27}{space 2} 1.006022{col 38}{space 1}   -3.36{col 47}{space 3}0.001{col 55}{space 4}-5.352166{col 68}{space 3}-1.399309
+{txt}{hline 14}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}.  
+. 
+{txt}end of do-file
+
+{com}. help log
+
+. do "\\Client\C$\Users\schroede\Box Sync\Teaching\Econometrics II\sample paper.do"
+{txt}
+{com}. /* Professor Schroeder
+>    Date: 3/2/2018
+>    Notes: This do file estimates the regressions for my final paper
+>         for Econ 427. 
+> */ 
+. 
+. // Change the directory. You can re-run my whole do-file by changing this line
+. cd  "\\Client\C$\Users\schroede\Box Sync\Teaching\Econometrics II\data"
+{res}\\Client\C$\Users\schroede\Box Sync\Teaching\Econometrics II\data
+{txt}
+{com}. 
+. // Create a log file 
+. capture log close
+{smcl}
+{com}{sf}{ul off}

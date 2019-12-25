@@ -1,0 +1,182 @@
+{smcl}
+{txt}{sf}{ul off}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_1_2014.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}30 Mar 2014, 14:49:25
+{txt}
+{com}. 
+. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\Data for problem sets\surveyresults14.dta", clear
+{txt}
+{com}. 
+. tab study if study > -999
+
+      {txt}Study {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+        1.5 {c |}{res}          1        2.04        2.04
+{txt}          2 {c |}{res}          1        2.04        4.08
+{txt}          3 {c |}{res}          3        6.12       10.20
+{txt}        3.5 {c |}{res}          1        2.04       12.24
+{txt}          4 {c |}{res}         12       24.49       36.73
+{txt}        4.5 {c |}{res}          1        2.04       38.78
+{txt}          5 {c |}{res}          8       16.33       55.10
+{txt}        5.5 {c |}{res}          1        2.04       57.14
+{txt}          6 {c |}{res}          4        8.16       65.31
+{txt}          8 {c |}{res}          7       14.29       79.59
+{txt}          9 {c |}{res}          1        2.04       81.63
+{txt}         10 {c |}{res}          1        2.04       83.67
+{txt}         12 {c |}{res}          3        6.12       89.80
+{txt}       12.5 {c |}{res}          1        2.04       91.84
+{txt}         13 {c |}{res}          1        2.04       93.88
+{txt}         14 {c |}{res}          1        2.04       95.92
+{txt}         15 {c |}{res}          1        2.04       97.96
+{txt}         16 {c |}{res}          1        2.04      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}         49      100.00
+{txt}
+{com}. histogram study if study > -999
+{txt}(bin={res}7{txt}, start={res}1.5{txt}, width={res}2.0714286{txt})
+{res}{txt}
+{com}. 
+. sum study if study > -999, detail
+
+                            {txt}Study
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}      1.5            1.5
+{txt} 5%    {res}        3              2
+{txt}10%    {res}        3              3       {txt}Obs         {res}         49
+{txt}25%    {res}        4              3       {txt}Sum of Wgt. {res}         49
+
+{txt}50%    {res}        5                      {txt}Mean          {res} 6.520408
+                        {txt}Largest       Std. Dev.     {res} 3.570655
+{txt}75%    {res}        8             13
+{txt}90%    {res}     12.5             14       {txt}Variance      {res} 12.74957
+{txt}95%    {res}       14             15       {txt}Skewness      {res} 1.078269
+{txt}99%    {res}       16             16       {txt}Kurtosis      {res} 3.202939
+{txt}
+{com}. 
+. sum study, detail
+
+                            {txt}Study
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}     -999           -999
+{txt} 5%    {res}        2            1.5
+{txt}10%    {res}        3              2       {txt}Obs         {res}         50
+{txt}25%    {res}        4              3       {txt}Sum of Wgt. {res}         50
+
+{txt}50%    {res}        5                      {txt}Mean          {res}   -13.59
+                        {txt}Largest       Std. Dev.     {res}  142.246
+{txt}75%    {res}        8             13
+{txt}90%    {res}    12.25             14       {txt}Variance      {res} 20233.92
+{txt}95%    {res}       14             15       {txt}Skewness      {res}-6.850514
+{txt}99%    {res}       16             16       {txt}Kurtosis      {res} 47.96123
+{txt}
+{com}. 
+. gen junior = 0
+{txt}
+{com}. 
+. replace junior = 1 if class == "c"
+{txt}(22 real changes made)
+
+{com}. 
+. su junior
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 6}junior {c |}{res}        50         .44    .5014265          0          1
+{txt}
+{com}. 
+. corr income_min study if study > -999
+{txt}(obs=49)
+
+             {c |} income~n    study
+{hline 13}{c +}{hline 18}
+  income_min {c |}{res}   1.0000
+       {txt}study {c |}{res}  -0.0568   1.0000
+
+{txt}
+{com}. 
+. clear
+{txt}
+{com}. 
+. use "C:\Users\liz.schroeder\Documents\TEACHING\ECONOMETRICS II\DATA FOR PROBLEM SETS\orings.dta"
+{txt}
+{com}. 
+. su failures if failures > 0
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 4}failures {c |}{res}         7    1.285714      .48795          1          2
+{txt}
+{com}. 
+. su temp if failures > 0
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 8}temp {c |}{res}         7    63.71429    8.159132         53         75
+{txt}
+{com}. 
+. corr temp failures if failures > 0, cov 
+{txt}(obs=7)
+
+             {c |}     temp failures
+{hline 13}{c +}{hline 18}
+        temp {c |}{res}  66.5714
+    {txt}failures {c |}{res}  .095238  .238095
+
+{txt}
+{com}. 
+. corr temp failures if failures > 0
+{txt}(obs=7)
+
+             {c |}     temp failures
+{hline 13}{c +}{hline 18}
+        temp {c |}{res}   1.0000
+    {txt}failures {c |}{res}   0.0239   1.0000
+
+{txt}
+{com}. 
+. su failures
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 4}failures {c |}{res}        24        .375     .646899          0          2
+{txt}
+{com}. 
+. su temp
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 8}temp {c |}{res}        24    69.79167    6.990547         53         81
+{txt}
+{com}. 
+. corr temp failures, cov
+{txt}(obs=24)
+
+             {c |}     temp failures
+{hline 13}{c +}{hline 18}
+        temp {c |}{res}  48.8678
+    {txt}failures {c |}{res} -2.35326  .418478
+
+{txt}
+{com}. 
+. corr temp failures
+{txt}(obs=24)
+
+             {c |}     temp failures
+{hline 13}{c +}{hline 18}
+        temp {c |}{res}   1.0000
+    {txt}failures {c |}{res}  -0.5204   1.0000
+
+{txt}
+{com}. 
+. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_1_2014.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}30 Mar 2014, 14:49:25
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

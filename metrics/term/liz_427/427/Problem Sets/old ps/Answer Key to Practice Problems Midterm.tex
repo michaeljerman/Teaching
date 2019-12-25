@@ -1,0 +1,382 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Wednesday, April 30, 2014 11:03:54}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+\bigskip Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Additional practice problems - solutions}
+
+\begin{problem}
+Chapter 2, Problem 11
+\end{problem}
+
+(i) We would want to randomly assign the number of hours in the preparation
+course so that \emph{hours} is independent of other factors that affect
+performance on the SAT. Then, we would collect information on SAT score for
+each student in the experiment, yielding a data set \{(\emph{sat}$_{i}$,%
+\emph{hours}$_{i}$):i=1,...n)\}, where n is the number of students we can
+afford to have in the study. From equation the equation for the variance of $%
+\widehat{\beta }$, we should try to get as much variation in \emph{hours}$%
+_{i}$ as feasible.
+
+(ii) Here are three factors:\ innate ability, family income, and general
+health on the day of the exam. If we think students with higher native
+intelligence think they do not need to prepare for the SAT, then ability and 
+\emph{hours} will be negatively correlated. Family income would probably be
+positively correlated with \emph{hours}, because higher income families can
+more easily afford preparation courses. Ruling out chronic health problems,
+health on the day of the exam should be roughly uncorrelated with hours
+spent in a preparation course.
+
+(iii) If preparation courses are effective, $\beta _{1}$ should be positive:
+other factors equal, an increase in \emph{hours} should increase \emph{sat}
+
+(iv)\ The intercept, $\beta _{0}$, has a useful interpretation in this
+example: because E[u]=0, $\beta _{0}$\ is the average SAT score for students
+in the population with \emph{hours}=0.
+
+\begin{problem}
+\end{problem}
+
+(a)\ $\ E\left[ u|x_{1}\right] =0.$ This is the assumption that the model is
+correctly specified, or that no relevant variables are omitted (meaning
+variables that affect y and are also correlated with x).
+
+(b)\ $\ E\left[ u|x_{1}\right] =0$ implies that cov(x,u)=0
+
+(c)\ The estimates are computed by minimizing the sum of the squared
+residuals. The residual for each observation is
+
+$\widehat{u}_{i}=y_{i}-\widehat{y}_{i}$
+
+$\widehat{u}_{i}=y_{i}-\widehat{\beta }_{0}-\widehat{\beta }_{1}x_{i1}$
+
+So the sum of the squared residuals is
+
+SSR=$\sum\limits_{i=1}^{n}\widehat{u}_{i}^{2}=\left(
+\sum\limits_{i=1}^{n}y_{i}-\widehat{\beta }_{0}-\widehat{\beta }%
+_{1}x_{i1}\right) ^{2}$
+
+OLS chooses $\widehat{\beta }_{0}$ and $\widehat{\beta }_{1}$ to minimize
+SSR.
+
+(d)\ 
+
+$\widehat{\beta }_{1}=\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( x_{i}-%
+\overline{x}\right) u_{i}}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}%
+\right) ^{2}}$ \ (See Answer Key 3 for this derivation)
+
+\begin{eqnarray*}
+E\left[ \widehat{\beta }_{1}|x\right] &=&E\left[ \beta _{1}+\frac{%
+\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) u_{i}}{%
+\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}}|x\right] \\
+&=&\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right)
+E[u|x]}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}} \\
+&=&\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right)
+\ast 0}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}} \\
+&=&\beta _{1}
+\end{eqnarray*}
+
+Then use the Law of Iterated Expectations
+
+\begin{eqnarray*}
+E[\widehat{\beta }_{1}] &=&E_{x}\left( E[\widehat{\beta }_{1}|x]\right) \\
+&=&E_{x}\left( \beta _{1}\right) \\
+&=&\beta _{1}
+\end{eqnarray*}
+
+\begin{problem}
+Chapter 3, Problem 2
+\end{problem}
+
+(i) Yes. Because of budget constraints, it makes sense that, the more
+siblings there are in a family, the less education any one child in the
+family has. To find the increase in the number of siblings that reduces
+predicted education by one year, we solve 1 = .094($\Delta $\emph{sibs}), so 
+$\Delta $\emph{sibs} = 1/.094 . $\approx $10.6
+
+(ii) Holding \emph{sibs} and \emph{feduc} fixed, one more year of mother's
+education implies .131 years more of predicted education. So if a mother has
+four more years of education, her son is predicted to have about a half a
+year (.524) more years of education.
+
+(iii) Since the number of siblings is the same, but \emph{meduc} and \emph{%
+feduc} are both different, the coefficients on \emph{meduc} and \emph{feduc}
+both need to be accounted for. The predicted difference in education between
+B and A is .131(4) + .210(4) = 1.364.
+
+\begin{problem}
+Chapter 3, Problem 8
+\end{problem}
+
+We can use the formula for omitted variable bias.
+
+\[
+E\left[ \widetilde{\beta }_{1}\right] =\beta _{1}+\frac{\beta
+_{2}cov(avgtrain,avgabil)}{var(avtrain)} 
+\]
+
+By definition, $\beta _{2}$ \TEXTsymbol{>} 0, and by assumption, $%
+cov(avgtrain,avgabil)$\TEXTsymbol{<} 0. Therefore, there is a negative bias
+in $\widetilde{\beta }_{1}.$
+
+$E\left[ \widetilde{\beta }_{1}\right] =\beta _{1}+$negative term
+
+$E\left[ \widetilde{\beta }_{1}\right] <\beta _{1}$
+
+This means that, on average across different random samples, the simple
+regression estimator underestimates the effect of the training program. It
+is even possible that $E\left[ \widetilde{\beta }_{1}\right] $ is negative
+even though $\beta _{1}>0.$
+
+\begin{problem}
+\bigskip
+\end{problem}
+
+(i) No perfect multicollinearity among the regressors.
+
+Without this assumption, the OLS estimators are undefined (i.e., they can't
+even be computed).
+
+(ii)\ Zero conditional mean:\ E[u\TEXTsymbol{\vert}x$_{1}$, x$_{2}$, ..., x$%
+_{k}$]=0.
+
+Without this assumption, the OLS estimators are biased. (Note that, in
+general, all of the $\widehat{\beta }$s can be biased, even if only one of
+the x's is endogenous.)
+
+(iii) Homoskedasticity:\ Var[u\TEXTsymbol{\vert}x$_{1}$, x$_{2}$, ..., x$%
+_{k} $]=$\sigma _{u}^{2}$
+
+We needed homoskedasticity for the Gauss-Markov Theorem, so without this
+assumption, the OLS estimators are no longer efficient. In other words, OLS
+is no longer BLUE, the best (lowest variance) linear unbiased estimator.
+
+(iv)\ The error term, u, has a normal distribution.
+
+If we do not assume that u has a normal distribution, we do not get the
+result that $\widehat{\beta }_{j}$\ has a normal distribution and thus $%
+\frac{\widehat{\beta }_{j}-\beta _{j}}{s.e.(\widehat{\beta }_{j})}$ has a
+t-distribution. If we do not know the distribution of $\frac{\widehat{\beta }%
+_{j}-\beta _{j}}{s.e.(\widehat{\beta }_{j})}$, we cannot conduct inference
+(hypothesis testing and confidence intervals). We would need additional
+assumptions if we did not assume that u\symbol{126}N(0,$\sigma _{u}^{2}$)
+
+\begin{problem}
+\end{problem}
+
+(a) Interpretation: One additional year of education increases wages by
+5.2\%, i.e. $\frac{\Delta wage}{wage}=0.052$
+
+Statistically significant at $\alpha =5\%$? Yes. There are three ways to see
+this. (1) t-statistic = 18.15, which is well above the critical value t$%
+_{\left( \infty ,0.025\right) }=1.96$. (2) p=0.000\TEXTsymbol{<}0.05=$\alpha 
+$. (3) The 95\% Confidence Interval does not include 0.
+
+Is it economically important?\ Your interpretation. It may seem more
+important once you consider someone with 4 or 5 more years of education than
+someone else, etc.
+
+(b) Bias on $\widehat{\beta }_{1}$ if IQ is omitted:
+
+\[
+\frac{\beta _{IQ}cov(educ,IQ)}{var(educ)} 
+\]
+
+If we assume that wages increase as IQ increases, then $\beta _{IQ}$ will be
+positive. If this is true, then the fact that the bias is positive (i.e., $%
+\widehat{\beta }_{1}$ went down when the bias was removed) means that $%
+cov(educ,IQ)$ must be positive as well.
+
+\begin{problem}
+\bigskip
+\end{problem}
+
+(a) The coefficient on education is still statistically significant at a
+test size of 5\% (assuming a two-sided alternative hypothesis) There are
+three ways to see this. (1) t-statistic = 8.78, which is well above the
+critical value t$_{\left( \infty ,0.025\right) }=1.96$. (2) p=0.000%
+\TEXTsymbol{<}0.05=$\alpha $. (3) The 95\% Confidence Interval does not
+include 0.
+
+The coefficient is also statistically significant at a test size of 1\%.
+Here, we can use the p-value: p=0.000\TEXTsymbol{<}0.01, so we would still
+reject the null, $H_{0}:\beta _{educ}=0$ .
+
+(b) \ The formula for the standard error is
+
+s.e.($\widehat{\beta }_{fatheduc}$)=$\left\{ \frac{\widehat{\sigma _{u}^{2}}%
+}{\sum\limits_{i=1}^{n}(x_{i,fatheduc}-\overline{x}%
+_{fatheduc})^{2}(1-R_{fatheduc}^{2})}\right\} ^{\frac{1}{2}}$
+
+Including IQ in the regression decreased the numerator, $\widehat{\sigma
+_{u}^{2}}$, by taking IQ (a source of variation) out of the error term.
+
+Including IQ will increase $R_{fatheduc}^{2}$ if individuals with higher IQ
+also have fathers with more education. This will be true if parents and
+children have correlated IQ.
+
+Including IQ decreased the numerator (decreasing s.e.($\widehat{\beta }%
+_{fatheduc}$)) and decreased the denominator (increasing s.e.($\widehat{%
+\beta }_{fatheduc}$)). Since the overall effect of including IQ was to
+increase the standard error on father's education, the denominator effect
+must be dominating.
+
+\begin{problem}
+\end{problem}
+
+(a)\ You may have small differences due to rounding.
+
+\FRAME{dtbpF}{8.8254in}{1.8922in}{0pt}{}{}{answer_fig1.jpg}{\special%
+{language "Scientific Word";type "GRAPHIC";maintain-aspect-ratio
+TRUE;display "USEDEF";valid_file "F";width 8.8254in;height 1.8922in;depth
+0pt;original-width 8.7502in;original-height 1.8542in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";filename 'answer_fig1.jpg';file-properties
+"XNPEU";}}
+
+.
+
+(b)\ 
+
+\emph{Rejection region:}
+
+t$_{\left( \infty ,0.025\right) }=1.96.$
+
+Reject if t-stat \TEXTsymbol{<}-1.96 or t-stat\TEXTsymbol{>}1.96.
+
+Estimated t-stat = 2.35, so reject H$_{0}$.
+
+\emph{p-value: }
+
+$\alpha =0.05$
+
+Reject if p\TEXTsymbol{<}0.05.
+
+Estimated p=0.019, so reject H$_{0}$.
+
+(c)\ 
+
+\emph{Rejection region: }
+
+\ t$_{\left( \infty ,0.005\right) }=2.576$
+
+Reject if t-stat \TEXTsymbol{<}-2.576 or t-stat\TEXTsymbol{>}2.576.
+
+Estimated t-stat = 2.35, so fail to reject H$_{0}$.
+
+p-value.
+
+$\alpha =0.01$
+
+Reject if p\TEXTsymbol{<}0.01. Estimated p=0.019, so fail to reject H$_{0}$.
+
+(d)\ 99\% confidence interval for $\beta _{expend}$.
+
+\ t$_{\left( \infty ,0.005\right) }=2.576$
+
+Confidence Interval $=$ $\widehat{\beta }_{expend}\pm 2.576s.e.(\widehat{%
+\beta }_{expend})$
+
+$=0.00145\pm 2.576\ast 0.000619$
+
+$=\left[ -0.00014,0.00304\right] $
+
+\begin{problem}
+\end{problem}
+
+(a) You may have small differences due to rounding.
+
+\FRAME{dtbpF}{8.8254in}{1.8922in}{0pt}{}{}{answer_fig2.jpg}{\special%
+{language "Scientific Word";type "GRAPHIC";maintain-aspect-ratio
+TRUE;display "USEDEF";valid_file "F";width 8.8254in;height 1.8922in;depth
+0pt;original-width 8.7502in;original-height 1.8542in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";filename 'answer_fig2.jpg';file-properties
+"XNPEU";}}
+
+(b)\ Test the following hypothesis, using the rejection-region method.
+
+\emph{Rejection region:}
+
+t$_{\left( \infty ,0.05\right) }=1.645.$
+
+Reject if t-stat \TEXTsymbol{<}-1.645
+
+Estimated t-stat = -0.42, so fail to reject H$_{0}$.
+
+(c)\ Test the following hypothesis using the rejection-region method
+
+\emph{Rejection region:}
+
+t$_{\left( \infty ,0.05\right) }=1.645.$
+
+Reject if t-stat \TEXTsymbol{>}1.645
+
+Estimated t-stat = 22.18, so reject H$_{0}$.
+
+(d) 99\% Confidence Interval for $\beta _{density}$
+
+\ t$_{\left( \infty ,0.005\right) }=2.576$
+
+Confidence Interval $=$ $\widehat{\beta }_{density}\pm 2.576s.e.(\widehat{%
+\beta }_{density})$
+
+$=0.0081\pm 2.576\ast 0.00037$
+
+$=\left[ 0.00715,0.00905\right] $
+
+\end{document}

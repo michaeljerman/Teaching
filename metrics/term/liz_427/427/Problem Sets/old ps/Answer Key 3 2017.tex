@@ -1,0 +1,274 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Monday, February 06, 2017 11:00:32}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+
+Schroeder, Spring 2014
+\end{flushright}
+
+{\LARGE Problem Set 3 - Solutions.}
+
+(i)
+
+\[
+\widehat{\beta }_{1}=\frac{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}%
+\right) \left( y_{i}-\overline{y}\right) }{\sum\limits_{i=1}^{n}\left( x_{i}-%
+\overline{x}\right) ^{2}}=\frac{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x%
+}\right) y_{i}}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}} 
+\]
+
+(ii)
+
+\begin{eqnarray*}
+\widehat{\beta }_{1} &=&\frac{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}%
+\right) y_{i}}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}} \\
+&=&\frac{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) \left( \beta
+_{0}+\beta _{1}x_{i}+u_{i}\right) }{\sum\limits_{i=1}^{n}\left( x_{i}-%
+\overline{x}\right) ^{2}} \\
+&=&\frac{\beta _{0}\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) }{%
+\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}}+\frac{\beta
+_{1}\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) x_{i}}{%
+\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}}+\frac{%
+\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) u_{i}}{%
+\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}}
+\end{eqnarray*}
+
+\begin{eqnarray*}
+&=&\frac{\beta _{0}\ast 0}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}%
+\right) ^{2}}+\frac{\beta _{1}\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}%
+\right) ^{2}}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}}+%
+\frac{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) u_{i}}{%
+\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}} \\
+&=&\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right)
+u_{i}}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}}
+\end{eqnarray*}
+
+\begin{eqnarray*}
+E\left[ \widehat{\beta }_{1}|x\right] &=&E\left[ \beta _{1}+\frac{%
+\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) u_{i}}{%
+\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}}|x\right] \\
+&=&\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right)
+E[u|x]}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}} \\
+&=&\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right)
+\ast 0}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}\right) ^{2}} \\
+&=&\beta _{1}
+\end{eqnarray*}
+
+\begin{eqnarray*}
+E[\widehat{\beta }_{1}] &=&E_{x}\left( E[\widehat{\beta }_{1}|x]\right) \\
+&=&E_{x}\left( \beta _{1}\right) \\
+&=&\beta _{1}
+\end{eqnarray*}
+
+$E[\widehat{\beta }_{1}]=\beta _{1}$, so $\widehat{\beta }_{1}$is an
+unbiased estimator of $\beta _{1}$
+
+(i)
+
+\[
+\widehat{\beta }_{1}=\beta _{1}+\frac{\beta _{2}\sum\limits_{i=1}^{n}\left(
+x_{i1}-\overline{x}_{1}\right) \left( x_{i2}-\overline{x}_{2}\right) }{%
+\sum\limits_{i=1}^{n}\left( x_{i_{1}}-\overline{x}_{1}\right) ^{2}} 
+\]
+
+The sign of the bias is determined by the sign of $\beta _{2}$, the impact
+of x$_{2}$ on y, and the sign of S$_{x_{1},x_{2}}$, the covariance between x$%
+_{1}$ and x$_{2}$.
+
+(ii)\ $E\left[ \widehat{\theta }\right] =E\left[ \widehat{\beta }_{1}+%
+\widehat{\beta }_{2}\right] =E\left[ \widehat{\beta }_{1}\right] +E\left[ 
+\widehat{\beta }_{2}\right] =$ $\beta _{1}+\beta _{2}=\theta .$
+
+$E\left[ \widehat{\theta }\right] =$ $\theta $, so $\widehat{\theta }$ is an
+unbiased estimator of $\theta $.
+
+\begin{problem}
+Chapter 3, Problem 9
+\end{problem}
+
+(i) $\beta _{1}$\TEXTsymbol{<} 0 because more pollution can be expected to
+lower housing values; note that $\beta _{1}$ is the elasticity of \textit{%
+price} with respect to \textit{nox}. $\beta _{2}$ is probably positive
+because \textit{rooms} roughly measures the size of a house. (However, it
+does not allow us to distinguish homes where each room is large from homes
+where each room is small.)
+
+(ii) If we assume that rooms increases with quality of the home, then 
+\textit{log(nox)} and \textit{rooms} are negatively correlated when poorer
+neighborhoods have more pollution, something that is often true. We can use
+Table 3.2 to determine the direction of the bias. If $\beta _{2}$ 
+\TEXTsymbol{>} 0 and Corr(x1,x2) \TEXTsymbol{<} 0, the simple regression
+estimator $\widetilde{\beta }_{1}$ has a downward bias. But because $\beta
+_{1}$\TEXTsymbol{<} 0, this means that the simple regression, on average,
+overstates the importance of pollution. [E($\widetilde{\beta }_{1}$) is more
+negative than $\beta _{1}$.]
+
+(iii) This is what we expect from the typical sample based on our analysis
+in part (ii). The simple regression estimate, -1.043, is more negative
+(larger in magnitude) than the multiple regression estimate, -0.718. As
+those estimates are only for one sample, we can never know which is closer
+to $\beta _{1}$. But if this is a \textquotedblleft
+typical\textquotedblright\ sample, $\beta _{1}$ is closer to -0.718.
+
+\begin{problem}
+Modified from Chapter 3, Computer Exercise 6
+\end{problem}
+
+(i) The results of the regression are
+
+\begin{eqnarray*}
+\widehat{lwage} &=&5.658+0.0391199educ+0.0058631IQ \\
+n &=&935,\;R^{2}=0.1297
+\end{eqnarray*}
+
+\[
+\widehat{\beta }_{1}=0.0391199,\;\widehat{\beta }_{2}=0.0058631 
+\]
+
+(ii)\ The results of the simple regression are
+
+\begin{eqnarray*}
+\widehat{lwage} &=&5.973+0.0598392educ \\
+n &=&935,\;R^{2}=0.1278
+\end{eqnarray*}
+
+\[
+\widetilde{\beta }_{1}=0.0598392 
+\]
+
+(iii)
+
+The results of the regression of IQ onto educ are
+
+\begin{eqnarray*}
+\widehat{IQ} &=&53.687+3.533829educ \\
+n &=&935,\;R^{2}=0.2659
+\end{eqnarray*}
+
+\[
+\widehat{\delta }_{1}=3.533829 
+\]
+
+(iv)
+
+\[
+\widetilde{\beta }_{1}=\widehat{\beta }_{1}+\widehat{\beta }_{2}\widetilde{%
+\delta }_{1} 
+\]
+
+\[
+0.059839=0.0391199+(0.0058631)(3.533829) 
+\]
+
+\begin{problem}
+Chapter 3, Computer Exercise 7
+\end{problem}
+
+(i) The results of the regression are
+
+\begin{eqnarray*}
+\widehat{math10} &=&-20.36+6.23\ln (expend)-0.305lnchprg \\
+n &=&408,\;R^{2}=0.180
+\end{eqnarray*}
+
+The signs of the estimated slopes imply that more spending increases the
+pass rate (holding \textit{lnchprg} fixed) and a higher poverty rate
+(proxied well by \textit{lnchprg}) decreases the pass rate (holding spending
+fixed). These are what we expect.
+
+(ii) As usual, the estimated intercept is the predicted value of the
+dependent variable when all regressors are set to zero. Setting \textit{%
+lnchprg} = 0 makes sense, as there are schools with low poverty rates.
+Setting \textit{ln(expend)} = 0 does not make sense, because it is the same
+as setting \textit{expend} = 1, and spending is measured in dollars per
+student. Presumably this is well outside any sensible range. Not
+surprisingly, the prediction of a -20 pass rate is nonsensical.
+
+(iii) The simple regression results are
+
+\begin{eqnarray*}
+math10 &=&-69.34+11.16\ln (expend) \\
+n &=&408,\;R^{2}=0.030
+\end{eqnarray*}
+
+and the estimated spending effect is larger than it was in part (i) --
+almost double.
+
+(iv) The sample correlation between \textit{lexpend} and \textit{lnchprg} is
+about -0.19, which means that, on average, high schools with poorer students
+spent less per student. This makes sense, especially in 1993 in Michigan,
+where school funding was essentially determined by local property tax
+collections.
+
+(v) We know that
+
+\[
+\widetilde{\beta }_{1}=\beta _{1}+\beta _{2}\widetilde{\delta }_{1} 
+\]
+
+Where $\widetilde{\delta }_{1}=\frac{Cov[\ln (expend),lnchprg]}{Var[\ln
+(expend)]}.$Because Corr[$\ln (expend),lnchprg$] \TEXTsymbol{<} 0, which
+means $\widetilde{\delta }_{1}<0$ and $\widehat{\beta }_{2}<0$, the simple
+regression estimate, $\widetilde{\beta }_{1}$, is larger than the multiple
+regression estimate, $\widehat{\beta }_{1}$. Intuitively, failing to account
+for the poverty rate leads to an overestimate of the effect of spending.
+Schools that have higher spending tend to have higher test scores, but part
+of that is coming from the fact that schools with higher spending also have
+lower poverty rates among students.
+
+\end{document}

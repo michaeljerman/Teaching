@@ -1,0 +1,259 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Sunday, February 19, 2017 17:12:12}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Problem Set 7}
+
+\begin{problem}
+Chapter 5, Problem 2
+\end{problem}
+
+Suppose that the model
+
+\[
+pctstck=\beta _{0}+\beta _{1}funds+\beta _{2}risktol+u 
+\]
+
+satisfies the first four Gauss-Markov assumptions, where $pctstck$ is the
+percentage of a worker's pension invested in the stock market, $funds$ is
+the number of mutual funds that the worker can choose from, and $risktol$ is
+some measure of risk tolerance (larger $risktol$ means the person has a
+higher tolerance for risk). If $funds$ and $risktol$ are positively
+correlated, what is the inconsistency in $\widetilde{\beta }_{1}$, the slope
+coefficient in the simple regression of $pctstck$ on $funds$?
+
+\begin{problem}
+Chapter 5, Problem 3
+\end{problem}
+
+The data set SMOKE.dta contains information on smoking behavior and other
+variables for a random sample of single adults from the United States. The
+variable $cigs$ is the (average) number of cigarettes smoked per day. Do you
+think $cigs$ has a normal distribution in the U.S. adult population? Explain.
+
+Prove that $\widehat{\beta }_{1}$ is a consistent estimator of $\beta _{1}$
+in a simple regression.
+
+\pagebreak
+
+\begin{problem}
+Chapter 8, Problem 1
+\end{problem}
+
+Which of the following are consequences of heteroskedasticity?
+
+(i) The OLS estimators, $\widehat{\beta }_{j}$, are inconsistent.
+
+(ii) The usual $F$ statistic no longer has an $F$ distribution.
+
+(iii) The OLS estimators are no longer BLUE.
+
+\begin{problem}
+Chapter 8, Problem 2
+\end{problem}
+
+Consider a linear model to explain monthly beer consumption:
+
+\[
+beer=\beta _{0}+\beta _{1}inc+\beta _{2}price+\beta _{3}educ+\beta
+_{4}femaale+u 
+\]
+
+$E(u|inc,price,educ,female)=0$
+
+$Var(u|inc,price,educ,female)=\sigma ^{2}inc^{2}$
+
+Write the transformed equation that has a homoskedastic error term.
+
+\pagebreak
+
+\begin{problem}
+Chapter 8, Problem 4
+\end{problem}
+
+Using the data in GPA3.dta, the following equation was estimated for the
+fall and second semester students:%
+\begin{eqnarray*}
+\widehat{trmgpa} &=&-2.12+.900crsgpa+.193cumgpa+.0014tothrs+.0018sat \\
+&&(.55)\text{ \ \ \ }(.175)\text{ \ \ \ \ \ \ \ \ \ }(.064)\text{ \ \ \ \ \
+\ \ \ \ }(.0012)\text{ \ \ \ \ \ \ \ \ }(.0002) \\
+&&[.55]\text{ \ \ \ }[.166]\text{ \ \ \ \ \ \ \ \ \ \ }[.074]\text{ \ \ \ \
+\ \ \ \ \ \ }[.0012]\text{ \ \ \ \ \ \ \ \ }[.0002]
+\end{eqnarray*}%
+\begin{eqnarray*}
+&&\text{ \ \ \ \ \ \ \ \ \ }-.0039hsperc+.351female-.157season \\
+&&\text{ \ \ \ \ \ \ \ \ \ }(.0018)\text{ \ \ \ \ \ \ \ \ \ }(.085)\text{ \
+\ \ \ \ \ \ \ \ \ }(.098) \\
+&&\text{ \ \ \ \ \ \ \ \ \ }[.0019]\text{ \ \ \ \ \ \ \ \ \ }[.079]\text{ \
+\ \ \ \ \ \ \ \ \ \ }[.080]
+\end{eqnarray*}
+
+Here, $trmgpa$ is term GPA, $crsgpa$ is a weighted average of overall GPA in
+courses taken, $cumgpa$ is GPA prior to the current semester, $tothrs$ is
+total credit hours prior to the semester, $sat$ is SAT score, $hsperc$ is
+graduating percentile in high school class, $female$ is a gender dummy, and $%
+season$ is a dummy variable equal to one if the student's sport is in season
+during the fall. The usual and heteroskedasticity-robust standard errors are
+reported in parentheses and square brackets, respectively.
+
+(i) Do the variables $crsgpa$, $cumgpa$, and $tothrs$ have the expected
+estimated effects? Which of these variables are statistically significant at
+the 5\% level? Does it matter which standard errors are used?
+
+(ii) Why does the hypothesis $H_{0}$: $crsgpa=1$ make sense? Test this
+hypothesis against the two-sided alternative at the 5\% level, using both
+standard errors. Describe your conclusions.
+
+(iii) Test whether there is an in-season effect on term GPA, using both
+standard errors. Does the significance level at which the null can be
+rejected depend on the standard error used?
+
+\begin{problem}
+White Test and White Standard errors
+\end{problem}
+
+(i) Consider a simple linear regression
+
+\[
+y_{i}=\beta _{0}+\beta _{1}x_{i}+u_{i} 
+\]
+
+Write down the formula for the estimated standard error of the OLS estimator
+and the formula for the White heteroskedasticity-robust standard error on
+the estimated coefficient $\widehat{\beta }_{1}.$
+
+(ii) What is the intuition for the White test for heteroskedasticity? (You
+do not need to describe how the test is implemented in practice.)
+
+\pagebreak
+
+\begin{problem}
+Adapted from Chapter 8, Computer Exercise 1
+\end{problem}
+
+The following model is used to explain sleeping behavior:%
+\[
+sleep_{i}=\beta _{0}+\beta _{1}totwrk_{i}+\beta _{2}educ_{i}+\beta
+_{3}age_{i}+\beta _{4}age_{i}^{2}+\beta _{5}yngkid_{i}+\beta
+_{6}male_{i}+u_{i} 
+\]
+
+Consider a model that allows the variance of u to differ between men and
+women. Assume (for simplicity)\ that the variance of u does not depend on
+any of the other factors. One such model is:%
+\[
+var\left( u_{i}|male_{i}\right) =\delta _{0}+\delta _{1}male_{i}+v_{i} 
+\]
+
+(i) Use the data in SLEEP75.dta to estimate the parameters of the model for
+heteroskedasticity according to the following steps.
+
+\bigskip
+
+Step 1:\ Estimate the full equation:%
+\[
+sleep_{i}=\beta _{0}+\beta _{1}totwrk_{i}+\beta _{2}educ_{i}+\beta
+_{3}age_{i}+\beta _{4}age_{i}^{2}+\beta _{5}yngkid_{i}+\beta
+_{6}male_{i}+u_{i} 
+\]
+
+And predict the residuals, $\widehat{u}_{i}.$
+
+Step 2:\ Use the residuals from Step 1 to estimate the variance for each
+individual as $\widehat{u}_{i}^{2}.$
+
+Step 3: Substitute $\widehat{u}_{i}^{2}$ in for $var\left(
+u_{i}|male_{i}\right) $ into the model above and estimate%
+\[
+\widehat{u}_{i}^{2}=\delta _{0}+\delta _{1}male_{i}+v_{i} 
+\]
+
+(ii)\ Is the estimated variance higher for men or for women.
+
+(iii) Is the variance of u statistically significantly different for men and
+for women?
+
+\pagebreak
+
+\begin{problem}
+Adapted from Chapter 8, Computer Exercise 2
+\end{problem}
+
+(i) Use the data in HPRICE1.dta to estimate the following equation%
+\[
+price_{i}=\beta _{0}+\beta _{1}lotsize_{i}+\beta _{2}sqrft_{i}+\beta
+_{4}bdrms_{i}+u_{i} 
+\]
+
+Conduct a White Test for heteroskedasticity using the command imtest,
+white."\ Report and interpret the results.
+
+(ii)\ Obtain the heteroskedasticity-robust standard errors for the equation
+from part (i). Discuss any important differences with the usual standard
+errors.
+
+(iii)\ Repeat parts (i) and (ii) using ln(price) as the dependent variable.
+
+(iv)\ What do these results suggest about heteroskedasticity and the
+transformation used for the dependent variable?\ 
+
+\end{document}

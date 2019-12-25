@@ -1,0 +1,117 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Tuesday, April 28, 2015 15:55:58}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+\bigskip Econ 427: Econometrics II
+
+Schroeder
+\end{flushright}
+
+\section{Things to know for the midterm}
+
+\begin{enumerate}
+\item The multiple linear regression model. Which parts are dependent or
+independent variables, parameters, unobservables, and their predicted or
+estimated counterparts.
+
+\item How does OLS compute the parameter estimates and what assumptions are
+imposed in doing so. What do those assumptions mean intuitively.
+
+\item How to interpret the sign and magnitude of regression coefficients
+from Stata output (including in the presence of logged x and/or y). How to
+interpret the R$^{2}$ of a regression.
+
+\item How to prove that the OLS estimator $\widehat{\beta }_{1}$\ in a
+simple regression is unbiased.
+
+\item The formula for omitted variable bias in a simple regression and how
+to interpret it (i.e., positive/negative, large/small bias). If x$_{2}$ is
+the omitted variable, the formula is:
+
+\[
+\widehat{\beta }_{1}=\beta _{1}+\frac{\beta _{2}\sum\limits_{i=1}^{n}\left(
+x_{i1}-\overline{x}_{1}\right) \left( x_{i2}-\overline{x}_{2}\right) }{%
+\sum\limits_{i=1}^{n}\left( x_{i_{1}}-\overline{x}_{1}\right) ^{2}} 
+\]
+
+\item The formula for the standard error of an OLS coefficient, $\widehat{%
+\beta }_{j}$. What are the parts of the expression for the standard error,
+and what happens when a variable is added or omitted from the regression.
+
+\[
+s.e.(\widehat{\beta }_{j})=\left\{ \frac{\widehat{\sigma _{u}^{2}}}{%
+\sum\limits_{i=1}^{n}(x_{ij}-\overline{x}_{j})^{2}(1-R_{j}^{2})}\right\} ^{%
+\frac{1}{2}} 
+\]
+
+\item MLR1 - MLR6. Know which assumptions are needed for each result:\
+unbiasedness of $\widehat{\beta }$, Gauss-Markov theorem, causal
+interpretation of the $\beta $s, estimation of $s.e.(\widehat{\beta }_{j})$ .
+
+\item How to conduct a hypothesis test (rejection-region and p-value
+methods) and how to construct and interpret a confidence interval from Stata
+output. You will be provided with the necessary t-statistic, e.g.:\ 
+\[
+t_{\left( \infty ,0.005\right) }=2.576,\;\;t_{\left( \infty ,0.01\right)
+}=2.326,\;\;t_{\left( \infty ,0.025\right) }=1.96,\;\;t_{\left( \infty
+,0.05\right) }=1.645,\;\;t_{\left( \infty ,0.10\right) }=1.282
+\]
+\end{enumerate}
+
+\bigskip
+
+\end{document}

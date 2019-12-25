@@ -1,0 +1,120 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Monday, May 18, 2015 15:14:06}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Problem Set 7}
+
+\begin{problem}
+Chapter 5, Problem 2
+\end{problem}
+
+\begin{problem}
+Chapter 5, Problem 3
+\end{problem}
+
+\begin{problem}
+\end{problem}
+
+Consider the model
+
+\[
+y=\beta _{0}+\beta _{1}x+u 
+\]
+
+\[
+cov(x,u)\neq 0 
+\]
+
+What two assumptions must be satisfied in order to use another variable, z,
+as an instrumental variable for x? Give the name of the assumption as well
+as the mathematical statement.
+
+\begin{problem}
+\end{problem}
+
+In the simple regression described in Problem 3, the IV estimator (using z
+as an instrument for x) is:
+
+\[
+\widehat{\beta }_{1,IV}=\frac{\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}%
+\right) y_{i}}{\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right) \left(
+x_{i}-\overline{x}\right) } 
+\]
+
+Prove that $\widehat{\beta }_{1,IV}$ is a consistent estimator of $\beta
+_{1} $.
+
+\begin{problem}
+Chapter 15, Problem 1
+\end{problem}
+
+\begin{problem}
+Chapter 15, Problem 2
+\end{problem}
+
+\begin{problem}
+Chapter 15, Computer Exercise 1
+\end{problem}
+
+\begin{problem}
+Chapter 15, Computer Exercise 2
+\end{problem}
+
+\end{document}

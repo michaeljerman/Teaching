@@ -1,0 +1,188 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_3.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}16 Apr 2013, 13:38:45
+
+{com}. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\gpa1.dta", clear
+
+. reg  colGPA hsGPA ACT
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     141
+{txt}{hline 13}{char +}{hline 30}           F(  2,   138) ={res}   14.78
+    {txt}   Model {char |} {res} 3.42365506     2  1.71182753           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 15.9824444   138  .115814814           {txt}R-squared     = {res} 0.1764
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.1645
+    {txt}   Total {char |} {res} 19.4060994   140  .138614996           {txt}Root MSE      = {res} .34032
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      colGPA{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 7}hsGPA {c |}{col 14}{res}{space 2} .4534559{col 26}{space 2} .0958129{col 37}{space 1}    4.73{col 46}{space 3}0.000{col 54}{space 4} .2640047{col 67}{space 3} .6429071
+{txt}{space 9}ACT {c |}{col 14}{res}{space 2}  .009426{col 26}{space 2} .0107772{col 37}{space 1}    0.87{col 46}{space 3}0.383{col 54}{space 4}-.0118838{col 67}{space 3} .0307358
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 1.286328{col 26}{space 2} .3408221{col 37}{space 1}    3.77{col 46}{space 3}0.000{col 54}{space 4}  .612419{col 67}{space 3} 1.960237
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. reg  colGPA ACT
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     141
+{txt}{hline 13}{char +}{hline 30}           F(  1,   139) ={res}    6.21
+    {txt}   Model {char |} {res} .829558811     1  .829558811           {txt}Prob > F      = {res} 0.0139
+    {txt}Residual {char |} {res} 18.5765406   139  .133644177           {txt}R-squared     = {res} 0.0427
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0359
+    {txt}   Total {char |} {res} 19.4060994   140  .138614996           {txt}Root MSE      = {res} .36557
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      colGPA{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}ACT {c |}{col 14}{res}{space 2}  .027064{col 26}{space 2} .0108628{col 37}{space 1}    2.49{col 46}{space 3}0.014{col 54}{space 4} .0055862{col 67}{space 3} .0485417
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 2.402979{col 26}{space 2} .2642027{col 37}{space 1}    9.10{col 46}{space 3}0.000{col 54}{space 4} 1.880604{col 67}{space 3} 2.925355
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. predict uhat_col, resid
+
+. reg  hsGPA ACT
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     141
+{txt}{hline 13}{char +}{hline 30}           F(  1,   139) ={res}   18.88
+    {txt}   Model {char |} {res} 1.71352621     1  1.71352621           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res}  12.615835   139  .090761403           {txt}R-squared     = {res} 0.1196
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.1132
+    {txt}   Total {char |} {res} 14.3293612   140   .10235258           {txt}Root MSE      = {res} .30127
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       hsGPA{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}ACT {c |}{col 14}{res}{space 2} .0388968{col 26}{space 2}  .008952{col 37}{space 1}    4.35{col 46}{space 3}0.000{col 54}{space 4} .0211971{col 67}{space 3} .0565964
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 2.462537{col 26}{space 2} .2177273{col 37}{space 1}   11.31{col 46}{space 3}0.000{col 54}{space 4} 2.032051{col 67}{space 3} 2.893022
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. predict uhat_hs, resid
+
+. reg uhat_col uhat_hs
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     141
+{txt}{hline 13}{char +}{hline 30}           F(  1,   139) ={res}   22.56
+    {txt}   Model {char |} {res} 2.59409628     1  2.59409628           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 15.9824445   139  .114981615           {txt}R-squared     = {res} 0.1396
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.1335
+    {txt}   Total {char |} {res} 18.5765407   140  .132689577           {txt}Root MSE      = {res} .33909
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}    uhat_col{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}uhat_hs {c |}{col 14}{res}{space 2} .4534559{col 26}{space 2} .0954676{col 37}{space 1}    4.75{col 46}{space 3}0.000{col 54}{space 4} .2646994{col 67}{space 3} .6422124
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}-8.79e-10{col 26}{space 2} .0285565{col 37}{space 1}   -0.00{col 46}{space 3}1.000{col 54}{space 4}-.0564612{col 67}{space 3} .0564612
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. clear
+
+. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\wage2.dta", clear
+
+. reg  lwage  educ  IQ
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     935
+{txt}{hline 13}{char +}{hline 30}           F(  2,   932) ={res}   69.42
+    {txt}   Model {char |} {res} 21.4779447     2  10.7389723           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 144.178339   932  .154697788           {txt}R-squared     = {res} 0.1297
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.1278
+    {txt}   Total {char |} {res} 165.656283   934  .177362188           {txt}Root MSE      = {res} .39332
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .0391199{col 26}{space 2} .0068382{col 37}{space 1}    5.72{col 46}{space 3}0.000{col 54}{space 4} .0256998{col 67}{space 3}   .05254
+{txt}{space 10}IQ {c |}{col 14}{res}{space 2} .0058631{col 26}{space 2} .0009979{col 37}{space 1}    5.88{col 46}{space 3}0.000{col 54}{space 4} .0039047{col 67}{space 3} .0078215
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 5.658288{col 26}{space 2} .0962408{col 37}{space 1}   58.79{col 46}{space 3}0.000{col 54}{space 4} 5.469414{col 67}{space 3} 5.847162
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. reg  lwage educ
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     935
+{txt}{hline 13}{char +}{hline 30}           F(  1,   933) ={res}  100.70
+    {txt}   Model {char |} {res} 16.1377042     1  16.1377042           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 149.518579   933  .160255712           {txt}R-squared     = {res} 0.0974
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0964
+    {txt}   Total {char |} {res} 165.656283   934  .177362188           {txt}Root MSE      = {res} .40032
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .0598392{col 26}{space 2} .0059631{col 37}{space 1}   10.03{col 46}{space 3}0.000{col 54}{space 4} .0481366{col 67}{space 3} .0715418
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 5.973063{col 26}{space 2} .0813737{col 37}{space 1}   73.40{col 46}{space 3}0.000{col 54}{space 4} 5.813366{col 67}{space 3} 6.132759
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. reg  IQ educ
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     935
+{txt}{hline 13}{char +}{hline 30}           F(  1,   933) ={res}  338.02
+    {txt}   Model {char |} {res} 56280.9277     1  56280.9277           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 155346.531   933  166.502177           {txt}R-squared     = {res} 0.2659
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2652
+    {txt}   Total {char |} {res} 211627.459   934  226.581862           {txt}Root MSE      = {res} 12.904
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}          IQ{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} 3.533829{col 26}{space 2} .1922095{col 37}{space 1}   18.39{col 46}{space 3}0.000{col 54}{space 4} 3.156616{col 67}{space 3} 3.911042
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 53.68715{col 26}{space 2} 2.622933{col 37}{space 1}   20.47{col 46}{space 3}0.000{col 54}{space 4} 48.53962{col 67}{space 3} 58.83469
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. display .0391199 + .0058631*( 3.533829)
+{res}.05983909
+
+{com}. clear
+
+. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\meap93.dta", clear
+
+. reg  math10 lexpend lnchprg
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     408
+{txt}{hline 13}{char +}{hline 30}           F(  2,   405) ={res}   44.43
+    {txt}   Model {char |} {res} 8063.82429     2  4031.91215           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 36753.3562   405  90.7490276           {txt}R-squared     = {res} 0.1799
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.1759
+    {txt}   Total {char |} {res} 44817.1805   407  110.115923           {txt}Root MSE      = {res} 9.5262
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      math10{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}lexpend {c |}{col 14}{res}{space 2}  6.22969{col 26}{space 2} 2.972634{col 37}{space 1}    2.10{col 46}{space 3}0.037{col 54}{space 4} .3859705{col 67}{space 3} 12.07341
+{txt}{space 5}lnchprg {c |}{col 14}{res}{space 2}-.3045853{col 26}{space 2} .0353574{col 37}{space 1}   -8.61{col 46}{space 3}0.000{col 54}{space 4}-.3740923{col 67}{space 3}-.2350783
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}-20.36075{col 26}{space 2} 25.07288{col 37}{space 1}   -0.81{col 46}{space 3}0.417{col 54}{space 4}-69.64998{col 67}{space 3} 28.92848
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. reg  math10 lexpend
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     408
+{txt}{hline 13}{char +}{hline 30}           F(  1,   406) ={res}   12.41
+    {txt}   Model {char |} {res} 1329.42517     1  1329.42517           {txt}Prob > F      = {res} 0.0005
+    {txt}Residual {char |} {res} 43487.7553   406  107.112698           {txt}R-squared     = {res} 0.0297
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0273
+    {txt}   Total {char |} {res} 44817.1805   407  110.115923           {txt}Root MSE      = {res}  10.35
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      math10{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}lexpend {c |}{col 14}{res}{space 2} 11.16439{col 26}{space 2} 3.169011{col 37}{space 1}    3.52{col 46}{space 3}0.000{col 54}{space 4} 4.934677{col 67}{space 3} 17.39411
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} -69.3411{col 26}{space 2} 26.53013{col 37}{space 1}   -2.61{col 46}{space 3}0.009{col 54}{space 4}-121.4947{col 67}{space 3}-17.18753
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. corr  lexpend lnchprg
+{txt}(obs=408)
+
+             {c |}  lexpend  lnchprg
+{hline 13}{c +}{hline 18}
+     lexpend {c |}{res}   1.0000
+     {txt}lnchprg {c |}{res}  -0.1927   1.0000
+
+
+{com}. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_3.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}16 Apr 2013, 14:01:27
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

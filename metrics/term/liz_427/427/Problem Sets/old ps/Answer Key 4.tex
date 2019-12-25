@@ -1,0 +1,313 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Wednesday, April 27, 2016 17:21:13}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+\bigskip Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Problem Set 4 - Solutions}
+
+\begin{problem}
+Chapter 3, Problem 5
+\end{problem}
+
+(i) No. By definition, study + sleep + work + leisure = 168. Therefore, if
+we change study, we must change at least one of the other categories so that
+the sum is still 168.
+
+(ii) From part (i), we can write, say, study as a perfect linear function of
+the other independent variables: study = 168 - sleep - work - leisure. This
+holds for every observation, so MLR.3 violated.
+
+(iii) Simply drop one of the independent variables, say leisure:
+
+\[
+GPA=\beta _{0}+\beta _{1}study+\beta _{2}sleep+\beta _{3}work+u 
+\]
+
+Now, for example, $\beta _{1}$ is interpreted as the change in GPA when
+study increases by one hour, where sleep, work, and u are all held fixed. If
+we are holding sleep and work fixed but increasing study by one hour, then
+we must be reducing leisure by one hour. The other slope parameters have a
+similar interpretation.
+
+\begin{problem}
+Chapter 3, Problem 7
+\end{problem}
+
+Only (ii), omitting an important variable, can cause bias, and this is true
+only when the omitted variable is correlated with the included explanatory
+variables. The homoskedasticity assumption, MLR.5, played no role in showing
+that the OLS estimators are unbiased. (Homoskedasticity was used to obtain
+the variance formulas for the $\widehat{\beta }_{j}$.) Further, the degree
+of collinearity between the explanatory variables in the sample, even if it
+is reflected in a correlation as high as .95, does not affect the
+Gauss-Markov assumptions. Only if there is a \emph{perfect} linear
+relationship among two or more explanatory variables is MLR.3 violated.
+
+\begin{problem}
+Gauss Markov Theorem
+\end{problem}
+
+(i) s.e.($\widehat{\beta }_{j}$)=$\left\{ \frac{\widehat{\sigma _{u}^{2}}}{%
+\sum\limits_{i=1}^{n}(x_{ij}-\overline{x}_{j})^{2}(1-R_{j}^{2})}\right\} ^{%
+\frac{1}{2}}$
+
+(ii) $\widehat{\sigma _{u}^{2}}=\sum\limits_{i=1}^{n}\widehat{u}_{i}^{2},$ \
+\ \ $R_{j}^{2}$ is the R$^{2}$ from regressing x$_{j}$ onto all the other
+x's.
+
+(iii)\ Gauss-Markov Theorem.
+
+Under the assumptions
+
+\qquad 1)\ The model is linear in parameters: y=$\beta _{0}+\beta _{1}x_{1}+$
+$\beta _{2}x_{2}+....+\beta _{k}x_{k}+u$
+
+\qquad 2)\ We have a random sample of n observations from the population
+model.
+
+\qquad 3)\ No perfect multicollinearity:\ There are no exact linear
+relationships among the independent variables.
+
+\qquad 4)\ Zero conditional mean:\ E[u\TEXTsymbol{\vert}x$_{1}$, x$_{2}$,
+..., x$_{k}$]=0.
+
+\qquad 5) Homoskedasticity:\ Var[u\TEXTsymbol{\vert}x$_{1}$, x$_{2}$, ..., x$%
+_{k}$]=$\sigma _{u}^{2}$
+
+the OLS estimates $\widehat{\beta }_{0},\widehat{\beta }_{1},\widehat{\beta }%
+_{2},....,\widehat{\beta }_{k}$ are the best linear unbiased estimators of $%
+\beta _{0},\beta _{1},\beta _{2},....,\beta _{k}$ , where "best" means
+lowest variance or most efficient.
+
+\bigskip
+
+\begin{problem}
+Chapter 4, Problem 2
+\end{problem}
+
+(i) H$_{0}$: $\beta _{3}$= 0.
+
+\ \ \ H$_{1}$: $\beta _{3}$\TEXTsymbol{>} 0.
+
+(ii) The proportionate effect on $\widehat{\emph{salary}}$ is .00024(50) =
+.012. To obtain the percentage effect, we multiply this by 100: 1.2\%.
+Therefore, a 50 point ceteris paribus increase in \textit{ros} is predicted
+to increase salary by only 1.2\%. Practically speaking, this is a very small
+effect for such a large change in \emph{ros}.
+
+(iii) The 10\% critical value for a one-tailed test, using df = $\infty $,
+is obtained from Table G.2 as 1.282. The t statistic on \emph{ros} is
+.00024/.00054= .44, which is well below the critical value. Therefore, we
+fail to reject H$_{0}$ at the 10\% significance level.
+
+(iv) Based on this sample, the estimated \emph{ros} coefficient appears to
+be different from zero only because of sampling variation. On the other
+hand, including \emph{ros} may not be causing any harm; it depends on how
+correlated it is with the other independent variables (although these are
+very significant even with \emph{ros} in the equation).
+
+\begin{problem}
+Chapter 4, Problem 4
+\end{problem}
+
+(i) H$_{0}$: $\beta _{3}$= 0.
+
+\ \ \ H$_{1}$: $\beta _{3}\neq $ 0.
+
+(ii) Other things equal, a larger population increases the demand for rental
+housing, which should increase rents. The demand for overall housing is
+higher when average income is higher, pushing up the cost of housing,
+including rental rates.
+
+(iii) The coefficient on\emph{\ log(pop) }is an elasticity. A 1\% increase
+in population increases rent by .066\%. A correct statement is that
+\textquotedblleft a 10\% increase in population increases rent by .066(10) =
+.66\%.\textquotedblright\ .
+
+(iv) With df = 64 -- 4 = 60, the 1\% critical value for a two-tailed test is
+2.660. The t statistic is about 3.29, which is well above the critical
+value. So $\beta _{3}$ is statistically different from zero at the 1\% level.
+
+\bigskip
+
+\begin{problem}
+Chapter 4, Problem 5
+\end{problem}
+
+(i) .412 \pm\ 1.96(.094)
+
+or about .228 to .596.
+
+(ii) No, because the value .4 is well inside the 95\% CI.
+
+(iii) Yes, because 1 is well outside the 95\% CI.
+
+\pagebreak
+
+\begin{problem}
+\bigskip
+\end{problem}
+
+(i)
+
+\FRAME{dtbpF}{3.4947in}{2.5624in}{0pt}{}{}{uhat_w_hist.jpg}{\special%
+{language "Scientific Word";type "GRAPHIC";maintain-aspect-ratio
+TRUE;display "USEDEF";valid_file "F";width 3.4947in;height 2.5624in;depth
+0pt;original-width 3.448in;original-height 2.5209in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";filename 'uhat_w_hist.jpg';file-properties
+"XNPEU";}}
+
+(ii)\ 
+
+\FRAME{dtbpF}{3.589in}{2.6351in}{0pt}{}{}{uhat_lnw_hist.jpg}{\special%
+{language "Scientific Word";type "GRAPHIC";maintain-aspect-ratio
+TRUE;display "USEDEF";valid_file "F";width 3.589in;height 2.6351in;depth
+0pt;original-width 3.5414in;original-height 2.5936in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";filename
+'uhat_lnw_hist.jpg';file-properties "XNPEU";}}
+
+(iii)\ The residuals from the ln(wage) regression appear to be more normally
+distributed. The histogram for the wage residuals is notably skewed to the
+left. In the wage regression there are some very large residuals (roughly
+equal to 15) that lie almost five estimated standard deviations ( = 3.085)
+from the mean of the residuals, which is identically zero, of course.
+Residuals far from zero does not appear to be nearly as much of a problem in
+the log(wage) regression.
+
+\begin{problem}
+\end{problem}
+
+(i) Rejection-region method: t-statistic = $\frac{.0041211-0}{.0017233}$
+=2.39\TEXTsymbol{>}1.96, so reject H$_{0}.$
+
+p-value method:\ p=0.017\TEXTsymbol{<}0.05=$\alpha $, so reject H$_{0}$
+
+(ii)\ Rejection-region method: t-statistic = $\frac{.0220672-0}{.0030936}$
+=7.13\TEXTsymbol{>}1.96, so reject H$_{0}.$
+
+p-value method:\ p=0.000\TEXTsymbol{<}0.05=$\alpha $, so reject H$_{0}$
+
+(iii) s.e.($\widehat{\beta }_{2}$) was 0 .0017233, now it is 0.0015551.
+Omitting \emph{tenure} decreased the standard error.
+
+(iv) Recall the formula for the standard error of $\widehat{\beta }_{2}$
+
+\bigskip s.e.($\widehat{\beta }_{2}$)=$\left\{ \frac{\widehat{\sigma _{u}^{2}%
+}}{\sum\limits_{i=1}^{n}(exper_{i}-\overline{exper})^{2}(1-R_{exper}^{2})}%
+\right\} ^{\frac{1}{2}}$
+
+Leaving out \emph{tenure} will have two competing effects. It will (a)\
+increase $\widehat{\sigma _{u}}$, thus increasing the numerator and
+increasing the standard error, and (b) decrease R$_{exper}^{2}$ , the R$^{2}$
+from regressing \emph{exper} onto all the other x's, thus increasing the
+denominator and decreasing the standard error. Since the standard error went
+down, we can see that the denominator effect dominated. \ 
+
+(v) The correlation between \emph{exper} and \emph{tenure} is 0.4993.\emph{\ 
+}Since these two variables are so strongly correlated, we would expect
+leaving out \emph{tenure} to have a big impact on R$_{exper}^{2}$ and
+decrease the standard error on the \emph{exper} coefficient.
+
+\bigskip \pagebreak
+
+\begin{problem}
+\bigskip
+\end{problem}
+
+Using the data in bwght.dta (available on Blackboard), estimate the
+following regression:%
+\[
+bwght=\beta _{0}+\beta _{1}cigs+\beta _{2}faminc+\beta _{3}motheduc+\beta
+_{4}fatheduc+\beta _{5}male+\beta _{6}white+u 
+\]
+
+(i) Rejection region method:\ Reject if tstat\TEXTsymbol{<}-1.96 or tstat%
+\TEXTsymbol{>}1.96. Since tstat = 1.13, fail to reject.
+
+p-value method:\ Reject if p\TEXTsymbol{<}0.05. Since p=0.257, fail to reject
+
+(ii) No. The p-value for $\beta _{3}$\ is 0.206\ and the p-value for $\beta
+_{4}$\ \ is 0.122\ .\ Neither of these are less than 0.05, so neither
+coefficient is significant at 5\%.
+
+(iii) Now omit mother's education and father's education, and estimate the
+following regression:%
+\[
+bwght=\beta _{0}+\beta _{1}cigs+\beta _{2}faminc+\beta _{3}male+\beta
+_{4}white+u 
+\]
+
+Test the hypothesis that family income affects birth weight at a 5\%
+significance level.
+
+Rejection region method:\ \ Reject if tstat\TEXTsymbol{<}-1.96 or tstat%
+\TEXTsymbol{>}1.96. T--stat= 1.97, so reject H$_{0}$
+
+p-value method:\ Reject if p\TEXTsymbol{<}0.05. Since p=0.049, reject H$_{0}$
+
+(vi) Family income is correlated with both mother's education and father's
+education. Including the latter variables in the regression increases the
+standard error of $\beta _{2}$\ by increasing the R$^{2}$ from the
+regression of \emph{faminc} onto all the other x's (thus decreasing the
+denominator in the formula for the standard error. Since father's education
+and mother's education do not have a statistically significant impact on
+birthweight in this specification, one may wish to leave them out in favor
+of more precisely estimating the coefficient on family income.
+
+\end{document}

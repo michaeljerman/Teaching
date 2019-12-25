@@ -1,0 +1,291 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_7_2016.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}23 May 2016, 13:26:02
+
+{com}. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\SLEEP75.DTA", clear
+
+. reg sleep totwrk educ age agesq yngkid male
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     706
+{txt}{hline 13}{char +}{hline 30}           F(  6,   699) ={res}   16.30
+    {txt}   Model {char |} {res} 17092058.6     6  2848676.43           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res}  122147777   699  174746.462           {txt}R-squared     = {res} 0.1228
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.1152
+    {txt}   Total {char |} {res}  139239836   705  197503.313           {txt}Root MSE      = {res} 418.03
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       sleep{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 6}totwrk {c |}{col 14}{res}{space 2}-.1634235{col 26}{space 2} .0181634{col 37}{space 1}   -9.00{col 46}{space 3}0.000{col 54}{space 4}-.1990848{col 67}{space 3}-.1277622
+{txt}{space 8}educ {c |}{col 14}{res}{space 2}-11.71327{col 26}{space 2} 5.871952{col 37}{space 1}   -1.99{col 46}{space 3}0.046{col 54}{space 4}-23.24205{col 67}{space 3}-.1844947
+{txt}{space 9}age {c |}{col 14}{res}{space 2}-8.697402{col 26}{space 2} 11.32909{col 37}{space 1}   -0.77{col 46}{space 3}0.443{col 54}{space 4}-30.94053{col 67}{space 3} 13.54572
+{txt}{space 7}agesq {c |}{col 14}{res}{space 2} .1284415{col 26}{space 2} .1346696{col 37}{space 1}    0.95{col 46}{space 3}0.341{col 54}{space 4}-.1359638{col 67}{space 3} .3928469
+{txt}{space 6}yngkid {c |}{col 14}{res}{space 2}-.0228006{col 26}{space 2} 50.27641{col 37}{space 1}   -0.00{col 46}{space 3}1.000{col 54}{space 4}-98.73367{col 67}{space 3} 98.68807
+{txt}{space 8}male {c |}{col 14}{res}{space 2} 87.75455{col 26}{space 2} 34.66794{col 37}{space 1}    2.53{col 46}{space 3}0.012{col 54}{space 4} 19.68877{col 67}{space 3} 155.8203
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 3840.852{col 26}{space 2} 239.4139{col 37}{space 1}   16.04{col 46}{space 3}0.000{col 54}{space 4} 3370.795{col 67}{space 3} 4310.909
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. predict uhat, resid
+
+. gen uhat2 = uhat^2
+
+. reg uhat2 male
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     706
+{txt}{hline 13}{char +}{hline 30}           F(  1,   704) ={res}    1.12
+    {txt}   Model {char |} {res} 1.4430e+11     1  1.4430e+11           {txt}Prob > F      = {res} 0.2909
+    {txt}Residual {char |} {res} 9.0942e+13   704  1.2918e+11           {txt}R-squared     = {res} 0.0016
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0002
+    {txt}   Total {char |} {res} 9.1086e+13   705  1.2920e+11           {txt}Root MSE      = {res} 3.6e+05
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       uhat2{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}male {c |}{col 14}{res}{space 2}-28849.63{col 26}{space 2} 27296.51{col 37}{space 1}   -1.06{col 46}{space 3}0.291{col 54}{space 4}-82441.94{col 67}{space 3} 24742.69
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 189359.2{col 26}{space 2} 20546.36{col 37}{space 1}    9.22{col 46}{space 3}0.000{col 54}{space 4} 149019.8{col 67}{space 3} 229698.7
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. clear
+
+. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\hprice1.dta", clear
+
+. reg price lotsize sqrft bdrms
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}      88
+{txt}{hline 13}{char +}{hline 30}           F(  3,    84) ={res}   57.46
+    {txt}   Model {char |} {res} 617130.701     3  205710.234           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 300723.805    84   3580.0453           {txt}R-squared     = {res} 0.6724
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.6607
+    {txt}   Total {char |} {res} 917854.506    87  10550.0518           {txt}Root MSE      = {res} 59.833
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       price{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}lotsize {c |}{col 14}{res}{space 2} .0020677{col 26}{space 2} .0006421{col 37}{space 1}    3.22{col 46}{space 3}0.002{col 54}{space 4} .0007908{col 67}{space 3} .0033446
+{txt}{space 7}sqrft {c |}{col 14}{res}{space 2} .1227782{col 26}{space 2} .0132374{col 37}{space 1}    9.28{col 46}{space 3}0.000{col 54}{space 4} .0964541{col 67}{space 3} .1491022
+{txt}{space 7}bdrms {c |}{col 14}{res}{space 2} 13.85252{col 26}{space 2} 9.010145{col 37}{space 1}    1.54{col 46}{space 3}0.128{col 54}{space 4}-4.065141{col 67}{space 3} 31.77018
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}-21.77031{col 26}{space 2} 29.47504{col 37}{space 1}   -0.74{col 46}{space 3}0.462{col 54}{space 4}-80.38466{col 67}{space 3} 36.84405
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. imtest, white
+
+{txt}White's test for Ho: homoskedasticity
+         against Ha: unrestricted heteroskedasticity
+
+{col 10}chi2({res}9{txt}){col 23}= {res}    33.73
+{col 10}{txt}Prob > chi2  = {res}   0.0001
+
+{txt}Cameron & Trivedi's decomposition of IM-test
+
+{hline 21}{c TT}{hline 29}
+{ralign 20:Source} {c |}       chi2     df      p
+{hline 21}{c +}{hline 29}
+{ralign 20:Heteroskedasticity} {c |}{res}      33.73      9    0.0001
+{txt}{ralign 20:Skewness} {c |}{res}       8.14      3    0.0432
+{txt}{ralign 20:Kurtosis} {c |}{res}       2.91      1    0.0882
+{txt}{hline 21}{c +}{hline 29}
+{ralign 20:Total} {c |}{res}      44.78     13    0.0000
+{txt}{hline 21}{c BT}{hline 29}
+
+{com}. reg price lotsize sqrft bdrms, robust
+
+{txt}Linear regression                                      Number of obs ={res}      88
+                                                       {txt}F(  3,    84) ={res}   23.72
+                                                       {txt}Prob > F      = {res} 0.0000
+                                                       {txt}R-squared     = {res} 0.6724
+                                                       {txt}Root MSE      = {res} 59.833
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 14}{c |}{col 26}    Robust
+{col 1}       price{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}lotsize {c |}{col 14}{res}{space 2} .0020677{col 26}{space 2} .0012514{col 37}{space 1}    1.65{col 46}{space 3}0.102{col 54}{space 4}-.0004209{col 67}{space 3} .0045563
+{txt}{space 7}sqrft {c |}{col 14}{res}{space 2} .1227782{col 26}{space 2} .0177253{col 37}{space 1}    6.93{col 46}{space 3}0.000{col 54}{space 4} .0875294{col 67}{space 3}  .158027
+{txt}{space 7}bdrms {c |}{col 14}{res}{space 2} 13.85252{col 26}{space 2} 8.478625{col 37}{space 1}    1.63{col 46}{space 3}0.106{col 54}{space 4}-3.008154{col 67}{space 3}  30.7132
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}-21.77031{col 26}{space 2} 37.13821{col 37}{space 1}   -0.59{col 46}{space 3}0.559{col 54}{space 4}-95.62371{col 67}{space 3}  52.0831
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. reg lprice lotsize sqrft bdrms
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}      88
+{txt}{hline 13}{char +}{hline 30}           F(  3,    84) ={res}   46.13
+    {txt}   Model {char |} {res} 4.98917377     3  1.66305792           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 3.02842975    84  .036052735           {txt}R-squared     = {res} 0.6223
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.6088
+    {txt}   Total {char |} {res} 8.01760352    87  .092156362           {txt}Root MSE      = {res} .18988
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      lprice{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}lotsize {c |}{col 14}{res}{space 2} 5.60e-06{col 26}{space 2} 2.04e-06{col 37}{space 1}    2.75{col 46}{space 3}0.007{col 54}{space 4} 1.55e-06{col 67}{space 3} 9.65e-06
+{txt}{space 7}sqrft {c |}{col 14}{res}{space 2} .0003641{col 26}{space 2}  .000042{col 37}{space 1}    8.67{col 46}{space 3}0.000{col 54}{space 4} .0002806{col 67}{space 3} .0004477
+{txt}{space 7}bdrms {c |}{col 14}{res}{space 2} .0252388{col 26}{space 2} .0285928{col 37}{space 1}    0.88{col 46}{space 3}0.380{col 54}{space 4}-.0316211{col 67}{space 3} .0820987
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 4.759375{col 26}{space 2} .0935361{col 37}{space 1}   50.88{col 46}{space 3}0.000{col 54}{space 4} 4.573369{col 67}{space 3} 4.945382
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. imtest, white
+
+{txt}White's test for Ho: homoskedasticity
+         against Ha: unrestricted heteroskedasticity
+
+{col 10}chi2({res}9{txt}){col 23}= {res}     7.19
+{col 10}{txt}Prob > chi2  = {res}   0.6171
+
+{txt}Cameron & Trivedi's decomposition of IM-test
+
+{hline 21}{c TT}{hline 29}
+{ralign 20:Source} {c |}       chi2     df      p
+{hline 21}{c +}{hline 29}
+{ralign 20:Heteroskedasticity} {c |}{res}       7.19      9    0.6171
+{txt}{ralign 20:Skewness} {c |}{res}       2.22      3    0.5288
+{txt}{ralign 20:Kurtosis} {c |}{res}       2.23      1    0.1353
+{txt}{hline 21}{c +}{hline 29}
+{ralign 20:Total} {c |}{res}      11.64     13    0.5574
+{txt}{hline 21}{c BT}{hline 29}
+
+{com}. reg lprice lotsize sqrft bdrms, robust
+
+{txt}Linear regression                                      Number of obs ={res}      88
+                                                       {txt}F(  3,    84) ={res}   47.23
+                                                       {txt}Prob > F      = {res} 0.0000
+                                                       {txt}R-squared     = {res} 0.6223
+                                                       {txt}Root MSE      = {res} .18988
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 14}{c |}{col 26}    Robust
+{col 1}      lprice{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}lotsize {c |}{col 14}{res}{space 2} 5.60e-06{col 26}{space 2} 2.50e-06{col 37}{space 1}    2.24{col 46}{space 3}0.028{col 54}{space 4} 6.35e-07{col 67}{space 3} .0000106
+{txt}{space 7}sqrft {c |}{col 14}{res}{space 2} .0003641{col 26}{space 2} .0000479{col 37}{space 1}    7.60{col 46}{space 3}0.000{col 54}{space 4} .0002689{col 67}{space 3} .0004593
+{txt}{space 7}bdrms {c |}{col 14}{res}{space 2} .0252388{col 26}{space 2} .0314289{col 37}{space 1}    0.80{col 46}{space 3}0.424{col 54}{space 4} -.037261{col 67}{space 3} .0877386
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 4.759375{col 26}{space 2} .0833071{col 37}{space 1}   57.13{col 46}{space 3}0.000{col 54}{space 4}  4.59371{col 67}{space 3} 4.925041
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. clear
+
+. use "C:\Users\liz.schroeder\Dropbox\Econ427\surveyresults16.dta", clear
+
+. sum
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 7}class {c |}{res}         0
+{txt}siblingsin~f {c |}{res}        83    2.759036    1.302815          0          8
+{txt}{space 1}creditcards {c |}{res}        83    3.939759    18.67393          0        140
+{txt}{space 8}vote {c |}{res}         0
+{txt}{space 7}study {c |}{res}        83   -17.74699    155.1726       -999         20
+{txt}{hline 13}{c +}{hline 56}
+{space 6}income {c |}{res}         0
+{txt}{space 2}basketball {c |}{res}        83    13.73494    2.459845          3         25
+{txt}{space 1}temperature {c |}{res}        83    29.51807    114.7122       -999        106
+{txt}{space 2}handedness {c |}{res}         0
+{txt}{space 4}distance {c |}{res}        83    1197.843    3159.594       -999      23000
+{txt}{hline 13}{c +}{hline 56}
+{space 9}dow {c |}{res}        83    15229.82    5923.315       -999   18102.34
+{txt}{space 4}computer {c |}{res}        83    1349.747    1829.749       -999      12000
+{txt}{space 2}income_min {c |}{res}        83    59760.04    36458.33          1     150001
+
+{com}. drop if study == -999
+{txt}(2 observations deleted)
+
+{com}. drop if creditcards >= 100
+{txt}(2 observations deleted)
+
+{com}. sum
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 7}class {c |}{res}         0
+{txt}siblingsin~f {c |}{res}        79    2.759494    1.332197          0          8
+{txt}{space 1}creditcards {c |}{res}        79    1.050633    1.543379          0         12
+{txt}{space 8}vote {c |}{res}         0
+{txt}{space 7}study {c |}{res}        79    6.537975    3.865339          0         20
+{txt}{hline 13}{c +}{hline 56}
+{space 6}income {c |}{res}         0
+{txt}{space 2}basketball {c |}{res}        79     13.8481    2.418352          3         25
+{txt}{space 1}temperature {c |}{res}        79    29.06329    117.5982       -999        106
+{txt}{space 2}handedness {c |}{res}         0
+{txt}{space 4}distance {c |}{res}        79     1244.19    3231.253       -999      23000
+{txt}{hline 13}{c +}{hline 56}
+{space 9}dow {c |}{res}        79    15350.18    5770.094       -999   18102.34
+{txt}{space 4}computer {c |}{res}        79     1375.05    1871.223       -999      12000
+{txt}{space 2}income_min {c |}{res}        79    57089.61    34283.95          1     150001
+
+{com}. gen income_high = 0
+
+. replace income_high=1 if income == "e"
+{txt}(28 real changes made)
+
+{com}. replace income_high=1 if income == "f"
+{txt}(6 real changes made)
+
+{com}. sum
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 7}class {c |}{res}         0
+{txt}siblingsin~f {c |}{res}        79    2.759494    1.332197          0          8
+{txt}{space 1}creditcards {c |}{res}        79    1.050633    1.543379          0         12
+{txt}{space 8}vote {c |}{res}         0
+{txt}{space 7}study {c |}{res}        79    6.537975    3.865339          0         20
+{txt}{hline 13}{c +}{hline 56}
+{space 6}income {c |}{res}         0
+{txt}{space 2}basketball {c |}{res}        79     13.8481    2.418352          3         25
+{txt}{space 1}temperature {c |}{res}        79    29.06329    117.5982       -999        106
+{txt}{space 2}handedness {c |}{res}         0
+{txt}{space 4}distance {c |}{res}        79     1244.19    3231.253       -999      23000
+{txt}{hline 13}{c +}{hline 56}
+{space 9}dow {c |}{res}        79    15350.18    5770.094       -999   18102.34
+{txt}{space 4}computer {c |}{res}        79     1375.05    1871.223       -999      12000
+{txt}{space 2}income_min {c |}{res}        79    57089.61    34283.95          1     150001
+{txt}{space 1}income_high {c |}{res}        79    .4303797    .4982931          0          1
+
+{com}. reg study creditcards income_high computer
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}      79
+{txt}{hline 13}{char +}{hline 30}           F(  3,    75) ={res}   10.45
+    {txt}   Model {char |} {res} 343.564205     3  114.521402           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 821.821871    75  10.9576249           {txt}R-squared     = {res} 0.2948
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2666
+    {txt}   Total {char |} {res} 1165.38608    78  14.9408471           {txt}Root MSE      = {res} 3.3102
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       study{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 1}creditcards {c |}{col 14}{res}{space 2}-.4117166{col 26}{space 2} .2432053{col 37}{space 1}   -1.69{col 46}{space 3}0.095{col 54}{space 4}-.8962063{col 67}{space 3} .0727731
+{txt}{space 1}income_high {c |}{col 14}{res}{space 2} .9475783{col 26}{space 2} .7662062{col 37}{space 1}    1.24{col 46}{space 3}0.220{col 54}{space 4}-.5787827{col 67}{space 3} 2.473939
+{txt}{space 4}computer {c |}{col 14}{res}{space 2} .0009756{col 26}{space 2} .0002043{col 37}{space 1}    4.78{col 46}{space 3}0.000{col 54}{space 4} .0005686{col 67}{space 3} .0013826
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 5.221186{col 26}{space 2} .6013515{col 37}{space 1}    8.68{col 46}{space 3}0.000{col 54}{space 4} 4.023233{col 67}{space 3}  6.41914
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. imtest, white
+
+{txt}White's test for Ho: homoskedasticity
+         against Ha: unrestricted heteroskedasticity
+
+{col 10}chi2({res}8{txt}){col 23}= {res}     2.57
+{col 10}{txt}Prob > chi2  = {res}   0.9585
+
+{txt}Cameron & Trivedi's decomposition of IM-test
+
+{hline 21}{c TT}{hline 29}
+{ralign 20:Source} {c |}       chi2     df      p
+{hline 21}{c +}{hline 29}
+{ralign 20:Heteroskedasticity} {c |}{res}       2.57      8    0.9585
+{txt}{ralign 20:Skewness} {c |}{res}       2.98      3    0.3952
+{txt}{ralign 20:Kurtosis} {c |}{res}       0.80      1    0.3723
+{txt}{hline 21}{c +}{hline 29}
+{ralign 20:Total} {c |}{res}       6.34     12    0.8980
+{txt}{hline 21}{c BT}{hline 29}
+
+{com}. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_7_2016.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}23 May 2016, 14:02:50
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

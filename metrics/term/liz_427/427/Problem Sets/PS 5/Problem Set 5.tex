@@ -1,0 +1,169 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Sunday, February 19, 2017 17:16:18}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+%\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+\end{flushright}
+
+{\LARGE Problem Set 5}
+
+\begin{problem}
+Adapted from Chapter 4, Computer Exercise 1
+\end{problem}
+
+The following model can be used to study whether campaign expenditures
+affect election outcomes.%
+\[
+voteA=\beta _{0}+\beta _{1}ln(expendA)+\beta _{2}ln(expendB)+\beta
+_{3}prtystrA+u 
+\]
+
+where voteA is the percentage of the vote received by Candidate A, expendA
+and expendB are campaign expenditures by Candidates A and B, and prtystrA is
+a measure of party strength for Candidate A (the percentage of the most
+recent presidential vote that went to A's party).
+
+(i) In terms of the parameters, state the null hypothesis that a 1\%
+increase in A's expenditures is exactly offset by a 1\% increase in B's
+expenditures.
+
+(ii)\ In terms of the parameters, state the null hypothesis that campaign
+expenditures do not affect the outcome of the election, vs. the alternative
+hypothesis that they do matter.
+
+\bigskip
+
+Download the data in the Excel file VOTE1, available on Canvas. Import it
+into Stata (File - Import - Excel spreadsheet).
+
+(iii) \ Estimate the given model using the data in VOTE1. Do A's
+expenditures affect the outcome? What about B's expenditures?\ Can you use
+these results to test the hypothesis in part (ii)?
+
+(iv) Stata can conduct a test on a linear combination of parameters using
+the command "lincom."\ Conduct the test in part (i) against the two-sided
+alternative at a test size of 5\%. Report the result and the conclusion of
+your test.
+
+(v)\ Stata can conduct an F test using the command "test." Conduct the test
+in part (ii), against the alternative that H$_{0}$ is not true, at a test
+size of 5\%. Report the results and the conclusion of your test.
+
+(vi)\ Report the F-statistic for the overall significance of the regression.
+What are the null and alternative hypotheses of this test, and how do you
+interpret the result?\ 
+
+\bigskip 
+
+\begin{problem}
+\end{problem}
+
+Use the data in surveyresults.dta.
+
+(i) Summarize the entire dataset by simply typing the command "sum." How
+many observations are there?\ Why do you think the variables class, vote and
+income show zero observations?\ Use the data editor to look at the data, and
+see why these variables are different.
+
+(ii) Now drop outliers from the dataset, using the following commands. Be
+sure to use two equals signs in a row for the first one.
+
+\qquad drop if study == -999
+
+\qquad drop if creditcards == -999
+
+\qquad drop if creditcards $>$ = 100
+
+Summarize the dataset again. Now how many observations are there?
+
+(iii) Generate a dummy variable for expecting a high income five years from
+now, defined as over \$75,000. Use the following commands, remembering to
+use two equals signs for the second and third ones, as well as to put
+quotation marks around the letters.
+
+\qquad gen income\_high = 0
+
+\qquad replace income\_high=1 if income $>$ 75000
+
+
+
+(iv) Estimate the following equation and report the results
+
+\[
+study_{i}=\beta _{0}+\beta _{1}creditcards_{i}+\beta
+_{2}income\_high_{i}+\beta _{4}computer_{i}+u_{i} 
+\]
+
+Report and interpret your results.
+
+(v) Drop observations (rows) 31 and above, and repeat part (iv).
+
+(vi) The variable \textit{dow} is currently saved as a string
+variable; Stata does not see it as numbers, 
+but rather as letters or characters. If you summarize \textit{dow}, Stata will show no observations. If you use the \textit{describe} command, you can see how the variable is saved. \\
+
+
+Destring the variable \textit{dow} and summarize it again.\\
+
+\textit{Note: If you are trying to use the destring command and it's not working, double check that none of the observations for that variable contain letters (for example, N/A) or characters such as commas.} \\
+
+
+(vii) Experiment with the commands \textit{drop} and \textit{keep}. Summarize your remaining variables. For example:\\
+drop bball\\
+drop temp handed\\
+keep study creditcards income$\_$high computer\\
+sum  \\
+
+\end{document}

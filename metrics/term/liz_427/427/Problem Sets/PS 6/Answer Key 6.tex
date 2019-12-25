@@ -1,0 +1,360 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+%\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+\bigskip Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Problem Set 6 - Solutions}
+
+\begin{problem}
+Chapter 4, Problem 6
+\end{problem}
+
+(i) With df = n -- 2 = 86, we obtain the 5\% critical value from Table G.2
+with df = 90. Because each test is two-tailed, the critical value is 1.987.
+The t statistic for $H_{0}:\beta _{0}=0$ is about -0.89, which is much less
+than 1.987 in absolute value. Therefore, we fail to reject $H_{0}:\beta
+_{0}=0$. The t statistic for $H_{0}:\beta _{1}=1$ is (0.976 --0 1)/0.049$%
+\approx $ -0.49, which is even less significant. (Remember, we reject $H_{0}$
+in favor of $H_{1}$ in this case only if $ \vert t \vert > 1.987 $.)
+
+(ii) We use the SSR form of the F statistic. We are testing q = 2
+restrictions and the df in the unrestricted model is 86. We are given SSR$%
+_{r}$ = 209,448.99 and SSR$_{ur}$ = 165,644.51. Therefore,
+
+\[
+F=\frac{(209,448.99-165,644.51)}{165,644.51}\left( \frac{86}{2}\right)
+\approx 11.37 
+\]
+
+which is a strong rejection of $H_{0}$: from Table G.3c, the 1\% critical
+value with 2 and 90 df is 4.85.
+
+(iii) We use the R-squared form of the F statistic. We are testing q = 3
+restrictions and there are 88 -- 5 = 83 df in the unrestricted model. The F
+statistic is [(.829 -- .820)/(1 -- .829)](83/3) $\approx $ 1.46. The 10\%
+critical value (again using 90 denominator df in Table G.3a) is 2.15, so we
+fail to reject $H_{0}$ at even the 10\% level. In fact, the p-value is about
+.23.
+
+(iv) If heteroskedasticity were present, Assumption MLR.5 would be violated,
+and the F statistic would not have an F distribution under the null
+hypothesis. Therefore, comparing the F statistic against the usual critical
+values, or obtaining the p-value from the F distribution, would not be
+especially meaningful.
+
+\begin{problem}
+Chapter 4, Problem 10
+\end{problem}
+
+(i) We need to compute the F statistic for the overall significance of the
+regression with n = 142 and k = 4: F = [.0395/(1 -- .0395)](137/4) $\approx $
+1.41. The 5\% critical value with 4 numerator df and using 120 for the
+numerator df, is 2.45, which is well above the value of F. Therefore, we
+fail to reject $H_{0}:$ $\beta _{1}=\beta _{2}=\beta _{3}=\beta _{4}=0$ at
+the 5\% level. No explanatory variable is individually significant at the
+5\% level. The largest absolute t statistic is on dkr, tdkr $\approx $ 1.60,
+which is not significant at the 5\% level against a two-sided alternative.
+
+(ii) The F statistic (with the same df) is now [.0330/(1 -- .0330)](137/4) $%
+\approx $1.17, which is even lower than in part (i). None of the t
+statistics is significant at a reasonable level.
+
+(iii) We probably should not use the logs, as the logarithm is not defined
+for firms that have zero for dkr or eps. Therefore, we would lose some firms
+in the regression.
+
+(iv) It seems very weak. There are no significant t statistics at the 5\%
+level (against a two-sided alternative), and the F statistics are
+insignificant in both cases. Plus, less than 4\% of the variation in return
+is explained by the independent variables.
+
+\begin{problem}
+Chapter 7, Problem 1
+\end{problem}
+
+(i) The coefficient on male is 87.75, so a man is estimated to sleep almost
+one and one-half hours more per week than a comparable woman. Further, t$%
+_{male}$ = 87.75/34.33 $\approx $ 2.56, which is close to the 1\% critical
+value against a two-sided alternative (about 2.58). Thus, the evidence for a
+gender differential is fairly strong.
+
+(ii) The t statistic on totwrk is -.163/.018 $\approx $ -9.06, which is very
+statistically significant. The coefficient implies that one more hour of
+work (60 minutes) is associated with .163(60) $\approx $ 9.8 minutes less
+sleep.
+
+(iii) To obtain R$_{r}^{2}$, the R-squared from the restricted regression,
+we need to estimate the model without age and age$^{2}$. When age and age$%
+^{2}$ are both in the model, age has no effect only if the parameters on
+both terms are zero.
+
+\begin{problem}
+Chapter 7, Problem 3
+\end{problem}
+
+(i) The t statistic on hsize$^{2}$ is over four in absolute value, so there
+is very strong evidence that it belongs in the equation. We obtain this by
+finding the turnaround point; this is the value of hsize that maximizes $%
+\widehat{sat}$ (other things fixed): 19.3/(2*2.19) $\approx $ 4.41. Because
+hsize is measured in hundreds, the optimal size of graduating class is about
+441.
+
+(ii) This is given by the coefficient on female (since black = 0): nonblack
+females have SAT scores about 45 points lower than nonblack males. The t
+statistic is about --10.51, so the difference is very statistically
+significant. (The very large sample size certainly contributes to the
+statistical significance.)
+
+(iii) Because female = 0, the coefficient on black implies that a black male
+has an estimated SAT score almost 170 points less than a comparable nonblack
+male. The t statistic is over 13 in absolute value, so we easily reject the
+hypothesis that there is no ceteris paribus difference.
+
+(iv) We plug in black = 1, female = 1 for black females and black = 0 and
+female = 1 for nonblack females. The difference is therefore --169.81 +
+62.31 = -107.50. Because the estimate depends on two coefficients, we cannot
+construct a t statistic from the information given. The easiest approach is
+to use the "lincom" command in Stata. (We could also define dummy variables
+for three of the four race/gender categories and choose nonblack females as
+the base group. We can then obtain the t statistic we want as the
+coefficient on the black female dummy variable.)
+
+\pagebreak
+
+\begin{problem}
+\end{problem}
+
+Simple regression:
+
+\[
+y_{i}=\beta _{0}+\beta _{1}x_{i1}+u_{i} 
+\]
+
+Assume that $MLR4^{\prime}$ holds: $E[u]=0$ and $Cov[x_{1},u]=0$. The OLS
+estimate of $\beta _{1}$\ is:%
+\[
+\widehat{\beta }_{1}=\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( x_{i1}-%
+	\overline{x}_{1}\right) u_{i}}{\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x%
+	}_{1}\right) ^{2}} 
+\]
+
+Multiply numerator and denominator of the fraction by $\frac{1}{n}$\ and
+take probability limits of both sides. 
+\begin{eqnarray*}
+	\widehat{\beta }_{1} &=&\beta _{1}+\frac{\frac{1}{n}\sum\limits_{i=1}^{n}%
+		\left( x_{i1}-\overline{x}_{1}\right) u_{i}}{\frac{1}{n}\sum%
+		\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) ^{2}} \\
+	plim\widehat{\beta }_{1} &=&plim\beta _{1}+\frac{plim\frac{1}{n}%
+		\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) u_{i}}{plim\frac{1%
+		}{n}\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) ^{2}}
+\end{eqnarray*}
+
+Apply the Law of Large Numbers:%
+\[
+plim\widehat{\beta }_{1}=\beta _{1}+\frac{cov(x_{1},u)}{var(x_{1})} 
+\]
+
+Use MLR4':\ $cov(x_{1},u)=0$%
+\[
+plim\widehat{\beta }_{1}=\beta _{1} 
+\]
+
+$\widehat{\beta }_{1}$ is a consistent estimator of $\beta _{1}$.
+
+
+\begin{problem}
+Chapter 7, Computer Exercise 2,
+\end{problem}
+
+(i)\ The result is:
+
+\begin{center}
+	\includegraphics[height=5cm]{ps6_fig1.jpg}
+\end{center}
+
+
+
+The coefficient on black implies that, at given levels of the other
+explanatory variables, black men earn about 18.8\% less than nonblack men.
+The t statistic is about --5.00, and so it is very statistically significant.
+
+(ii) The F statistic for joint significance of exper$^{2}$ and tenure$^{2}$,
+with 2 and 925 df, is about 1.49 with p-value .226. Because the p-value is
+above .20, these quadratics are jointly insignificant at the 20\% level.
+
+(iii) We add the interaction black*educ to the equation in part (i). The
+coefficient on the interaction is about -.0226 (se .0202). Therefore, the
+point estimate is that the return to another year of education is about 2.3
+percentage points lower for black men than nonblack men. (The estimated
+return for nonblack men is about 6.7\%.) This is nontrivial if it really
+reflects differences in the population. But the t statistic is only about
+1.12 in absolute value, which is not enough to reject the null hypothesis
+that the return to education does not depend on race.
+
+(iv) The result of this test is:
+
+\begin{center}
+	\includegraphics[height=2cm]{ps6_fig2.jpg}
+\end{center}
+
+
+We reject the null hypothesis that race does not affect wages, and conclude
+that wages are different for black and nonblack workers.
+
+\begin{problem}
+Chapter 7, Computer Exercise 4
+\end{problem}
+
+(i) The two signs that are pretty clear are $\beta _{3}<0$ (because hsperc
+is defined so that the smaller the number the better the student) and $\beta
+_{4}>0$. The effect of size of graduating class is not clear. It is also
+unclear whether males and females have systematically different GPAs. Some
+people may think that $\beta _{6}<0$, that is, athletes do worse than other
+students with comparable characteristics. But remember, we are controlling
+for ability to some degree with hsperc and sat.
+
+(ii) The results are
+
+\begin{center}
+	\includegraphics[height=5cm]{ps6_fig3.jpg}
+\end{center}
+
+
+
+
+Holding other factors fixed, an athlete is predicted to have a GPA about
+.169 points higher than a nonathlete. The t statistic .169/.042 $\approx $
+4.02, which is very significant.
+
+(iii) With sat dropped from the model, the coefficient on athlete becomes
+about .0054 (se$\approx $.0448), which is practically and statistically not
+different from zero. This happens because we do not control for SAT scores,
+and athletes score lower on average than nonathletes. Part (ii) shows that,
+once we account for SAT differences, athletes do better than nonathletes. If
+we do not control for SAT score, there is no difference.
+
+(iv) First, generate an interaction: femath = female*athlete. Then run the
+following regression.
+\begin{center}
+	\includegraphics[height=5cm]{ps6_fig4.jpg}
+\end{center}
+
+
+The coefficient on the interaction between female and athlete is positive,
+at 0.0077. It is not statistically significant, with a p-value of 0.936.
+There is little evidence that the effect of being an athlete is greater for
+female than for male students.
+
+To test the hypothesis that there is no ceteris paribus difference between
+women athletes and women nonathletes, we need to think about how Expected
+college GPA would differ for these groups.
+
+For female nonathletes:
+
+$E[colGPA|hsize,hsizesq,hsperc,sat,female=1\;and\;athlete=0]$
+
+\qquad $=\beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}.$
+
+For female athletes:
+
+$E[colGPA|hsize,hsizesq,hsperc,sat,female=1\;and\;athlete=1]$
+
+$\qquad =\beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}+\beta _{6}+\beta _{7}$
+
+So we want to test
+
+$H_{0}:\beta _{6}+\beta _{7}=0$
+
+$H_{1}:\beta _{6}+\beta _{7}\neq 0$
+
+This test can be carried out using the lincom command
+
+\begin{center}
+	\includegraphics[height=2cm]{ps6_fig8.jpg}
+\end{center}
+
+
+
+
+The estimated difference in colgpa between female nonathletes and female
+athletes is 0.175. The t-statistic is 2.08, which is greater than the
+critical value of 1.96, so this difference is statistically significant at
+5\%.
+
+The same results can be obtained with the interaction tool.:
+
+\begin{center}
+	\includegraphics[height=7cm]{ps6_fig5.jpg}
+\end{center}
+
+
+
+
+\pagebreak
+
+(v) First, generating an interaction:
+
+\begin{center}
+	\includegraphics[height=5cm]{ps6_fig6_2.jpg}
+\end{center}
+
+
+
+\bigskip
+
+Next, with the interaction tool:
+
+\begin{center}
+	\includegraphics[height=5cm]{ps6_fig7.jpg}
+\end{center}
+
+
+
+The coefficient on the interaction term is about .000051 and its t statistic
+is about .40. There is very little evidence that the effect of sat differs
+by gender.
+
+\end{document}

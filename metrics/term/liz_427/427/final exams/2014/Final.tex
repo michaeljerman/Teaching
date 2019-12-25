@@ -1,0 +1,213 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Tuesday, June 10, 2014 15:38:30}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+
+Schroeder, Spring 2014
+\end{flushright}
+
+{\LARGE Final Exam}
+
+\begin{problem}
+\end{problem}
+
+Consider the following model for household expenditure in Vietnam:%
+\[
+income_{i}=\beta _{0}+\beta _{1}eduh_{i}+\beta _{2}edus_{i}+\beta
+_{3}urban_{i}+\beta _{4}urban\_eduh_{i}+\beta _{5}urban\_edus_{i}+u_{i}
+\]
+
+income = per capita household income in thousands of Vietnamese dong per year
+
+eduh = years of education of the head of household
+
+edus = years of education of the spouse of the head of household
+
+urban = dummy variable equal to 1 if the household is in an urban area, 0
+otherwise
+
+urban\_eduh = urban*eduh
+
+urban\_edus= urban*edus
+
+The results of this regression are on page 5.
+
+(a)\ Using the Stata results, interpret the estimated coefficient on \emph{%
+urban}. What does this number mean about urban areas?
+
+(b) Suppose you wanted to test the hypothesis that a year of education for
+the household head has the \textbf{same effect} on income as a year of
+education for the spouse. Write down the null and alternative hypotheses you
+would test. What additional information would you need to conduct this test?
+
+(c)\ Using the Stata results, interpret the coefficient on the interaction
+term urban\_eduh. Your answer should explain how the benefits to education
+differ between rural and urban areas.
+
+\pagebreak
+
+\begin{problem}
+\end{problem}
+
+Refer to the regression model in Problem 1.
+
+(a) Suppose you wish to do an F-test to test the joint hypothesis that
+living in an urban area has no effect on income, either directly or via
+returns to education. State the null and alternative hypotheses of this test.
+
+(b)\ The formula for an F-statistic is 
+\[
+F=\frac{\left( R_{ur}^{2}-R_{r}^{2}\right) /q}{(1-R_{ur}^{2})/(n-k-1)} 
+\]
+
+Using the attached regressions, state what numbers you would plug in for: $%
+R_{ur}^{2}$, $R_{r}^{2}$, and q. (Do not compute the actual F-statistic.)
+You will need to select which regressions to use.
+
+(c) Stata reports the following information for this test. The critical
+value for this test at a 5\% test size is F$_{\left( q,n-k-1\right) }$=2.60.
+Do you reject the null hypothesis? What does your conclusion mean about
+living in an urban area?%
+\begin{eqnarray*}
+F(3,23605) &=&2320.29 \\
+p-value &=&0.0000
+\end{eqnarray*}
+
+\begin{problem}
+\end{problem}
+
+Consider a simple regression:%
+\[
+y_{i}=\beta _{0}+\beta _{1}x_{i}+u_{i} 
+\]
+
+(a)\ Suppose you cannot assume that \emph{u} has a Normal distribution.
+Explain what assumption you would need to make instead in order to conduct a
+hypothesis test about $\beta _{1}$. Under this assumption, what is the
+distribution of the t-statistic?
+
+(b) The OLS estimator for $\beta _{1}$ is%
+\[
+\widehat{\beta }_{1}=\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( x_{i}-%
+\overline{x}\right) u_{i}}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}%
+\right) ^{2}} 
+\]
+
+Show that $\widehat{\beta }_{1}$ is a consistent estimator of $\beta _{1}$,
+assuming MLR1-MLR4.
+
+\begin{problem}
+\end{problem}
+
+Consider the following model of wages in Oregon:%
+\[
+wage_{i}=\beta _{0}+\beta _{1}educ_{i}+u_{i}
+\]
+
+(a) We might be concerned that education is endogenous, because the error
+term contains unobserved ability. If higher ability individuals get more
+education and also receive higher wages, then cov(educ,u)\TEXTsymbol{>}0. In
+this case, if we have a large enough sample size, is the OLS esimtator of $%
+\beta _{1}$ still consistent?
+
+(b) Suppose the government of Oregon randomly awards grants for college
+tuition based on a lottery. Define 
+\[
+grant_{i}=\left\{ 
+\begin{array}{c}
+1\text{ if student i receives a grant.} \\ 
+0\text{ otherwise}%
+\end{array}%
+\right. 
+\]
+
+What assumptions does \textit{grant} need to satisfy in order to serve as an
+instrumental variable for \textit{educ}?\ Are these assumptions likely to be
+satisfied in this application, and why or why not?
+
+(c) What is the IV estimator for $\beta _{1}?$ Is this a consistent
+estimator of the true $\beta _{1}$?\ (Yes or no answer, you do not have to
+provide a proof.)
+
+\begin{problem}
+\end{problem}
+
+Consider the following model of household savings:%
+\[
+saving_{i}=\beta _{0}+\beta _{1}income_{i}+u_{i}
+\]
+
+where%
+\[
+var(u_{i}|income_{i})=\sigma ^{2}income_{i} 
+\]
+
+(a) Write out a Weighted Least Squares version of the savings equation that
+has a homoskedastic error term.
+
+(b) The results of estimating this equation by OLS are:%
+\begin{eqnarray*}
+\widehat{saving}_{i} &=&124.84+\;0.147income_{i} \\
+&&(655.39)\;\;(0.058) \\
+&&\lbrack 528.22]\;\;[0.0613]
+\end{eqnarray*}
+
+Where the OLS standard errors are in parentheses and White robust standard
+errors are in square brackets. Interpret the coefficient on \emph{income}
+and test whether it is significant using the appropriate standard error.
+(You may use a 5\% test and a critical value of 1.96).
+
+\end{document}

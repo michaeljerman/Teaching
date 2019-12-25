@@ -1,0 +1,76 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_5.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res} 7 May 2013, 14:41:10
+
+{com}. clear
+
+. insheet using "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\VOTE1.txt"
+{txt}(11 vars, 173 obs)
+
+{com}. reg  votea lexpenda lexpendb prtystra
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     173
+{txt}{hline 13}{char +}{hline 30}           F(  3,   169) ={res}  215.23
+    {txt}   Model {char |} {res} 38405.1089     3   12801.703           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 10052.1396   169  59.4801161           {txt}R-squared     = {res} 0.7926
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.7889
+    {txt}   Total {char |} {res} 48457.2486   172  281.728189           {txt}Root MSE      = {res} 7.7123
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       votea{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 4}lexpenda {c |}{col 14}{res}{space 2} 6.083316{col 26}{space 2}   .38215{col 37}{space 1}   15.92{col 46}{space 3}0.000{col 54}{space 4} 5.328914{col 67}{space 3} 6.837719
+{txt}{space 4}lexpendb {c |}{col 14}{res}{space 2}-6.615417{col 26}{space 2} .3788203{col 37}{space 1}  -17.46{col 46}{space 3}0.000{col 54}{space 4}-7.363247{col 67}{space 3}-5.867588
+{txt}{space 4}prtystra {c |}{col 14}{res}{space 2} .1519574{col 26}{space 2} .0620181{col 37}{space 1}    2.45{col 46}{space 3}0.015{col 54}{space 4} .0295274{col 67}{space 3} .2743873
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 45.07893{col 26}{space 2} 3.926305{col 37}{space 1}   11.48{col 46}{space 3}0.000{col 54}{space 4} 37.32801{col 67}{space 3} 52.82985
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. lincom  lexpenda+ lexpendb
+
+{p 0 7}{space 1}{text:( 1)}{space 1} {res}lexpenda + lexpendb = 0{p_end}
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       votea{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}(1) {c |}{col 14}{res}{space 2}-.5321009{col 26}{space 2} .5330858{col 37}{space 1}   -1.00{col 46}{space 3}0.320{col 54}{space 4}-1.584466{col 67}{space 3}  .520264
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+
+{com}. test  lexpenda lexpendb
+
+{p 0 7}{space 1}{text:( 1)}{space 1} {res}lexpenda = 0{p_end}
+{p 0 7}{space 1}{text:( 2)}{space 1} lexpendb = 0{p_end}
+
+{txt}       F(  2,   169) ={res}  274.13
+{txt}{col 13}Prob > F ={res}    0.0000
+
+{com}. gen diff_lexpend =  lexpendb- lexpenda
+
+. reg  votea  lexpenda diff_lexpend prtystra
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     173
+{txt}{hline 13}{char +}{hline 30}           F(  3,   169) ={res}  215.23
+    {txt}   Model {char |} {res} 38405.1089     3   12801.703           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 10052.1397   169  59.4801165           {txt}R-squared     = {res} 0.7926
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.7889
+    {txt}   Total {char |} {res} 48457.2486   172  281.728189           {txt}Root MSE      = {res} 7.7123
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       votea{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 4}lexpenda {c |}{col 14}{res}{space 2} -.532101{col 26}{space 2} .5330858{col 37}{space 1}   -1.00{col 46}{space 3}0.320{col 54}{space 4}-1.584466{col 67}{space 3}  .520264
+{txt}diff_lexpend {c |}{col 14}{res}{space 2}-6.615417{col 26}{space 2} .3788203{col 37}{space 1}  -17.46{col 46}{space 3}0.000{col 54}{space 4}-7.363246{col 67}{space 3}-5.867588
+{txt}{space 4}prtystra {c |}{col 14}{res}{space 2} .1519574{col 26}{space 2} .0620181{col 37}{space 1}    2.45{col 46}{space 3}0.015{col 54}{space 4} .0295274{col 67}{space 3} .2743873
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 45.07893{col 26}{space 2} 3.926305{col 37}{space 1}   11.48{col 46}{space 3}0.000{col 54}{space 4} 37.32801{col 67}{space 3} 52.82985
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_5.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res} 7 May 2013, 14:51:24
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

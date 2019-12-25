@@ -1,0 +1,328 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+%\input{tcilatex}
+
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Monday, February 20, 2017 11:39:47}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+%\input{tcilatex}
+\begin{document}
+
+
+\begin{flushright}
+Econ 427 Midterm
+
+Schroeder, Winter 2018
+
+\textbf{Version A}
+\end{flushright}
+
+\begin{flushleft}
+Name\underline{ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \
+\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }
+\end{flushleft}
+
+At some point during the exam, you may find the following critical values
+for the t distribution useful.%
+\[
+t_{\left( \infty ,0.005\right) }=2.576,\;\;t_{\left( \infty ,0.01\right)
+}=2.326,\;\;t_{\left( \infty ,0.025\right) }=1.96,\;\;t_{\left( \infty
+,0.05\right) }=1.645,\;\;t_{\left( \infty ,0.10\right) }=1.282 
+\]
+
+\begin{problem}
+(5 points) Multiple choice
+\end{problem}
+
+Consider the following multiple linear regression model. 
+\[
+y_{i}=\beta _{0}+\beta _{1}x_{i1}+\beta _{2}x_{i2}+u_{i} 
+\]
+
+Which part of this formula represents a/an: \textit{(Choose one.)}
+
+\bigskip
+
+i) independent variable?
+
+\qquad (a) y$_{i}$ (b) x$_{i1}$ (c)\ $\beta _{1}$ (d) u$_{i}$
+
+ii)\ marginal or partial effect of x on y?
+
+\qquad (a) y$_{i}$ (b) x$_{i1}$ (c)\ $\beta _{1}$ (d) u$_{i}$
+
+iii) dependent variable?
+
+\qquad (a) y$_{i}$ (b) x$_{i1}$ (c)\ $\beta _{1}$ (d) u$_{i}$
+
+iv)\ error term?
+
+\qquad (a) y$_{i}$ (b) x$_{i1}$ (c)\ $\beta _{1}$ (d) u$_{i}$
+
+\pagebreak
+
+v)\ observed data contained in the dataset?
+
+\qquad (a) y$_{i}$, x$_{i1}$,\ and $\beta _{1}$
+
+\qquad (b) y$_{i}$, x$_{i1}$, and u
+
+\qquad (c) y$_{i}$ and x$_{i1}$
+
+\qquad (d) x$_{i1}$\ and u$_{i}$
+
+\begin{problem}
+(5 points)\ Multiple choice
+\end{problem}
+
+Our first three assumptions about the regression model are:
+
+(MLR1) The model is linear in parameters: $y_{i}=\beta _{0}+\beta
+_{1}x_{i1}+...+\beta _{k}x_{ik}+u_{i}$
+
+(MLR2) The data are a random sample from the population.
+
+(MLR3) No perfect multicollinearity.
+
+Assume that assumptions (MLR1), (MLR2)\ and (MLR3) are satisfied.
+
+\bigskip
+
+Here are three additional assumptions we could make.
+
+\qquad (MLR4) E[u \textbar x]=0
+
+\qquad (MLR5) var(u \textbar x) = $\sigma _{u}^{2}$
+
+\qquad (MLR6)\ u\symbol{126}N(0,$\sigma _{u}^{2}$) (i.e., u has a Normal
+distribution)
+
+\bigskip
+
+Out of assumptions MLR4, MLR5 and MLR6, which assumption is used to obtain
+each of the following results? \ \textit{Choose one.}
+
+\bigskip
+
+\noindent (i) Interpreting the regression coefficients as estimates of
+causal (or ceteris paribus) effects.
+
+\qquad (a) MLR4 \qquad (b) MLR5\qquad (c) MLR6
+
+\noindent (ii) Obtaining the distribution of $\widehat{\beta }$ for
+hypothesis testing.\ 
+
+\qquad (a) MLR4 \qquad (b) MLR5\qquad (c) MLR6
+
+\pagebreak
+
+\noindent (iii) Proving the OLS estimator is unbiased.
+
+\qquad (a) MLR4 \qquad (b) MLR5\qquad (c) MLR6
+
+\noindent (iv)\ Computing the standard error of $\widehat{\beta }.$ (Also
+used for the Gauss-Markov Theorem.)
+
+\qquad (a) MLR4 \qquad (b) MLR5\qquad (c) MLR6
+
+\noindent (v) Cov(x,u)=0.
+
+\qquad (a) MLR4 \qquad (b) MLR5\qquad (c) MLR6
+
+\bigskip
+
+\begin{problem}
+(10 points)\bigskip
+\end{problem}
+
+See the regression output in \textbf{Stata Panel A}, attached. \bigskip
+
+\noindent (i) Interpret the coefficient on \textit{lage}.
+
+(a) A person who is one year older is predicted to have 0.95 fewer years of
+education.
+
+(b) A person who is one year older is predicted to have 95\% less education.
+
+(c) A 1\% increase in age increases predicted education by 0.0095 years.
+
+(d) A 1\% increase in age decreases predicted education by 0.0095 years.
+
+\bigskip
+
+\noindent (ii) Interpret the coefficient on \textit{father\_educ.}
+
+(a) One additional year of father's education increases predicted education
+by 0.574
+
+\qquad years.
+
+(b) One additional year of father's education increases predicted education
+by 57.4\%.
+
+(c) A 1\% increase in father's education increases predicted education by
+0.574 years.
+
+(d) A 1\% increase in father's education decreases predicted education by
+0.574 years.
+
+\bigskip \pagebreak
+
+\noindent (iii) How much higher would predicted education be if mother's
+education and father's education both increased by one year?
+
+\qquad (a) 0.574 years
+
+\qquad (b) 0.181 years
+
+\qquad (c) 0.574+0.181=0.755 years
+
+\qquad (d) (0.574)*(0.181)=0.104 years
+
+\bigskip
+
+\noindent (iv) Interpret the R$^{2}$ for this regression.
+
+\qquad (a) The sum of the squared errors is 0.1753.
+
+\qquad (b) 17.5\% of the variation in education is explained by the
+regressors (x's).
+
+\qquad (c) The explained sum of squares is 0.1753.
+
+\qquad (d) 17.5\% of the variation in the regressors (x's) is explained by
+education.
+
+\bigskip
+
+\noindent (v) In rural India, being male:
+
+\qquad (a) Leads to a higher predicted level of education.
+
+\qquad (b) Leads to a lower predicted level of education.
+
+\qquad (c) Has no effect on predicted education.
+
+\qquad (d) Has an ambiguous effect on predicted education (coudl be higher or lower).
+
+
+\pagebreak
+\begin{problem}
+(15 points)
+\end{problem}
+
+
+See the regression output in\textbf{\ Stata Panel A}, attached.
+
+(i) Conduct the following hypothesis test, using a test size of $\alpha
+=5\%. $ Use the rejection-region method.%
+\begin{eqnarray*}
+H_{0} &:&\beta _{father\_educ}=0 \\
+H_{1} &:&\beta _{father\_educ}>0
+\end{eqnarray*}
+
+(ii) Construct a 99\% Confidence Interval for $\beta _{father\_educ}.$
+
+(iii) Is the coefficient on \textit{mother\_educ }statistically significant
+at 5\%? Name two ways that you can tell from the regression output.
+
+\bigskip
+
+\begin{problem}
+(10 points)
+\end{problem}
+
+See the regression output in \textbf{Stata Panel A and Stata Panel\ B},
+attached.
+
+(i)The coefficient on \textit{mother\_educ} is quite different when
+father\_educ is omitted from the regression. Explain why. Use the equation
+for omitted variable bias and also give intuition. Make sure your answer
+explains why the coefficient went \textbf{up} in the second regression.
+
+(ii) The standard error on \textit{mother\_educ }is lower in Panel B.
+Explain why, using the equation for the standard error of $\widehat{\beta }$%
+. Clearly explain the effect that is pushing the standard error higher and
+the opposing effect that is making it lower.
+
+\pagebreak
+
+\begin{problem}
+(10 points)
+\end{problem}
+
+(i) The OLS\ estimator for the slope coefficient in a simple regression is%
+\[
+\widehat{\beta }_{1}=\beta _{1}+\frac{\sum\limits_{i=1}^{n}(x_{i}-\overline{x%
+})u_{i}}{\sum\limits_{i=1}^{n}(x_{i}-\overline{x})^{2}} 
+\]
+
+Prove that $\widehat{\beta }_{1}$ is an unbiased estimator of the parameter $%
+\beta _{1}$. State the assumption you need to use.
+
+(ii) What is the residual of a regression? Your answer should take the form:
+
+\qquad $\widehat{u}_{i}=$\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
+
+(iii)\ How are the OLS estimators (the $\widehat{\beta }s$) computed?\ (You
+do not have to derive the estimators, just state how they are found.)
+
+(iv) State the Gauss-Markov Theorem. Your answer should take the following
+form:
+
+\qquad Under assumptions \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ (list
+the assumptions needed, using the abbreviations MLR1, etc., given above)
+
+the Gauss-Markov Theorem states that
+\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_.
+
+\bigskip
+
+\end{document}

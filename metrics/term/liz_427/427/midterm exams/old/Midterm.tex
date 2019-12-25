@@ -1,0 +1,155 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Wednesday, April 30, 2014 14:13:51}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+
+Schroeder, Spring 2014
+\end{flushright}
+
+{\LARGE Midterm}
+
+At some point during the exam, you may find the following critical values
+for the t distribution useful.%
+\[
+t_{\left( \infty ,0.005\right) }=2.576,\;\;t_{\left( \infty ,0.01\right)
+}=2.326,\;\;t_{\left( \infty ,0.025\right) }=1.96,\;\;t_{\left( \infty
+,0.05\right) }=1.645,\;\;t_{\left( \infty ,0.10\right) }=1.282
+\]
+
+\begin{problem}
+\end{problem}
+
+(a)\ Consider the following multiple linear regression model:
+
+\[
+y_{i}=\beta _{0}+\beta _{1}x_{i1}+\beta _{2}x_{i2}+u_{i} 
+\]
+
+Define each of the following elements of the model:\ $y_{i},x_{i1,}\beta
+_{1},u_{i}$
+
+(b) What assumption do you need to make to interpret the coefficients in
+your model as causal (or ceteris paribus)\ effects?
+
+(c)\ The OLS\ estimator for the slope coefficient in a simple regression is
+
+\[
+\widehat{\beta }_{1}=\beta _{1}+\frac{\sum\limits_{i=1}^{n}(x_{i}-\overline{x%
+})u_{i}}{\sum\limits_{i=1}^{n}(x_{i}-\overline{x})^{2}} 
+\]
+
+Show that $\widehat{\beta }_{1}$ is an unbiased estimator of the parameter $%
+\beta _{1}$. Clearly state the assumption you need to make.
+
+\pagebreak
+
+\begin{problem}
+\end{problem}
+
+(a) What is the residual of a regression? How is it used to compute the OLS
+estimators?
+
+(b) State the Gauss-Markov Theorem. You will get full credit if you get 3
+out of the 5 assumptions correct; two bonus points if you get all 5.
+
+\begin{problem}
+\end{problem}
+
+See the regression output for Problem 3, attached.
+
+(a) Interpret the coefficient on \textit{eduh}. What is the effect on
+household expenditure of a one-year increase in years of schooling completed
+by the household head?
+
+(b) How much higher would y be if a household increased \textit{eduh} and 
+\textit{edus} by one year each?
+
+(c) Interpret the R$^{2}$ for this regression. Does it suggest that some
+important variables may have been omitted?\ Specify an additional variable
+that you would like to include.
+
+(d) Conduct the following hypothesis test, using a test size of $\alpha
+=5\%. $ What assumption are you using to conduct this test
+
+\begin{eqnarray*}
+H_{0} &:&\beta _{exper}=0 \\
+H_{1} &:&\beta _{exper}>0
+\end{eqnarray*}
+
+(e) Construct a 99\% Confidence Interval for $\beta _{exper}.$
+
+\pagebreak
+
+\begin{problem}
+\end{problem}
+
+See the regression output for Problem 4, attached.
+
+(a)The coefficient on \textit{eduh} is quite different in the two models.
+Explain why. Use an equation and also give intuition. Make sure your answer
+explains why the coefficient went down in the second regression.
+
+(b) The standard errors on \textit{eduh} are nearly the same. Explain why,
+using an equation. Clearly explain what would make the standard error higher
+and what would make it lower.
+
+(c) Is the coefficient on \textit{eduh }statistically significant at 5\% in
+the second regression? Name two ways that you can tell from the regression
+output.
+
+\bigskip
+
+\end{document}

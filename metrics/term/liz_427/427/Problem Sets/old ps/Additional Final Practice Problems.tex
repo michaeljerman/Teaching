@@ -1,0 +1,146 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Sunday, June 01, 2014 12:55:07}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+\bigskip Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Additional Practice Problems for Final - not to be handed in.}
+
+\begin{problem}
+Chapter 4, Problem 9
+\end{problem}
+
+\begin{problem}
+Chapter 7, Problem 8
+\end{problem}
+
+\begin{problem}
+\end{problem}
+
+The attached Stata output adds the variables \emph{mothcoll} and \emph{%
+fathcoll}, dummies for whether a student's mother and father are college
+grads, to equation (7.6) from the textbook. Use the Stata output to test for
+joint significance of \emph{mothcoll} and \emph{fathcoll} in the GPA
+equation.
+
+\begin{problem}
+\end{problem}
+
+Suppose the true model for y is:
+
+\[
+y=\beta _{0}+\beta _{1}x_{1}+\beta _{2}x_{2}+u 
+\]
+
+But you omit x$_{2}$ and only regress y onto x$_{1}$. In this case, the OLS
+estimator for $\beta _{1}$\ is equal to:
+
+\[
+\widehat{\beta }_{1}=\beta _{1}+\frac{\beta _{2}\sum\limits_{i=1}^{n}\left(
+x_{i1}-\overline{x}_{1}\right) \left( x_{i2}-\overline{x}_{2}\right) }{%
+\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) ^{2}}+\frac{%
+\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) u_{i}}{%
+\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) ^{2}} 
+\]
+
+Assume cov(x$_{1},$u)=0. Prove that $\widehat{\beta }_{1}$\ is not a
+consistent estimator of $\beta _{1}$\ and show the inconsistency.
+
+\begin{problem}
+\end{problem}
+
+(a)\ What are the properties of the OLS estimator $\widehat{\beta }$ under
+the following sets of assumptions?
+
+\qquad (i) MLR1-MLR4 (conditional mean zero)
+
+\qquad (ii)\ MLR1-MLR5 (homoskedasticity)
+
+\qquad (iii) MLR1-MLR6 (Normality of the errors)
+
+(b) What is meant by the term "asymptotic?" What are the asymptotic
+distributions of $\widehat{\beta }$ and the t-statistic?
+
+\begin{problem}
+Chapter 15, \#10
+\end{problem}
+
+\begin{problem}
+\end{problem}
+
+Consider a simple regression for the question in Problem 6
+
+\[
+college=\beta _{0}+\beta _{1}CathHS+u 
+\]
+
+Using \emph{CathRel} as an instrument for \emph{CathHS}, what is the
+Instrumental Variables estimator of $\beta _{1}$?
+
+\begin{problem}
+Chapter 8, Problem 3
+\end{problem}
+
+\begin{problem}
+Chapter 8, Problem 5
+\end{problem}
+
+Add to part (ii):\ Using the robust standard errors, test whether the impact
+of education is statistically significant at 5\%. 
+
+\end{document}

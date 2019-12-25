@@ -1,0 +1,343 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Monday, January 16, 2017 15:44:25}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+\end{flushright}
+
+{\LARGE Problem Set 2 }
+
+\begin{problem}
+\end{problem}
+
+Make the assumption that E(u\TEXTsymbol{\vert}x)=0. Use the Law of Iterated
+Expectations to show that:
+
+1. E(u)=0
+
+2. Cov(x,u)=0
+
+\begin{problem}
+Chapter 2, Problem 4
+\end{problem}
+
+The data set BWGHT.dta contains data on births to women in the United
+States. Two variables of interest are the dependent variable, infant birth
+weight in ounces ($bwght$), and an explanatory variable, average number of
+cigarettes the mother smoked per day during pregnancy ($cigs$). The
+following simple regression was estimated using data on n=1,388 births:%
+\[
+\widehat{bwght}=119.77-0.514cigs 
+\]
+
+(i) What is the predicted birth weight when $cigs=$ 0? What about when $cigs$
+=20 (one pack per day)? Comment on the difference.
+
+(ii) Does this simple regression necessarily capture a causal relationship
+between the child's birth weight and the mother's smoking habits? Explain.
+
+(iii) To predict a birth weight of 125 ounces, what would $cigs$ have to be?
+Comment.
+
+(iv) The proportion of women in the sample who do not smoke while pregnant
+is about 0.85. Does this help reconcile your finding from part (iii)?
+
+\pagebreak 
+
+\begin{problem}
+Chapter 2, Problem 6
+\end{problem}
+
+Using data from 1988 for houses sold in Andover, Massachusetts, from Kiel
+and McClain (1995), the following equation relates housing price (\textit{%
+price}) to the distance from a recently built garbage incinerator (\textit{%
+dist}):%
+\begin{eqnarray*}
+\widehat{log\left( price\right) } &=&9.40+0.312log\left( dist\right) \\
+n &=&135\text{ \ \ \ \ \ \ \ }R^{2}=0.162
+\end{eqnarray*}
+
+(i) Interpret the coefficient on \textit{log(dist)}. Is the sign of this
+estimate what you expect it to be?
+
+(ii) Do you think simple regression provides an unbiased estimator of the
+ceteris paribus elasticity of price with respect to dist? (Think about the
+city's decision on where to put the incinerator.)
+
+(iii) What other factors about a house affect its price? Might these be
+correlated with distance from the incinerator?
+
+\begin{problem}
+Chapter 3, Problem 1
+\end{problem}
+
+Using the data in GPA2.dta on 4,137 college students, the following equation
+was estimated by OLS:%
+\begin{eqnarray*}
+\widehat{colGPA} &=&1.392-0.0135hsperc+0.00148sat \\
+n &=&4,137\text{ \ \ \ \ \ \ \ }R^{2}=0.273
+\end{eqnarray*}
+
+where \textit{colgpa} is measured on a four-point scale, \textit{hsperc} is
+the percentile in the high school graduating class (defined so that, for
+example, \textit{hsperc}=5 means the top 5\% of the class), and \textit{sat}
+is the combined math and verbal scores on the student achievement test.
+
+(i) Why does it make sense for the coefficient on \textit{hsperc} to be
+negative?
+
+(ii) What is the predicted college GPA when \textit{hsperc}=20 and \textit{%
+sat}=1,050?
+
+(iii) Suppose that two high school graduates, A and B, graduated in the same
+percentile from high school, but Student A's SAT score was 140 points higher
+(about one standard deviation in the sample). What is the predicted
+difference in college GPA for these two students? Is the difference large?
+
+(iv) Holding \textit{hsperc} fixed, what difference in SAT scores leads to a
+predicted \textit{colgpa }difference of 0.50, or one-half of a grade point?
+Comment on your answer.
+
+\begin{problem}
+Chapter 3, Problem 3
+\end{problem}
+
+The following model is a simplified version of the multiple regression model
+used by Biddle and Hamermesh (1990) to study the tradeoff between time spent
+sleeping and working and to look at other factors affecting sleep:
+
+\[
+sleep=\beta _{0}+\beta _{1}totwrk+\beta _{2}educ+\beta _{3}age+u 
+\]%
+where sleep and $totwrk$ (total work) are measured in minutes per week and $%
+educ$ and $age$ are measured in years. (See also Computer Exercise C2.3.)
+
+(i) If adults trade off sleep for work, what is the sign of $\beta _{1}$?
+
+(ii) What signs do you think $\beta _{2}$ and $\beta _{3}$ will have?
+
+(iii) Using the data in SLEEP75.dta, the estimated equation is%
+\begin{eqnarray*}
+\widehat{sleep} &=&3,638.25-0.148totwrk-11.13educ+2.20age \\
+n &=&706\text{ \ \ \ \ \ \ \ }R^{2}=0.113
+\end{eqnarray*}
+
+If someone works five more hours per week, by how many minutes is sleep
+predicted to fall? Is this a large tradeoff?
+
+(iv) Discuss the sign and magnitude of the estimated coefficient on $educ$.
+
+(v) Would you say $totwrk$, $educ$, and $age$ explain much of the variation
+in $sleep$? What other factors might affect the time spent sleeping? Are
+these likely to be correlated with $totwrk$?
+
+\begin{problem}
+Chapter 3, Problem 4
+\end{problem}
+
+The median starting salary for new law school graduates is determined by%
+\[
+log\left( salary\right) =\beta _{0}+\beta _{1}LSAT+\beta _{2}GPA+\beta
+_{3}log\left( libvol\right) +\beta _{4}log\left( cost\right) +\beta
+_{5}rank+u 
+\]
+
+where $LSAT$ is the median LSAT score for the graduating class, $GPA$ is the
+median college GPA for the class, $libvol$ is the number of volumes in the
+law school library, $cost$ is the annual cost of attending law school, and $%
+rank$ is a law school ranking (with rank 1 being the best).
+
+(i) Explain why we expect $\beta _{5}\leq 0$.
+
+(ii) What signs do you expect for the other slope parameters? Justify your
+answers.
+
+(iii) Using the data in LAWSCH85.dta, the estimated equation is%
+\begin{eqnarray*}
+\widehat{log\left( salary\right) } &=&8.34+0.0047LSAT+0.248GPA+0.095log%
+\left( libvol\right) +0.038log\left( cost\right) -0.0033rank \\
+n &=&136\text{ \ \ \ \ \ \ \ }R^{2}=0.842
+\end{eqnarray*}
+
+What is the predicted ceteris paribus difference in salary for schools with
+a median GPA different by one point? (Report your answer as a percentage.)
+
+(iv) Interpret the coefficient on the variable $log(libvol)$.
+
+(v) Would you say it is better to attend a higher ranked law school? How
+much is a difference in ranking of 20 worth in terms of predicted starting
+salary?
+
+\begin{problem}
+Chapter 2, Computer Exercise 1
+\end{problem}
+
+The data in 401K.dta are a subset of data analyzed by Papke (1995) to study
+the relationship between participation in a 401(k) pension plan and the
+generosity of the plan. The variable $prate$ is the percentage of eligible
+workers with an active account; this is the variable we would like to
+explain. The measure of generosity is the plan match rate, $mrate$. This
+variable gives the average amount the firm contributes to each worker's plan
+for each \$1 contribution by the worker. For example, if $mrate=$ 0.50, then
+a \$1 contribution by the worker is matched by a 50\cents\ contribution by
+the firm.
+
+(i) Find the average participation rate and the average match rate in the
+sample of plans.
+
+(ii) Now, estimate the simple regression equation%
+\[
+prate=\beta _{0}+\beta _{1}mrate+u 
+\]%
+and report the results along with the sample size and R-squared.
+
+(iii) Interpret the intercept in your equation. Interpret the coefficient on 
+$mrate$.
+
+(iv) Find the predicted $prate$ when $=$ 3.5. Is this a reasonable
+prediction? Explain what is happening here.
+
+(v) How much of the variation in $prate$ is explained by $mrate$? Is this a
+lot in your opinion?
+
+\begin{problem}
+Chapter 2, Computer Exercise 4\qquad \qquad
+\end{problem}
+
+Use the data in WAGE2.dta to estimate a simple regression explaining monthly
+salary (wage) in terms of IQ score (IQ).
+
+(i) Find the average salary and average IQ in the sample. What is the sample
+standard deviation of IQ? (IQ scores are standardized so that the average in
+the population is 100 with a standard deviation equal to 15.)
+
+(ii) Estimate a simple regression model where a one-point increase in IQ
+changes wage by a constant dollar amount. Use this model to find the
+predicted increase in wage for an increase in IQ of 15 points. Does IQ
+explain most of the variation in wage?
+
+(iii) Now, estimate a model where each one-point increase in IQ has the same
+percentage effect on wage. If IQ increases by 15 points, what is the
+approximate percentage increase in predicted wage?
+
+\begin{problem}
+Chapter 3, Computer Exercise 1
+\end{problem}
+
+A problem of interest to health officials (and others) is to determine the
+effects of smoking during pregnancy on infant health. One measure of infant
+health is birth weight; a birth weight that is too low can put an infant at
+risk for contracting various illnesses. Since factors other than cigarette
+smoking that affect birth weight are likely to be correlated with smoking,
+we should take those factors into account. For example, higher income
+generally results in access to better prenatal care, as well as better
+nutrition for the mother. An equation that recognizes this is%
+\[
+bwght=\beta _{0}+\beta _{1}cigs+\beta _{2}faminc+u 
+\]
+
+(i) What is the most likely sign for $\beta _{2}$?
+
+(ii) Do you think $cigs$ and $faminc$ are likely to be correlated? Explain
+why the correlation might be positive or negative.
+
+(iii) Now, estimate the equation with and without $faminc$, using the data
+in BWGHT.dta. Report the results in equation form, including the sample size
+and R-squared. Discuss your results, focusing on whether adding $faminc$
+substantially changes the estimated effect of $cigs$ on $bwght$.
+
+\begin{problem}
+Chapter 3, Computer Exercise 2
+\end{problem}
+
+Use the data in HPRICE1.dta to estimate the model%
+\[
+price=\beta _{0}+\beta _{1}sqrft+\beta _{2}bdrms+u 
+\]
+
+where $price$ is the house price measured in thousands of dollars.
+
+(i) Write out the results in equation form.
+
+(ii) What is the estimated increase in price for a house with one more
+bedroom, holding square footage constant?
+
+(iii) What is the estimated increase in price for a house with an additional
+bedroom that is 140 square feet in size? Compare this to your answer in part
+(ii).
+
+(iv) What percentage of the variation in price is explained by square
+footage and number of bedrooms?
+
+(v) The first house in the sample has $sqrft=$ 2,438 and $bdrms=$ 4. Find
+the predicted selling price for this house from the OLS regression line.
+
+(vi) The actual selling price of the first house in the sample was \$300,000
+(so $price=$ 300). Find the residual for this house. Does it suggest that
+the buyer underpaid or overpaid for the house?
+
+\begin{problem}
+Paper topic
+\end{problem}
+
+Come up with one idea for a paper topic. This can be one sentence:\ "In my
+paper, I would like to investigate the effect of X on Y." Name one online
+source where you would be able to find data for this paper.
+
+\ \ \ \ \ 
+
+\end{document}

@@ -1,0 +1,264 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Monday, April 11, 2016 14:29:56}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+\end{flushright}
+
+{\LARGE Problem Set 3 }
+
+\begin{problem}
+\end{problem}
+
+Consider the simple regression%
+\begin{eqnarray*}
+y_{i} &=&\beta _{0}+\beta _{1}x_{i}+u_{i} \\
+E\left[ u_{i}|x_{i}\right] &=&0
+\end{eqnarray*}
+
+(i) What is the expression for $\widehat{\beta }_{1}$, the ordinary least
+squares (OLS)\ estimate of $\beta _{1}$? (You do not need to derive it, just
+write it down.)
+
+(ii) Show that $\widehat{\beta }_{1}$ is an unbiased estimator of $\beta
+_{1}.$(Hint: use the Law of Iterated Expectations.)
+
+\begin{problem}
+\end{problem}
+
+Consider the multiple regression%
+\begin{eqnarray*}
+y_{i} &=&\beta _{0}+\beta _{1}x_{i1}+\beta _{2}x_{i2}+u_{i} \\
+E\left[ u_{i}|x_{i1},x_{i2}\right] &=&0
+\end{eqnarray*}
+
+(i) Suppose you mistakenly omit x$_{i2}$ from your regression, and estimate%
+\[
+\widehat{y}_{i}=\widehat{\beta }_{0}+\widehat{\beta }_{1}x_{i} 
+\]
+
+Write down the estimator $\widehat{\beta }_{1}$ in terms of the true $\beta
+_{1}$\ and a bias term. (Again, you don't need to derive it.) What two
+factors determine the sign of the bias?
+
+(ii)\ Suppose now you estimate the regression including both x$_{i1}$ and x$%
+_{i2}$, and you're interested in the sum of the parameters on x$_{i1}$ and x$%
+_{i12}$: call this $\theta =$ $\beta _{1}+\beta _{2}.$ Show that $\widehat{%
+\theta }=$ $\widehat{\beta }_{1}+\widehat{\beta }_{2}$ is an unbiased
+estimator of $\theta $.
+
+\begin{problem}
+Chapter 3, Problem 9
+\end{problem}
+
+The following equation describes the median housing price in a community in
+terms of amount of pollution ($nox$ for nitrous oxide) and the average
+number of rooms in houses in the community ($rooms$):
+
+\[
+log(price)=\beta _{0}+\beta _{1}log(nox)+\beta _{2}rooms+u
+\]
+
+(i) What are the probable signs of $\beta _{1}$\ and $\beta _{2}$\ ?
+
+(ii) Why might $nox$ [or more precisely, log($nox$)] and $rooms$ be
+negatively correlated?\ If this is the case, does the simple regression of
+log($price$)\ on log($nox$) produce an upward or a downward biased estimator
+of $\beta _{1}$?
+
+(iii) Using the data in HPRICE1.dta, the following equations were estimated:
+
+\begin{eqnarray*}
+\widehat{log(price)} &=&11.71-1.043log(nox) \\
+n &=&506\text{ \ \ \ \ \ \ \ }R^{2}=0.264
+\end{eqnarray*}
+
+\begin{eqnarray*}
+\widehat{log(price)} &=&9.23-0.718log(nox)+0.306rooms \\
+n &=&506\text{ \ \ \ \ \ \ \ }R^{2}=0.514
+\end{eqnarray*}
+
+Is the relationship between the simple and multiple regression estimates of
+the elasticity of price with respect to $nox$ what you would have predicted,
+given your answer in part (ii)? Does this mean that -0.718 is definitely
+closer to the true elasticity than -1.043?
+
+\begin{problem}
+Chapter 3, Problem 10
+\end{problem}
+
+Suppose that you are interested in estimating the ceteris paribus
+relationship between $y$ and $x_{1}$. For this purpose, you can collect data
+on two control variables, $x_{2}$ and $x_{3}$. (For concreteness, you might
+think of $y$ as final exam score, $x_{1}$ as class attendance, $x_{2}$ as
+GPA up through the previous semester, and $x_{3}$ as SAT or ACT score. Let $%
+\widetilde{\beta }_{1}$\ be the simple regression estimate from regressing $y
+$ on $x_{1}$ and let $\widehat{\beta }_{1}$\ be the multiple regression
+estimate from regressing y on $x_{1}$, $x_{2}$ and $x_{3}$. 
+
+(i) If $x_{1}$\ is highly correlated with $x_{2}$\ and $x_{3}$ in the
+sample, and $x_{2}$\ and $x_{3}$\ have large partial effects on $y$, would
+you expect $\widetilde{\beta }_{1}$\ and $\widehat{\beta }_{1}$\ to be
+similar or very different?\ Explain.
+
+(ii) If $x_{1}$\ is almost uncorrelated with $x_{2}$\ and $x_{3}$, but $x_{2}
+$\ and $x_{3}$\ are highly correlated with each other, will $\widetilde{%
+\beta }_{1}$\ and $\widehat{\beta }_{1}$\ tend to be similar or very
+different?\ Explain
+
+(iii) If $x_{1}$ is highly correlated with $x_{2}$\ and $x_{3}$, and $x_{2}$%
+\ and $x_{3}$ have small partial effects on $y$, would you expect s.e.($%
+\widetilde{\beta }_{1}$) or s.e.($\widehat{\beta }_{1}$) to be smaller?
+Explain.
+
+(iv)\ If $x_{1}$ is almost uncorrelated with  $x_{2}$\ and $x_{3}$;  $x_{2}$%
+\ and $x_{3}$ have large partial effects on $y$; and  $x_{2}$\ and $x_{3}$
+are highly correlated with each other, would you expect s.e.($\widetilde{%
+\beta }_{1}$) or s.e.($\widehat{\beta }_{1}$) to be smaller? Explain. 
+
+\begin{problem}
+Modified from Chapter 3, Computer Exercise 6
+\end{problem}
+
+Use the data set in WAGE2.dta for this problem.
+
+(i) Run the multiple regression of \textit{ln(wage)} on \textit{educ} and 
+\textit{IQ}, and obtain the slope coefficients, $\widehat{\beta }_{1}$ and $%
+\widehat{\beta }_{2}$, respectively.
+
+(ii)\ Suppose you omitted IQ from this regression. Run the simple regression
+of \textit{ln(wage)} on \textit{educ} and obtain the slope coefficient, call
+it $\widetilde{\beta }_{1}$.
+
+We know from lecture that $\widetilde{\beta }_{1}$ is a biased estimator of $%
+\beta _{1}$, and that the amount of the bias is $\beta _{2}\frac{S_{educ,IQ}%
+}{S_{educ}^{2}}=\beta _{2}\widetilde{\delta }_{1},$ where $\widetilde{\delta 
+}_{1}$ is the slope coefficient from regressing \textit{IQ} onto \textit{educ%
+}.
+
+\bigskip 
+\[
+\widetilde{\beta }_{1}=\beta _{1}+\beta _{2}\widetilde{\delta }_{1} 
+\]
+
+This difference holds in the regression estimates as well. In steps (iii)
+and (iv), use the data to confirm that:
+
+\[
+\widetilde{\beta }_{1}=\widehat{\beta }_{1}+\widehat{\beta }_{2}\widetilde{%
+\delta }_{1} 
+\]
+
+(iii) Run the simple regression of IQ onto education to obtain the slope
+coefficient, $\widetilde{\delta }_{1}$.
+
+(iv)\ Verify that $\widetilde{\beta }_{1}=\widehat{\beta }_{1}+\widehat{%
+\beta }_{2}\widetilde{\delta }_{1}.$
+
+\begin{problem}
+Chapter 3, Computer Exercise 7
+\end{problem}
+
+Use the data in MEAP93.dta to answer this question. This dataset contains
+data for 408 Michigan high schools on performance on the MEAP (Michigan
+Educational Assessment Program) tenth grade math test. $math10$ is the
+percentage of students passing the MEAP math exam; $expend$ is school
+expenditure per student (in dollars); and $lnchprg$ is the percentage of
+students enrolled in the free school lunches program.
+
+(i) Estimate the model 
+
+\[
+math10=\beta _{0}+\beta _{1}log(expend)+\beta _{2}lnchprg+u
+\]
+
+and report the results in the usual form, including the sample size and
+R-squared. Are the signs of the slope coefficients what you expected?
+Explain.
+
+(ii)What do you make of the intercept you estimated in part (i)?\ In
+particular, does it make sense to set the two explanatory variables to zero?
+[Hint: Recall that log(1)=0.]
+
+(iii) Now run the simple regression of $math10$ on log($expend$), and
+compare the slope coefficient with the estimate obtained in part (i). Is the
+estimated spending effect now larger or smaller than in part (i)?
+
+(iv) Find the correlation between $lexpend$=log($expend$) and $lnchprg$.
+Does its sign make sense to you?
+
+(v) Use part (iv)\ to explain your findings in part (iii).
+
+\begin{problem}
+Paper topic
+\end{problem}
+
+Write a one-paragraph proposal for your paper. The proposal should include:
+
+(i) What is your research question?\ This can be your sentence from last
+week:\ "Does X affect Y?" Or, "how much does X affect Y?"\ Or, "in what
+direction (positive or negative) does X affect Y?"
+
+(ii) Why is this an interesting question?\ Does it affect public policy?\
+Does it affect the decisions of a household, business owner, etc.?\ If you
+find that X does affect Y, what will the implication be?
+
+(iii)\ What variables are important to control for in your application?
+Think about what variables would cause omitted variables bias - i.e., what
+variables affect both your X and your Y. It is okay if not all of these
+variables are available in the data you identified last week - this is a
+thought experiment for now.
+
+\end{document}

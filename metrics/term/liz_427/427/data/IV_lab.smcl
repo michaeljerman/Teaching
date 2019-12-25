@@ -1,0 +1,383 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\IV_lab.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}23 May 2014, 18:00:54
+{txt}
+{com}. 
+. ****************************************************************************************
+. ****************************************************************************************
+. 
+. /* This problem refers to Example 15.2, which is attached to the problem set.
+> Let's start by re-creating the results of that example.
+> 
+> First, see what happens if we just do OLS */
+. 
+. reg lwage educ 
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     935
+{txt}{hline 13}{char +}{hline 30}           F(  1,   933) ={res}  100.70
+    {txt}   Model {char |} {res} 16.1377042     1  16.1377042           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 149.518579   933  .160255712           {txt}R-squared     = {res} 0.0974
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0964
+    {txt}   Total {char |} {res} 165.656283   934  .177362188           {txt}Root MSE      = {res} .40032
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .0598392{col 26}{space 2} .0059631{col 37}{space 1}   10.03{col 46}{space 3}0.000{col 54}{space 4} .0481366{col 67}{space 3} .0715418
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 5.973063{col 26}{space 2} .0813737{col 37}{space 1}   73.40{col 46}{space 3}0.000{col 54}{space 4} 5.813366{col 67}{space 3} 6.132759
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. /* The coefficient on educ is 0.06, meaning one additional year of education leads to 
+> a six percent increase in wages. If we think that education is endogenous, 
+> however, this estimate is biased and inconsistent. 
+> 
+> We can still obtain a consistent estimate of the returns to education, however, if we 
+> can find a suitable instrumental variable for education. Example 15.2 uses the nubmer 
+> of siblings.
+> 
+> First, we test the instrument relevance assumption using the first-stage regression: */
+. 
+. reg educ sibs
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     935
+{txt}{hline 13}{char +}{hline 30}           F(  1,   933) ={res}   56.67
+    {txt}   Model {char |} {res} 258.055048     1  258.055048           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res}  4248.7642   933  4.55387374           {txt}R-squared     = {res} 0.0573
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0562
+    {txt}   Total {char |} {res} 4506.81925   934  4.82528828           {txt}Root MSE      = {res}  2.134
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        educ{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}sibs {c |}{col 14}{res}{space 2}-.2279164{col 26}{space 2} .0302768{col 37}{space 1}   -7.53{col 46}{space 3}0.000{col 54}{space 4} -.287335{col 67}{space 3}-.1684979
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 14.13879{col 26}{space 2} .1131382{col 37}{space 1}  124.97{col 46}{space 3}0.000{col 54}{space 4} 13.91676{col 67}{space 3} 14.36083
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. /* We can reject the null that the coefficient on sibs is equal to zero. Since
+> we conclude that the coefficient is nonzero, we can also conclude that the
+> covariance between sibs and educ is nonzero. Thus, the assumption of 
+> instrument relevance is satisfied: cov(z,x) is not equal to zero. 
+> 
+> Now that we have checked the assumption, we can proceed to the IV estimation. */
+. 
+. ivreg lwage (educ=sibs)
+
+{txt}Instrumental variables (2SLS) regression
+
+      Source {c |}       SS       df       MS              Number of obs ={res}     935
+{txt}{hline 13}{char +}{hline 30}           F(  1,   933) ={res}   21.59
+    {txt}   Model {char |} {res}-1.51973315     1 -1.51973315           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 167.176016   933  .179181154           {txt}R-squared     = {res}      .
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res}      .
+    {txt}   Total {char |} {res} 165.656283   934  .177362188           {txt}Root MSE      = {res}  .4233
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .1224326{col 26}{space 2} .0263506{col 37}{space 1}    4.65{col 46}{space 3}0.000{col 54}{space 4} .0707194{col 67}{space 3} .1741459
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 5.130026{col 26}{space 2} .3551712{col 37}{space 1}   14.44{col 46}{space 3}0.000{col 54}{space 4} 4.432999{col 67}{space 3} 5.827053
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{p 0 15 71}Instrumented:{space 2}educ{p_end}
+{p 0 15 71}Instruments:{space 3}sibs{p_end}
+{hline 78}
+
+{com}. 
+. /* The IV estimate is 0.122, which represnts the percent change in wages for a 
+> one-year increase in education. */
+. 
+. 
+. /****** Chapter 15, Computer Exercise 1*******************
+> 
+> Part (i): Convince yourself that IV is not the same as just substituting
+> sibs in for educ. (This is called using sibs as a proxy for educ.) */
+. 
+. reg lwage sibs
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     935
+{txt}{hline 13}{char +}{hline 30}           F(  1,   933) ={res}   22.31
+    {txt}   Model {char |} {res} 3.86818074     1  3.86818074           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 161.788103   933  .173406326           {txt}R-squared     = {res} 0.0234
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0223
+    {txt}   Total {char |} {res} 165.656283   934  .177362188           {txt}Root MSE      = {res} .41642
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}sibs {c |}{col 14}{res}{space 2}-.0279044{col 26}{space 2} .0059082{col 37}{space 1}   -4.72{col 46}{space 3}0.000{col 54}{space 4}-.0394992{col 67}{space 3}-.0163096
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 6.861076{col 26}{space 2} .0220776{col 37}{space 1}  310.77{col 46}{space 3}0.000{col 54}{space 4} 6.817748{col 67}{space 3} 6.904403
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. /* Compare the result - we get very different estimates.  The coefficient on 
+> sibs is -0.0279, which represents the percent change in wages that comes from 
+> having one more sibling. It shows that, controlling for no other factors, one more 
+> sibling in the family is associated with salary that is about 2.8% lower. 
+> The t-statistic on sibs is about –4.73. Of course sibs can be correlated with many 
+> things that should have a bearing on wage including, as we already saw, years of 
+> education. 
+> 
+> Part (ii): Explain why birth order and educ might be negatively correlated and
+> run a regression to check this assumption.
+> 
+> It could be that older children are given priority for higher education, and families
+> may hit budget constraints and may not be able to afford as much education for children 
+> born later.
+> 
+> We can test this assumption by regressing educ onto brthord. This is the test of the 
+> assumption of instrument relevance: cov(z,x) is not equal to zero. */
+. 
+. reg educ brthord
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     852
+{txt}{hline 13}{char +}{hline 30}           F(  1,   850) ={res}   37.29
+    {txt}   Model {char |} {res} 173.087012     1  173.087012           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 3945.88364   850  4.64221605           {txt}R-squared     = {res} 0.0420
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0409
+    {txt}   Total {char |} {res} 4118.97066   851  4.84015353           {txt}Root MSE      = {res} 2.1546
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        educ{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}brthord {c |}{col 14}{res}{space 2}-.2826441{col 26}{space 2} .0462882{col 37}{space 1}   -6.11{col 46}{space 3}0.000{col 54}{space 4}-.3734967{col 67}{space 3}-.1917915
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 14.14945{col 26}{space 2} .1286754{col 37}{space 1}  109.96{col 46}{space 3}0.000{col 54}{space 4} 13.89689{col 67}{space 3} 14.40201
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. /* The equation predicts that every one-unit increase in brthord reduces predicted 
+> education by about 0.28 years. 
+> 
+> We can reject the null that the coefficient on brthord is zero. Therefore, 
+> we can conclude that the covariance between brthord and educ is also nonzero. We conclude
+> that the assumption of instrument relevance is satisfied. 
+> 
+> Part (iii): Use brthord as an IV for educ in equation (15.1). Report and interpret 
+> the results. */
+. 
+. ivreg lwage (educ=brthord)
+
+{txt}Instrumental variables (2SLS) regression
+
+      Source {c |}       SS       df       MS              Number of obs ={res}     852
+{txt}{hline 13}{char +}{hline 30}           F(  1,   850) ={res}   16.63
+    {txt}   Model {char |} {res}-4.20185534     1 -4.20185534           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res}  151.01792   850  .177668141           {txt}R-squared     = {res}      .
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res}      .
+    {txt}   Total {char |} {res} 146.816065   851  .172521815           {txt}Root MSE      = {res} .42151
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .1306448{col 26}{space 2} .0320385{col 37}{space 1}    4.08{col 46}{space 3}0.000{col 54}{space 4} .0677609{col 67}{space 3} .1935287
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 5.030397{col 26}{space 2}  .432949{col 37}{space 1}   11.62{col 46}{space 3}0.000{col 54}{space 4} 4.180622{col 67}{space 3} 5.880171
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{p 0 15 71}Instrumented:{space 2}educ{p_end}
+{p 0 15 71}Instruments:{space 3}brthord{p_end}
+{hline 78}
+
+{com}. 
+. /* The coefficient on educ is now 0.131. This is much higher than the OLS estimate 
+> (0.060) and even above the estimate when sibs is used as an IV for educ (.122). 
+> 
+> If we think that education is endogenous, and we also believe that brthord is a 
+> valid instrument, then the OLS estimate of the education coefficient is
+> inconsistent, but IV estimate consistent. In other words, under these assumptions,
+> the OLS estimate is wrong and the IV estimate is "right."
+> 
+> Part(iv): Now, suppose that we include number of siblings as an explanatory variable
+> in the wage equation; this controls for family background to some extent. If we 
+> include sibs in the main equation, we can no longer use it as an instrument. 
+> 
+> Suppose that we want to use brthord as an instrument for educ, assuming that sibs is 
+> exogenous. State and test the identifying assumption.
+> 
+> The identifying assumption that we are able to test is again the instrument relevance 
+> assumption, which is that cov(brthord, educ) is not equatl to zero. We test it by 
+> regressing educ onto brthord AND all of the other regressors (in this case, siblings). */
+. 
+. reg educ brthord sibs
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     852
+{txt}{hline 13}{char +}{hline 30}           F(  2,   849) ={res}   26.29
+    {txt}   Model {char |} {res} 240.246365     2  120.123183           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 3878.72429   849  4.56857985           {txt}R-squared     = {res} 0.0583
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0561
+    {txt}   Total {char |} {res} 4118.97066   851  4.84015353           {txt}Root MSE      = {res} 2.1374
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        educ{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}brthord {c |}{col 14}{res}{space 2}-.1526742{col 26}{space 2} .0570764{col 37}{space 1}   -2.67{col 46}{space 3}0.008{col 54}{space 4}-.2647017{col 67}{space 3}-.0406467
+{txt}{space 8}sibs {c |}{col 14}{res}{space 2}-.1528673{col 26}{space 2} .0398705{col 37}{space 1}   -3.83{col 46}{space 3}0.000{col 54}{space 4}-.2311236{col 67}{space 3}-.0746109
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}  14.2965{col 26}{space 2} .1332881{col 37}{space 1}  107.26{col 46}{space 3}0.000{col 54}{space 4} 14.03489{col 67}{space 3} 14.55811
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. /* The coefficient on brthord is statistically significantly different from zero, so we 
+> conclude that the covariance between brthord and educ is nonzero. 
+> 
+> Part (v): Estimate the equation from part (iv) using brthord as an IV for educ. 
+> Comment on the standard errors. */
+. 
+. ivreg lwage (educ = brthord) sibs
+
+{txt}Instrumental variables (2SLS) regression
+
+      Source {c |}       SS       df       MS              Number of obs ={res}     852
+{txt}{hline 13}{char +}{hline 30}           F(  2,   849) ={res}   10.90
+    {txt}   Model {char |} {res}-7.96903706     2 -3.98451853           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 154.785102   849  .182314607           {txt}R-squared     = {res}      .
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res}      .
+    {txt}   Total {char |} {res} 146.816065   851  .172521815           {txt}Root MSE      = {res} .42698
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .1369941{col 26}{space 2} .0746812{col 37}{space 1}    1.83{col 46}{space 3}0.067{col 54}{space 4}-.0095873{col 67}{space 3} .2835756
+{txt}{space 8}sibs {c |}{col 14}{res}{space 2} .0021108{col 26}{space 2} .0173717{col 37}{space 1}    0.12{col 46}{space 3}0.903{col 54}{space 4}-.0319858{col 67}{space 3} .0362073
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 4.938527{col 26}{space 2}  1.05569{col 37}{space 1}    4.68{col 46}{space 3}0.000{col 54}{space 4} 2.866458{col 67}{space 3} 7.010596
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{p 0 15 71}Instrumented:{space 2}educ{p_end}
+{p 0 15 71}Instruments:{space 3}sibs brthord{p_end}
+{hline 78}
+
+{com}. 
+. /* Here, we have included sibs as a regressor. Notice that Stata reports "all the 
+> instruments," i.e. brthord and sibs. (You can think of sibs as being an instrument for 
+> itself.) 
+> 
+> The standard error on the education coefficient is much larger than we obtained in part 
+> (iii). The standard error on the sibs coefficient is also very large, rendering sibs very 
+> insignificant. 
+> 
+> ******************* Extra stuff we did in lab ********************************
+> ********** You will use this in Computer Exercise 2 *************************
+> 
+> We also estimated the equation from part (v) using Two-Stage Least Squares (2SLS).
+> This helps us to understand the mechanics of what IV is doing, and it shows us how we 
+> could combine two or more instruments together if we wanted to. (See note at end.)
+> 
+> The first stage of Two-Stage Least Squares is the education regression above.*/
+. 
+. reg educ brthord sibs
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     852
+{txt}{hline 13}{char +}{hline 30}           F(  2,   849) ={res}   26.29
+    {txt}   Model {char |} {res} 240.246365     2  120.123183           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 3878.72429   849  4.56857985           {txt}R-squared     = {res} 0.0583
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0561
+    {txt}   Total {char |} {res} 4118.97066   851  4.84015353           {txt}Root MSE      = {res} 2.1374
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}        educ{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}brthord {c |}{col 14}{res}{space 2}-.1526742{col 26}{space 2} .0570764{col 37}{space 1}   -2.67{col 46}{space 3}0.008{col 54}{space 4}-.2647017{col 67}{space 3}-.0406467
+{txt}{space 8}sibs {c |}{col 14}{res}{space 2}-.1528673{col 26}{space 2} .0398705{col 37}{space 1}   -3.83{col 46}{space 3}0.000{col 54}{space 4}-.2311236{col 67}{space 3}-.0746109
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}  14.2965{col 26}{space 2} .1332881{col 37}{space 1}  107.26{col 46}{space 3}0.000{col 54}{space 4} 14.03489{col 67}{space 3} 14.55811
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. /* We use this regression to predict educ (i.e., get the predicted value of yhat 
+> for each observation). Let's call it educhat. */
+. 
+. predict educhat
+{txt}(option xb assumed; fitted values)
+(83 missing values generated)
+
+{com}. 
+. * Second stage: We COULD substitute educhat in for educ in the main regression:
+. 
+. reg lwage educhat sibs
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     852
+{txt}{hline 13}{char +}{hline 30}           F(  2,   849) ={res}   11.81
+    {txt}   Model {char |} {res} 3.97339474     2  1.98669737           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res}  142.84267   849  .168248139           {txt}R-squared     = {res} 0.0271
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.0248
+    {txt}   Total {char |} {res} 146.816065   851  .172521815           {txt}Root MSE      = {res} .41018
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 5}educhat {c |}{col 14}{res}{space 2}  .136994{col 26}{space 2} .0717424{col 37}{space 1}    1.91{col 46}{space 3}0.057{col 54}{space 4}-.0038193{col 67}{space 3} .2778072
+{txt}{space 8}sibs {c |}{col 14}{res}{space 2} .0021107{col 26}{space 2} .0166881{col 37}{space 1}    0.13{col 46}{space 3}0.899{col 54}{space 4}-.0306441{col 67}{space 3} .0348655
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}  4.93853{col 26}{space 2} 1.014147{col 37}{space 1}    4.87{col 46}{space 3}0.000{col 54}{space 4}    2.948{col 67}{space 3}  6.92906
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. /* Notice that this gives us exactly the same coefficient on education as the IV regression.
+> Pretty cool!! That's why it's called Two-Stage Least Squares. But it's not quite right, 
+> because this method gives us the wrong standard errors. The proper way to do 2SLS is to use 
+> educhat as an IV for educ. */
+. 
+. ivreg lwage (educ=educhat) sibs
+
+{txt}Instrumental variables (2SLS) regression
+
+      Source {c |}       SS       df       MS              Number of obs ={res}     852
+{txt}{hline 13}{char +}{hline 30}           F(  2,   849) ={res}   10.90
+    {txt}   Model {char |} {res}-7.96904684     2 -3.98452342           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 154.785111   849  .182314619           {txt}R-squared     = {res}      .
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res}      .
+    {txt}   Total {char |} {res} 146.816065   851  .172521815           {txt}Root MSE      = {res} .42698
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .1369942{col 26}{space 2} .0746813{col 37}{space 1}    1.83{col 46}{space 3}0.067{col 54}{space 4}-.0095875{col 67}{space 3} .2835758
+{txt}{space 8}sibs {c |}{col 14}{res}{space 2} .0021108{col 26}{space 2} .0173717{col 37}{space 1}    0.12{col 46}{space 3}0.903{col 54}{space 4}-.0319858{col 67}{space 3} .0362073
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 4.938527{col 26}{space 2} 1.055692{col 37}{space 1}    4.68{col 46}{space 3}0.000{col 54}{space 4} 2.866455{col 67}{space 3}   7.0106
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{p 0 15 71}Instrumented:{space 2}educ{p_end}
+{p 0 15 71}Instruments:{space 3}sibs educhat{p_end}
+{hline 78}
+
+{com}. 
+. /* Now we get exactly the same coefficient and standard errors as we would by using the 
+> IV command. 
+> 
+> *************************************************************************************
+> 
+> Part (vi): Compute the correlation between sibs and educhat and use it to explain the
+> increase in the standard errors. */
+. 
+. corr sibs educhat
+{txt}(obs=852)
+
+             {c |}     sibs  educhat
+{hline 13}{c +}{hline 18}
+        sibs {c |}{res}   1.0000
+     {txt}educhat {c |}{res}  -0.9295   1.0000
+
+{txt}
+{com}. 
+. /* These are very highly correlated, and we know (using the formula for the standard
+> errors of the betas) that this will increase our standard errors. */
+. 
+. 
+. 
+. 
+. ****************************************************************************************
+. ****************************************************************************************
+. 
+. /* Note: In this example of 2SLS, we only used one instrument for education, brthord. 
+> If instead we had two instruments for educ, we could have put them both into the first-
+> stage regression. For example, if our two instruments were mothereduc and fathereduc, we 
+> could have done: 
+> 
+> reg educ mothereduc fathereduc sibs 
+> 
+> and then use the predicted educhat from this regression in Stage 2. */
+. 
+. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\IV_lab.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}23 May 2014, 18:00:54
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

@@ -1,0 +1,511 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Thursday, May 26, 2016 16:17:34}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Problem Set 7 - Solutions}
+
+\begin{problem}
+Chapter 5, Problem 2
+\end{problem}
+
+A higher tolerance of risk means more willingness to invest in the stock
+market, so $\beta _{2}>0$. By assumption, \textit{funds} and \textit{risktol}
+are positively correlated. Now we use the equation for inconsistency due to
+omitted variables
+
+\[
+plim\left[ \widetilde{\beta _{1}}\right] =\beta _{1}+\frac{\beta
+_{2}Cov(x_{1},x_{2})}{Var(x_{1})} 
+\]%
+\bigskip
+
+By assumption (stated in the question), Cov(funds, risktol) \TEXTsymbol{>}0.
+So $\widetilde{\beta _{1}}$ has a positive inconsistency and will be too
+high. This makes sense: if we omit \textit{risktol} from the regression and
+it is positively correlated with \textit{funds}, some of the estimated
+effect of \textit{funds} is actually due to the effect of \textit{risktol}.
+
+\begin{problem}
+Chapter 5, Problem 3
+\end{problem}
+
+The variable \textit{cigs} has nothing close to a normal distribution in the
+population. Most people do not smoke, so \textit{cigs} = 0 for over half of
+the population. A normally distributed random variable takes on no
+particular value with positive probability. Further, the distribution of 
+\textit{cigs} is skewed, whereas a normal random variable must be symmetric
+about its mean.
+
+\pagebreak
+
+\begin{problem}
+\end{problem}
+
+Simple regression:
+
+\[
+y_{i}=\beta _{0}+\beta _{1}x_{i1}+u_{i} 
+\]
+
+Assume that MLR4' holds: $E[u|x_{1}]=0$ and $Cov[x_{1},u]=0$. The OLS
+estimate of $\beta _{1}$\ is:%
+\[
+\widehat{\beta }_{1}=\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( x_{i1}-%
+\overline{x}_{1}\right) u_{i}}{\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x%
+}_{1}\right) ^{2}} 
+\]
+
+Multiply numerator and denominator of the fraction by $\frac{1}{n}$\ and
+take probability limits of both sides. 
+\begin{eqnarray*}
+\widehat{\beta }_{1} &=&\beta _{1}+\frac{\frac{1}{n}\sum\limits_{i=1}^{n}%
+\left( x_{i1}-\overline{x}_{1}\right) u_{i}}{\frac{1}{n}\sum%
+\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) ^{2}} \\
+plim\widehat{\beta }_{1} &=&plim\beta _{1}+\frac{plim\frac{1}{n}%
+\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) u_{i}}{plim\frac{1%
+}{n}\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) ^{2}}
+\end{eqnarray*}
+
+Apply the Law of Large Numbers:%
+\[
+plim\widehat{\beta }_{1}=\beta _{1}+\frac{cov(x_{1},u)}{var(x_{1})} 
+\]
+
+Use MLR4':\ $cov(x_{1},u)=0$%
+\[
+plim\widehat{\beta }_{1}=\beta _{1} 
+\]
+
+$\widehat{\beta }_{1}$ is a consistent estimator of $\beta _{1}$.
+
+\pagebreak
+
+\begin{problem}
+Chapter 8, Problem 1
+\end{problem}
+
+Parts (ii) and (iii) are consequences of heteroskedasticity. The
+homoskedasticity assumption played no role in Chapter 5 in showing that OLS
+is consistent. But we know that heteroskedasticity causes statistical
+inference based on the usual t and F statistics to be invalid, even in large
+samples. As heteroskedasticity is a violation of the Gauss-Markov
+assumptions, OLS is no longer BLUE.
+
+\begin{problem}
+Chapter 8, Problem 2
+\end{problem}
+
+With Var(u\TEXTsymbol{\vert}inc,price,educ,female) = $\sigma ^{2}$inc$^{2}$,
+h(x) = inc$^{2}$, where h(x) is the heteroskedasticity function defined in
+equation (8.21). Therefore, $\sqrt{h(x)}$= inc, and so the transformed
+equation is obtained by dividing the original equation by inc:
+
+\[
+\frac{beer}{inc}=\beta _{0}\frac{1}{inc}+\beta _{1}+\beta _{2}\frac{price}{%
+inc}+\beta _{3}\frac{educ}{inc}+\beta _{4}\frac{female}{inc}+\frac{u}{inc} 
+\]
+
+This transformed model is now homoskedastic:
+
+\begin{eqnarray*}
+var\left( \frac{u}{inc}|inc,price,educ,female\right) &=&\frac{1}{inc^{2}}%
+var\left( u|inc,price,educ,female\right) \\
+&=&\frac{1}{inc^{2}}\sigma ^{2}inc^{2} \\
+&=&\sigma ^{2}
+\end{eqnarray*}
+
+Notice that $\beta _{1}$, which is the slope on \emph{inc} in the original
+model, is now a constant in the transformed equation. This is simply a
+consequence of the form of the heteroskedasticity and the functional forms
+of the explanatory variables in the original equation.
+
+\pagebreak
+
+\begin{problem}
+Chapter 8, Problem 4
+\end{problem}
+
+(i) These coefficients have the anticipated signs. If a student takes
+courses where grades are, on average, higher -- as reflected by higher \emph{%
+crsgpa} -- then his/her grades will be higher. The better the student has
+been in the past -- as measured by \emph{cumgpa} -- the better the student
+does (on average) in the current semester. Finally, \textit{tothrs} is a
+measure of experience, and its coefficient indicates an increasing return to
+experience.
+
+\emph{crsgpa}: OLS t-stat = $\frac{0.9-0}{0.175}=5.14.$ Robust t-stat = $%
+\frac{0.9-0}{0.166}=5.42.$
+
+\emph{cumgpa}:\ OLS t-stat = $\frac{0.193-0}{0.064}=3.02.$ Robust t-stat = $%
+\frac{0.193-0}{0.074}=2.61.$
+
+\emph{tothrs}:\ OLS t-stat = $\frac{0.0014-0}{0.0012}=1.17.$ Robust t-stat = 
+$\frac{0.0014-0}{0.0012}=1.17.$
+
+In each case, the test is:
+
+H$_{0}:\beta =0$
+
+H$_{1}:\beta \neq 0$
+
+We are asked to conduct a test at a 5\% test size. In this case, we will
+rely on asymptotics and assume that the sample size is large enough that our
+t-statistics have an approximately Normal(0,1) distribution (OLS t-stats and
+Robust t-stats). Thus, we want to use the critical value from the Normal
+Distribution table: Z$_{(0.025)}=1.96.$
+
+Rejection region method: Reject H$_{0}$ if t-stat \TEXTsymbol{<} -1.96 or
+t-stat \TEXTsymbol{>}1.96.
+
+The t statistic for \emph{crsgpa} is very large, over five using the usual
+standard error (which is the largest of the two). Using the robust standard
+error for \emph{cumgpa}, its t statistic is about 2.61, which is also
+significant at the 5\% level. The t statistic for \emph{tothrs} is only
+about 1.17 using either standard error, so it is not significant at the 5\%
+level.
+
+(ii) This is easiest to see without other explanatory variables in the
+model. If \emph{crsgpa} were the only explanatory variable, $H_{0}:\beta
+_{crsgpa}=1$ means that, without any information about the student, the best
+predictor of term GPA is the average GPA in the students' courses; this
+holds essentially by definition. (The intercept would be zero in this case.)
+With additional explanatory variables it is not necessarily true that $\beta
+_{crsgpa}=1$ because \emph{crsgpa} could be correlated with characteristics
+of the student. (For example, perhaps the courses students take are
+influenced by ability -- as measured by test scores -- and past college
+performance.) But it is still interesting to test this hypothesis.
+
+The t statistic using the usual standard error is t = (0.900 --0 1)/0.175 =
+-0.57; using the heteroskedasticity-robust standard error gives t = -0.60.
+In either case we fail to reject $H_{0}:\beta _{crsgpa}=1$ at any reasonable
+significance level, certainly including 5\%.
+
+(iii) The in-season effect is given by the coefficient on season, which
+implies that, other things equal, an athlete's GPA is about 0.16 points
+lower when his/her sport is competing. The t statistic using the usual
+standard error is about --1.60, while that using the robust standard error
+is about --1.96. Against a two-sided alternative, the t statistic using the
+robust standard error is just significant at the 5\% level (the standard
+normal critical value is 1.96), while using the usual standard error, the t
+statistic is not quite significant at the 10\% level (critical value =
+1.65). So the standard error used makes a difference in this case. This
+example is somewhat unusual, as the robust standard error is more often the
+larger of the two.
+
+\begin{problem}
+White Test and White standard errors
+\end{problem}
+
+(i) The OLS standard error is:
+
+\[
+s.e.(\widehat{\beta }_{1})=\left\{ \frac{\widehat{\sigma }_{u}^{2}}{%
+\sum\limits_{i=1}^{n}(x_{i}-\overline{x})^{2}}\right\} ^{1/2}
+\]
+
+where
+
+\[
+\widehat{\sigma }_{u}^{2}=\frac{1}{n-k-1}\sum\limits_{i=1}^{n}\widehat{u}%
+_{i}^{2} 
+\]
+
+The OLS standard error assumes that there is a constant variance $\widehat{%
+\sigma }_{u}^{2}$. This is not correct in the presence of
+heteroskedasticity, so we compute the robust standard errors instead.
+
+\[
+s.e._{robust}(\widehat{\beta }_{1})=\left\{ \frac{\sum%
+\limits_{i=1}^{n}(x_{i}-\overline{x})^{2}\widehat{u}_{i}^{2}}{\left[
+\sum\limits_{i=1}^{n}(x_{i}-\overline{x})^{2}\right] ^{2}}\right\} ^{1/2}
+\]
+
+This standard error allows var(u$_{i}$)=E[$\widehat{u}_{i}^{2}$] to be
+different for each observation i.
+
+(ii) The White Test is a test of the following hypothesis:
+
+H$_{0}$:\ Homoskedasticity (constant variance)
+
+H$_{1}$:\ Heteroskedasticity (u$_{i}$ have different variances)
+
+The intuition is that, if we have homoskedasticity, both $s.e.(\widehat{%
+\beta }_{1})$ and $s.e._{robust}(\widehat{\beta }_{1})$ are consistent
+estimators of the true standard deviation, so they should be close to each
+other. If heteroskedasticity is present, then $s.e.(\widehat{\beta }_{1})$
+is wrong and $s.e._{robust}(\widehat{\beta }_{1})$ is correct, so we would
+not expect them to be the same. The White Test looks to see if $s.e.(%
+\widehat{\beta }_{1})$ and $s.e._{robust}(\widehat{\beta }_{1})$ are
+different. If these two standard errors are "too far away" from each other,
+then we reject the null and conclude that there is heteroskedasticity in our
+model.
+
+\begin{problem}
+Chapter 8, Computer Exercise 1
+\end{problem}
+
+(i) Given the equation
+
+\[
+sleep_{i}=\beta _{0}+\beta _{1}totwrk_{i}+\beta _{2}educ_{i}+\beta
+_{3}age_{i}+\beta _{4}age_{i}^{2}+\beta _{5}yngkid_{i}+\beta
+_{6}male_{i}+u_{i} 
+\]
+
+The assumption that the variance of $u$ given all explanatory variables
+depends only on gender is
+
+\[
+Var(u|totwrk,educ,age,yngkid,male)=Var(u|male)=\delta _{0}+\delta _{1}male 
+\]
+
+Then the variance for women is simply $\delta _{0}$ and that for men is $%
+\delta _{0}+\delta _{1}$; the difference in variances is $\delta _{1}$
+
+(ii) After estimating the above equation by OLS, we regress $\widehat{u}%
+_{i}^{2}$ on $male_{i}$. The results are:
+
+\begin{eqnarray*}
+\widehat{u_{i}^{2}} &=&189,359.2-28,849.6male \\
+&&(20,546.4)(27,296.5) \\
+n &=&706,\text{ \ \ \ }R2=.0016
+\end{eqnarray*}
+
+Because the coefficient on male is negative, the estimated variance is
+higher for women.
+
+(iii) No. The t statistic on male is only about --1.06, which is not
+significant at the 1\%, 5\% or 10\% (or even the 20\%) level against a
+two-sided alternative.
+
+\begin{problem}
+Chapter 8, Computer Exercise 2
+\end{problem}
+
+(i) The estimated equation by OLS is
+
+\begin{eqnarray*}
+price_{i} &=&-21.77+.00207lotsize+.123sqrft+13.85bdrms \\
+&&(29.48)\text{ \ \ }(.00064)\text{ \ \ \ \ \ \ \ }(.013)\text{ \ \ \ \ \ \ }%
+(9.01) \\
+n &=&88,\text{ \ \ \ \ }R^{2}=.672.
+\end{eqnarray*}
+
+The White test for heteroskedasticity produces:
+
+\FRAME{dtbpF}{4.5169in}{3.6097in}{0pt}{}{}{Figure}{\special{language
+"Scientific Word";type "GRAPHIC";maintain-aspect-ratio TRUE;display
+"USEDEF";valid_file "T";width 4.5169in;height 3.6097in;depth
+0pt;original-width 9.6669in;original-height 3.5622in;cropleft "0";croptop
+"1";cropright "0.4618";cropbottom "0";tempfilename
+'O7NCTX00.wmf';tempfile-properties "XPR";}}
+
+The p-value from this test is p=0.0001. Assume the test size $\alpha =0.05.$
+We have p\TEXTsymbol{<}$\alpha $, so we reject the null hypothesis of
+homoskedasticity. The conclusion is that our equation \textbf{does} have
+heteroskedasticity, so we must re-run the regression using the
+heteroskedasticity-robust standard errors.
+
+(ii) The result of estimating the regression using heteroskedasticity-robust
+standard errors is:
+
+\begin{eqnarray*}
+price_{i} &=&-21.77+.00207lotsize+.123sqrft+13.85bdrms \\
+&&[36.28]\text{ \ \ }[.00122]\text{ \ \ \ \ \ \ \ \ }[.017]\text{ \ \ \ \ \
+\ }[8.28] \\
+n &=&88,\text{ \ \ \ \ }R^{2}=.672.
+\end{eqnarray*}
+
+Notice that the only change is that the standard errors are different. The
+robust standard error on $lotsize$ is almost twice as large as the usual OLS
+standard error, making $lotsize$ much less significant (the t-statistic
+falls from about 3.23 to 1.70). The t-statistic on $sqrft$also falls, but it
+is still very significant. The variable $bdrms$ actually becomes somewhat
+more significant, but it is still barely significant. The most important
+change is in the significance of $lotsize$.
+
+(iii) The results of the White test for heteroskedasticity, using log(price)
+as the dependent variable, are:
+
+\FRAME{dtbpF}{4.5169in}{3.6097in}{0pt}{}{}{Figure}{\special{language
+"Scientific Word";type "GRAPHIC";maintain-aspect-ratio TRUE;display
+"USEDEF";valid_file "T";width 4.5169in;height 3.6097in;depth
+0pt;original-width 9.6669in;original-height 3.5622in;cropleft "0";croptop
+"1";cropright "0.4618";cropbottom "0";tempfilename
+'O7ND6101.wmf';tempfile-properties "XPR";}}
+
+Here, the p-value is 0.6171. Since p\TEXTsymbol{>} $\alpha $, we fail to
+reject the null hypothesis. Heteroskedasticity does not appear to be a
+problem in this model.
+
+(iv) Using the logarithmic transformation of the dependent variable often
+mitigates, if not entirely eliminates, heteroskedasticity. This is certainly
+the case here, as no important conclusions in the model for log(price)
+depend on the choice of standard error.
+
+\pagebreak 
+
+\begin{problem}
+\end{problem}
+
+(i) \FRAME{dtbpF}{4.5169in}{3.6097in}{0pt}{}{}{Figure}{\special{language
+"Scientific Word";type "GRAPHIC";maintain-aspect-ratio TRUE;display
+"USEDEF";valid_file "T";width 4.5169in;height 3.6097in;depth
+0pt;original-width 9.6669in;original-height 3.5622in;cropleft "0";croptop
+"1";cropright "0.4618";cropbottom "0";tempfilename
+'O7NDD902.wmf';tempfile-properties "XPR";}}
+
+There are 83 observations in the dataset, so n=83. $Class$, $vote$ and $%
+income$ show zero observations because these are string variables. These are
+saved as letters or characters in Stata, which does not recognize them as
+numbers, so saves them in the string format. In the data editor, these
+variables appear in red.
+
+(ii) \FRAME{dtbpF}{4.5169in}{3.5241in}{0pt}{}{}{Figure}{\special{language
+"Scientific Word";type "GRAPHIC";maintain-aspect-ratio TRUE;display
+"USEDEF";valid_file "T";width 4.5169in;height 3.5241in;depth
+0pt;original-width 9.6669in;original-height 4.6873in;cropleft "0";croptop
+"1";cropright "0.6224";cropbottom "0";tempfilename
+'O7NDHF03.wmf';tempfile-properties "XPR";}}
+
+We can see that two observations were dropped with each command, leaving us
+with n=79 observations.
+
+(iii) \FRAME{dtbpF}{4.5169in}{3.5232in}{0pt}{}{}{Figure}{\special{language
+"Scientific Word";type "GRAPHIC";maintain-aspect-ratio TRUE;display
+"USEDEF";valid_file "T";width 4.5169in;height 3.5232in;depth
+0pt;original-width 9.6669in;original-height 5.2503in;cropleft "0";croptop
+"1";cropright "0.6974";cropbottom "0";tempfilename
+'O7NDJU04.wmf';tempfile-properties "XPR";}}
+
+There is now a new variable in the dataset, income\_high. Since the mean of
+this indicator variable is 0.43, we can see that 43\% of students expect to
+earn a high income after graduation.
+
+(iv)\ The results of the regression are:
+
+\begin{eqnarray*}
+study &=&5.22-0.412creditcards+0.947income\_high+0.001computer \\
+&&\left( 0.601\right) \left( 0.243\right) \text{ \ \ \ \ \ \ \ \ \ }\left(
+0.767\right) \text{ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ }\left( 0.0002\right)
+\\
+n &=&79,\text{ \ \ \ \ \ \ \ }R^{2}=0.295
+\end{eqnarray*}
+
+The results of the White test:
+
+\FRAME{dtbpF}{4.5169in}{3.6097in}{0pt}{}{}{Figure}{\special{language
+"Scientific Word";type "GRAPHIC";maintain-aspect-ratio TRUE;display
+"USEDEF";valid_file "T";width 4.5169in;height 3.6097in;depth
+0pt;original-width 9.6669in;original-height 3.5622in;cropleft "0";croptop
+"1";cropright "0.4618";cropbottom "0";tempfilename
+'O7NDRT05.wmf';tempfile-properties "XPR";}}
+
+(v) We did not find evidence of heteroskedasticity\ (p=0.9585\TEXTsymbol{>}%
+0.05), so we do not need to run the regression again. We can interpret the
+results found in part (iv).
+
+Coefficient on creditcards: $-0.412$
+
+p= 0.095
+
+Interpretation: Having one additional credit card reduces estimated study
+time by 0.412 hours.
+
+Test for significance at 5\%: 0.095\TEXTsymbol{>}0.05, so this coefficient
+is not significant at the 5\% level.
+
+Test for significance at 10\%\bigskip : 0.095\TEXTsymbol{<}0.10, so this
+coefficient is significant at the 10\% level.
+
+Coefficient on income\_high: $0.947$
+
+p= 0.220
+
+Interpretation: Students who expect to earn a high income also expected to
+study almost one additional hour per week more for Econ 423 (0.947 more
+hours to be precise).
+
+Test for significance at 5\%: 0.220\TEXTsymbol{>}0.05, so this coefficient
+is not significant at the 5\% level.
+
+Test for significance at 10\%\bigskip : 0.220\TEXTsymbol{>}0.10, so this
+coefficient is not significant at the 10\% level.
+
+Coefficient on computer: $0.001$
+
+p= 0.000
+
+Interpretation: Students with a computer that was worth one additional
+dollar expected to study 0.001 more hours per week. Since $\Delta \widehat{y}%
+=0.001\Delta x,$we can also find the change in predicted y for a larger
+change in x. For example, what is the predicted increase in study hours for
+an increase in computer price of \$100? $\Delta \widehat{y}=0.001(100)=0.1$
+additional hours per week.
+
+Test for significance at 5\%: 0.000\TEXTsymbol{<}0.05, so this coefficient
+is significant at the 5\% level.
+
+Test for significance at 10\%\bigskip : 0.000\TEXTsymbol{<}0.10, so this
+coefficient is significant at the 10\% level.
+
+\end{document}

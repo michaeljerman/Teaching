@@ -1,0 +1,17 @@
+Question
+========
+Suppose the Oregon State University administration gives you observational data on student residences and GPA. You analyze the data and find a negative correlation between residential distance from campus and GPA. Would you interpret this finding as evidence that living farther from campus causes lower grades? 
+ 
+Answerlist
+----------
+* Yes, correlations are always evidence of causal effects
+* No, correlations are never evidence of causal effects
+* Yes, because most people believe that living farther away from campus causes lower grades
+* No, because distance might be correlated with other factors that affect grades, such as a student’s employment, income, family background, and age. 
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 0100
+exshuffle: 4 

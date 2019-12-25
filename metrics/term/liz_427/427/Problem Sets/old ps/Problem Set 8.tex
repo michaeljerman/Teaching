@@ -1,0 +1,159 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Thursday, May 21, 2015 13:44:58}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+\bigskip Econ 427, Econometrics II
+\end{flushright}
+
+{\LARGE Problem Set 8 }
+
+\begin{problem}
+Chapter 8, Problem 1
+\end{problem}
+
+\begin{problem}
+Chapter 8, Problem 2
+\end{problem}
+
+\begin{problem}
+Chapter 8, Problem 4
+\end{problem}
+
+\begin{problem}
+White Test and White Standard errors
+\end{problem}
+
+(i) Consider a simple linear regression
+
+\[
+y_{i}=\beta _{0}+\beta _{1}x_{i}+u_{i} 
+\]
+
+Write down the formula for the estimated standard error of the OLS estimator
+and the formula for the White heteroskedasticity-robust standard error on
+the estimated coefficient $\widehat{\beta }_{1}.$
+
+(ii) What is the intuition for the White test for heteroskedasticity? (You
+do not need to describe how the test is implemented in practice.)
+
+\begin{problem}
+Adapted from Chapter 8, Computer Exercise 1
+\end{problem}
+
+The following model is used to explain sleeping behavior:%
+\[
+sleep_{i}=\beta _{0}+\beta _{1}totwrk_{i}+\beta _{2}educ_{i}+\beta
+_{3}age_{i}+\beta _{4}age_{i}^{2}+\beta _{5}yngkid_{i}+\beta
+_{6}male_{i}+u_{i} 
+\]
+
+Consider a model that allows the variance of u to differ between men and
+women. Assume (for simplicity)\ that the variance of u does not depend on
+any of the other factors. One such model is:%
+\[
+var\left( u_{i}|male_{i}\right) =\delta _{0}+\delta _{1}male_{i}+v_{i} 
+\]
+
+(i) Use the data in SLEEP75.dta to estimate the parameters of the model for
+heteroskedasticity according to the following steps.
+
+\bigskip
+
+Step 1:\ Estimate the full equation:%
+\[
+sleep_{i}=\beta _{0}+\beta _{1}totwrk_{i}+\beta _{2}educ_{i}+\beta
+_{3}age_{i}+\beta _{4}age_{i}^{2}+\beta _{5}yngkid_{i}+\beta
+_{6}male_{i}+u_{i} 
+\]
+
+And predict the residuals, $\widehat{u}_{i}.$
+
+Step 2:\ Use the residuals from Step 1 to estimate the variance for each
+individual as $\widehat{u}_{i}^{2}.$
+
+Step 3: Substitute $\widehat{u}_{i}^{2}$ in for $var\left(
+u_{i}|male_{i}\right) $ into the model above and estimate%
+\[
+\widehat{u}_{i}^{2}=\delta _{0}+\delta _{1}male_{i}+v_{i} 
+\]
+
+(ii)\ Is the estimated variance higher for men or for women.
+
+(iii) Is the variance of u statistically significantly different for men and
+for women?
+
+\begin{problem}
+Adapted from Chapter 8, Computer Exercise 2
+\end{problem}
+
+(i) Use the data in HPRICE1.dta to estimate the following equation%
+\[
+price_{i}=\beta _{0}+\beta _{1}lotsize_{i}+\beta _{2}sqrft_{i}+\beta
+_{4}bdrms_{i}+u_{i} 
+\]
+
+Conduct a White Test for heteroskedasticity using the command imtest,
+white."\ Report and interpret the results.
+
+(ii)\ Obtain the heteroskedasticity-robust standard errors for the equation
+from part (i). Discuss any important differences with the usual standard
+errors.
+
+(iii)\ Repeat parts (i) and (ii) using ln(price) as the dependent variable.
+
+(iv)\ What do these results suggest about heteroskedasticity and the
+transformation used for the dependent variable?\ 
+
+\end{document}

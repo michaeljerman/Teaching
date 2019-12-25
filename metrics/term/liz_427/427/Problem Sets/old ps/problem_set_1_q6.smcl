@@ -1,0 +1,143 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_1_q6.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res} 2 Apr 2015, 15:27:53
+{txt}
+{com}. 
+. // open dataset (in lab, we did this through the menus).
+. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\surveyresults.dta", clear
+{txt}
+{com}. 
+. //frequency distribution table
+. tab study if study > -999
+
+      {txt}Study {c |}      Freq.     Percent        Cum.
+{hline 12}{c +}{hline 35}
+          0 {c |}{res}          1        2.04        2.04
+{txt}          2 {c |}{res}          1        2.04        4.08
+{txt}          3 {c |}{res}          1        2.04        6.12
+{txt}          4 {c |}{res}          9       18.37       24.49
+{txt}          5 {c |}{res}         12       24.49       48.98
+{txt}          6 {c |}{res}          6       12.24       61.22
+{txt}          7 {c |}{res}          3        6.12       67.35
+{txt}          8 {c |}{res}          7       14.29       81.63
+{txt}          9 {c |}{res}          1        2.04       83.67
+{txt}         10 {c |}{res}          3        6.12       89.80
+{txt}         12 {c |}{res}          2        4.08       93.88
+{txt}         15 {c |}{res}          1        2.04       95.92
+{txt}         21 {c |}{res}          1        2.04       97.96
+{txt}         40 {c |}{res}          1        2.04      100.00
+{txt}{hline 12}{c +}{hline 35}
+      Total {c |}{res}         49      100.00
+{txt}
+{com}. 
+. //frequency histogram
+. histogram study if study > -999
+{txt}(bin={res}7{txt}, start={res}0{txt}, width={res}5.7142857{txt})
+{res}{txt}
+{com}. 
+. // mean, median, variance, standard deviation, range, IQR
+. sum study if study > -999, detail
+
+                            {txt}Study
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}        0              0
+{txt} 5%    {res}        3              2
+{txt}10%    {res}        4              3       {txt}Obs         {res}         49
+{txt}25%    {res}        5              4       {txt}Sum of Wgt. {res}         49
+
+{txt}50%    {res}        6                      {txt}Mean          {res} 7.204082
+                        {txt}Largest       Std. Dev.     {res} 5.880687
+{txt}75%    {res}        8             12
+{txt}90%    {res}       12             15       {txt}Variance      {res} 34.58248
+{txt}95%    {res}       15             21       {txt}Skewness      {res} 3.896391
+{txt}99%    {res}       40             40       {txt}Kurtosis      {res} 21.39298
+{txt}
+{com}. 
+. // what if you mistakenly include non-responses?
+. sum study, detail
+
+                            {txt}Study
+{hline 61}
+      Percentiles      Smallest
+ 1%    {res}     -999           -999
+{txt} 5%    {res}     -999           -999
+{txt}10%    {res}        3           -999       {txt}Obs         {res}         52
+{txt}25%    {res}        4              0       {txt}Sum of Wgt. {res}         52
+
+{txt}50%    {res}        5                      {txt}Mean          {res}-50.84615
+                        {txt}Largest       Std. Dev.     {res} 236.9648
+{txt}75%    {res}        8             12
+{txt}90%    {res}       10             15       {txt}Variance      {res} 56152.33
+{txt}95%    {res}       15             21       {txt}Skewness      {res}-3.790232
+{txt}99%    {res}       40             40       {txt}Kurtosis      {res} 15.37699
+{txt}
+{com}. 
+. // create an indicator of a student being a junior
+. gen junior = 0
+{txt}
+{com}. replace junior = 1 if class == "c"
+{txt}(14 real changes made)
+
+{com}. 
+. // mean of "junior"
+. sum junior
+
+{txt}    Variable {c |}       Obs        Mean    Std. Dev.       Min        Max
+{hline 13}{c +}{hline 56}
+{space 6}junior {c |}{res}        52    .2692308    .4478876          0          1
+{txt}
+{com}. 
+. // correlation between income_min and study
+. corr income_min study if study > -999
+{txt}(obs=49)
+
+             {c |} income~n    study
+{hline 13}{c +}{hline 18}
+  income_min {c |}{res}   1.0000
+       {txt}study {c |}{res}   0.1316   1.0000
+
+{txt}
+{com}. // covariance between income_min and study
+. corr income_min study if study > -999, covariance
+{txt}(obs=49)
+
+             {c |} income~n    study
+{hline 13}{c +}{hline 18}
+  income_min {c |}{res}  3.8e+08
+       {txt}study {c |}{res}  14989.1  34.5825
+
+{txt}
+{com}. 
+. // note - if we did not exclude the non-responses, these would be:
+. corr income_min study
+{txt}(obs=52)
+
+             {c |} income~n    study
+{hline 13}{c +}{hline 18}
+  income_min {c |}{res}   1.0000
+       {txt}study {c |}{res}  -0.1674   1.0000
+
+{txt}
+{com}. corr income_min study, covariance
+{txt}(obs=52)
+
+             {c |} income~n    study
+{hline 13}{c +}{hline 18}
+  income_min {c |}{res}  3.8e+08
+       {txt}study {c |}{res}  -773176  56152.3
+
+{txt}
+{com}. 
+. // end and save log file
+. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_1_q6.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res} 2 Apr 2015, 15:27:54
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

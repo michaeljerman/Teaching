@@ -1,0 +1,240 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_6.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res}14 May 2013, 14:51:41
+
+{com}. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\wage2.dta", clear
+
+. reg  lwage  educ exper tenure married black south urban
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     935
+{txt}{hline 13}{char +}{hline 30}           F(  7,   927) ={res}   44.75
+    {txt}   Model {char |} {res} 41.8377619     7  5.97682312           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 123.818521   927  .133569063           {txt}R-squared     = {res} 0.2526
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2469
+    {txt}   Total {char |} {res} 165.656283   934  .177362188           {txt}Root MSE      = {res} .36547
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .0654307{col 26}{space 2} .0062504{col 37}{space 1}   10.47{col 46}{space 3}0.000{col 54}{space 4} .0531642{col 67}{space 3} .0776973
+{txt}{space 7}exper {c |}{col 14}{res}{space 2}  .014043{col 26}{space 2} .0031852{col 37}{space 1}    4.41{col 46}{space 3}0.000{col 54}{space 4}  .007792{col 67}{space 3}  .020294
+{txt}{space 6}tenure {c |}{col 14}{res}{space 2} .0117473{col 26}{space 2}  .002453{col 37}{space 1}    4.79{col 46}{space 3}0.000{col 54}{space 4} .0069333{col 67}{space 3} .0165613
+{txt}{space 5}married {c |}{col 14}{res}{space 2} .1994171{col 26}{space 2} .0390502{col 37}{space 1}    5.11{col 46}{space 3}0.000{col 54}{space 4} .1227801{col 67}{space 3}  .276054
+{txt}{space 7}black {c |}{col 14}{res}{space 2}-.1883499{col 26}{space 2} .0376666{col 37}{space 1}   -5.00{col 46}{space 3}0.000{col 54}{space 4}-.2622717{col 67}{space 3}-.1144281
+{txt}{space 7}south {c |}{col 14}{res}{space 2}-.0909036{col 26}{space 2} .0262485{col 37}{space 1}   -3.46{col 46}{space 3}0.001{col 54}{space 4} -.142417{col 67}{space 3}-.0393903
+{txt}{space 7}urban {c |}{col 14}{res}{space 2} .1839121{col 26}{space 2} .0269583{col 37}{space 1}    6.82{col 46}{space 3}0.000{col 54}{space 4} .1310056{col 67}{space 3} .2368185
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 5.395497{col 26}{space 2}  .113225{col 37}{space 1}   47.65{col 46}{space 3}0.000{col 54}{space 4}  5.17329{col 67}{space 3} 5.617704
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. gen exper2 = exper^2
+
+. gen tenure2 = tenure^2
+
+. reg  lwage  educ exper tenure married black south urban exper2 tenure2
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     935
+{txt}{hline 13}{char +}{hline 30}           F(  9,   925) ={res}   35.17
+    {txt}   Model {char |} {res} 42.2353257     9  4.69281397           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 123.420958   925  .133428062           {txt}R-squared     = {res} 0.2550
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2477
+    {txt}   Total {char |} {res} 165.656283   934  .177362188           {txt}Root MSE      = {res} .36528
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .0642761{col 26}{space 2} .0063115{col 37}{space 1}   10.18{col 46}{space 3}0.000{col 54}{space 4} .0518896{col 67}{space 3} .0766625
+{txt}{space 7}exper {c |}{col 14}{res}{space 2} .0172146{col 26}{space 2} .0126138{col 37}{space 1}    1.36{col 46}{space 3}0.173{col 54}{space 4}-.0075403{col 67}{space 3} .0419695
+{txt}{space 6}tenure {c |}{col 14}{res}{space 2} .0249291{col 26}{space 2} .0081297{col 37}{space 1}    3.07{col 46}{space 3}0.002{col 54}{space 4} .0089743{col 67}{space 3} .0408838
+{txt}{space 5}married {c |}{col 14}{res}{space 2}  .198547{col 26}{space 2} .0391103{col 37}{space 1}    5.08{col 46}{space 3}0.000{col 54}{space 4} .1217917{col 67}{space 3} .2753023
+{txt}{space 7}black {c |}{col 14}{res}{space 2}-.1906636{col 26}{space 2} .0377011{col 37}{space 1}   -5.06{col 46}{space 3}0.000{col 54}{space 4}-.2646533{col 67}{space 3} -.116674
+{txt}{space 7}south {c |}{col 14}{res}{space 2}-.0912153{col 26}{space 2} .0262356{col 37}{space 1}   -3.48{col 46}{space 3}0.001{col 54}{space 4}-.1427035{col 67}{space 3}-.0397271
+{txt}{space 7}urban {c |}{col 14}{res}{space 2} .1854241{col 26}{space 2} .0269585{col 37}{space 1}    6.88{col 46}{space 3}0.000{col 54}{space 4} .1325171{col 67}{space 3} .2383311
+{txt}{space 6}exper2 {c |}{col 14}{res}{space 2}-.0001138{col 26}{space 2} .0005319{col 37}{space 1}   -0.21{col 46}{space 3}0.831{col 54}{space 4}-.0011576{col 67}{space 3}   .00093
+{txt}{space 5}tenure2 {c |}{col 14}{res}{space 2}-.0007964{col 26}{space 2}  .000471{col 37}{space 1}   -1.69{col 46}{space 3}0.091{col 54}{space 4}-.0017208{col 67}{space 3} .0001279
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 5.358676{col 26}{space 2} .1259143{col 37}{space 1}   42.56{col 46}{space 3}0.000{col 54}{space 4} 5.111565{col 67}{space 3} 5.605787
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. test exper2 tenure2
+
+{p 0 7}{space 1}{text:( 1)}{space 1} {res}exper2 = 0{p_end}
+{p 0 7}{space 1}{text:( 2)}{space 1} tenure2 = 0{p_end}
+
+{txt}       F(  2,   925) ={res}    1.49
+{txt}{col 13}Prob > F ={res}    0.2260
+
+{com}. gen black_educ = black*educ
+
+. reg  lwage  educ exper tenure married black south urban black_educ
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     935
+{txt}{hline 13}{char +}{hline 30}           F(  8,   926) ={res}   39.32
+    {txt}   Model {char |} {res} 42.0055468     8  5.25069335           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 123.650736   926  .133532113           {txt}R-squared     = {res} 0.2536
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2471
+    {txt}   Total {char |} {res} 165.656283   934  .177362188           {txt}Root MSE      = {res} .36542
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 8}educ {c |}{col 14}{res}{space 2} .0671153{col 26}{space 2} .0064277{col 37}{space 1}   10.44{col 46}{space 3}0.000{col 54}{space 4} .0545008{col 67}{space 3} .0797298
+{txt}{space 7}exper {c |}{col 14}{res}{space 2} .0138259{col 26}{space 2} .0031906{col 37}{space 1}    4.33{col 46}{space 3}0.000{col 54}{space 4} .0075642{col 67}{space 3} .0200876
+{txt}{space 6}tenure {c |}{col 14}{res}{space 2}  .011787{col 26}{space 2} .0024529{col 37}{space 1}    4.81{col 46}{space 3}0.000{col 54}{space 4} .0069732{col 67}{space 3} .0166009
+{txt}{space 5}married {c |}{col 14}{res}{space 2} .1989077{col 26}{space 2} .0390474{col 37}{space 1}    5.09{col 46}{space 3}0.000{col 54}{space 4} .1222761{col 67}{space 3} .2755393
+{txt}{space 7}black {c |}{col 14}{res}{space 2} .0948086{col 26}{space 2} .2553994{col 37}{space 1}    0.37{col 46}{space 3}0.711{col 54}{space 4}-.4064202{col 67}{space 3} .5960375
+{txt}{space 7}south {c |}{col 14}{res}{space 2}-.0894495{col 26}{space 2} .0262769{col 37}{space 1}   -3.40{col 46}{space 3}0.001{col 54}{space 4}-.1410187{col 67}{space 3}-.0378803
+{txt}{space 7}urban {c |}{col 14}{res}{space 2} .1838523{col 26}{space 2} .0269547{col 37}{space 1}    6.82{col 46}{space 3}0.000{col 54}{space 4}  .130953{col 67}{space 3} .2367516
+{txt}{space 2}black_educ {c |}{col 14}{res}{space 2}-.0226236{col 26}{space 2} .0201827{col 37}{space 1}   -1.12{col 46}{space 3}0.263{col 54}{space 4}-.0622326{col 67}{space 3} .0169854
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 5.374817{col 26}{space 2} .1147027{col 37}{space 1}   46.86{col 46}{space 3}0.000{col 54}{space 4}  5.14971{col 67}{space 3} 5.599925
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. test black black_educ
+
+{p 0 7}{space 1}{text:( 1)}{space 1} {res}black = 0{p_end}
+{p 0 7}{space 1}{text:( 2)}{space 1} black_educ = 0{p_end}
+
+{txt}       F(  2,   926) ={res}   13.13
+{txt}{col 13}Prob > F ={res}    0.0000
+
+{com}. clear
+
+. use "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\gpa2.dta", clear
+
+. reg  colgpa hsize hsizesq hsperc sat female athlete
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}    4137
+{txt}{hline 13}{char +}{hline 30}           F(  6,  4130) ={res}  284.59
+    {txt}   Model {char |} {res} 524.819305     6  87.4698842           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 1269.37637  4130  .307355053           {txt}R-squared     = {res} 0.2925
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2915
+    {txt}   Total {char |} {res} 1794.19567  4136  .433799728           {txt}Root MSE      = {res}  .5544
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      colgpa{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 7}hsize {c |}{col 14}{res}{space 2}-.0568543{col 26}{space 2} .0163513{col 37}{space 1}   -3.48{col 46}{space 3}0.001{col 54}{space 4}-.0889117{col 67}{space 3}-.0247968
+{txt}{space 5}hsizesq {c |}{col 14}{res}{space 2} .0046754{col 26}{space 2} .0022494{col 37}{space 1}    2.08{col 46}{space 3}0.038{col 54}{space 4} .0002654{col 67}{space 3} .0090854
+{txt}{space 6}hsperc {c |}{col 14}{res}{space 2}-.0132126{col 26}{space 2} .0005728{col 37}{space 1}  -23.07{col 46}{space 3}0.000{col 54}{space 4}-.0143355{col 67}{space 3}-.0120896
+{txt}{space 9}sat {c |}{col 14}{res}{space 2} .0016464{col 26}{space 2} .0000668{col 37}{space 1}   24.64{col 46}{space 3}0.000{col 54}{space 4} .0015154{col 67}{space 3} .0017774
+{txt}{space 6}female {c |}{col 14}{res}{space 2} .1548814{col 26}{space 2} .0180047{col 37}{space 1}    8.60{col 46}{space 3}0.000{col 54}{space 4} .1195826{col 67}{space 3} .1901802
+{txt}{space 5}athlete {c |}{col 14}{res}{space 2} .1693064{col 26}{space 2} .0423492{col 37}{space 1}    4.00{col 46}{space 3}0.000{col 54}{space 4} .0862791{col 67}{space 3} .2523336
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 1.241365{col 26}{space 2} .0794923{col 37}{space 1}   15.62{col 46}{space 3}0.000{col 54}{space 4} 1.085517{col 67}{space 3} 1.397212
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. gen femath = female*athlete
+
+. reg  colgpa hsize hsizesq hsperc sat female athlete femath
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}    4137
+{txt}{hline 13}{char +}{hline 30}           F(  7,  4129) ={res}  243.88
+    {txt}   Model {char |} {res} 524.821272     7  74.9744674           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res}  1269.3744  4129  .307429015           {txt}R-squared     = {res} 0.2925
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2913
+    {txt}   Total {char |} {res} 1794.19567  4136  .433799728           {txt}Root MSE      = {res} .55446
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      colgpa{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 7}hsize {c |}{col 14}{res}{space 2}-.0568006{col 26}{space 2} .0163671{col 37}{space 1}   -3.47{col 46}{space 3}0.001{col 54}{space 4}-.0888889{col 67}{space 3}-.0247124
+{txt}{space 5}hsizesq {c |}{col 14}{res}{space 2} .0046699{col 26}{space 2} .0022507{col 37}{space 1}    2.07{col 46}{space 3}0.038{col 54}{space 4} .0002573{col 67}{space 3} .0090825
+{txt}{space 6}hsperc {c |}{col 14}{res}{space 2}-.0132114{col 26}{space 2}  .000573{col 37}{space 1}  -23.06{col 46}{space 3}0.000{col 54}{space 4}-.0143349{col 67}{space 3} -.012088
+{txt}{space 9}sat {c |}{col 14}{res}{space 2} .0016462{col 26}{space 2} .0000669{col 37}{space 1}   24.62{col 46}{space 3}0.000{col 54}{space 4} .0015151{col 67}{space 3} .0017773
+{txt}{space 6}female {c |}{col 14}{res}{space 2} .1546151{col 26}{space 2} .0183122{col 37}{space 1}    8.44{col 46}{space 3}0.000{col 54}{space 4} .1187133{col 67}{space 3} .1905168
+{txt}{space 5}athlete {c |}{col 14}{res}{space 2} .1674185{col 26}{space 2} .0484877{col 37}{space 1}    3.45{col 46}{space 3}0.001{col 54}{space 4} .0723564{col 67}{space 3} .2624806
+{txt}{space 6}femath {c |}{col 14}{res}{space 2} .0076921{col 26}{space 2} .0961748{col 37}{space 1}    0.08{col 46}{space 3}0.936{col 54}{space 4}-.1808623{col 67}{space 3} .1962466
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 1.241575{col 26}{space 2} .0795453{col 37}{space 1}   15.61{col 46}{space 3}0.000{col 54}{space 4} 1.085623{col 67}{space 3} 1.397526
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. lincom  athlete + femath
+
+{p 0 7}{space 1}{text:( 1)}{space 1} {res}athlete + femath = 0{p_end}
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      colgpa{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}(1) {c |}{col 14}{res}{space 2} .1751106{col 26}{space 2} .0840258{col 37}{space 1}    2.08{col 46}{space 3}0.037{col 54}{space 4} .0103748{col 67}{space 3} .3398464
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+
+{com}. xi: reg  colgpa hsize hsizesq hsperc sat i.female*i.athlete
+{txt}i.female{col 19}_Ifemale_0-1{col 39}(naturally coded; _Ifemale_0 omitted)
+i.athlete{col 19}_Iathlete_0-1{col 39}(naturally coded; _Iathlete_0 omitted)
+i.fem~e*i.ath~e{col 19}_IfemXath_#_#{col 39}(coded as above)
+
+      Source {c |}       SS       df       MS              Number of obs ={res}    4137
+{txt}{hline 13}{char +}{hline 30}           F(  7,  4129) ={res}  243.88
+    {txt}   Model {char |} {res} 524.821272     7  74.9744674           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res}  1269.3744  4129  .307429015           {txt}R-squared     = {res} 0.2925
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2913
+    {txt}   Total {char |} {res} 1794.19567  4136  .433799728           {txt}Root MSE      = {res} .55446
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      colgpa{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 7}hsize {c |}{col 14}{res}{space 2}-.0568006{col 26}{space 2} .0163671{col 37}{space 1}   -3.47{col 46}{space 3}0.001{col 54}{space 4}-.0888889{col 67}{space 3}-.0247124
+{txt}{space 5}hsizesq {c |}{col 14}{res}{space 2} .0046699{col 26}{space 2} .0022507{col 37}{space 1}    2.07{col 46}{space 3}0.038{col 54}{space 4} .0002573{col 67}{space 3} .0090825
+{txt}{space 6}hsperc {c |}{col 14}{res}{space 2}-.0132114{col 26}{space 2}  .000573{col 37}{space 1}  -23.06{col 46}{space 3}0.000{col 54}{space 4}-.0143349{col 67}{space 3} -.012088
+{txt}{space 9}sat {c |}{col 14}{res}{space 2} .0016462{col 26}{space 2} .0000669{col 37}{space 1}   24.62{col 46}{space 3}0.000{col 54}{space 4} .0015151{col 67}{space 3} .0017773
+{txt}{space 2}_Ifemale_1 {c |}{col 14}{res}{space 2} .1546151{col 26}{space 2} .0183122{col 37}{space 1}    8.44{col 46}{space 3}0.000{col 54}{space 4} .1187133{col 67}{space 3} .1905168
+{txt}{space 1}_Iathlete_1 {c |}{col 14}{res}{space 2} .1674185{col 26}{space 2} .0484877{col 37}{space 1}    3.45{col 46}{space 3}0.001{col 54}{space 4} .0723564{col 67}{space 3} .2624806
+{txt}_IfemXath_~1 {c |}{col 14}{res}{space 2} .0076921{col 26}{space 2} .0961748{col 37}{space 1}    0.08{col 46}{space 3}0.936{col 54}{space 4}-.1808623{col 67}{space 3} .1962466
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 1.241575{col 26}{space 2} .0795453{col 37}{space 1}   15.61{col 46}{space 3}0.000{col 54}{space 4} 1.085623{col 67}{space 3} 1.397526
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. gen fem_sat = female*sat
+
+. reg  colgpa hsize hsizesq hsperc sat female fem_sat athlete
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}    4137
+{txt}{hline 13}{char +}{hline 30}           F(  7,  4129) ={res}  243.91
+    {txt}   Model {char |} {res} 524.867644     7   74.981092           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 1269.32803  4129  .307417784           {txt}R-squared     = {res} 0.2925
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2913
+    {txt}   Total {char |} {res} 1794.19567  4136  .433799728           {txt}Root MSE      = {res} .55445
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      colgpa{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 7}hsize {c |}{col 14}{res}{space 2}-.0569121{col 26}{space 2} .0163537{col 37}{space 1}   -3.48{col 46}{space 3}0.001{col 54}{space 4}-.0889741{col 67}{space 3}-.0248501
+{txt}{space 5}hsizesq {c |}{col 14}{res}{space 2} .0046864{col 26}{space 2} .0022498{col 37}{space 1}    2.08{col 46}{space 3}0.037{col 54}{space 4} .0002757{col 67}{space 3} .0090972
+{txt}{space 6}hsperc {c |}{col 14}{res}{space 2} -.013225{col 26}{space 2} .0005737{col 37}{space 1}  -23.05{col 46}{space 3}0.000{col 54}{space 4}-.0143497{col 67}{space 3}-.0121003
+{txt}{space 9}sat {c |}{col 14}{res}{space 2} .0016255{col 26}{space 2} .0000852{col 37}{space 1}   19.09{col 46}{space 3}0.000{col 54}{space 4} .0014585{col 67}{space 3} .0017924
+{txt}{space 6}female {c |}{col 14}{res}{space 2} .1023066{col 26}{space 2} .1338023{col 37}{space 1}    0.76{col 46}{space 3}0.445{col 54}{space 4}-.1600179{col 67}{space 3} .3646311
+{txt}{space 5}fem_sat {c |}{col 14}{res}{space 2} .0000512{col 26}{space 2} .0001291{col 37}{space 1}    0.40{col 46}{space 3}0.692{col 54}{space 4} -.000202{col 67}{space 3} .0003044
+{txt}{space 5}athlete {c |}{col 14}{res}{space 2} .1677568{col 26}{space 2} .0425334{col 37}{space 1}    3.94{col 46}{space 3}0.000{col 54}{space 4} .0843684{col 67}{space 3} .2511452
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 1.263743{col 26}{space 2} .0974952{col 37}{space 1}   12.96{col 46}{space 3}0.000{col 54}{space 4}   1.0726{col 67}{space 3} 1.454887
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. xi: reg  colgpa hsize hsizesq hsperc i.female*sat athlete
+{txt}i.female{col 19}_Ifemale_0-1{col 39}(naturally coded; _Ifemale_0 omitted)
+i.female*sat{col 19}_IfemXsat_#{col 39}(coded as above)
+
+      Source {c |}       SS       df       MS              Number of obs ={res}    4137
+{txt}{hline 13}{char +}{hline 30}           F(  7,  4129) ={res}  243.91
+    {txt}   Model {char |} {res} 524.867644     7   74.981092           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 1269.32803  4129  .307417784           {txt}R-squared     = {res} 0.2925
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2913
+    {txt}   Total {char |} {res} 1794.19567  4136  .433799728           {txt}Root MSE      = {res} .55445
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}      colgpa{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 7}hsize {c |}{col 14}{res}{space 2}-.0569121{col 26}{space 2} .0163537{col 37}{space 1}   -3.48{col 46}{space 3}0.001{col 54}{space 4}-.0889741{col 67}{space 3}-.0248501
+{txt}{space 5}hsizesq {c |}{col 14}{res}{space 2} .0046864{col 26}{space 2} .0022498{col 37}{space 1}    2.08{col 46}{space 3}0.037{col 54}{space 4} .0002757{col 67}{space 3} .0090972
+{txt}{space 6}hsperc {c |}{col 14}{res}{space 2} -.013225{col 26}{space 2} .0005737{col 37}{space 1}  -23.05{col 46}{space 3}0.000{col 54}{space 4}-.0143497{col 67}{space 3}-.0121003
+{txt}{space 2}_Ifemale_1 {c |}{col 14}{res}{space 2} .1023066{col 26}{space 2} .1338023{col 37}{space 1}    0.76{col 46}{space 3}0.445{col 54}{space 4}-.1600179{col 67}{space 3} .3646311
+{txt}{space 9}sat {c |}{col 14}{res}{space 2} .0016255{col 26}{space 2} .0000852{col 37}{space 1}   19.09{col 46}{space 3}0.000{col 54}{space 4} .0014585{col 67}{space 3} .0017924
+{txt}{space 1}_IfemXsat_1 {c |}{col 14}{res}{space 2} .0000512{col 26}{space 2} .0001291{col 37}{space 1}    0.40{col 46}{space 3}0.692{col 54}{space 4} -.000202{col 67}{space 3} .0003044
+{txt}{space 5}athlete {c |}{col 14}{res}{space 2} .1677568{col 26}{space 2} .0425334{col 37}{space 1}    3.94{col 46}{space 3}0.000{col 54}{space 4} .0843684{col 67}{space 3} .2511452
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 1.263743{col 26}{space 2} .0974952{col 37}{space 1}   12.96{col 46}{space 3}0.000{col 54}{space 4}   1.0726{col 67}{space 3} 1.454887
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}
+{com}. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\problem_set_6.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res}14 May 2013, 14:52:21
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

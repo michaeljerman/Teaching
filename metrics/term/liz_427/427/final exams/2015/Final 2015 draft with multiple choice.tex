@@ -1,0 +1,416 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Tuesday, June 09, 2015 08:56:57}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+{\LARGE Final Exam}
+
+\bigskip
+
+\textbf{Part 1: Multiple Choice }\textit{(2 points each)}
+
+All multiple choice questions refer to the following model for annual
+household income in Vietnam. 
+\[
+income_{i}=\beta _{0}+\beta _{1}eduh_{i}+\beta _{2}edus_{i}+\beta
+_{3}urban_{i}+\beta _{4}urban\_eduh_{i}+\beta _{5}urban\_edus_{i}+u_{i}
+\]
+
+income = household income in thousands of Vietnamese dong
+
+eduh = years of education of the head of household
+
+edus = years of education of the spouse of the head of household
+
+urban = dummy variable equal to 1 if the household is in an urban area, 0
+otherwise
+
+urban\_eduh = urban*eduh
+
+urban\_edus= urban*edus
+
+\bigskip
+
+For questions 1-6, use the following regression results.
+
+\FRAME{dtbphF}{6.6954in}{2.9948in}{0pt}{}{}{Figure}{\special{language
+"Scientific Word";type "GRAPHIC";maintain-aspect-ratio TRUE;display
+"USEDEF";valid_file "T";width 6.6954in;height 2.9948in;depth
+0pt;original-width 11.0212in;original-height 4.9061in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";tempfilename
+'NPN46900.wmf';tempfile-properties "XPR";}}
+
+\textbf{Problem 1:}\ Using the Stata results, interpret the estimated
+coefficient on \emph{urban}. What does this number mean about urban areas?
+
+\qquad (a) Average income in urban households is about -448 thousand dong
+per year.
+
+\qquad (b) Average income in non-urban households is about 448 thousand dong
+per year.
+
+\qquad (c) Households in urban areas are predicted to earn about 448
+thousand dong less
+
+\qquad in annual income than those living in non-urban areas.
+
+\qquad (d) One additional year of schooling decreases income by about 448
+thousand dong
+
+\qquad per year in urban areas.
+
+\textbf{Problem 2:}\ Using the Stata results, interpret the estimated
+coefficient on \emph{urban\_edus}.
+
+\qquad (a) One additional year of spouse's education increases income by 248
+
+\qquad thousand dong per year.
+
+\qquad (b) In urban areas, one additional year of spouse's eduction
+increases 
+
+\qquad income by 248 thousand dong per year.
+
+\qquad (c) One additional year of spouse's education increases income by 248
+
+\qquad thousand dong more than one additional year of the head of
+household's education.
+
+\qquad (d) One additional year of spouse's education increases income by
+
+\qquad 248 thousand dong more in urban areas than in non-urban areas.
+
+\bigskip \pagebreak 
+
+\textbf{Problem 3:} Suppose you wanted to test the hypothesis that a year of
+education for the household head has the \textbf{same effect} on income as a
+year of education for the spouse in non-urban areas. What are the null and
+alternative hypotheses you would test.
+
+\qquad (a) $H_{0}:\beta _{1}+\beta _{2}=0$
+
+$\qquad \ \ \ \ \ H_{1}:\beta _{1}+\beta _{2}\neq 0$
+
+\qquad (b) $H_{0}:\beta _{1}-\beta _{2}=0$
+
+$\qquad \ \ \ \ \ H_{1}:\beta _{1}-\beta _{2}\neq 0$
+
+\qquad (c) $H_{0}:\beta _{1}=0$ and $\beta _{2}=0$
+
+$\qquad \ \ \ \ \ H_{1}:\beta _{1}\neq 0$ and $\beta _{2}\neq 0$
+
+\qquad (d) $H_{0}:\beta _{1}=0$ and $\beta _{2}=0$
+
+$\qquad \ \ \ \ \ H_{1}:\beta _{1}\neq 0$ and/or $\beta _{2}\neq 0$
+
+\bigskip 
+
+\textbf{Problem 4:}\ What additional information would you need to conduct
+this test?
+
+\qquad (a) standard error of $\beta _{1}$
+
+\qquad (b) standard error of $\beta _{2}$
+
+\qquad (c) Standard error of $\left( \beta _{1}+\beta _{2}\right) $ or $%
+\left( \beta _{1}-\beta _{2}\right) $ (depending on your answer to 3).
+
+\qquad (d) F-statistic
+
+\bigskip
+
+\textbf{Problem 5:}\ What is the effect of one additional year of schooling
+for the head of household in an urban area (rounded to the nearest
+Vietnamese dong)?
+
+\qquad (a) 183\ 
+
+\qquad (b) 77
+
+\qquad (c) 183-77=106
+
+\qquad (d) 183+77= 260
+
+\bigskip \pagebreak 
+
+\textbf{Problem 6:}\ What is the effect of one additional year of schooling
+for the head of household in a non-urban area (rounded to the nearest
+Vietnamese dong)?
+
+\qquad (a) 183\ 
+
+\qquad (b) 77
+
+\qquad (c) 183-77=106
+
+\qquad (d) 183+77= 260
+
+\bigskip 
+
+\bigskip 
+
+Questions 7-11 refer to an F-test, and may require the use of the above
+regression (from questions 1-5) and/or the additional regressions below. You
+will need to select which regressions to use.
+
+\bigskip
+
+You will also use the following formula for an F-statistic: 
+\[
+F=\frac{\left( R_{ur}^{2}-R_{r}^{2}\right) /q}{(1-R_{ur}^{2})/(n-k-1)} 
+\]
+
+where \emph{r} stands for restricted and \emph{ur} stands for unrestricted.
+
+\pagebreak 
+
+\textbf{Problem 7:} Suppose you wish to do an F-test to test the joint
+hypothesis that living in an urban area has no effect on income, either
+directly or via returns to education. State the null and alternative
+hypotheses of this test.
+
+\qquad (a) $H_{0}:\beta _{3}=0$
+
+$\qquad \ \ \ \ \ H_{1}:\beta _{3}\neq 0$
+
+\qquad (b) $H_{0}:\beta _{4}=0$ and $\beta _{5}=0$
+
+$\qquad \ \ \ \ \ H_{1}:$ at least one of these two $\beta s$ is $\neq 0$
+
+\qquad (c) $H_{0}:\beta _{3}=0$ and $\beta _{4}=0$ and $\beta _{5}=0$
+
+$\qquad \ \ \ \ \ H_{1}:\beta _{3}\neq 0$ and $\beta _{4}\neq 0$ and $\beta
+_{5}\neq 0$
+
+\qquad (d) $H_{0}:\beta _{3}=0$ and $\beta _{4}=0$ and $\beta _{5}=0$
+
+$\qquad \ \ \ \ \ H_{1}:$ At least one of these three $\beta s$ is $\neq 0$
+
+\bigskip
+
+\textbf{Problem 8:} In computing the F-statistic, what should be used for $%
+R_{ur}^{2}?$
+
+\qquad (a) 0.3290
+
+\qquad (b) 0.3285
+
+\qquad (c) 0.2933
+
+\qquad (d) 0.1311
+
+\bigskip
+
+\textbf{Problem 9:} In computing the F-statistic, what should be used for $%
+R_{r}^{2}$?
+
+\qquad (a) 0.3290
+
+\qquad (b) 0.3285
+
+\qquad (c) 0.2933
+
+\qquad (d) 0.1311
+
+\bigskip \pagebreak 
+
+\textbf{Problem 10:} In computing the F-statistic, what is \textit{q}?
+
+\qquad (a) 2
+
+\qquad (b) 3
+
+\qquad (c) 4
+
+\qquad (d) 5
+
+\bigskip
+
+\textbf{Problem 11:} Stata reports the following information for this
+F-test. The critical value for this test at a 5\% test size is F$_{\left(
+q,n-k-1\right) }$=2.60. Do you reject the null hypothesis? What does your
+conclusion mean about living in an urban area?%
+\begin{eqnarray*}
+F(3,23605) &=&2320.29 \\
+p-value &=&0.0000
+\end{eqnarray*}
+
+(a) Reject H$_{0}$ and conclude that living in an urban area does not affect
+household income.
+
+(b) Reject H$_{0}$ and conclude that living in an urban area does affect
+household income.
+
+(c) Fail to reject H$_{0}$ and conclude that living in an urban area does
+not affect household income.
+
+(d) Fail to reject H$_{0}$ and conclude that living in an urban area does
+affect household income.
+
+\pagebreak
+
+\textbf{Part 2: Short answer.}\bigskip
+
+\begin{problem}
+\end{problem}
+
+Consider a simple regression:%
+\[
+y_{i}=\beta _{0}+\beta _{1}x_{i}+u_{i}
+\]
+
+(a)\ Suppose you cannot assume that \emph{u} has a Normal distribution.
+Explain what assumption you would need to make instead in order to conduct a
+hypothesis test about $\beta _{1}$. Under this assumption, what is the
+distribution of the t-statistic?
+
+(b) The OLS estimator for $\beta _{1}$ is%
+\[
+\widehat{\beta }_{1}=\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( x_{i}-%
+\overline{x}\right) u_{i}}{\sum\limits_{i=1}^{n}\left( x_{i}-\overline{x}%
+\right) ^{2}} 
+\]
+
+Show that $\widehat{\beta }_{1}$ is a consistent estimator of $\beta _{1}$,
+assuming MLR1-MLR4.
+
+\bigskip 
+
+\begin{problem}
+\end{problem}
+
+Consider the following model of wages in Oregon:%
+\[
+wage_{i}=\beta _{0}+\beta _{1}educ_{i}+u_{i}
+\]
+
+We might be concerned that the error term contains unobserved ability. If
+higher ability individuals get more education and also receive higher wages,
+then cov(\emph{educ},\emph{u})\TEXTsymbol{>}0 (i.e., education is
+endogenous).
+
+(a)  In this case, if we have a large enough sample size, is the OLS
+esimtator of $\beta _{1}$ still consistent?
+
+(b) Suppose the government of Oregon randomly awards grants for college
+tuition based on a lottery. Define 
+\[
+grant_{i}=\left\{ 
+\begin{array}{c}
+1\text{ if student i receives a grant.} \\ 
+0\text{ otherwise}%
+\end{array}%
+\right. 
+\]
+
+What assumptions does \textit{grant} need to satisfy in order to serve as an
+instrumental variable for \textit{educ}?\ Are these assumptions likely to be
+satisfied in this application, and why or why not?
+
+(c) What is the IV estimator for $\beta _{1}?$ Write out the formula in
+terms of the variables in this model (i.e., use wage, grant, and educ; not
+x, y and z). Is this a consistent estimator of the true $\beta _{1}$?\ (Yes
+or no answer, you do not have to provide a proof.)
+
+\bigskip 
+
+\begin{problem}
+\end{problem}
+
+Consider the following model of household savings:%
+\[
+saving_{i}=\beta _{0}+\beta _{1}income_{i}+u_{i}
+\]
+
+where%
+\[
+var(u_{i}|income_{i})=\sigma ^{2}income_{i} 
+\]
+
+(a) Write out a Weighted Least Squares version of the savings equation that
+has a homoskedastic error term.
+
+\bigskip \pagebreak 
+
+The results of estimating the original, unweighted equation ($%
+saving_{i}=\beta _{0}+\beta _{1}income_{i}+u_{i})$ by OLS are:%
+\begin{eqnarray*}
+\widehat{saving}_{i} &=&124.84+\;0.147income_{i} \\
+&&(655.39)\;\;(0.058) \\
+&&[528.22]\;\;[0.0613]
+\end{eqnarray*}
+
+Where the OLS standard errors are in parentheses and White robust standard
+errors are in square brackets. 
+
+\bigskip 
+
+(b) Write down the t-statistic you would use to test whether \emph{income}
+is statistically significant, using the appropriate standard error (you do
+not need to solve for the actual number). 
+
+(c) Describe how you would use this t-statistic to test the hypothesis
+
+$H_{0}:\beta _{1}=0$
+
+$H_{1}:\beta _{1}\neq 0$
+
+using a critical value of t$_{\left( \infty ,0.025\right) }=$1.96.
+
+(d) Fill in the blank: The White test for heteroskedasticity compares the
+\_\_\_\_\_\_\_\_\_\_\_\_ to the \_\_\_\_\_\_\_\_\_, to see if they are
+similar or very different.
+
+\end{document}

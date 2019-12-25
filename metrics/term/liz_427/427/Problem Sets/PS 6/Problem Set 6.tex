@@ -1,0 +1,302 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Tuesday, May 24, 2016 11:26:35}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+%\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+\end{flushright}
+
+{\LARGE Problem Set 6}
+
+\begin{problem}
+Chapter 4, Problem 6
+\end{problem}
+
+In Section 4.5, we used as an example testing the rationality of assessments
+of housing prices. There, we used a log-log model in price and assess [see
+equation (4.47)]. Here, we use a level-level formulation. In the simple regression model
+
+\[
+price=\beta _{0}+\beta _{1}assess+u 
+\]
+\noindent the assessment is rational if $\beta _{1}=1$ and $\beta _{0}=0.$ (Notice
+that, if this is true, then E[price]=assess, so the assessment is the best
+prediction of what the price will be.) The estimated equation is: 
+\begin{center}
+
+$ \widehat{price} = -14.47+0.976assess $ 
+
+\ \ \ \ \ \ \ \ \ \ \ \ $(16.27)    \  	(0.049)$ \\
+$ n =88,\ \ \ SSR=165,644.51,\ \ \ R^{2}=0.820 $ 
+
+\end{center}
+
+
+
+(i) Test the hypothesis that $H_{0}:\beta _{0}=0$\ against the two-sided
+alternative. Then, test $H_{0}:\beta _{1}=1$\ against the two-sided
+alternative. What do you conclude?
+
+(ii) To test the joint hypothesis that $\beta _{1}=1$ and $\beta _{0}=0$, we
+need the SSR in the restricted model. This turns out to yield SSR =
+209,448.99. Carry out the $F$ test for the joint hypothesis.
+
+(iii) Now, test $H_{0}:\beta _{2}=0,$ $\beta _{3}=0,$ and $\beta _{4}=0$ in
+the model%
+\[
+price=\beta _{0}+\beta _{1}assess+\beta _{2}lotsize+\beta _{3}sqrft+\beta
+_{4}bdrms+u 
+\]
+
+The R-squared from estimating this model using the same 88 houses is 0.829.
+
+\begin{problem}
+Chapter 4, Problem 10
+\end{problem}
+
+Regression analysis can be used to test whether the market efficiently uses
+information in valuing stocks. For concreteness, let $return$ be the total
+return from holding a firm's stock over the four-year period from the end of
+1990 to the end of 1994. The efficient markets hypothesis says that these
+returns should not be systematically related to information known in 1990.
+If firm characteristics known at the beginning of the period help to predict
+stock returns, then we could use this information in choosing stocks.
+
+For 1990, let $dkr$ be a firm's debt to capital ratio, let $eps$ denote the
+earnings per share, let $netinc$ denote net income, and let $salary$ denote
+total compensation for the CEO.
+
+(i) Using the data in RETURN.dta, the following equation was estimated:%
+\begin{center}
+	
+$ \widehat{return} =14.37+0.321dkr+0.043eps+0.0051netinc+0.0035salary $
+
+$\ \ \ (6.89) \ \ (0.201) \ \ \ \ \  (0.078) \ \ \ \ \ \ \ \ (0.0047) 
+ \ \ \ \ \ \ \ \ \ (0.0022) $ \\
+$ n =142, \ \ \ \ \ R^{2}=0.0395 $
+	
+\end{center}
+
+Test whether the explanatory variables are jointly significant at the 5\%
+level. (Hint: If you were to regress $return$ onto only a constant, not
+including any of the explanatory variables, the $R^{2}$ would be 0). Is any
+explanatory variable individually significant?
+
+(ii) Now, reestimate the model using the log form for $netinc$ and $salary$:%
+
+\begin{center}
+	$\widehat{return} =36.30+0.327dkr+0.069eps+4.74log(netinc)+7.24log(salary)$
+	
+$(39.37) \ \ (0.203) \ \ \ \ \ \ (0.080) \ \ \ \ \ \ (3.39)
+ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ (6.31) $ \\
+$ n =142, \ \ \ R^{2}=0.0330. $
+\end{center}
+
+Do any of your conclusions from part (i) change?
+
+(iii) In this sample, some firms have zero debt and others have negative
+earnings. Should we try to use log(dkr) or log(eps) in the model to see if
+these improve the fit? Explain.
+
+(iv) Overall, is the evidence for predictability of stock returns strong or
+weak?
+
+\begin{problem}
+Chapter 7, Problem 1
+\end{problem}
+
+Using the data in SLEEP75.dta, we obtain the estimated equation%
+
+\begin{center}	
+$ \widehat{sleep} =3,840.83-0.163totwrk-11.71educ+8.70age+0.128age^{2}+87.75male $
+
+$\ \ (235.11) \ \ \ (0.018) \ \ \ \ \ \ \ \  \ \ \ \ \ (5.86) \ \ \
+\ \ \ \ \ (11.21) \ \ \ \ \ (0.134) \ \ \ \ \ \ \ \ \ (34.33) $ \\
+$ n =706,\ \ \ \ \ \ \ \ R^{2}=0.123,\overline{R}^{2}=0.117. $	
+\end{center}
+The variable $sleep$ is total minutes per week spent sleeping at night, $%
+totwrk$ is total weekly minutes spent working, $educ$ and $age$ are measured
+in years, and $male$ is a gender dummy.
+
+(i) All other factors being equal, is there evidence that men sleep more
+than women? How strong is the evidence?
+
+(ii) Is there a statistically significant trade-off between working and
+sleeping? What is the estimated trade-off?
+
+(iii) What other regression do you need to run to test the null hypothesis
+that, holding other factors fixed, age has no effect on sleeping?
+
+\begin{problem}
+Chapter 7, Problem 3
+\end{problem}
+
+Using the data in GPA2.raw, the following equation was estimated:
+
+\begin{center}
+$sat =1,028+19.30hsize-2.19hsize^{2}-45.09female-169.81black+62.31female\ast black $
+(6.29) \ \  \ (3.83)  \ \ \ \ \ \ \  (0.53) \ \ \ \ \
+\ \  \ \ \ (4.29) \ \ \ \ \ \ \ \ \ \ \ \ (12.71) \ \ \ \ \ \ \ \  \ (18.15) \ \ \ \ \ \ \ \  \\
+
+$n =4,137, \ \ \ \ \ R^{2}=0.0858.$
+\end{center}
+The variable $sat$ is the combined SAT score, $hsize$ is size of the
+student's high school graduating class, in hundreds, $female$ is a gender
+dummy variable, and $black$ is a race dummy variable equal to one for black
+students and zero otherwise.
+
+(i) Is there strong evidence that $hsize2$ should be included in the model?
+From this equation, what is the optimal high school size? (Hint: find $\frac{\partial sat}{\partial hsize}$, set it equal to zero, and solve for $hsize$.
+This will be the $hsize$ that maximizes $sat$.)
+
+(ii) Holding $hsize$ fixed, what is the estimated difference in SAT score
+between nonblack females and nonblack males? How statistically significant
+is this estimated difference?
+
+(iii) What is the estimated difference in SAT score between nonblack males
+and black males? Test the null hypothesis that there is no difference
+between their scores, against the alternative that there is a difference.
+
+(iv) What is the estimated difference in SAT score between black females and
+nonblack females? What would you need to do to test whether the difference
+is statistically significant?
+
+\begin{problem}
+\end{problem}
+Prove that $\hat{\beta}_{1}$ is a consistent estimator of $\beta_{1}$ in a simple regression.
+
+
+\pagebreak
+
+\begin{problem}
+Modified from Chapter 7, Computer Exercise 2
+\end{problem}
+
+Use the data in WAGE2.dta for this exercise.
+
+(i) Estimate the model%
+\[
+log(wage)=\beta _{0}+\beta _{1}educ+\beta _{2}exper+\beta _{3}tenure+\beta
+_{4}married+\beta _{5}black+\beta _{6}south+\beta _{7}urban+u 
+\]
+
+and report the results in the usual form. Holding other factors fixed, what
+is the approximate difference in monthly salary between black and nonblack
+workers? Is this difference statistically significant?
+
+(ii) Add the variables exper$^{2}$ and tenure$^{2}$ to the equation and show
+that they are jointly insignificant at even the 20\% level.
+
+(iii) Extend the original model to allow the return to education to depend
+on race, and test whether the return to education does depend on race.
+
+(iv) Test the hypothesis that race does not affect wages and interpret your
+results.
+
+\begin{problem}
+Modified from Chapter 7, Computer Exercise 4.
+\end{problem}
+
+Use the data in GPA2.dta for this problem.
+
+(i) Consider the equation%
+\[
+colgpa=\beta _{0}+\beta _{1}hsize+\beta _{2}hsize^{2}+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}female+\beta _{6}athlete+u 
+\]
+
+where \textit{colgpa} is cumulative college grade point average, \textit{%
+hsize} is size of high school graduating class, in hundreds, \textit{hsperc}
+is academic percentile in graduating class, \textit{sat} is combined SAT
+score, \textit{female} is a binary gender variable, and \textit{athlete} is
+a binary variable, which is one for student-athletes. What are your
+expectations for the coefficients in this equation? Which ones are you
+unsure about?
+
+(ii) Estimate the equation in part (i) and report the results in the usual
+form. What is the estimated GPA differential between athletes and
+nonathletes? Is it statistically significant?
+
+(iii) Drop \textit{sat} from the model and reestimate the equation. Now what
+is the estimated effect of being an athlete?\ Discuss why the estimate is
+different than that obtained in part (ii).
+
+(iv) In the model from part (i), allow the effect of being an athlete to
+differ by gender and test the null hypothesis that there is no ceteris
+paribus difference between women athletes and women nonathletes.
+
+\qquad To do this in STATA: First, generate an interaction term, femath =
+female*athlete, and run the following regression:
+
+\qquad \qquad regress colgpa hsize hsizesq hsperc sat female athlete femath
+
+\qquad Second, use STATA's \textquotedblleft interaction
+expansion\textquotedblright\ feature as follows:
+
+\qquad \qquad xi: regress colgpa hsize hsizesq hsperc sat i.female*i.athlete
+
+(v) Does the effect of \textit{sat} on \textit{colgpa} differ by gender?
+Justify your answer using both methods in STATA (as you did in part (iv)).
+
+\begin{problem}
+Paper
+\end{problem}
+
+Run one regression (the primary regression you are interested in) using the
+data you obtained last week. Choose one x (for example, the regressor you
+are most interested in) and interpret the Stata output for that variable.
+Discuss the sign, magnitude, and statistical significance of your estimated
+coefficient for that regressor.
+
+\end{document}

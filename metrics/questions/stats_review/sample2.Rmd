@@ -1,0 +1,18 @@
+Question
+========
+Suppose we conduct a survey of all students currently enrolled in this class and define the variable $x_i$ as:
+
+$$x_i = \begin{cases} 1 \text{ if the respondent is a Junior } \\ 0 \text{ otherwise} \end{cases}$$
+
+True or false: $\bar{x}$ is likely to be an accurate estimate of the proportion of students at Oregon State University who are Juniors.
+
+Answerlist
+----------
+* True
+* False
+
+Meta-information
+================
+extype: schoice
+exsolution: 01
+<!-- exshuffle: 4  -->

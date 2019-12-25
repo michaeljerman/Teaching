@@ -1,0 +1,306 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Tuesday, April 19, 2016 12:45:33}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+
+Schroeder, Econ 427
+\end{flushright}
+
+{\LARGE Problem Set 4}
+
+\begin{problem}
+Chapter 3, Problem 5
+\end{problem}
+
+In a study relating college grade point average to time spent in various
+activities, you distribute a survey to several students. The students are
+asked how many hours they spend each week in four activities: studying,
+sleeping, working, and leisure. Any activity is put into one of the four
+categories, so that for each student, the sum of hours in the four
+activities must be 168.
+
+(i) In the model%
+\[
+GPA=\beta _{0}+\beta _{1}study+\beta _{2}sleep+\beta _{3}work+\beta
+_{4}leisure+u
+\]
+
+does it make sense to hold $sleep$, $work$, and $leisure$ fixed, while
+changing $study$?
+
+(ii) Explain why this model violates Assumption MLR.3.
+
+(iii) How could you reformulate the model so that its parameters have a
+useful interpretation and it satisfies Assumption MLR.3?
+
+\bigskip 
+
+\begin{problem}
+Chapter 3, Problem 7
+\end{problem}
+
+Which of the following can cause OLS estimators to be biased?
+
+(i) Heteroskedasticity.
+
+(ii) Omitting an important variable.
+
+(iii) A sample correlation coefficient of 0.95 between two independent
+variables both included in the model.
+
+\bigskip 
+
+\begin{problem}
+Gauss Markov Theorem
+\end{problem}
+
+(i) Write down the formula for the standard error of the OLS estimate, $%
+\widehat{\beta }_{j}$, from a multiple linear regression.
+
+(ii) In your answer to part (i), what is $R_{j}^{2}$? What is the formula
+for $\widehat{\sigma }_{u}^{2}$?\ 
+
+(iii)\ State the Gauss Markov Theorem, including the assumptions (i.e.,
+write E[u\TEXTsymbol{\vert}x$_{1}$,...,x$_{k}$]=0, not MLR4).
+
+\bigskip 
+
+\begin{problem}
+Chapter 4, Problem 2
+\end{problem}
+
+Consider an equation to explain salaries of CEOs in terms of annual firm
+sales, return on equity ($roe$, in percentage form), and return on the
+firm's stock ($ros$, in percentage form):%
+\[
+log(salary)=\beta _{0}+\beta _{1}log(sales)+\beta _{2}roe+\beta _{3}ros+u
+\]
+
+(i) In terms of the model parameters, state the null hypothesis that, after
+controlling for $sales$ and $roe$, $ros$ has no effect on CEO salary. State
+the alternative that better stock market performance increases a CEO's
+salary.
+
+(ii) Using the data in CEOSAL1.dta, the following equation was obtained by
+OLS:
+
+\begin{eqnarray*}
+\widehat{log(salary)} &=&4.32+0.280log(sales)+0.0174roe+0.00024ros \\
+&&(0.32)\text{\ }(0.035)\text{ \ \ \ \ \ \ \ \ \ \ \ \ \ }(0.0041)\text{ \ \
+\ \ \ }(0.00054) \\
+n &=&209,\text{ \ \ \ \ }R^{2}=0.283
+\end{eqnarray*}
+
+By what percentage is salary predicted to increase if $ros$ increases by 50
+points? Does $ros$ have a practically large effect on salary?
+
+(iii) Test the null hypothesis that $ros$ has no effect on salary against
+the alternative that $ros$ has a positive effect. Carry out the test at the
+10\% significance level.
+
+(iv) Would you include $ros$ in a final model explaining CEO compensation in
+terms of firm performance? Explain.
+
+\begin{problem}
+Chapter 4, Problem 4
+\end{problem}
+
+Are rent rates influenced by the student population in a college town? Let $%
+rent$ be the average monthly rent paid on rental units in a college town in
+the United States. Let $pop$ denote the total city population, $avginc$ the
+average city income, and $pctstu$ the student population as a percentage of
+the total population. One model to test for a relationship is%
+\[
+log(rent)=\beta _{0}+\beta _{1}log(pop)+\beta _{2}log(avginc)+\beta
+_{3}pctstu+u
+\]
+
+(i) State the null hypothesis that size of the student body relative to the
+population has no ceteris paribus effect on monthly rents. State the
+alternative that there is an effect.
+
+(ii) What signs do you expect for $\beta _{1}$ and $\beta _{2}$?
+
+(iii) The equation estimated using 1990 data from RENTAL.dta for 64 college
+towns is%
+\begin{eqnarray*}
+\widehat{log(rent)} &=&0.043+0.066log(pop)+0.507log(avginc)+0.0056pctstu \\
+&&(0.844)\text{ }(0.039)\text{ \ \ \ \ \ \ \ \ \ \ \ }(0.081)\text{ \ \ \ \
+\ \ \ \ \ \ \ \ \ \ \ \ }(0.0017) \\
+n &=&64,\text{ \ \ \ \ \ \ \ \ }R^{2}=0.458.
+\end{eqnarray*}
+
+What is wrong with the statement: \textquotedblleft A 10\% increase in
+population is associated with about a 6.6\% increase in
+rent\textquotedblright ?
+
+(iv) Test the hypothesis stated in part (i) at the 1\% level.
+
+\pagebreak 
+
+\begin{problem}
+Chapter 4, Problem 5
+\end{problem}
+
+Consider the estimated equation from Example 4.3, which can be used to study
+the effects of skipping class on college GPA:
+
+\begin{eqnarray*}
+colGPA &=&1.39+0.412hsGPA+0.015ACT-0.083skipped \\
+&&(0.33)\text{ }(0.094)\text{ \ \ \ \ \ \ \ \ \ }(0.011)\text{ \ \ \ \ \ \ }%
+(0.026) \\
+n &=&141,\text{ \ \ \ \ }R^{2}=0.234
+\end{eqnarray*}
+
+(i) Using the standard normal approximation, find the 95\% confidence
+interval for $hsGPA$.
+
+(ii) Can you reject the hypothesis H$_{0}$: $hsGPA$=0.4 against the
+two-sided alternative at the 5\% level?
+
+(iii) Can you reject the hypothesis H$_{0}$: $hsGPA$=1 against the two-sided
+alternative at the 5\% level?
+
+\begin{problem}
+\end{problem}
+
+Use the data in wage1.dta. In this dataset, $exper$ refers to years of work
+experience, and $tenure$ refers to years with the individual's current
+employer. 
+
+(i) Estimate the equation
+
+\[
+wage=\beta _{0}+\beta _{1}educ+\beta _{2}exper+\beta _{3}tenure+u
+\]
+
+Save the residuals and plot a histogram.
+
+(ii) Repeat part (i), but with ln(wage) as the dependent variable.
+
+(iii) Would you say that Assumption MLR.6, Normality of the error term, is
+closer to being satisfied for the level-level model or the log-level model?
+
+\begin{problem}
+\end{problem}
+
+Using the data in wage1.dta, consider the wage regression in log-level form.
+For this problem, it will be helpful to know that t$_{(522,0.025)}$=t$%
+_{(\infty ,0.025)}$=1.96.
+
+\[
+ln\left( wage\right) =\beta _{0}+\beta _{1}educ+\beta _{2}exper+\beta
+_{3}tenure+u
+\]
+
+(i)\ Test the hypothesis that $experience$ has no effect on $ln(wage)$,
+against the two-sided alternative, at a 5\% significance level. Use both the
+rejection-region and the p-value method.
+
+(ii) Test the hypothesis that $tenure$ has no effect on $ln(wage)$, against
+the two-sided alternative, at a 5\% significance level. Use both the
+rejection-region and the p-value method. 
+
+(iii)\ Now omit $tenure$ and run the following regression.
+
+\[
+ln\left( wage\right) =\beta _{0}+\beta _{1}educ+\beta _{2}exper+u
+\]
+
+Compare the standard error for $\widehat{\beta }_{2}$\ here to the one you
+found when $tenure$ was included. Did omitting $tenure$ case s.e.($\widehat{%
+\beta }_{2}$) to go up or down?
+
+(iv) Does your answer to part (iii) imply that the numerator effect or the
+denominator effect is dominating when you omit $tenure$?
+
+(v) Find the correlation between $exper$ and $tenure$. Does this help
+explain your answer to part (iv)?
+
+\pagebreak 
+
+\begin{problem}
+\end{problem}
+
+Using the data in bwght.dta, estimate the following regression:
+
+\[
+bwght=\beta _{0}+\beta _{1}cigs+\beta _{2}faminc+\beta _{3}mothereduc+\beta
+_{4}fathereduc+\beta _{5}male+\beta _{6}white+u
+\]
+
+(i) Test the hypothesis that family income affects birth weight at a 5\%
+significance level.
+
+(ii) Do mother's education and father's education have a statistically
+significant effect on birth weight?
+
+(iii) Now omit mother's education and father's education, and estimate the
+following regression. 
+
+\[
+bwght=\beta _{0}+\beta _{1}cigs+\beta _{2}faminc+\beta _{3}male+\beta
+_{4}white+u
+\]
+
+Test the hypothesis that family income affects birth weight at a 5\%
+significance level. 
+
+(vi)\ Explain why your hypothesis test in part (ii)\ gave a different result
+than your hypothesis test in part (iii). Which specification do you prefer,
+and why?\ 
+
+\end{document}

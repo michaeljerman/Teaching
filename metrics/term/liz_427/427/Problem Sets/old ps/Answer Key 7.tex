@@ -1,0 +1,220 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Tuesday, May 20, 2014 15:52:29}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+\bigskip Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Problem Set 7 - Solutions}
+
+\begin{problem}
+Chapter 5, Problem 2
+\end{problem}
+
+A higher tolerance of risk means more willingness to invest in the stock
+market, so $\beta _{2}>0$. By assumption, \textit{funds} and \textit{risktol}
+are positively correlated. Now we use the equation for inconsistency due to
+omitted variables
+
+\[
+plim\left[ \widetilde{\beta _{1}}\right] =\beta _{1}+\frac{\beta
+_{2}Cov(x_{1},x_{2})}{Var(x_{1})}
+\]%
+\bigskip 
+
+By assumption (stated in the question), Cov(funds, risktol) \TEXTsymbol{>}0.
+So $\widetilde{\beta _{1}}$ has a positive inconsistency and will be too
+high. This makes sense: if we omit \textit{risktol} from the regression and
+it is positively correlated with \textit{funds}, some of the estimated
+effect of \textit{funds} is actually due to the effect of \textit{risktol}.
+
+\begin{problem}
+Chapter 5, Problem 3
+\end{problem}
+
+The variable \textit{cigs} has nothing close to a normal distribution in the
+population. Most people do not smoke, so \textit{cigs} = 0 for over half of
+the population. A normally distributed random variable takes on no
+particular value with positive probability. Further, the distribution of 
+\textit{cigs} is skewed, whereas a normal random variable must be symmetric
+about its mean.
+
+\pagebreak 
+
+\begin{problem}
+\end{problem}
+
+1)\ Cov(z,u)=0. Instrument validity.
+
+2) Cov(z,x)$\neq $0. Instrument relevance.
+
+\bigskip 
+
+\begin{problem}
+\end{problem}
+
+\begin{eqnarray*}
+\widehat{\beta }_{1,IV} &=&\frac{\sum\limits_{i=1}^{n}\left( z_{i}-\overline{%
+z}\right) y_{i}}{\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right)
+\left( x_{i}-\overline{x}\right) } \\
+&=&\frac{\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right) (\beta
+_{0}+\beta _{1}x_{i}+u_{i})}{\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}%
+\right) \left( x_{i}-\overline{x}\right) } \\
+&=&\frac{\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right) \beta
+_{0}+\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right) \beta
+_{1}x_{i}+\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right) u_{i}}{%
+\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right) \left( x_{i}-\overline{%
+x}\right) } \\
+&=&0+\beta _{1}+\frac{\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right)
+u_{i}}{\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right) \left( x_{i}-%
+\overline{x}\right) } \\
+&=&\beta _{1}+\frac{\frac{1}{n}\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}%
+\right) u_{i}}{\frac{1}{n}\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}%
+\right) \left( x_{i}-\overline{x}\right) }
+\end{eqnarray*}
+
+\begin{eqnarray*}
+plim\text{ \ }\widehat{\beta }_{1,IV} &=&plim\text{ }\beta _{1}+\frac{plim%
+\frac{1}{n}\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right) u_{i}}{plim%
+\frac{1}{n}\sum\limits_{i=1}^{n}\left( z_{i}-\overline{z}\right) \left(
+x_{i}-\overline{x}\right) } \\
+&=&\beta _{1}+\frac{cov(z,u)}{cov(z,x)} \\
+&=&\beta _{1}\text{ \ since }cov(z,u)=0\text{ by assumption}
+\end{eqnarray*}
+
+\begin{problem}
+Chapter 15, Problem 1
+\end{problem}
+
+(i) It has been fairly well established that socioeconomic status affects
+student performance. The error term u contains, among other things, family
+income, which has a positive effect on GPA and is also very likely to be
+correlated with PC ownership.
+
+(ii) Families with higher incomes can afford to buy computers for their
+children. Therefore, family income certainly satisfies the second
+requirement for an instrumental variable: it is correlated with the
+endogenous explanatory variable [see (15.5) with x = PC and z = faminc]. But
+as we suggested in part (i), \textit{faminc} has a positive affect on 
+\textit{GPA}, so the first requirement for a good IV fails for \textit{faminc%
+}. If we had \textit{faminc} we would include it as an explanatory variable
+in the equation; if it is the only important omitted variable correlated
+with \textit{PC}, we could then estimate the expanded equation by OLS.
+
+(iii) This is a natural experiment that affects whether or not some students
+own computers. Some students who buy computers when given the grant would
+not have without the grant. (Students who did not receive the grants might
+still own computers.) Define a dummy variable, \textit{grant}, equal to one
+if the student received a grant, and zero otherwise. Then, if \textit{grant}
+was randomly assigned, it is uncorrelated with u. In particular, it is
+uncorrelated with family income and other socioeconomic factors in u.
+Further, \textit{grant} should be correlated with \textit{PC}: the
+probability of owning a PC should be significantly higher for student
+receiving grants. Incidentally, if the university gave grant priority to
+low-income students, grant would be negatively correlated with u, and IV
+would be inconsistent.
+
+\begin{problem}
+Chapter 15, Problem 2
+\end{problem}
+
+(i) It seems reasonable to assume that \textit{dist} and u are uncorrelated
+because classrooms are not usually assigned with convenience for particular
+students in mind.
+
+(ii) The variable \textit{dist} must be partially correlated with \textit{%
+atndrte}. More precisely, in the reduced form
+
+\[
+atndrte=\pi _{0}+\pi _{1}priGPA+\pi _{2}ACT+\pi _{3}dist+v 
+\]
+
+we must have $\pi _{3}\neq 0.$Given a sample of data we can test $H_{0}:\pi
+_{3}=0$ against $H_{1}:\pi _{3}\neq 0$ using a t-test.
+
+(iv) We now need instrumental variables for \textit{atndrte} and the
+interaction term, \textit{priGPA}*\textit{atndrte}. (Even though \textit{%
+priGPA} is exogenous, \textit{atndrte} is not, and so \textit{priGPA}*%
+\textit{atndrte} is generally correlated with u.) Under the exogeneity
+assumption that E(u\TEXTsymbol{\vert}priGPA,ACT,dist) = 0, any function of 
+\textit{priGPA}, \textit{ACT}, and \textit{dist} is uncorrelated with u. In
+particular, the interaction \textit{priGPA}*\textit{dist }is uncorrelated
+with u. If \textit{dist} is partially correlated with \textit{atndrte} then 
+\textit{priGPA}*\textit{dist } is partially correlated with \textit{priGPA}*%
+\textit{atndrte}. So, we can estimate the equation
+
+\[
+stndfnl=\beta _{0}+\beta _{1}atndrte+\beta _{2}priGPA+\beta _{3}ACT+\beta
+_{4}priGPA\ast atndrte+u 
+\]
+
+by 2SLS using IVs \textit{dist}, \textit{priGPA}, \textit{ACT}, and \textit{%
+priGPA}*\textit{dist}.
+
+\begin{problem}
+Chapter 15, Computer Exercise 1
+\end{problem}
+
+See attached
+
+\begin{problem}
+Chapter 15, Computer Exercise 2
+\end{problem}
+
+See attached
+
+\end{document}

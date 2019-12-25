@@ -1,0 +1,146 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Wednesday, April 27, 2016 16:19:39}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+\end{flushright}
+
+{\LARGE Problem Set 6}
+
+\begin{problem}
+Chapter 4, Problem 6
+\end{problem}
+
+(i) 
+
+\begin{problem}
+Chapter 4, Problem 10
+\end{problem}
+
+\begin{problem}
+Chapter 7, Problem 1
+\end{problem}
+
+\begin{problem}
+Chapter 7, Problem 3
+\end{problem}
+
+\begin{problem}
+Chapter 7, Computer Exercise 2
+\end{problem}
+
+Do parts (i)-(iii), and then do the following instead of the textbook's part
+(iv):
+
+(iv) Test the hypothesis that race does not affect wages and interpret your
+results.
+
+\begin{problem}
+Modified from Chapter 7, Computer Exercise 4. Use the data in GPA2.dta for
+this problem.
+\end{problem}
+
+(i) Consider the equation%
+\[
+colgpa=\beta _{0}+\beta _{1}hsize+\beta _{2}hsize^{2}+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}female+\beta _{6}athlete+u 
+\]
+
+where \textit{colgpa} is cumulative college grade point average, \textit{%
+hsize} is size of high school graduating class, in hundreds, \textit{hsperc}
+is academic percentile in graduating class, \textit{sat} is combined SAT
+score, \textit{female} is a binary gender variable, and \textit{athlete} is
+a binary variable, which is one for student-athletes. What are your
+expectations for the coefficients in this equation? Which ones are you
+unsure about?
+
+(ii) Estimate the equation in part (i) and report the results in the usual
+form. What is the estimated GPA differential between athletes and
+nonathletes? Is it statistically significant?
+
+(iii) Drop \textit{sat} from the model and reestimate the equation. Now what
+is the estimated effect of being an athlete?\ Discuss why the estimate is
+different than that obtained in part (ii).
+
+(iv) In the model from part (i), allow the effect of being an athlete to
+differ by gender and test the null hypothesis that there is no ceteris
+paribus difference between women athletes and women nonathletes.
+
+\qquad To do this in STATA: First, generate an interaction term, femath =
+female*athlete, and run the following regression:
+
+\qquad \qquad regress colgpa hsize hsizesq hsperc sat female athlete femath
+
+\qquad Second, use STATA's \textquotedblleft interaction
+expansion\textquotedblright\ feature as follows:
+
+\qquad \qquad xi: regress colgpa hsize hsizesq hsperc sat i.female*i.athlete
+
+(v) Does the effect of \textit{sat} on \textit{colgpa} differ by gender?
+Justify your answer using both methods in STATA (as you did in part (iv)).
+
+\begin{problem}
+Paper
+\end{problem}
+
+Run one regression (the primary regression you are interested in) using the
+data you obtained last week. Choose one x (for example, the regressor you
+are most interested in) and interpret the Stata output for that variable.
+Discuss the sign, magnitude, and statistical significance of your estimated
+coefficient for that regressor.
+
+\end{document}

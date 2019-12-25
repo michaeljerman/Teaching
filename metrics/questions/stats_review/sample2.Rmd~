@@ -1,0 +1,20 @@
+Question
+========
+Suppose we conduct a survey of all students currently enrolled in this class and define the variable $x_i$ as:
+
+$$x_i = \begin{cases} 1 \text{ if the respondent is a Junior } \\ 0 \text{ otherwise} \end{cases}$$
+
+What is the proper interpretation of the variable $\bar{x}$?
+
+Answerlist
+----------
+* The proportion of students at Oregon State University who are Juniors
+* The proportion of students at all American universities who are Juniors
+* The proportion of students currently enrolled in this class who are Juniors
+* The total number of students currently enrolled in this class who are Juniors
+
+Meta-information
+================
+extype: schoice
+exsolution: 0010
+exshuffle: 4 

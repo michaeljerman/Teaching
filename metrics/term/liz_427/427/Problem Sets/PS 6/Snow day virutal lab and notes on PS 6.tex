@@ -1,0 +1,313 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+\usepackage{graphicx}
+
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+%\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+\bigskip Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Problem Set 6 - Notes for snow day}
+
+\bigskip 
+
+\noindent \textbf{Problems 1 and 2}
+
+For these problems, you will use the formulas for the F-statistic that we learned in class. Remember there are two versions: one using $R^{2}$s and one using sums of squared residuals ($SSR$s). You will have to choose which version to use based on the information that you have available to you in each problem. You will need to figure out what the restricted and unrestricted models are in each case, and what $q$ and $k$ are. Then use the rejection-region method to conduct the test. You can find the critical values from the F-table (in the textbook and also posted under ``handouts'' on the Canvas modules).
+
+\noindent \textbf{Problem 5}
+
+Skip this one; we will go over this proof in class on Monday. If you want, you could look over your notes on consistency from 423 ahead of time.
+
+
+\noindent \textbf{Problem 7}
+
+This is the problem we would have done in lab today. It\textsc{\char13}s about dummy variables, and shows you how to use the interaction tool in Stata. The command is actually written out in the problem set, but I\textsc{\char13}ll walk you through how to interpret it below. 
+
+\pagebreak
+
+\noindent \textbf{Problem 7}
+
+(i) The two signs that are pretty clear are $\beta _{3}<0$ (because $hsperc$
+is defined so that the smaller the number the better the student) and $\beta
+_{4}>0$. The effect of the size of graduating class is not clear. It is also
+unclear whether males and females have systematically different GPAs. Some
+people may think that $\beta _{6}<0$, that is, athletes do worse than other
+students with comparable characteristics. But remember, we are controlling
+for ability to some degree with $hsperc$ and $sat$.
+
+(ii) The results are
+
+\begin{center}
+	\includegraphics[height=5cm]{ps6_fig3.jpg}
+\end{center}
+
+
+
+
+The differential between athletes and non-athletes is given by the coefficient on the dummy variable $athlete$, which is equal to 1 if the student is an athlete and 0 if the student is not an athlete. We can see this difference using conditional expectations, like we did in class:
+
+
+
+Expected college GPA for nonathletes: 
+
+$E[colGPA|hsize,hsizesq,hsperc,sat,female;and\;athlete=0]$
+
+\qquad $=\beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}female+\beta _{6}(0)$
+
+Expected college GPA for athletes: 
+
+
+$E[colGPA|hsize,hsizesq,hsperc,sat,female;and\;athlete=1]$
+
+\qquad $=\beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}female+\beta _{6}(1)$
+
+The difference between these two expectations is $\beta _{6}$. Our estimate of this difference is $\widehat{\beta_{6}}$, which the Stata output shows us is 0.169.
+
+Answer to part (ii): \textbf{Holding other factors fixed, an athlete is predicted to have a GPA about
+0.169 points higher than a nonathlete. The t-statistic is 0.169/0.042 $\approx $
+4.02, which is very significant.}
+
+(iii) Answer: With $sat$ dropped from the model, the coefficient on $athlete$ becomes
+about 0.0054 (se$\approx $0.0448), which is practically and statistically not
+different from zero. This happens because we do not control for SAT scores,
+and athletes score lower on average than nonathletes. Part (ii) shows that,
+once we account for SAT differences, athletes do better than nonathletes. If
+we do not control for SAT score, there is no difference.
+
+(iv) To allow the effects of being an athlete to differ by gender, we need an interaction term between female and athlete. The equation we want to estimate is:
+
+
+\bigskip
+
+$colGPA = \\ \beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}female+\beta _{6}athlete + \beta _{7}female*athlete + u$
+
+\bigskip 
+
+The effect of being an athlete for males (i.e. those with $female = 0$) is $\beta_{6}$. Increasing $athlete$ from 0 to 1 will increase $colgpa$ by $\beta_{6}$.
+\bigskip
+
+The effect of being an athlete females (i.e. those with $female = 1$) is $\beta_{6}+\beta_{7}$. Increasing $athlete$ from 0 to 1 will increase $colgpa$ by $\beta_{6}+\beta_{7}$.
+
+\pagebreak 
+There are two ways to think about this. The conditional expectations are:
+
+For males:
+
+$E[colGPA|hsize,hsizesq,hsperc,sat,athlete; female=0]$
+
+\qquad $=\beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}(0)+\beta _{6}athlete + \beta _{7}(0)*athlete $
+
+\qquad $=\beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat + \beta _{6}athlete $
+
+
+For females:
+
+$E[colGPA|hsize,hsizesq,hsperc,sat,female=1\;and\;athlete=1]$
+
+\qquad $=\beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}(1)+\beta _{6}athlete + \beta _{7}(1)*athlete $
+
+
+\qquad $=\beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}+(\beta _{6} + \beta _{7})athlete $
+
+\bigskip
+
+Another way to see it is, taking the partial derivative of the regression equation with respect to athlete:
+
+$\frac{\partial colGPA}{\partial athlete} = \beta_{6}+\beta_{7}female$
+
+\bigskip 
+\bigskip 
+
+The problem asks you to do this regression two different ways in Stata. First, generate an interaction: $femath = female*athlete$. Use the command:
+
+\textbf{gen femath = female*athlete}
+
+Then run the
+following regression.
+\begin{center}
+	\includegraphics[height=5cm]{ps6_fig4.jpg}
+\end{center}
+
+
+First part of answer to part (iv): \textbf{The coefficient on the interaction between female and athlete is positive,
+at 0.0077. It is not statistically significant, with a p-value of 0.936.
+There is little evidence that the effect of being an athlete is greater for
+female than for male students.}
+
+To test the hypothesis that there is no ceteris paribus difference between
+women athletes and women nonathletes, we need to think about how Expected
+college GPA would differ for these groups.
+
+For female nonathletes:
+
+$E[colGPA|hsize,hsizesq,hsperc,sat,female=1\;and\;athlete=0]$
+
+\qquad $=\beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}.$
+
+For female athletes:
+
+$E[colGPA|hsize,hsizesq,hsperc,sat,female=1\;and\;athlete=1]$
+
+$\qquad =\beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}+\beta _{6}+\beta _{7}$
+
+So we want to test
+
+$H_{0}:\beta _{6}+\beta _{7}=0$
+
+$H_{1}:\beta _{6}+\beta _{7}\neq 0$
+
+This test can be carried out using the lincom command
+
+\begin{center}
+	\includegraphics[height=2cm]{ps6_fig8.jpg}
+\end{center}
+
+
+
+
+Second part of answer to part (iv): \textbf{The estimated difference in colgpa between female nonathletes and female
+athletes is 0.175. The t-statistic is 2.08, which is greater than the
+critical value of 1.96, so this difference is statistically significant at
+5\%.}
+
+\pagebreak
+
+\noindent \textbf{New Stata command - xi}
+
+The same results can be obtained with the interaction expansion tool in Stata. The command, xi, can be used to create a set of dummy variables for any categorical variable, along with interaction terms. It works even if your categorical variable is a qualitative string variable. The synatx is:
+
+i.$varname$	creates dummies for categorical variable $varname$ and includes them in the regression.
+
+i.$varname_{1}$*i.$varname_{2}$	creates dummies for categorical variables $varname_{1}$ and $varname_{2}$, and includes all of these dummies and their interactions in the regression .
+
+i.$varname_{1}$*$varname_{3}$	creates dummies for categorical variable $varname_{1}$, and includes the dummies and their interactions with a continuous variable $varname_{3}$ in the regression. (Note that the difference is that ``i.'' goes with categorical variables, creating the dummies, and there is no ``i.'' on the continuous variable.) 
+
+In order to use these "i." expansions, we need to preface the regression with "xi:". Applying this to the current problem, we would use the command:
+
+\noindent \textbf{xi: reg colgpa hsize hsizesq hsperc sat i.female i.athlete}
+
+The results are below. Stata has coded the new dummies, which you will see as new variables in your variable list. Stata has named the new variables as follows:
+
+$\_Ifemale\_1$ is a dummy equal to 1 if $female$ was = 1.
+
+$\_Iathlete\_1$ is a dummy equal to 1 if $athlete$ was = 1.
+
+$\_IfemaleXathl\_1$ is the interaction term. It is = 1 if female*athlete =1 (i.e., the student is both a female and an athlete),
+
+Obviously, we didn't need to do this for the current problem, because we already had those dummies in the dataset. But doing it both ways will show you how the interaction tool works, and you might want to use it for your papers. 
+
+\begin{center}
+	\includegraphics[height=7cm]{ps6_fig5.jpg}
+\end{center}
+
+These results are exactly the same as when we generated the interaction term ourselves (using gen femath=female*athlete), so the answer to the question is also the same. 
+
+
+\pagebreak
+
+(v) Here, we do the same thing: first generate the interaction ourselves, and then let Stata do it using xi. The difference is that \textit{sat} is not a categorical variable (we can treat it like a continuous variable, since there are so many possible values).  
+
+In order to alow the results of $sat$ to differ by gender, we need an interaction between $sat$ and $female$ in the regression. The equation we will estimate is:
+
+\bigskip
+
+$colGPA = \\ \beta _{0}+\beta _{1}hsize+\beta _{2}hsizesq+\beta _{3}hsperc+\beta
+_{4}sat+\beta _{5}female+\beta _{6}athlete + \beta _{7}female*sat + u$
+
+\bigskip 
+
+The effect of SAT scores for males (i.e. those with $female = 0$) is $\beta_{4}$. Increasing $sat$ by 1 will increase $colgpa$ by $\beta_{4}$.
+\bigskip
+
+The effect of SAT scores for females (i.e. those with $female = 1$) is $\beta_{4}+\beta_{7}$. Increasing $sat$ by 1 will increase $colgpa$ by $\beta_{4}+\beta_{7}$.
+
+\bigskip
+
+You can show this using the conditional expectation method we did above. Another way to see it is:
+
+$\frac{\partial colGPA}{\partial sat} = \beta_{4}+\beta_{7}female$
+
+
+\pagebreak
+
+
+First method, generating an interaction:
+
+gen $fem\_sat$ = $female$*$sat$
+
+reg $colgpa$ $hsize$ $hsizesq$ $hsperc$ $sat$ $female$ $fem\_sat$ $athlete$
+
+results:
+
+\begin{center}
+	\includegraphics[height=5cm]{ps6_fig6_2.jpg}
+\end{center}
+
+
+
+\bigskip
+
+Second method, with the interaction tool:
+
+xi: reg  $colgpa$ $hsize$ $hsizesq$ $hsperc$ $i.female*sat$ $athlete$
+
+results:
+
+\begin{center}
+	\includegraphics[height=5cm]{ps6_fig7.jpg}
+\end{center}
+
+
+
+Answer to part (v): \textbf{The coefficient on the interaction term is about 0.000051 and its t-statistic
+is about 0.40. There is very little evidence that the effect of sat differs
+by gender.}
+
+\end{document}

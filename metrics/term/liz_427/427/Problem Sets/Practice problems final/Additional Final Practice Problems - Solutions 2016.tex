@@ -1,0 +1,281 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Monday, June 06, 2016 13:05:50}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+%\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+
+
+\end{flushright}
+
+{\LARGE Answer Key - Practice Problems for Final.}
+
+\begin{problem}
+Chapter 4, Problem 9
+\end{problem}
+
+(i) With df = 706 -- 4 = 702, we use the standard normal critical value (df
+= $\infty $ in Table G.2), which is 1.96 for a two-tailed test at the 5\%
+level. Now $t_{educ}$ = -11.13/5.88 =-1.89, so $t_{educ} < -1.96$, and we fail to reject $H_{0}$:%
+$\beta _{educ}$ = 0 at the 5\% level. Also, $t_{age}=$ 1.52, so age is also
+statistically insignificant at the 5\% level.
+
+(ii) We need to compute the R-squared form of the F statistic for joint
+significance. But F = [(.113 - .103)/(1 - .113)](702/2) =3.96. The 5\%
+critical value in the F$_{\left( 2,702\right) }$ distribution can be
+obtained from Table G.3b with denominator df = $\infty $ critical value =
+3.00. Therefore, educ and age are jointly significant at the 5\% level ($3.96 > 3.00$).
+
+(iii) Not really. These variables are jointly significant, but including
+them only changes the coefficient on \emph{totwrk} from --.151 to --.148.
+
+(iv) The standard t and F statistics that we used assume homoskedasticity,
+in addition to the other CLM assumptions. If there is heteroskedasticity in
+the equation, the tests are no longer valid. In this case, we would need to
+either use Weighted Least Squares of use the robust t and F statistics and
+rely on asymptotics.
+
+\begin{problem}
+Chapter 7, Problem 8
+\end{problem}
+
+(i) We want to have a constant semi-elasticity model, so we want ln(wage) regressed onto usage. The rest of the control variables could be whatever you choose, but a standard wage equation could look something like this:%
+\[
+ln(wage)=\beta _{0}+\beta _{1}usage+\beta _{2}educ+\beta _{3}exper+\beta
+_{4}exper^{2}+\beta _{5}female+u 
+\]
+
+Then $\beta _{1}$ is the approximate percentage change in wage when
+marijuana usage increases by one time per month.
+
+(ii) We would add an interaction term in female and usage:%
+\[
+ln(wage)=\beta _{0}+\beta _{1}usage+\beta _{2}educ+\beta _{3}exper+\beta
+_{4}exper^{2}+\beta _{5}female+\beta _{6}female\ast usage+u 
+\]
+
+The null hypothesis that the effect of marijuana usage does not differ by
+gender is $H_{0}:\beta _{6}=0$
+
+(iii) We take the base group to be nonuser. Then we need dummy variables for
+the other three groups: \emph{lghtuser}, \emph{moduser}, and \emph{hvyuser}.
+Assuming no interactive effect with gender, the model would be%
+\[
+ln(wage)=\beta _{0}+\beta _{1}lghtuser+\beta _{2}moduser+\beta
+_{3}hvyuser+\beta _{4}educ+\beta _{5}exper+\beta _{6}exper^{2}+\beta
+_{7}female+u 
+\]
+
+(iv) The null hypothesis is $H_{0}:\beta _{1}=0$ and $\beta _{2}=0$ and $%
+\beta _{3}=0$, for a total of q = 3 restrictions. If n is the sample size,
+the degrees of freedom in the unrestricted model (i.e. the denominator
+degrees of freedom in the F distribution) is n -- 8. So we would obtain the
+critical value from the F$\left( _{q,n-8}\right) $ distribution.
+
+(v) The error term could contain factors, such as family background
+(including parental history of drug abuse) that could directly affect wages
+and also be correlated with marijuana usage. We are interested in the
+effects of a person's drug usage on his or her wage, so we would like to
+hold other confounding factors fixed. We could try to collect data on
+relevant background information.
+
+\pagebreak
+
+\begin{problem}
+\end{problem}
+
+Using the R$^{2}$ form of the F-statistic formula:%
+\[
+F=\frac{(0.2222-0.2194)/2}{(1-0.2222)/(141-5-1)}=0.243 
+\]
+
+The critical value for a 5\% test using $F_{\left( 2,141-5-1\right) }\approx 
+F_{\left( 2,\infty \right) }$ is 3.00. Since $0.243<3.00$, we
+fail to reject the null. We cannot conclude that \emph{mothcoll} and \emph{%
+fathcoll} are jointly significant at 5\%.
+
+\begin{problem}
+\end{problem}
+
+Multiply numerator and denominator of fractions by $\frac{1}{n}$\ and take
+probability limits of both sides. 
+\begin{eqnarray*}
+\widehat{\beta }_{1} &=&\beta _{1}+\frac{\beta _{2}\frac{1}{n}%
+\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) \left( x_{i2}-%
+\overline{x}_{2}\right) }{\frac{1}{n}\sum\limits_{i=1}^{n}\left( x_{i1}-%
+\overline{x}_{1}\right) ^{2}}+\frac{\frac{1}{n}\sum\limits_{i=1}^{n}\left(
+x_{i1}-\overline{x}_{1}\right) u_{i}}{\frac{1}{n}\sum\limits_{i=1}^{n}\left(
+x_{i1}-\overline{x}_{1}\right) ^{2}} \\
+plim\widehat{\beta }_{1} &=&plim\beta _{1}+\frac{plim\beta _{2}plim\frac{1}{n%
+}\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) \left( x_{i2}-%
+\overline{x}_{2}\right) }{plim\frac{1}{n}\sum\limits_{i=1}^{n}\left( x_{i1}-%
+\overline{x}_{1}\right) ^{2}}+\frac{plim\frac{1}{n}\sum\limits_{i=1}^{n}%
+\left( x_{i1}-\overline{x}_{1}\right) u_{i}}{plim\frac{1}{n}%
+\sum\limits_{i=1}^{n}\left( x_{i1}-\overline{x}_{1}\right) ^{2}} \\
+plim\widehat{\beta }_{1} &=&\beta _{1}+\frac{\beta _{2}cov(x_{1},x_{2})}{%
+var(x_{1})}+\frac{cov(x_{1},u)}{var(x_{1})} \\
+plim\widehat{\beta }_{1} &=&\beta _{1}+\frac{\beta _{2}cov(x_{1},x_{2})}{%
+var(x_{1})}
+\end{eqnarray*}
+
+The inconsistency is $\frac{\beta _{2}cov(x_{1},x_{2})}{var(x_{1})}.$
+
+\pagebreak
+
+\begin{problem}
+\end{problem}
+
+(a)
+
+\qquad (i) MLR1-MLR4 (conditional mean zero)
+
+$\qquad \widehat{\beta }$ is unbiased and consistent
+
+\qquad (ii)\ MLR1-MLR5 (homoskedasticity)
+
+$\qquad \widehat{\beta }$ is also efficient (BLUE).
+
+\qquad (iii) MLR1-MLR6 (Normality of the errors)
+
+$\qquad \widehat{\beta }$ also has a normal distribution. Thus we also know
+that $\frac{\widehat{\beta }-\beta }{s.e.(\widehat{\beta })}\symbol{126}%
+t(0,1)$
+
+(b) Asymptotic means as the sample size, n, goes to infinity. For a large
+enough sample size, we have the following asymptotic distributions
+
+$\widehat{\beta }$ $\symbol{126}^{a}N\left( \beta ,\sqrt{var(\widehat{\beta }%
+)}\right) $
+
+t-stat = $\frac{\widehat{\beta }-\beta }{s.e.(\widehat{\beta })}\symbol{126}%
+^{a}N(0,1)$
+
+\begin{problem}
+Chapter 8, Problem 3
+\end{problem}
+
+False. The unbiasedness of WLS and OLS hinges crucially on Assumption MLR.4,
+and, as we know from Chapter 4, this assumption is often violated when an
+important variable is omitted. When MLR.4 does not hold, both WLS and OLS
+are biased. Without specific information on how the omitted variable is
+correlated with the included explanatory variables, it is not possible to
+determine which estimator has a small bias. It is possible that WLS would
+have more bias than OLS or less bias. Because we cannot know, we should not
+claim to use WLS in order to solve \textquotedblleft
+biases\textquotedblright\ associated with OLS.
+
+\begin{problem}
+Chapter 8, Problem 5
+\end{problem}
+
+(i) No. For each coefficient, the usual standard errors and the
+heteroskedasticity-robust ones are practically very similar.
+
+(ii) The effect is -0.029(4) = -0.116, so the probability of smoking falls
+by about 0.116.
+
+Is education statistically significant?\ Using the OLS standard errors, we
+have
+
+\[
+robust\,tstat=\frac{\widehat{\beta }_{educ}-0}{robust\,se(\widehat{\beta }%
+_{educ})}\frac{-0.029-0}{0.006}=-4.83 
+\]
+
+The robust t-stat is asymptotically Normally distributed (i.e., it takes on
+a Normal distribution as n goes to infinity), so we compare this to the
+critical value for the normal distribution. Since $-4.83 <
+-1.96$, we reject the null and conclude that education is statistically
+significant.
+
+(iii) As usual, we compute the turning point in the quadratic:
+
+\[
+\frac{\partial \widehat{smokes}}{\partial age}=0.02-2\ast 0.00026\ast age
+\]
+
+Set this derivative equal to zero to find the age that maximizes smoking,
+which will be the turning point at which the effect starts decreasing.
+
+\begin{eqnarray*}
+0.02-2\ast 0.00026\ast age &=&0 \\
+age &=&\frac{0.02}{2\ast .00026} \\
+&=&38.46
+\end{eqnarray*}
+
+so about 38 and one-half years.
+
+(iv) Holding other factors in the equation fixed, a person in a state with
+restaurant smoking restrictions has a .101 lower chance of smoking. This is
+similar to the effect of having four more years of education.
+
+\pagebreak
+
+\begin{problem}
+\end{problem}
+
+
+
+(i) When $totcoll=0$, being female leads to a 35.7 percent reduction in the predicted wage. (Because the dependent variable is ln(wage), we are estimating percent changes in wage). 
+
+(ii) The coefficient on the interaction term, $female*totcoll$, is the differential effect of an additional year of college for women, over and above the effect for men.
+
+(iii) When $female = 0$, increasing $totcoll$ by one increases ln(wage) by 0.049, so an additional year of college leads to a predicted 4.9 percent increase in wages for men.
+
+(iv)  When $female = 1$, increasing $totcoll$ by one increases ln(wage) by (0.049 + 0.030)=.079, so an additional year of college leads to a predicted 7.9 percent increase in wages for women.
+
+
+\end{document}

@@ -1,3 +1,20 @@
+* Notes
+** R exams
+library("exams")
+myexam <- list(
+  "1.Rnw",
+  c("2.Rnw", "3.Rnw")
+)
+exams2canvas(
+  file=myexam,   # list of exam questions
+  n=1,           # Number of different versions
+  nsamp=1,       # number of samples to be drawn from each problem set
+  dir="term/winter2020/homework" 
+  name="homework1"
+)
+  
+
+
 * Books
 [[https://www.econometrics-with-r.org/]]
 [[https://bookdown.org/ccolonescu/RPoE4/][Principles of Econometrics with R]]
@@ -50,3 +67,5 @@ Wooldridge, 5th Edition
 ** Reading
 ** Lab
 ** Homework
+
+

@@ -1,0 +1,260 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+\usepackage{amsmath}
+\usepackage{graphicx}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+\bigskip Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Additional practice problems - not to be handed in.}
+
+\begin{problem}
+Chapter 2, Problem 11
+\end{problem}
+Suppose you are interested in estimating the effect of hours spent in an SAT preparation course (\textit{hours}) on total SAT score (\textit{SAT}). The population is all college-bound high school seniors for a particular year. 
+
+(i) Suppose you are given a grant to run a controlled experiment. Explain how you would structure the experiment in order to estimate the causal effect of \textit{hours} on \textit{SAT}. 
+
+(ii) Consider the more realistic case where students choose how much time to spend in a preparation course, and you can only randomly sample \textit{SAT} and \textit{hours} from the population. Write the population model as:
+
+\[
+SAT_{i}=\beta_{0}+\beta _{1}hours_{i}+u_{i} 
+\]
+
+where we can assume $E[u|hours]=0$. List at least two factors contained in \textit{u}. Are these likely to have positive or negative correlation with \textit{hours}? 
+
+(iii) In the equation from part (ii), what should be the sign of $\beta_{1}$ if the preparation course is effective? 
+
+(iv) In the equation from part (ii), what is the interpretation of $\beta_{0}$?
+
+\begin{problem}
+\end{problem}
+
+Consider the following regression
+
+\[
+y_{i}=\beta _{0}+\beta _{1}x_{i1}+u_{i} 
+\]
+
+(a)\ What is the mathematical assumption you need to make to claim that $%
+\beta _{1}$ represents the causal effect of x on y, ceteris paribus?
+
+(b)\ What does your assumption from part (a) imply for the covariance
+between x$_{1}$ and u?\ 
+
+(c)\ How are the OLS estimates of $\beta _{0}$ and $\beta _{1}$ computed? Do
+not derive the estimates, but explain the procedure in words.
+
+(d)\ Show that the OLS estimate $\widehat{\beta }_{1}$ is an unbiased
+estimator of $\beta _{1}$.
+
+\begin{problem}
+Chapter 3, Problem 2
+\end{problem}
+
+The data in WAGE2.dta on working men was used to estimate the following equation.
+
+\[
+\widehat{educ}=10.36-0.094sibs+0.131meduc+0.210feduc 
+\]
+\[
+n=722 , R^2 = 0.214
+\]
+
+where \textit{educ} is years of schooling, \textit{sibs} is number of siblings, \textit{meduc} is mother's years of schooling, and \textit{feduc} is father's years of schooling.
+
+(i) Does \textit{sibs} have the expected effect? Explain. Holding \textit{meduc} and \textit{feduc} fixed, by how much does \textit{sibs} have to increase to reduced predicted years of schooling by one year? (A noninteger answer is acceptable here.)
+
+(ii) Discuss the interpretation of the coefficient on \textit{meduc}.
+
+(iii)  Suppose that Man A has no siblings, and his mother and father each have 12 years of education. Man B has no siblings, and his mother and father each have 16 years of education. What is the predicted difference in years of education between B and A?
+
+\pagebreak
+
+\begin{problem}
+Chapter 3, Problem 8
+\end{problem}
+
+Suppose that average worker productivity at manufacturing firms (\textit{avgprod}) depends on two factors, average hours of training (\textit{avgtrain}) and average worker ability (\textit{avbabil}). 
+\[
+avgprod=\beta _{0}+\beta _{1}avgtrain +\beta _{2}avgabil +u 
+\]
+
+Assume that this equation satisfies the Gauss-Markov assumptions. If grants have been given to firms whose workers have less than average ability, so that \textit{avgtrain} and \textit{avgabil} are negatively correlated, what is the likely bias in $\tilde{\beta_{1}}$ obtained from the simple regression of \textit{avgprod} on \textit{avgtrain}?
+
+\begin{problem}
+\end{problem}
+
+What are the consequences to the OLS estimators of violating the following
+assumptions.
+
+(i) No perfect multicollinearity among the independent variables.
+
+(ii)\ Zero conditional mean:\ E[u$|x_{1}$, x$_{2}$, ..., x$_{k}$]=0.
+
+(iii) Homoskedasticity:\ Var[u$|x_{1}$, x$_{2}$, ..., x$%
+_{k} $]=$\sigma _{u}^{2}$
+
+(iv)\ The error term, u, has a normal distribution.
+
+\pagebreak
+
+\begin{problem}
+\bigskip 
+\end{problem}
+
+Consider the following simple regression of the log of annual wages onto an
+individual's education.
+
+\begin{center}
+	\includegraphics[height=5cm]{practice_fig3.jpg}
+\end{center}
+
+
+(a) What is the interpretation of the coefficient on education?\ Is it
+statistically significant at a test size of 5\% (assuming a two-sided
+alternative hypothesis)? Is it economically important?
+
+One omitted variable could be ability. Consider repeating the regression
+with a measure of IQ included
+
+\begin{center}
+	\includegraphics[height=5cm]{practice_fig4.jpg}
+\end{center}
+
+(b) The coefficient on education went down. What does this suggest about the
+correlation between education and IQ? What must you assume about the
+relationship between wages and IQ in order to answer this question? To help
+explain your answer, write down the formula for the omitted variable bias
+from leaving out IQ.
+
+\begin{problem}
+\end{problem}
+
+Consider the following regression of the log of annual wages onto an
+individual's education, age, father's education, and mother's education.
+
+\begin{center}
+	\includegraphics[height=5cm]{practice_fig1.jpg}
+\end{center}
+(a) Is the coefficient on education still statistically significant at a
+test size of 5\% (assuming a two-sided alternative hypothesis)? What about
+at a test size of 1\%?
+
+\pagebreak 
+
+(b) Now consider repeating the regression with a measure of IQ included
+
+\begin{center}
+	\includegraphics[height=5cm]{practice_fig2.jpg}
+\end{center}
+
+The standard error for the coefficient on father's education increased.
+Write down the formula for this standard error. How does including IQ affect
+the numerator? How does including IQ affect the denominator? Which effect
+must be dominating in this example?\ 
+
+\begin{problem}
+Assume the errors have a Normal distribution.
+\end{problem}
+
+(a)\ Fill in the missing numbers in the following regression table, which
+shows the regression of the percentage of students at a school who pass the
+MEAP\ math exam onto expenditure per student and the number of students who
+receive free or reduced price school lunches.
+
+\begin{center}
+	\includegraphics[height=5cm]{practice_fig5.jpg}
+\end{center}
+
+(b)\ Test the following hypothesis, using both the rejection-region and
+p-value methods
+
+H$_{0}$: $\beta _{expend}=0$
+
+H$_{1}$:$\beta _{expend}\neq 0$
+
+$\alpha =5\%$
+
+(c)\ Test the following hypothesis, using both the rejection-region and
+p-value methods
+
+H$_{0}$: $\beta _{expend}=0$
+
+H$_{1}$:$\beta _{expend}\neq 0$
+
+$\alpha =1\%$
+
+(d)\ Construct a 99\% confidence interval for $\beta _{expend}$.
+
+\begin{problem}
+Assume the errors have a Normal distribution.
+\end{problem}
+
+(a) Fill in the missing numbers in the following regression table, which
+shows the regression of an area's crime rate onto the estimated probability
+of arrest, the average sentence length in days, and the area's population
+density.
+
+\begin{center}
+	\includegraphics[height=5cm]{practice_fig6.jpg}
+\end{center}
+
+\pagebreak
+
+(b)\ Test the following hypothesis, using the rejection-region method.
+
+H$_{0}$: $\beta _{avgsen}=0$
+
+H$_{1}$:$\beta _{avgsen}<0$
+
+$\alpha =5\%$
+
+(c)\ Test the following hypothesis using the rejection-region method
+
+H$_{0}$: $\beta _{density}=0$
+
+H$_{1}$:$\beta _{density}>0$
+
+$\alpha =5\%$
+
+(d) Construct a 99\% Confidence Interval for $\beta _{density}$
+
+\end{document}

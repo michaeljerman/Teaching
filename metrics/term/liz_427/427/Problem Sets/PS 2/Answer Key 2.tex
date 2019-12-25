@@ -1,0 +1,329 @@
+%2multibyte Version: 5.50.0.2960 CodePage: 65001
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+\usepackage{amsmath}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{Codepage=65001}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Tuesday, January 24, 2017 14:47:45}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+Econ 427, Econometrics II
+\end{flushright}
+
+{\LARGE Problem Set 2 - Solutions}
+
+
+\begin{problem}
+Chapter 2, Problem 4
+\end{problem}
+
+(i) When $cigs = 0$, predicted birth weight is 119.77 ounces. When $cigs = 20$, $%
+\widehat{bwght}$ = 109.49. This is about an 8.6\% drop.
+
+(ii) Not necessarily. There are many other factors that can affect birth
+weight, particularly overall health of the mother and quality of prenatal
+care. These could be correlated with cigarette smoking during birth. Also,
+something such as caffeine consumption can affect birth weight, and might
+also be correlated with cigarette smoking.
+
+(iii) If we want a predicted $bwght$ of 125, then
+
+$cigs = (125 - 119.77)/( -0.524) \approx 10.18$,
+
+or about --10 cigarettes! This is nonsense, of course, and it shows what
+happens when we are trying to predict something as complicated as birth
+weight with only a single explanatory variable. The largest predicted birth
+weight is necessarily 119.77. Yet almost 700 of the births in the sample had
+a birth weight higher than 119.77.
+
+(iv) 1,176 out of 1,388 women did not smoke while pregnant, or about 84.7\%.
+Because we are using only $cigs$ to explain birth weight, we have only one
+predicted birth weight at $cigs = 0$. The predicted birth weight is
+necessarily roughly in the middle of the observed birth weights at $cigs = 0$,
+and so we will under predict high birth weights.
+
+\begin{problem}
+Chapter 2, Problem 6
+\end{problem}
+
+(i) Increasing distance from the incinerator by 1\% increases housing prices
+by 0.312\%. . If living closer to an incinerator depresses housing prices,
+then being farther away increases housing prices.
+
+(ii) If the city chose to locate the incinerator in an area away from more
+expensive neighborhoods, then log(dist) is positively correlated with
+housing quality. This would bias the OLS estimates.
+
+(iii)\ Size of the house, number of bathrooms, size of the lot, age of the
+home, and quality of the neighborhood (including school quality), are just a
+handful of factors. As mentioned in part (ii), these could certainly be
+correlated with dist [and log(dist)].
+
+\begin{problem}
+Chapter 3, Problem 1
+\end{problem}
+
+(i) $hsperc$ is defined so that the smaller it is, the lower the student's
+standing in high school. Everything else equal, the worse the student's
+standing in high school, the lower is his/her expected college GPA.
+
+(ii) Just plug these values into the equation:
+
+\[
+\widehat{colgpa}=1.392-.0135(20)+.00148(1050)=2.676. 
+\]
+
+(iii) The difference between A and B is simply 140 times the coefficient on
+sat, because hsperc is the same for both students. So A is predicted to have
+a score 0.00148(140) $\approx $ 0.207 higher.
+
+(iv) With hsperc fixed, $\Delta \widehat{colGPA} = 0.00148 \Delta sat$. Now, we want to find $\Delta sat$ such that $\Delta colgpa = 0.5$, so
+0.5 = 0.00148($\Delta sat$) or $\Delta sat$ = 0.5/(0.00148) $\approx $ 338.
+Perhaps not surprisingly, a large ceteris paribus difference in SAT score --
+almost two and one-half standard deviations -- is needed to obtain a
+predicted difference in college GPA or a half a point.
+
+\begin{problem}
+Chapter 3, Problem 3
+\end{problem}
+
+(i) If adults trade off sleep for work, more work implies less sleep (other
+things equal), so $\beta _{1} < 0$.
+
+(ii) The signs of $\beta _{2}$ and $\beta _{3}$ are not obvious, at least to
+me. One could argue that more educated people like to get more out of life,
+and so, other things equal, they sleep less ($\beta _{2} < 0$).
+The relationship between sleeping and age is more complicated than this
+model suggests, and economists are not in the best position to judge such
+things.
+
+(iii) Since $totwrk$ is in minutes, we must convert five hours into minutes: $%
+\Delta totwrk$ = 5(60) = 300. Then sleep is predicted to fall by 0.148(300)
+= 44.4 minutes. For a week, 45 minutes less sleep is not an overwhelming
+change.
+
+(iv) More education implies less predicted time sleeping, but the effect is
+quite small. If we assume the difference between college and high school is
+four years, the college graduate sleeps about 45 minutes less per week,
+other things equal.
+
+(v) Not surprisingly, the three explanatory variables explain only about
+11.3\% of the variation in sleep. One important factor in the error term is
+general health. Another is marital status, and whether the person has
+children. Health (however we measure that), marital status, and number and
+ages of children would generally be correlated with totwrk. (For example,
+less healthy people would tend to work less.)
+
+\begin{problem}
+Chapter 3, Problem 4
+\end{problem}
+
+(i) A larger rank for a law school means that the school has less prestige;
+this lowers starting salaries. For example, a rank of 100 means there are 99
+schools thought to be better.
+
+(ii) $\beta _{1} > 0$, $\beta _{2}  > 0$. Both LSAT
+and GPA are measures of the quality of the entering class. No matter where
+better students attend law school, we expect them to earn more, on average. $ \beta _{3}$, $\beta _{4}$ $>$ 0. The number of volumes in the law
+library and the tuition cost are both measures of the school quality. (Cost
+is less obvious than library volumes, but should reflect quality of the
+faculty, physical plant, and so on.)
+
+(iii) This is just the coefficient on GPA, multiplied by 100: 24.8\%.
+
+(iv) This is an elasticity: a one percent increase in library volumes
+implies a 0.095\% increase in predicted median starting salary, other things
+equal.
+
+(v) It is definitely better to attend a law school with a lower rank. If law
+school A has a ranking 20 less than law school B, the predicted difference
+in starting salary is 100(.0033)(20) = 6.6\% higher for law school A.
+
+\begin{problem}
+Chapter 2, Computer Exercise 1
+\end{problem}
+
+(i) The average $prate$ is about 87.36 and the average $mrate$ is about 0.732.
+
+(ii) The estimated equation is
+
+\begin{eqnarray*}
+\widehat{prate} &=&83.05+5.86mrate \\
+n &=&1,534,\;R^{2}=0.075.
+\end{eqnarray*}
+
+(iii) The intercept implies that, even if $mrate = 0$, the predicted
+participation rate is 83.05 percent. The coefficient on $mrate$ implies that a
+one-dollar increase in the match rate -- a fairly large increase -- is
+estimated to increase $prate$ by 5.86 percentage points. This assumes, of
+course, that this change $prate$ is possible (if, say, $prate$ is already at 98,
+this interpretation makes no sense).
+
+(iv) If we plug $mrate = 3.5$ into the equation we get $\widehat{prate}$=
+83.05 + 5.86(3.5) = 103.59. This is impossible, as we can have at most a 100
+percent participation rate. This illustrates that, especially when dependent
+variables are bounded, a simple regression model can give strange
+predictions for extreme values of the independent variable. (In the sample
+of 1,534 firms, only 34 have $mrate$ $\geq $ 3.5.)
+
+(v) $mrate$ explains about 7.5\% of the variation in $prate$. This is not much,
+and suggests that many other factors influence 401(k) plan participation
+rates.
+
+\qquad \qquad \qquad \qquad \qquad
+
+\begin{problem}
+Chapter 2, Computer Exercise 4
+\end{problem}
+
+(i) Average salary is about \$957.95 and average IQ is about 101.28. The
+sample standard deviation of IQ is about 15.05, which is pretty close to the
+population value of 15.
+
+(ii) This calls for a level-level model:
+
+
+\begin{eqnarray*}
+	\widehat{wage} &=&116.99+8.30IQ \\
+	n &=&935,\;R^{2}=0.096
+\end{eqnarray*}
+
+An increase in IQ of 15 increases predicted monthly salary by 8.30(15) =
+\$124.50 (in 1980 dollars). IQ score does not even explain 10\% of the
+variation in wage.
+
+(iii) This calls for a log-level model:
+
+\begin{eqnarray*}
+\widehat{\ln \left( wage\right) } &=& 5.89+0.0088IQ \\
+n &=& 935,\;R^{2}=0.099.
+\end{eqnarray*}
+
+If $\Delta $IQ = 15 then $\Delta \widehat{log(wage)}$ = 0.0088(15) = 0.132,
+which is the (approximate) proportionate change in predicted wage. The
+percentage increase is therefore approximately 13.2.
+
+\begin{problem}
+Chapter 3, Computer Exercise 1
+\end{problem}
+
+(i) Probably $\beta _{2} > 0 $, as more income typically means
+better nutrition for the mother and better prenatal care.
+
+(ii) On the one hand, an increase in income generally increases the
+consumption of a good, and cigs and faminc could be positively correlated.
+On the other, family incomes are also higher for families with more
+education, and more education and cigarette smoking tend to be negatively
+correlated. The sample correlation between cigs and faminc is about -0.173,
+indicating a negative correlation.
+
+(iii) The regressions without and with faminc are
+
+\begin{eqnarray*}
+\widehat{bwght} &=&119.77-0.514cigs \\
+n &=&1,388,\;R^{2}=0.023
+\end{eqnarray*}
+
+and
+
+\begin{eqnarray*}
+\widehat{bwght} &=&116.97-0.463cigs+0.093faminc \\
+n &=&1,388,\;R^{2}=0.030
+\end{eqnarray*}
+
+The effect of cigarette smoking is slightly smaller when \textit{faminc} is added to
+the regression, but the difference is not great. This is due to the fact
+that \textit{cigs} and \textit{faminc} are not very correlated, and the coefficient on \textit{faminc}
+is practically small. (The variable \textit{faminc} is measured in thousands, so
+\$10,000 more in 1988 income increases predicted birth weight by only 0.93
+ounces.)
+
+\pagebreak
+
+\begin{problem}
+Chapter 3, Computer Exercise 2
+\end{problem}
+
+\bigskip (i) The estimated equation is%
+\begin{eqnarray*}
+\widehat{price} &=&-19.23+0.128sqrft+15.20bdrms \\
+n &=&88,\;R^{2}=0.632
+\end{eqnarray*}
+
+(ii) Holding square footage constant, $\Delta \widehat{price}$ = 15.20*$%
+\Delta $bdrms and so $\widehat{price}$ increases by 15.20, which means
+\$15,200.
+
+(iii) Now $\Delta \widehat{price}$ = 0.128*$\Delta $sqrft + 15.20*$\Delta $%
+bdrms = 0.128(140) + 15.20(1) = 33.12, or \$33,120. Because the size of the
+house is increasing, this is a much larger effect than in (ii).
+
+(iv) About 63.2\%.
+
+(v) The predicted price is --19.32 + .128(2,438) + 15.20(4) = 353.544, or
+\$353,544.
+
+(vi) From part (v), the estimated value of the home based only on square
+footage and number of bedrooms is \$353,544. The actual selling price was
+\$300,000, which suggests the buyer underpaid by some margin. But, of
+course, there are many other features of a house (some that we cannot even
+measure) that affect price, and we have not controlled for these.
+
+\bigskip
+
+\begin{problem}
+\bigskip 
+\end{problem}
+
+Your own answer. 
+
+\end{document}

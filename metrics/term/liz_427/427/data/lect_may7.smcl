@@ -1,0 +1,138 @@
+{smcl}
+{com}{sf}{ul off}{txt}{.-}
+      name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\lect_may7.smcl
+  {txt}log type:  {res}smcl
+ {txt}opened on:  {res} 7 May 2014, 13:20:11
+{txt}
+{com}. cd  "C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data"
+{res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data
+{txt}
+{com}. 
+. 
+. /*** Example testing linear combination of two parameters ****************/
+. 
+. use twoyear
+{txt}
+{com}. 
+. reg lwage jc univ exper
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}    6763
+{txt}{hline 13}{char +}{hline 30}           F(  3,  6759) ={res}  644.53
+    {txt}   Model {char |} {res} 357.752575     3  119.250858           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 1250.54352  6759  .185019014           {txt}R-squared     = {res} 0.2224
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2221
+    {txt}   Total {char |} {res} 1608.29609  6762  .237843255           {txt}Root MSE      = {res} .43014
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 10}jc {c |}{col 14}{res}{space 2} .0666967{col 26}{space 2} .0068288{col 37}{space 1}    9.77{col 46}{space 3}0.000{col 54}{space 4} .0533101{col 67}{space 3} .0800833
+{txt}{space 8}univ {c |}{col 14}{res}{space 2} .0768762{col 26}{space 2} .0023087{col 37}{space 1}   33.30{col 46}{space 3}0.000{col 54}{space 4} .0723504{col 67}{space 3} .0814021
+{txt}{space 7}exper {c |}{col 14}{res}{space 2} .0049442{col 26}{space 2} .0001575{col 37}{space 1}   31.40{col 46}{space 3}0.000{col 54}{space 4} .0046355{col 67}{space 3} .0052529
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 1.472326{col 26}{space 2} .0210602{col 37}{space 1}   69.91{col 46}{space 3}0.000{col 54}{space 4} 1.431041{col 67}{space 3}  1.51361
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. * We want to test the null that beta_jc = beta_univ, or equivalently
+. * H0: beta_jc - beta_univ = 0
+. * H1: beta_jc - beta_univ /= 0
+. * we can compute the point estimate as 0.0667-0.0769= -0.0102, but we do not know the 
+. * standard error, se(beta_jc - beta_univ), so we can't get the t-stat.  
+. * Instead we use the "lincom" command:
+. 
+. lincom jc-univ
+
+{p 0 7}{space 1}{text:( 1)}{space 1} {res}jc - univ = 0{p_end}
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}(1) {c |}{col 14}{res}{space 2}-.0101795{col 26}{space 2} .0069359{col 37}{space 1}   -1.47{col 46}{space 3}0.142{col 54}{space 4}-.0237761{col 67}{space 3}  .003417
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+
+{com}. 
+. * t-stat = -1.47, p-value = 0.142, fail to reject the null.
+. 
+. * We could also re-arrage the equation as we did in lecture by generating 
+. * a new variable, total college: tot_coll = jc + univ. 
+. * Then regress lwage onto jc, tot_coll and exper.
+. 
+. gen tot_coll = jc + univ
+{txt}
+{com}. 
+. reg lwage jc tot_coll exper
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}    6763
+{txt}{hline 13}{char +}{hline 30}           F(  3,  6759) ={res}  644.53
+    {txt}   Model {char |} {res} 357.752575     3  119.250858           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 1250.54352  6759  .185019014           {txt}R-squared     = {res} 0.2224
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.2221
+    {txt}   Total {char |} {res} 1608.29609  6762  .237843255           {txt}Root MSE      = {res} .43014
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}       lwage{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 10}jc {c |}{col 14}{res}{space 2}-.0101795{col 26}{space 2} .0069359{col 37}{space 1}   -1.47{col 46}{space 3}0.142{col 54}{space 4}-.0237761{col 67}{space 3}  .003417
+{txt}{space 4}tot_coll {c |}{col 14}{res}{space 2} .0768762{col 26}{space 2} .0023087{col 37}{space 1}   33.30{col 46}{space 3}0.000{col 54}{space 4} .0723504{col 67}{space 3} .0814021
+{txt}{space 7}exper {c |}{col 14}{res}{space 2} .0049442{col 26}{space 2} .0001575{col 37}{space 1}   31.40{col 46}{space 3}0.000{col 54}{space 4} .0046355{col 67}{space 3} .0052529
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2} 1.472326{col 26}{space 2} .0210602{col 37}{space 1}   69.91{col 46}{space 3}0.000{col 54}{space 4} 1.431041{col 67}{space 3}  1.51361
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. * The coefficeint on jc is now equal to (beta_jc - beta_univ) and we can test our null
+. * hypothesis directly. Notice that we get exactly the same point estimate, t-stat and
+. * p-value as the test using "lincom" above.
+. 
+. 
+. /*** Example of F-test ****************/
+. 
+. clear
+{txt}
+{com}. * CA public elementary schools
+. use caschool
+{txt}
+{com}. replace expn_stu = expn_stu/1000      // normalizing for easier interpretation
+{txt}(420 real changes made)
+
+{com}. reg testscr str expn_stu el_pct
+
+      {txt}Source {c |}       SS       df       MS              Number of obs ={res}     420
+{txt}{hline 13}{char +}{hline 30}           F(  3,   416) ={res}  107.45
+    {txt}   Model {char |} {res} 66409.8835     3  22136.6278           {txt}Prob > F      = {res} 0.0000
+    {txt}Residual {char |} {res} 85699.7102   416  206.008919           {txt}R-squared     = {res} 0.4366
+{txt}{hline 13}{char +}{hline 30}           Adj R-squared = {res} 0.4325
+    {txt}   Total {char |} {res} 152109.594   419  363.030056           {txt}Root MSE      = {res} 14.353
+
+{txt}{hline 13}{c TT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{col 1}     testscr{col 14}{c |}      Coef.{col 26}   Std. Err.{col 38}      t{col 46}   P>|t|{col 54}     [95% Con{col 67}f. Interval]
+{hline 13}{c +}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{space 9}str {c |}{col 14}{res}{space 2}-.2863993{col 26}{space 2} .4805232{col 37}{space 1}   -0.60{col 46}{space 3}0.551{col 54}{space 4}-1.230956{col 67}{space 3} .6581569
+{txt}{space 4}expn_stu {c |}{col 14}{res}{space 2} 3.867901{col 26}{space 2} 1.412122{col 37}{space 1}    2.74{col 46}{space 3}0.006{col 54}{space 4} 1.092117{col 67}{space 3} 6.643686
+{txt}{space 6}el_pct {c |}{col 14}{res}{space 2}-.6560227{col 26}{space 2} .0391059{col 37}{space 1}  -16.78{col 46}{space 3}0.000{col 54}{space 4}-.7328924{col 67}{space 3}-.5791529
+{txt}{space 7}_cons {c |}{col 14}{res}{space 2}  649.578{col 26}{space 2} 15.20572{col 37}{space 1}   42.72{col 46}{space 3}0.000{col 54}{space 4} 619.6883{col 67}{space 3} 679.4676
+{txt}{hline 13}{c BT}{hline 11}{hline 11}{hline 9}{hline 8}{hline 13}{hline 12}
+{res}{txt}
+{com}. 
+. * Test the hypothesis that b_str =0 AND b_expn = 0 at alpha = 5%. 
+. 
+. test str expn_stu
+
+{p 0 7}{space 1}{text:( 1)}{space 1} {res}str = 0{p_end}
+{p 0 7}{space 1}{text:( 2)}{space 1} expn_stu = 0{p_end}
+
+{txt}       F(  2,   416) ={res}    8.01
+{txt}{col 13}Prob > F ={res}    0.0004
+{txt}
+{com}. 
+. * p-value is less than 5%, so reject the null that b_str and b_expn are both equal 
+. * to zero. Conclude that one or the other or both are nonzero.
+. 
+. log close
+      {txt}name:  {res}<unnamed>
+       {txt}log:  {res}C:\Users\liz.schroeder\Documents\Teaching\Econometrics II\data\lect_may7.smcl
+  {txt}log type:  {res}smcl
+ {txt}closed on:  {res} 7 May 2014, 13:20:11
+{txt}{.-}
+{smcl}
+{txt}{sf}{ul off}

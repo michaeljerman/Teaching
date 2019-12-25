@@ -1,0 +1,248 @@
+
+\documentclass[11pt]{article}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\usepackage{geometry}
+\usepackage[doublespacing]{setspace}
+\usepackage{fancyhdr}
+
+%TCIDATA{OutputFilter=LATEX.DLL}
+%TCIDATA{Version=5.50.0.2960}
+%TCIDATA{<META NAME="SaveForMode" CONTENT="1">}
+%TCIDATA{BibliographyScheme=Manual}
+%TCIDATA{Created=Tuesday, October 13, 2009 12:00:04}
+%TCIDATA{LastRevised=Wednesday, April 30, 2014 10:48:00}
+%TCIDATA{<META NAME="GraphicsSave" CONTENT="32">}
+%TCIDATA{<META NAME="DocumentShell" CONTENT="Standard LaTeX\Blank - Standard LaTeX Article">}
+%TCIDATA{Language=American English}
+%TCIDATA{CSTFile=40 LaTeX article.cst}
+%TCIDATA{PageSetup=72,72,72,72,0}
+%TCIDATA{Counters=arabic,2}
+%TCIDATA{AllPages=
+%H=36
+%F=36
+%}
+
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{acknowledgement}[theorem]{Acknowledgement}
+\newtheorem{algorithm}[theorem]{Algorithm}
+\newtheorem{axiom}[theorem]{Axiom}
+\newtheorem{case}[theorem]{Case}
+\newtheorem{claim}[theorem]{Claim}
+\newtheorem{conclusion}[theorem]{Conclusion}
+\newtheorem{condition}[theorem]{Condition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{notation}[theorem]{Notation}
+\newtheorem{problem}[theorem]{Problem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{solution}[theorem]{Solution}
+\newtheorem{summary}[theorem]{Summary}
+\newenvironment{proof}[1][Proof]{\noindent\textbf{#1.} }{\ \rule{0.5em}{0.5em}}
+\input{tcilatex}
+\lhead{Left Heading}
+\chead{Center Heading}
+\rhead{Right Heading}
+
+\begin{document}
+
+
+\begin{flushright}
+\bigskip Econ 427, Econometrics II
+
+Schroeder
+\end{flushright}
+
+{\LARGE Additional practice problems - not to be handed in.}
+
+\begin{problem}
+Chapter 2, Problem 11
+\end{problem}
+
+\begin{problem}
+\end{problem}
+
+Consider the following regression
+
+\[
+y_{i}=\beta _{0}+\beta _{1}x_{i1}+u_{i} 
+\]
+
+(a)\ What is the mathematical assumption you need to make to claim that $%
+\beta _{1}$ represents the causal effect of x on y, ceteris paribus?
+
+(b)\ What does your assumption from part (a) imply for the covariance
+between x$_{1}$ and u?\ 
+
+(c)\ How are the OLS estimates of $\beta _{0}$ and $\beta _{1}$ computed? Do
+not derive the estimates, but explain the procedure in words.
+
+(d)\ Show that the OLS estimate $\widehat{\beta }_{1}$ is an unbiased
+estimator of $\beta _{1}$.
+
+\begin{problem}
+Chapter 3, Problem 2
+\end{problem}
+
+\begin{problem}
+Chapter 3, Problem 8
+\end{problem}
+
+\begin{problem}
+\end{problem}
+
+What are the consequences to the OLS estimators of violating the following
+assumptions.
+
+(i) No perfect multicollinearity among the independent variables.
+
+(ii)\ Zero conditional mean:\ E[u\TEXTsymbol{\vert}x$_{1}$, x$_{2}$, ..., x$%
+_{k}$]=0.
+
+(iii) Homoskedasticity:\ Var[u\TEXTsymbol{\vert}x$_{1}$, x$_{2}$, ..., x$%
+_{k} $]=$\sigma _{u}^{2}$
+
+(iv)\ The error term, u, has a normal distribution.
+
+\begin{problem}
+\bigskip 
+\end{problem}
+
+Consider the following simple regression of the log of annual wages onto an
+individual's education.
+
+\FRAME{dtbpF}{9.813in}{1.8732in}{0pt}{}{}{practice_fig3.jpg}{\special%
+{language "Scientific Word";type "GRAPHIC";maintain-aspect-ratio
+TRUE;display "USEDEF";valid_file "F";width 9.813in;height 1.8732in;depth
+0pt;original-width 10.427in;original-height 1.9692in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";filename
+'practice_fig3.jpg';file-properties "XNPEU";}}
+
+(a) What is the interpretation of the coefficient on education?\ Is it
+statistically significant at a test size of 5\% (assuming a two-sided
+alternative hypothesis)? Is it economically important?
+
+One omitted variable could be ability. Consider repeating the regression
+with a measure of IQ included
+
+\FRAME{dtbpF}{9.8026in}{1.8715in}{0pt}{}{}{practice_fig4.jpg}{\special%
+{language "Scientific Word";type "GRAPHIC";maintain-aspect-ratio
+TRUE;display "USEDEF";valid_file "F";width 9.8026in;height 1.8715in;depth
+0pt;original-width 10.427in;original-height 1.9692in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";filename
+'practice_fig4.jpg';file-properties "XNPEU";}}
+
+(b) The coefficient on education went down. What does this suggest about the
+correlation between education and IQ? What must you assume about the
+relationship between wages and IQ in order to answer this question? To help
+explain your answer, write down the formula for the omitted variable bias
+from leaving out IQ.
+
+\begin{problem}
+\end{problem}
+
+Consider the following regression of the log of annual wages onto an
+individual's education, age, father's education, and mother's education.
+
+\FRAME{dtbpF}{10.0111in}{2.1508in}{0pt}{}{}{practice_fig1.jpg}{\special%
+{language "Scientific Word";type "GRAPHIC";maintain-aspect-ratio
+TRUE;display "USEDEF";valid_file "F";width 10.0111in;height 2.1508in;depth
+0pt;original-width 10.427in;original-height 2.2191in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";filename
+'practice_fig1.jpg';file-properties "XNPEU";}}
+
+(a) Is the coefficient on education still statistically significant at a
+test size of 5\% (assuming a two-sided alternative hypothesis)? What about
+at a test size of 1\%?
+
+Now consider repeating the regression with a measure of IQ included
+
+\FRAME{dtbpF}{9.647in}{2.188in}{0pt}{}{}{practice_fig2.jpg}{\special%
+{language "Scientific Word";type "GRAPHIC";maintain-aspect-ratio
+TRUE;display "USEDEF";valid_file "F";width 9.647in;height 2.188in;depth
+0pt;original-width 10.427in;original-height 2.3436in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";filename
+'practice_fig2.jpg';file-properties "XNPEU";}}\bigskip
+
+(b) The standard error for the coefficient on father's education increased.
+Write down the formula for this standard error. How does including IQ affect
+the numerator? How does including IQ affect the denominator? Which effect
+must be dominating in this example?\ 
+
+\begin{problem}
+Assume the errors have a Normal distribution.
+\end{problem}
+
+(a)\ Fill in the missing numbers in the following regression table, which
+shows the regression of the percentage of students at a school who pass the
+MEAP\ math exam onto expenditure per student and the number of students who
+receive free or reduced price school lunches.
+
+\FRAME{dtbpF}{10.0215in}{1.913in}{0pt}{}{}{practice_fig5.jpg}{\special%
+{language "Scientific Word";type "GRAPHIC";maintain-aspect-ratio
+TRUE;display "USEDEF";valid_file "F";width 10.0215in;height 1.913in;depth
+0pt;original-width 10.427in;original-height 1.9692in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";filename
+'practice_fig5.jpg';file-properties "XNPEU";}}.
+
+(b)\ Test the following hypothesis, using both the rejection-region and
+p-value methods
+
+H$_{0}$: $\beta _{expend}=0$
+
+H$_{1}$:$\beta _{expend}\neq 0$
+
+$\alpha =5\%$
+
+(c)\ Test the following hypothesis, using both the rejection-region and
+p-value methods
+
+H$_{0}$: $\beta _{expend}=0$
+
+H$_{1}$:$\beta _{expend}\neq 0$
+
+$\alpha =1\%$
+
+(d)\ Construct a 99\% confidence interval for $\beta _{expend}$.
+
+\begin{problem}
+Assume the errors have a Normal distribution.
+\end{problem}
+
+(a) Fill in the missing numbers in the following regression table, which
+shows the regression of an area's crime rate onto the estimated probability
+of arrest, the average sentence length in days, and the area's population
+density.
+
+\FRAME{dtbpF}{6.2535in}{2.2096in}{0pt}{}{}{Figure}{\special{language
+"Scientific Word";type "GRAPHIC";maintain-aspect-ratio TRUE;display
+"USEDEF";valid_file "T";width 6.2535in;height 2.2096in;depth
+0pt;original-width 5.0938in;original-height 1.7815in;cropleft "0";croptop
+"1";cropright "1";cropbottom "0";tempfilename
+'N4TC8I01.wmf';tempfile-properties "XPR";}}
+
+(b)\ Test the following hypothesis, using the rejection-region method.
+
+H$_{0}$: $\beta _{avgsen}=0$
+
+H$_{1}$:$\beta _{avgsen}<0$
+
+$\alpha =5\%$
+
+(c)\ Test the following hypothesis using the rejection-region method
+
+H$_{0}$: $\beta _{density}=0$
+
+H$_{1}$:$\beta _{density}>0$
+
+$\alpha =5\%$
+
+(d) Construct a 99\% Confidence Interval for $\beta _{density}$
+
+\end{document}
