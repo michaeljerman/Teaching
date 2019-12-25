@@ -48,6 +48,7 @@ Wooldridge, 5th Edition
 ** Homework
 * Week 6 (Functional Form)
 ** Reading
+datasauRus
 ** Lab
 ** Homework
 * Week 7 (Categorical Variables)
