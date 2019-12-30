@@ -25,4 +25,10 @@ Now that we have installed R, we need some way to interact with the program (we 
 
 After installing RStudio, open it by clicking on the icon on your desktop or from your program menu.
 
-## Installing Additional Packages
+## Opening the Lab Sessions in RStudio
+
+Each week's lab session will be distributed as an `*.RPres` file on Canvas. Once opened in RStudio, these files will allow you to view each week's lab as a slideshow presentation from within RStudio itself.
+
+To begin, download the `week1_lab.RPres` file from Canvas to your computer. Then open RStudio and click the "open" button in the top left. This is the button that looks like a folder (or you click on "File", then "Open File" from the menu). Navigate to the folder where you downloaded `week1_lab.RPres` and open the file. 
+
+You will now see the file open in the top-left frame of the RStudio program. The contents of the file itself are not important to us, so instead of attempting to read it directly, click on the "Preview" button above the frame where the file opened. When you click the preview button, RStudio will translate the `RPres` file into a slideshow that opens in the top-right frame of RStudio. Click on the arrow buttons in the slideshow to navigate between slides. 
