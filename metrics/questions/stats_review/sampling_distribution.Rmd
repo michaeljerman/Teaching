@@ -1,0 +1,16 @@
+Question
+========
+Suppose $\bar{x}$ is the mean of a sample drawn from a random variable $X$, and let $(a, ~b)$ be a 95% confidence interval for $\bar{x}$. What is the probability that $a \leq \mu_X \leq b$, where $\mu_X = E(X)$?
+
+Answerlist
+----------
+* Exactly 95%
+* Approximately 95%
+* Exactly 5%
+* Approximately 5%
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

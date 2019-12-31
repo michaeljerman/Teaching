@@ -1,0 +1,23 @@
+Question
+========
+Execute the following two lines of code in R:
+
+```{r, eval=F}
+set.seed(1)
+x <- rnorm(1000)
+```
+
+What is the mean of `x` (Round your answer to two decimal places).
+
+Answerlist
+----------
+* $-0.01$
+* $0.01$
+* $-0.13$ 
+* $0.13$
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

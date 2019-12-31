@@ -1,0 +1,20 @@
+```{r data generation, echo=F, results="hide"}
+mu <- round(runif(1, min=-10, max=10), 1)
+sd <- sample(c(1.5, 2, 2.5), 1)
+xbar <- mu - 3
+sol <- 2*(pnorm(xbar, mean=mu, sd=sd))
+```
+
+Question
+========
+Suppose $X$ is a random variable with standard deviation `r sd`. You take a sample of size $n=10000$ from the population and calculate a sample mean of $\bar{x} =  `r xbar`$. Calculate the p-value associated with the two-sided hypothesis test:
+
+$$H_0: \mu_X = `r mu`$$
+$$H_1: \mu_X \neq `r mu$$
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.01

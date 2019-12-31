@@ -224,3 +224,66 @@ y <- subset(x, x>0)
 # Calculate the mean
 mean(y)
 ```
+
+
+Random Variables
+===
+- R is able to generate (pseudo) random variables from a variety of distributions
+
+```r
+# Draw 500 observations from a random distribution with mean 4 and standard deviation 2
+x <- rnorm(500, mean=4, sd=2)
+
+# Calculate the mean and standard devation of the sample:
+mean(x)
+sd(x)
+sqrt(var(x))
+
+# Plot the observations in a histogram
+hist(x)
+```
+
+
+Sampling Distributions
+===
+- Recall that the sample mean of a random variable $X$ is:
+$$\bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i$$
+- Since each sample $x_i$ is itself a random variable, the sample mean $\bar{x}$ is a random variable. The variance of $\bar{x}$ is:
+$$var(\bar{x}) = \frac{\sigma_X^2}{n}$$
+- A ($1-\alpha$) confidence interval for $\bar{x}$ is:
+$$\left(\bar{x} - z_{\alpha/2}*\sqrt{\sigma^2_X/n},~~ \bar{x} + z_{\alpha/2}*\sqrt{\sigma^2_X/n} \right)$$
+
+
+Sampling Distributions in R
+===
+
+```r
+# Sample size
+n <- 100
+
+# mean and standard deviation of random variable
+mu <- 10
+sigma <- 4
+
+# Significance level 
+alpha = 0.05
+```
+
+Sampling Distributions in R, continued
+===
+
+```r
+# Create random sample from normal distribution
+x <- rnorm(n, mean=mu, sd=sigma)
+
+# Calculate mean and variance of random variable
+xbar <- mean(x)
+varx <- sigma^2/n
+
+# Find z alpha
+zalpha <- qnorm(1-alpha/2)
+
+# Confidence interval
+c(xbar - zalpha*sqrt(varx), xbar + zalpha*sqrt(varx))
+```
+  
