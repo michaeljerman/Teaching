@@ -1,0 +1,23 @@
+---
+title: "Opening the Lab Sessions in RStudio"
+author: "ECON 424/427"
+date: "Winter 2020"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+
+Each week's lab session will be distributed as an `*.RPres` file on Canvas. Once opened in RStudio, these files will allow you to view each week's lab as a slideshow presentation from within RStudio itself.
+
+1. Download the `lab_week1.RPres` file from Canvas to your computer. 
+2. Open RStudio and click the "open" button in the top left. This is the button that looks like a folder (or you click on "File", then "Open File" from the menu). 
+![](./img/lab1.png)
+3. Navigate to the folder where you downloaded `week1_lab.RPres` and open the file. 
+![](./img/lab2.png)
+4. You will now see the file open in the top-left frame of the RStudio program. The contents of the file itself are not important to us, so instead of attempting to read it directly, click on the "Preview" button above the frame where the file opened. 
+![](./img/lab3.png)
+5. When you click the preview button, RStudio will translate the `RPres` file into a slideshow that opens in the top-right frame of RStudio. Click on the arrow buttons in the slideshow to navigate between slides. 
+![](./img/lab4.png)
