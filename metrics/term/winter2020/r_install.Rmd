@@ -2,7 +2,7 @@
 title: "Installing R and RStudio"
 author: "ECON 424/427"
 date: "Winter 2020"
-output: html_document
+output: beamer_presentation
 ---
 
 ```{r setup, include=FALSE}
@@ -13,45 +13,101 @@ knitr::opts_chunk$set(echo = TRUE)
 
 This class makes extensive use of the statistical software package R and the integrated desktop environment RStudio. These software packages are very powerful, commonly used, actively maintained, available on most computers (Windows, Mac, Linux), and---most importantly---completely free of charge. 
 
+## Introduction, continued
+
 Our first step is to download and install R. While we can use the terminal to run and interact with R directly, but this becomes very tedious, very quickly. Instead we will also install an *integrated desktop environment* (IDE), which is a separate program that will make it easier and more convenient to use R. There are many options, but we will use the popular RStudio IDE. 
 
+## Introduction, continued
 
 The following is a brief overview on how to install both of these programs. For detailed instructions, read the documentation provided on the linked websites, search Google, or email the course instructor. If all else fails, you can use R and RStudio remotely on Citrix by following the instructions at <https://it.engineering.oregonstate.edu/citrix>
 
 ## Windows Instructions
+1. **Install R**
+2. Install RStudio
+  
+## Install R (Windows)
 
-- Install R
-  - Open your browser and navigate to <https://cran.rstudio.com>.
-  - Click on the "Download R for Windows" link
+Step 1: Open your browser and navigate to <https://cran.rstudio.com>
+
+## Install R (Windows)
+
+Step 2: Click on the "Download R for Windows" link
+
   ![](./img/windows_1.png)
-  - Click on the "base" link
+
+## Install R (Windows)
+Step 3: Click on the "base" link
+
   ![](./img/windows_2.png)
-  - Click "Download R 3.6.2 for Windows"
+
+## Install R (Windows)
+Step 4: Click "Download R 3.6.2 for Windows"
+
   ![](./img/windows_3.png)
-  - Save the `.exe` file to your computer, then run the file by double-clicking on it. Follow the installation instructions.
-- Install RStudio
-  - In your browser, navigate to <https://rstudio.com/products/rstudio/download/> 
-  - The option we are interested in is "RStudio Desktop"
+
+## Install R (Windows)
+Step 5: Save the `.exe` file to your computer, then run the file by double-clicking on it. Follow the installation instructions.
+
+## Windows Instructions
+1. Install R
+2. **Install RStudio**
+
+## Install RStudio (Windows)
+Step 1: In your browser, navigate to <https://rstudio.com/products/rstudio/download/> 
+
+## Install RStudio (Windows)
+Step 2: The option we are interested in is "RStudio Desktop"
+
   ![](./img/rstudio_1.png)
-  - Scroll down to find the install file for "Windows 10/8/7"
+
+## Install RStudio (Windows)
+Step 3: Scroll down to find the install file for "Windows 10/8/7"
+
   ![](./img/rstudio_win.png)
-  - Run the file after downlownloading, then follow the installation instructions
+
+## Install RStudio (Windows)
+Step 4: Run the file after downlownloading, then follow the installation instructions
 
 
 ## Mac Instructions
-- Install R
-  - Open your browser and navigate to <https://cran.rstudio.com>.
-  - Click on the "Download R for (Mac) OS X" link
+
+1. **Install R**
+2. Install RStudio
+
+## Install R (mac)
+Step 1: Open your browser and navigate to <https://cran.rstudio.com>
+
+## Install R (mac)
+Step 2: Click on the "Download R for (Mac) OS X" link
+
   ![](./img/mac_1.png)
-  - Scroll down until you find the "R-3.6.2.pkg" link
+
+## Install R (mac)
+Step 3: Scroll down until you find the "R-3.6.2.pkg" link
+
   ![](./img/mac_2.png)
-  - Save the `.pkg` file to your computer, then run the file by double-clicking on it. Follow the installation instructions.
-- Install RStudio
-  - In your browser, navigate to <https://rstudio.com/products/rstudio/download/> 
-  - The option we are interested in is "RStudio Desktop"
+
+## Install R (mac)
+Step 4: Save the `.pkg` file to your computer, then run the file by double-clicking on it. Follow the installation instructions.
+
+## Mac Instructions
+1. Install R
+2. **Install RStudio**
+
+## Install RStudio (mac)
+Step 1: In your browser, navigate to <https://rstudio.com/products/rstudio/download/> 
+
+## Install RStudio (mac)
+Step 2: The option we are interested in is "RStudio Desktop"
+
   ![](./img/rstudio_1.png)
-  - Scroll down to find the install file for "Windows 10/8/7"
+
+## Install RStudio (mac)
+Step 3: Scroll down to find the install file for "Windows 10/8/7"
+
   ![](./img/rstudio_mac.png)
-  - Run the file after downlownloading, then follow the installation instructions
+
+## Install RStudio (mac)
+Step 4: Run the file after downlownloading, then follow the installation instructions
 
 
