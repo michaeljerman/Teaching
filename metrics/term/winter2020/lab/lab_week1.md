@@ -3,6 +3,7 @@ Introduction to R
 author: Introduction to Econometrics
 date: Week 1
 autosize: true
+font-family: times
 
 The R Language
 ===
@@ -14,48 +15,7 @@ This class will use R and RStudio software
 - RStudio is an "integrated desktop environment" that makes using R much easier
 
 
-Installing R
-===
 
-- Open a new tab in your browser and navigate to <https://cran.rstudio.com>
-
-- Follow the onscreen instructions to download and install R for your operating system
-
-- We only need the "base" installation for this course
-
-- Read the documentation provided on the website if you have any trouble installing
-
-
-Installing RStudio
-===
-
-- Open a new tab in your browser and navigate to <https://rstudio.com/products/rstudio/download/>
-
-- The option we are interested in is "RStudio Desktop" (this should be the only free option available) 
-
-
-Installation Problems
-===
-If you run into difficulty when trying to install these programs, try:
-
-1. Read the documentation provided on the websites
-
-2. Search Google for the errors your are encountering
-
-3. Email the course instructor for help
-
-4. Use Citrix (see next slide)
-
-
-Citrix (optional)
-===
-If you are unable to install R and RStudio on your personal computer, you can use Citrix as a last resort
-
-- To start, follow the instructions at <https://it.engineering.oregonstate.edu/citrix>
-
-- R and RStudio are pre-installed on Citrix and will work fine for this class
-
-- You will need a stable internet connection to use Citrix
 
 
 RStudio
@@ -76,11 +36,14 @@ RStudio
 R Basics
 ===
 
-- When you start RStudio for the first time you will see three windows, one on the left and two on the right (stacked on top of one another)
+- If you are viewing these slides in RStudio, you will see four windows in your RStudio session, two on the left and two on the right (stacked on top of one another)
 
-- Start with the window on the left (the highlighted tab should say "Console")
-  - This is where we interact with R directly
+- Start with the window on the bottom-left (the highlighted tab should say "Console")
   
+- This is where we interact with R directly
+  
+Example
+===
 - Place your cursor in the Console. You'll see a blinking cursor next to a `>` symbol
 
 - Type the following, then press "Enter" on the keyboard:
@@ -89,7 +52,7 @@ R Basics
 ```r
 2 + 2
 ```
-
+- Note that whenever you see code in a box in these slides, you can copy and paste the contents directly to the console
 
 R Basics
 ===
@@ -133,7 +96,7 @@ Variables
 x <- 2
 ```
 - This expression takes the number 2 and *assigns* it to the variable `x`
-  - The notation "`<-`" is the *assignment opperator* in R. Think of it like an arrow---it takes the thing to the right (the "2") and puts it into the thing on the left (the "`x`").
+  - The notation "`<-`" is the *assignment operator* in R. Think of it like an arrow---it takes the thing to the right (the "2") and puts it into the thing on the left (the "`x`").
 - Now any time you type `x` again in this session, R will know to replace the `x` with 2 before it evaluates the statement
 
 
@@ -186,13 +149,7 @@ Opening Files
 ===
 - RStudio allows us to edit and display many file types, including markdown, presentations, and scripts
 
-- In fact, the slides you are viewing now were created in RStudio. The slides themselves can be displayed within RStudio as well!
-
-- Download the file `lab_week1.Rpres` from Canvas, then open it in RStudio by selecting "File" and then "Open File" from the menu.
-  - A new window will open in RStudio with the file contents. 
-  
-- Next click on the "Preview" button above the newly-opened window in RStudio
-  - You should now see this slideshow in the top-right panel of RStudio! 
+- You have already opened one file in RStudio: the slides you are viewing now
 
 
 R Scripts
@@ -287,3 +244,10 @@ zalpha <- qnorm(1-alpha/2)
 c(xbar - zalpha*sqrt(varx), xbar + zalpha*sqrt(varx))
 ```
   
+General Notes
+===
+- This might all appear to be quite daunting, especially if you have not had any programming experience before this class. That's OK! It will get easier as the course goes along.
+- You should expect to make lots of mistakes and get lots of errors. That's part of programming, even for professionals!
+- Ask questions early and often. The course instructor and your classmates can answer questions on Piazza.
+- Google is your friend. There are many, many great resources on the internet that can be found from a Google search.
+- If you use Twitter, "#rstats" gets you access to a large and welcoming pool of professional R developers and users
