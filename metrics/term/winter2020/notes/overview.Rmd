@@ -1,0 +1,110 @@
+---
+title: "Course Overview"
+author: "ECON 424"
+date: "Winter 2020"
+output: beamer_presentation
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+
+## The purpose of this course
+- Econometrics: Statistical analysis of data
+- Why analyze data?
+  - Predict outcomes
+  - Test theories
+  - Analyze policies
+
+## Why study econometrics?
+A brief list of things you’ll be able to do by the end of the course...
+
+## Example 1
+- Is it worthwhile to obtain a college degree?
+- You are a high school senior. You are deciding whether to attend college or invest the tuition money in the stock market. Suppose you only care about financial returns. How do you decide?
+- Compare returns between each investment:
+  - Stocks: 7-8% per year
+  - College: ?
+
+## Example 1, continued
+- Estimate an equation using data and econometric analysis:
+$$log(wage) =\underset{(0.02)}{6.7} + \underset{(0.03)}{0.23} \times college$$
+- College graduates earn 23% more per year than high school graduates.
+- How might college and high school graduates differ besides their degree?
+
+## Example 1, continued
+- Augment the equation to hold IQ and experience constant
+$$log(wage) = \underset{(0.11)}{5.9} + \underset{(0.03)}{0.19} \times col + \underset{(0.001)}{0.01} \times IQ + \underset{(0.003)}{0.01} \times exp$$
+- Holding IQ and experience constant, college graduates earn 19% more per year than high school graduates
+
+## Example 2
+- Designing an early-warning system for low GPA
+- You are an OSU academic advisor. You want to identify struggling students before they fail courses. You decide to create a statistical model that predicts GPA.
+- What observable factors predict GPA?
+
+## Example 2, continued
+- I Use data on GPA and student characteristics to build a model:
+$$GPA = \beta_0 + \beta_1 HSGP A + \beta_2 SAT + \beta_3 hrstudy + \beta_4 STEM + \beta_5 male + $$ 
+$$\beta_6 hrswork + \beta_7 HHincome + \beta_8 classyr + error$$
+
+## Example 2, continued
+- Then use the model to make predictions.
+- For instance, what is predicted GPA for this student?
+  - High school GPA = 3.2
+  - SAT = 1620
+  - Hours study per week = 12
+  - STEM major
+  - Female
+  - Works 10 hours per week
+  - Family income = $80,000
+  - Sophomore
+
+## Syllabus overview
+- This is an online class.
+- The primary place for course discussion is Piazza (link available on Canvas)
+- Piazza is for:
+  - Asking and answering questions 
+  - Discussing homework problems
+  - Help with lab work
+  - Etc
+
+## Textbooks
+- The course will (roughly) follow Wooldridge's *Introductory Econometrics*
+  - \textit{Not} a required text
+  - Old editions availble online for cheap
+- Required texts available for free online:
+  - Hanck et al: *Econometrics with R*
+  - Colonescu: *Principles of Econometrics with R*
+  - Oswald et al: *Introduction to Econometrics with R*
+
+## Course assignments and grades
+- Assignments and exams administered on Canvas
+- Questions are a combination of analytical problems and problems that will require software (R) to answer
+- Grade breakdown
+  - Online homework (weekly, 50%)
+  - Midterm: Week 6 (20%)
+  - Final: Week 11 (30%)
+
+## Course modules
+- All material and assignments will be posted on Monday of each week
+- Weekly assignments are due the following Sunday at midnight (Pacific time)
+
+## How to succeed in this class
+- This course is tough (everyone struggles with econometrics the first time they encounter it)
+- But everyone can succeed.
+- "Natural" math or statistics ability isn’t required. Econometrics knowledge is like a muscle. Practice, effort and perseverance are essential.
+
+## How to succeed in this class
+- Put in the time.
+- It will help to schedule the time you will spend on this class
+- Ask questions early and often
+
+## What to do next
+1. Install R and RStudio on your own computer
+2. Register with Piazza
+2. Review the Syllabus
+3. Complete Canvas Week 1 module
+
+
+

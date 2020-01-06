@@ -1,0 +1,253 @@
+\documentclass[12pt]{article}
+
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{times}
+\usepackage[backend=bibtex, natbib=true, style=authoryear]{biblatex}
+\addbibresource{templatebib.bib}
+\usepackage{url}
+\usepackage{float}
+\usepackage[nottoc, notlof]{tocbibind}
+\usepackage{graphicx}
+\usepackage{ctable}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{threeparttable}
+%\usepackage{subfigure}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumerate}
+\usepackage{setspace}
+\usepackage{epigraph}
+\usepackage{appendix}
+\usepackage{etoolbox}
+\usepackage{bm} %use \boldsymbol{} for greek bold
+\usepackage{mathrsfs} %$\mathscr{L}$ or B for script letters
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+\usepackage{chngcntr}
+\usepackage{framed}
+
+\newcommand{\diff}{\mbox{Diff}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathcal{P}}
+\newcommand{\e}{\varepsilon}
+\newcommand{\av}{\mbox{Av}}
+\renewcommand{\l}{\lim_{n\rightarrow\infty}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bS}{\mathbf{\Sigma}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bM}{\mathbf{M}}
+\renewcommand{\wp}{\succeq}
+\renewcommand{\sp}{\succ}
+\newcommand{\wlp}{\preceq}
+\newcommand{\slp}{\prec}
+\newcommand{\ind}{\sim}
+\newcommand{\B}{\mathscr{B}}
+\renewcommand{\L}{\mathscr{L}}
+\newcommand{\der}[2]{\ensuremath{\dfrac{\partial #1}{\partial 
+#2}}}
+\renewcommand{\a}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\anum}[1]{\begin{align}#1\end{align}}
+
+
+
+%\bibpunct{(}{)}{;}{a}{,}{,}
+
+
+\frenchspacing
+
+%\doublespace
+
+% \setcounter{secnumdepth}{0}
+
+% \renewcommand*\thechapter{\Roman{chapter}}
+% \renewcommand*\thepart{\Roman{part}}
+% %\renewcommand*\thesection{\arabic{section}.}
+% \renewcommand*\thesubsection{\Alph{subsection}.}
+% \renewcommand*\thesubsubsection{\roman{subsubsection}}
+% \renewcommand*\theparagraph{\thesubsubsection}
+% \renewcommand*\thesubparagraph{\thesubsubsection}
+% %\renewcommand*\subsection{\thesection.}
+% %\renewcommand*\subsubsection{\thesubsection.}
+% %\renewcommand*\paragraph{\thesubsubsection.}
+% %\renewcommand*\subparagraph{\theparagraph.}
+
+% \setcounter{tocdepth}{1}
+% 
+
+
+% \usepackage{titlesec}
+% \titleformat{\chapter}[display]{\normalfont\centering\bfseries}{\MakeUppercase{\chaptertitlename}~\MakeUppercase{\thechapter}}{12pt}{\MakeUppercase}
+% \titleformat{\section}[display]{\normalfont\centering\bfseries}{\thesection}{}{}
+% \titleformat{\subsection}[display]{\normalfont\bfseries}{\thesubsection}{}{}
+
+\usepackage[parfill]{parskip}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\textsc{Economics 424 \\ Introduction to Econometrics \\ Oregon State University \\ Ecampus \\ Winter 2020 }}
+\end{center}
+
+\bigskip
+
+\hrule
+\begin{center} \textbf{Instructor:} Michael Jerman \end{center}
+\begin{minipage}[t]{.49\textwidth}
+\begin{tabular}{ll}
+    \multicolumn{2}{l}{\underline{Contact Information:}} \\
+    Office: & Bexell 337 (Corvallis Campus) \\
+    Email: & michael.jerman@oregonstate.edu
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{.49\textwidth}
+\hfill
+\begin{tabular}{ll}
+    \multicolumn{2}{l}{\underline{Office Hours:}} \\
+    M/W: & 3:30PM--4:30PM EST\\
+     & (12:30PM--1:30PM Oregon)
+\end{tabular}
+\end{minipage}
+\hrule
+
+\paragraph*{Course Description:} Application of statistical techniques, including sampling theory, 
+hypothesis testing, and multiple regression analysis, to economic models. 
+Economic modeling, analysis of economic data, and policy analysis are 
+emphasized. 
+\paragraph{Learning Outcomes:}
+
+By the end of the course, students should be able to:
+\begin{itemize}
+\item Explain the fundamental theory underlying regression analysis (that is, what it is and why we use it)
+\item Identify the major properties of the  ordinary least squares regression estimator
+\item Estimate economic relationships by applying regression analysis to data
+\item Test economic hypotheses
+\item Interpret and analyze regression estimates
+\item Make predictions about economic phenomena using regression analysis
+
+\end{itemize}
+
+\paragraph{Prerequisites:} The prerequisites for this course are ST 351 or ECON 423 and ECON 311, ECON 411 or ECON 507.
+
+\paragraph{Course Structure:} This course is 100\% online, which means we will never meet in person. The entire class is conducted via Canvas.
+
+\paragraph{Canvas:} All announcements, assignments, course materials, and grades will be will be posted on Canvas (canvas.oregonstate.edu). This is the official website for the course, and you will be responsible for any and all information that is posted there. Therefore if you have any difficulties accessing Canvas it is imperative that you resolve them as quickly as possible by contacting the Canvas support at canvas@oregonstate.edu.
+
+\paragraph{Office Hours:} I will hold ``virtual'' office hours each Monday and Thursday from 3:30--4:30PM Eastern time. During this time I will be available to answer questions either in person (if you are at or near the Corvallis campus) or online, either by Zoom (for video conferencing), telephone, or Canvas chat. Send me an email to set up an appointment using your preferred medium. Availability at other times is not guaranteed, but meetings may be possible with advanced notice.
+
+\paragraph{Piazza:} Questions regarding the course material or general questions about the course should be posted on Piazza, which can be accessed through Canvas. Piazza allows for both private and public posts, though I encourage most questions to be posted publicly so everyone in the course can benefit from the answers. Questions can also be posted anonymously. Anyone can post questions or offer answers on this forum.
+
+You will need to sign up for Piazza by clicking the link on the Canvas homepage.
+
+\paragraph{Course Materials:}
+
+All required material will be posted at the beginning of each week on Canvas. This material may consist of lecture notes, slides, readings (provided by the instructor), or video lectures.
+
+There is no required textbook for this course. However, it is strongly recommended that you purchase a recent edition of some econometrics textbook for reference. Below is a partial list of recommended textbooks. Older and ``international'' editions are generally sufficient.
+
+\begin{itemize}
+\item Wooldridge: \textit{Introductory Econometrics: A Modern Approach.} (The course will roughly follow this text).
+\item Stock and Watson: \textit{Introduction to Econometrics.}
+\item Dougherty: \textit{Introduction to Econometrics.}
+\item Hill, Griffiths, and Lim: \textit{Principles of Econometrics.}
+\end{itemize}
+
+\paragraph{RStudio:} We will make extensive use of the statistical software RStudio. This is a very commonly used language in social science, government, and private industry.
+
+You can install RStudio free of charge on your own computer. Alternatively, you can access RStudio for free through the Oregon State University Citrix application:
+
+\url{https://it.engineering.oregonstate.edu/citrix}
+
+More detailed instructions on downloading and using RStudio will be made available on Canvas.
+
+
+\paragraph{Homework:} There will be weekly homework assignments to be completed on Canvas. Each problem set will consist of roughly 10 questions. Each assignment will be due on Sunday evening at midnight (Pacific time). You are encouraged to work together (via Piazza), though each student must complete and submit the problem sets on their own.
+
+\paragraph{Exams:} There are two exams during this class, a midterm and a cumulative final. The midterm will need to be completed during week 6, and the final during week 11. 
+
+
+\paragraph{Grades:} Your grade will be calculated based on the following weights:
+
+\begin{center}
+\begin{tabular}{rl}
+  Online homework: & 50\% \\
+  Midterm: & 20\% \\
+  Final: & 30\% 
+\end{tabular}
+\end{center}
+
+The \textit{minimum} letter grade that you will receive based on your weighted total of points earned is given below:
+
+\begin{center}
+\begin{tabular}{ccccccccccc}
+    A & A- & B+ & B & B- & C+ & C & C- & D+ & D & D- \\
+    93 & 90 & 87 & 83 & 80 & 77 & 73 & 70 & 67 & 63 & 60
+\end{tabular}
+\end{center}
+
+\paragraph{Statement Regarding Students with Disabilities:} Accommodations for students with disabilities are determined and approved by Disability Access Services (DAS). If you, as a student, believe you are eligible for accommodations but have not obtained approval please contact DAS immediately at 541-737-4098 or at http://ds.oregonstate.edu. DAS notifies students and faculty members of approved academic accommodations and coordinates implementation of those accommodations. While not required, students and faculty members are encouraged to discuss details of the implementation of individual accommodations.
+
+\paragraph{Student Conduct:} You are expected to adhere to the university's Code of Student Conduct, which is available at the following website:
+
+\begin{center}\footnotesize{\url{http://studentlife.oregonstate.edu/sites/studentlife.oregonstate.edu/files/code_of_student_conduct.pdf}}\end{center}
+
+At a minimum, any incidence of academic misconduct (as defined by the above code) will result in a grade of ``F'' for the course.
+
+
+\newpage
+
+\paragraph{Course Outline:} All chapters and sections refer to the 5th edition of the Wooldridge text.
+
+ 
+
+\begin{center}
+
+
+
+\begin{tabular}{|r|c|}
+  \hline
+  Week & Subject \\
+  \hline \hline
+  \multirow{2}{*}{Week 1} & Statistics review  \\
+  & Appendix B-C \\
+  \hline
+  \multirow{2}{*}{Week 2} & Simple regression \\
+  & Chpt 2\\
+  \hline
+  \multirow{2}{*}{Week 3} & Multiple regression \\
+  & Chpt 3\\
+  \hline
+  \multirow{1}{*}{Week 4} & Multiple regression, inference  \\
+  & Chpt 4 \\
+  \hline
+  \multirow{2}{*}{Week 5} & Asymptotics \\
+  & Chpt 5 \\
+  \hline
+  \multirow{2}{*}{Week 6} & Functional form (Midterm Exam) \\
+  & Chpt 6  \\
+  \hline
+  \multirow{2}{*}{Week 7} & Categorical variables \\
+  & Chpt 7 \\
+  \hline
+  \multirow{2}{*}{Week 8} & Heteroskedasticity \\
+  & Chpt 8   \\
+  \hline
+  \multirow{2}{*}{Week 9} & Data and specification  \\
+  & Chpt 9 \\
+  \hline
+  \multirow{1}{*}{Week 10} & Catch-up and Review  \\
+
+  \hline
+
+		
+\end{tabular}
+	
+\end{center}
+
+\end{document}
