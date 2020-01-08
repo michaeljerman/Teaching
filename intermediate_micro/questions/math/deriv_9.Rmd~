@@ -1,0 +1,22 @@
+Question
+========
+
+Consider the function 
+
+$$u = x_1^4x_2$$
+
+Calculate $u_2(x_1, x_2)$.
+
+Answerlist
+----------
+* $4x_1^3 x_2$
+* $4x_1^3 x_2^2$
+* $x_1^4$
+* $4x_1^3$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 0010
+exshuffle: 4

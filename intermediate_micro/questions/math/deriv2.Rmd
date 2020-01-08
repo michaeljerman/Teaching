@@ -1,0 +1,22 @@
+Question
+========
+
+Consider the function 
+
+$$y = -x^2$$
+
+Calculate $\dfrac{dy}{dx}$
+
+Answerlist
+----------
+* $-2x$
+* $-2$
+* $2x$
+* $2x^2$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

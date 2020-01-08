@@ -1,0 +1,18 @@
+Question
+========
+
+Suppose you have a vector `x` defined in R. What command would you type in order to calculate the mean of `x`?
+
+Answerlist
+----------
+* `mean(x)`
+* `m(x)`
+* `mean x`
+* `mean of x`
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
