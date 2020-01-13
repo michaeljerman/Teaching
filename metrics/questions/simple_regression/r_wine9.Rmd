@@ -1,0 +1,28 @@
+
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+library(tidyverse)
+data(wine)
+wine_sort <- wine %>%
+    arrange(deaths)
+sol <- wine_sort$country[1:4]
+```
+
+
+Question
+========
+Consider the `wine` dataset from the `wooldridge` package in R. Which country has the lowest reported death rate in the data?
+
+Answerlist
+--------
+* `r sol[1]`
+* `r sol[2]`
+* `r sol[3]`
+* `r sol[4]`
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

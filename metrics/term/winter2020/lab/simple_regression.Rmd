@@ -14,7 +14,8 @@ knitr::opts_chunk$set(echo = TRUE)
 - These packages can be helpful for performing statistical analysis, loading datasets, creating graphs, etc
 - One of the most commonly used packages is the `tidyverse`
   - A collection of commonly used packages that make manipulating and visualizing data much easier
-- We will also use the `wooldridge` package, which provides datasets from the Wooldridge textbook
+- We will also use the `wooldridge` package, which provides various datasets used in the Wooldridge textbook
+
 
 ## Installing packages
 - In the RStudio console, type:
@@ -37,6 +38,19 @@ library(tidyverse)
 library(wooldridge)
 ```
 - The first lines of our script are almost always used to load the packages that we will need later
+
+## Other Packages (Optional)
+- The Hanck textbook makes frequent use of the `AER` package, which contains more datasets and econometric tools (`install.packages("AER")`)
+- The Colonescu text has their own package of data and tools. This is a little harder to install:
+\tiny
+```{r, eval=F}
+install.packages("devtools")
+devtools::install_git(
+  "https://github.com/ccolonescu/PoEdata"
+)
+```
+- You will frequently see references to other packages. Most can be installed with the `install.packages()` function, then initialized with the `library()` function
+
 
 ## Dataframes
 - Most data in R is stored as a "dataframe" object
@@ -68,6 +82,7 @@ qplot(x=alcohol, y=deaths, data=wine) +
 	geom_smooth(method="lm")
 ```
 \normalsize
+
 - Note that this is a single command, I split it over multiple lines to preserve horizontal space on the slides/script
 - We are using "grammar of graphics" syntax---just add the features to the graph that we want
 

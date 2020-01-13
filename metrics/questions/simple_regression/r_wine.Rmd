@@ -1,0 +1,23 @@
+Question
+========
+
+Consider the model 
+
+$$deaths_i = \beta_0 + \beta_1 alcohol_i + u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita. 
+
+What is the outcome variable?
+Answerlist
+----------
+* $deaths_i$
+* $alcohol_i$
+* $\beta_0$
+* $\beta_1$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

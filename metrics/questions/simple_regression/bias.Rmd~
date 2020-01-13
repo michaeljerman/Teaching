@@ -1,0 +1,18 @@
+Question
+========
+
+What is the difference between $\beta$ and $\hat{\beta}$?
+
+Answerlist
+----------
+* $\beta$ is the true population parameter while $\hat{\beta}$ is an estimate of $\beta$
+* $\hat{\beta}$ is the true population parameter while $\beta$ is an estimate of $\hat{\beta}$
+* $\hat{\beta}$ has more style than $\beta$ (because of the hat).
+* $\hat{\beta}$ is the variance of $\beta$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

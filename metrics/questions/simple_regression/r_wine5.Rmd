@@ -1,0 +1,25 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(wine)
+sol <- summary(lm(I(log(deaths)) ~ I(log(alcohol)), data=wine))$r.squared
+```
+
+Question
+========
+
+Consider the log-log model 
+
+$$log(deaths)_i = \beta_0 + \beta_1 log(alcohol)_i + u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita. 
+
+Using the `wine` dataset from the `wooldridge` package in R, regress the log death rate on log alcohol. What is the $R^2$ of this regression?
+
+Round your answer to two decimal places.
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.1

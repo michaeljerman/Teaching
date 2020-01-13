@@ -1,0 +1,18 @@
+Question
+========
+
+Suppose $\hat{\beta}$ is an unbiased estimate of $\beta$. Which of the following must be true?
+
+Answerlist
+----------
+* $E(\hat{\beta}) = \beta$
+* $E(\hat{\beta}) = 0$
+* $Var(\hat{\beta}) = 0$
+* $Var(\hat{\beta}) = \beta$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
