@@ -1,0 +1,130 @@
+---
+title: "Basics of R"
+author: "Introduction to Econometrics"
+date: "Winter 2020"
+output: beamer_presentation
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## Computational Econometrics
+- Modern econometrics often uses large data sets and sophisticated mathematics to uncover economic relationships 
+- Generally impossible to do econometrics by hand
+- Many software packages for statistics/econometrics
+  - Stata, SPSS, SAS, Matlab, Julia, Python, etc...
+- We will use R in this class
+
+## R Language
+R is a programming language designed for statistics and data analysis
+
+- Pros: 
+  - Free and open source
+  - Very powerful
+  - Commonly used across disciplines and occupations
+  - Large community of users
+- Cons:
+  - More difficult to use than purpose-built econometrics software
+  - Less commonly used in academic economics than other software
+  - Conflicts and unexpected behavior can occur if you're not careful
+  
+## Jobs Using R
+![](~/Teaching/metrics/term/winter2020/img/jobs.png)
+
+## Scholarship using R
+![](~/Teaching/metrics/term/winter2020/img/articles.png)
+
+## $~$
+
+At the end of this class, each of you will add to your resume that you know how to use R
+
+## How R Works
+
+- R is an *interpreted language*. It evaluates commands one at at a time
+- The basic units of R are *objects* and *functions*
+  - Objects: Collections of information
+    - Numbers, data, models, etc
+    - These correspond to *variables*
+  - Functions: A way to transform objects into other objects
+    - Numeric functions ($y=f(x)$), extract data, apply transformations, etc
+
+## Example
+
+Define a variable `x`
+
+- `x <- 4`
+
+
+- This tells R that the "object" `x` is equal to 4
+  - 4 is "assigned" to `x`
+  
+## Example
+
+Evaluate a function of `x`
+
+- `x^2`
+
+- `2*x`
+
+- `3 + x`
+
+- `3*x + 4*x^2`
+
+
+## Packages
+
+- R is not designed explicitly for econometrics
+- Many of the things we want to do in econometrics are not possible in "base" R
+- We could write the code ourselves, or we can use the code that other people have already written
+- Third-party code is often distributed as a *package*
+- By installing and using packages, we can use the tools that other programmers/economists have written for us
+
+## Packages we will use 
+- Tidyverse
+  - The most famous. A collection of commonly-used packages that make it easier to use R
+- AER
+  - Econometric tools
+- wooldridge
+  - Data sets and examples from the textbook 
+  
+## Examples
+Suppose we have a random variable $X$ with unknown mean $\mu$ and variance $\sigma^2 = 4$
+
+- Sample 5 observations from the variable: 4, 5, 1, 7, 4
+- Calculate mean $\frac{1}{5}\sum_{i=1}^5 x_i$
+- Test hypothesis:
+$$H_0: \mu = 4$$
+$$H_1: \mu \neq 4$$
+
+## In R
+Create an object to store the data:
+
+- `x <- c(4,5,1,7,4)`
+
+
+Calculate mean:
+
+- `xbar <- mean(x)`
+
+## Confidence interval
+Variance of mean:
+
+- `var_xbar <- 4/5`
+
+- `sd_xbar <- sqrt(var_xbar)`
+
+
+Find $z_{\alpha/2}$ ($\alpha=0.05$):
+
+- `z <- qnorm(0.975)`
+
+
+Create CI:
+
+- `ci <- c(xbar - z*sd_xbar, xbar + z*sd_xbar)`
+
+
+
+
+

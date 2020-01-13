@@ -1,0 +1,16 @@
+Question
+========
+Suppose you have a vector `x` defined in R. What command would you type in order to calculate the standard deviation of `x`?
+
+Answerlist
+----------
+* `var(x)`
+* `sd(x)`
+* `sd x`
+* `standard devaiation of x`
+
+Meta-information
+================
+extype: schoice
+exsolution: 0100
+exshuffle: 4

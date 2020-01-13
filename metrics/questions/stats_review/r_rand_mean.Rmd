@@ -20,7 +20,7 @@ Consider the following data:
 | 9 | `r x[9]` |
 | 10 | `r x[10]` | 
 
-Calculate the mean of the sample $\bar{x}$.
+Use R to calculate the mean of the sample mean $\bar{x}$.
 
 Meta-information
 ================

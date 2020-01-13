@@ -1,20 +1,15 @@
 Question
 ========
-Execute the following two lines of code in R:
 
-```{r, eval=F}
-set.seed(1)
-x <- rnorm(1000)
-```
-
-What is the mean of `x` (Round your answer to two decimal places).
+Suppose you have a vector `x` defined in R. What command would you type in order to calculate the mean of `x`?
 
 Answerlist
 ----------
-* $-0.01$
-* $0.01$
-* $-0.13$ 
-* $0.13$
+* `mean(x)`
+* `m(x)`
+* `mean x`
+* `mean of x`
+
 
 Meta-information
 ================
