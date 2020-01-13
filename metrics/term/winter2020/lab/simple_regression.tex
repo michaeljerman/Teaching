@@ -1,0 +1,517 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Simple Linear Regression in R},
+  pdfauthor={ECON 424/427},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.77,0.63,0.00}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Simple Linear Regression in R}
+\author{ECON 424/427}
+\date{Winter 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}[fragile]{R Packages}
+\protect\hypertarget{r-packages}{}
+
+\begin{itemize}
+\tightlist
+\item
+  Packages are collections of functions and objects that are coded by
+  the R community
+\item
+  These packages can be helpful for performing statistical analysis,
+  loading datasets, creating graphs, etc
+\item
+  One of the most commonly used packages is the \texttt{tidyverse}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    A collection of commonly used packages that make manipulating and
+    visualizing data much easier
+  \end{itemize}
+\item
+  We will also use the \texttt{wooldridge} package, which provides
+  datasets from the Wooldridge textbook
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Installing packages}
+\protect\hypertarget{installing-packages}{}
+
+\begin{itemize}
+\tightlist
+\item
+  In the RStudio console, type:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{install.packages}\NormalTok{(}\StringTok{"tidyverse"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Note that this might take quite a while to install (\textasciitilde15
+  minutes)
+\item
+  Next install the \texttt{wooldridge} package:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{install.packages}\NormalTok{(}\StringTok{"wooldridge"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  We can also install packages from the ``Packages'' tab in the
+  bottom-right window of RStudio
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Loading packages}
+\protect\hypertarget{loading-packages}{}
+
+\begin{itemize}
+\tightlist
+\item
+  We only need to install packages once on our computer
+\item
+  Each time we want to use a package, we have to tell R to load it first
+\item
+  Create a new R script in RStudio, then at the top of the script write:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{library}\NormalTok{(tidyverse)}
+\KeywordTok{library}\NormalTok{(wooldridge)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  The first lines of our script are almost always used to load the
+  packages that we will need later
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Dataframes}
+\protect\hypertarget{dataframes}{}
+
+\begin{itemize}
+\tightlist
+\item
+  Most data in R is stored as a ``dataframe'' object
+\item
+  Dataframes are similar to Excel spreadsheets
+\item
+  Load the \texttt{wine} dataframe into R by adding the following line
+  to your script:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{data}\NormalTok{(wine)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Make sure to execute the \texttt{library(wooldridge)} command first,
+  or else you will get an error
+\item
+  A new object called \texttt{wine} will appear in the ``Environment''
+  tab
+\item
+  Type:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{summary}\NormalTok{(wine)}
+\end{Highlighting}
+\end{Shaded}
+
+\end{frame}
+
+\begin{frame}[fragile]{Scatterplots}
+\protect\hypertarget{scatterplots}{}
+
+\begin{itemize}
+\tightlist
+\item
+  Suppose we are interested in the relationship between alcohol
+  consumption and the death rate across countries
+\item
+  We can plot the data on a scatterplot
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{qplot}\NormalTok{(}\DataTypeTok{x=}\NormalTok{alcohol, }\DataTypeTok{y=}\NormalTok{deaths, }\DataTypeTok{data=}\NormalTok{wine)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  The function \texttt{qplot()} makes a ``quick plot''
+\item
+  The arguments are the variables for the x and y axes, and the dataset
+  to use
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Adding a Regression Line}
+\protect\hypertarget{adding-a-regression-line}{}
+
+\small
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{qplot}\NormalTok{(}\DataTypeTok{x=}\NormalTok{alcohol, }\DataTypeTok{y=}\NormalTok{deaths, }\DataTypeTok{data=}\NormalTok{wine) }\OperatorTok{+}\StringTok{ }
+\StringTok{    }\KeywordTok{geom\_smooth}\NormalTok{(}\DataTypeTok{method=}\StringTok{"lm"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\normalsize
+
+\begin{itemize}
+\tightlist
+\item
+  Note that this is a single command, I split it over multiple lines to
+  preserve horizontal space on the slides/script
+\item
+  We are using ``grammar of graphics'' syntax---just add the features to
+  the graph that we want
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Fancy Grammar of Graphics Example}
+\protect\hypertarget{fancy-grammar-of-graphics-example}{}
+
+\small
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{ggplot}\NormalTok{(wine) }\OperatorTok{+}\StringTok{ }
+\StringTok{    }\KeywordTok{geom\_smooth}\NormalTok{(}\KeywordTok{aes}\NormalTok{(}\DataTypeTok{x =}\NormalTok{ alcohol, }\DataTypeTok{y =}\NormalTok{ deaths), }\DataTypeTok{method=}\StringTok{"lm"}\NormalTok{) }\OperatorTok{+}
+\StringTok{    }\KeywordTok{geom\_point}\NormalTok{(}\KeywordTok{aes}\NormalTok{(}\DataTypeTok{x =}\NormalTok{ alcohol, }\DataTypeTok{y =}\NormalTok{ deaths)) }\OperatorTok{+}
+\StringTok{    }\KeywordTok{geom\_text}\NormalTok{(}\KeywordTok{aes}\NormalTok{(}\DataTypeTok{x =}\NormalTok{ alcohol, }\DataTypeTok{y =}\NormalTok{ deaths, }\DataTypeTok{label =}\NormalTok{ country), }
+              \DataTypeTok{nudge\_y=}\DecValTok{10}\NormalTok{, }\DataTypeTok{color=}\StringTok{"grey"}\NormalTok{) }\OperatorTok{+}
+\StringTok{    }\KeywordTok{ggtitle}\NormalTok{(}\StringTok{"Alcohol Consumption and Death Rates"}\NormalTok{) }\OperatorTok{+}\StringTok{ }
+\StringTok{    }\KeywordTok{xlab}\NormalTok{(}\StringTok{"Liters of Alcohol from Wine, Per Capita"}\NormalTok{) }\OperatorTok{+}
+\StringTok{    }\KeywordTok{ylab}\NormalTok{(}\StringTok{"Deaths per 100,000"}\NormalTok{) }\OperatorTok{+}\StringTok{    }
+\StringTok{    }\KeywordTok{theme\_solarized}\NormalTok{(}\DataTypeTok{light=}\NormalTok{F) }\CommentTok{\# requires ggthemes package}
+\end{Highlighting}
+\end{Shaded}
+
+\end{frame}
+
+\begin{frame}[fragile]{Creating New Variables}
+\protect\hypertarget{creating-new-variables}{}
+
+\begin{itemize}
+\tightlist
+\item
+  Suppose we want to plot (or regress) the log of deaths against the log
+  of alcohol consumption
+\item
+  Let's create a new dataframe that is a modification of the
+  \texttt{wine} dataframe
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{df <{-}}\StringTok{ }\NormalTok{wine }\OperatorTok{\%>\%}
+\StringTok{    }\KeywordTok{mutate}\NormalTok{(}\DataTypeTok{log\_alcohol =} \KeywordTok{log}\NormalTok{(alcohol),}
+           \DataTypeTok{log\_deaths =} \KeywordTok{log}\NormalTok{(deaths))}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Use \texttt{summary(df)} to look at this new dataset
+\item
+  The \texttt{\%\textgreater{}\%} command is a \emph{pipe}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    The object before the pipe is sent to the function following the
+    pipe
+  \item
+    Here, the dataframe \texttt{wine} is \emph{mutated} by the
+    \texttt{mutate()} function
+  \end{itemize}
+\item
+  \texttt{mutate()} creates two new variables that are logs of the
+  original variables
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Plotting the Logged Variables}
+\protect\hypertarget{plotting-the-logged-variables}{}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{qplot}\NormalTok{(}\DataTypeTok{x=}\NormalTok{log\_alcohol, }\DataTypeTok{y=}\NormalTok{log\_deaths, }\DataTypeTok{data=}\NormalTok{df) }\OperatorTok{+}\StringTok{ }
+\StringTok{    }\KeywordTok{geom\_smooth}\NormalTok{(}\DataTypeTok{method=}\StringTok{"lm"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Note that we've changed the object being plotted (\texttt{df} instead
+  of \texttt{wine}) and the variable names
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{OLS in R}
+\protect\hypertarget{ols-in-r}{}
+
+\begin{itemize}
+\tightlist
+\item
+  Suppose we want to estimate the regression equation
+  \[deaths = \beta_0 + \beta_1 alcohol + u\]
+\item
+  In R we use the \texttt{lm()} function to perform linear regression
+  (``Linear Model'')
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{lm}\NormalTok{(deaths }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{alcohol, }\DataTypeTok{data=}\NormalTok{wine)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Note we use ``\texttt{\textasciitilde{}}'' instead of an equals sign
+  for the formula
+\item
+  We also have to tell the \texttt{lm()} function which data to use (we
+  could also have used the \texttt{df} dataframe)
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{OLS Results}
+\protect\hypertarget{ols-results}{}
+
+\begin{itemize}
+\tightlist
+\item
+  The output of the \texttt{lm()} function is a bit sparse
+\item
+  Let's pipe the output through the \texttt{summary()} function to get
+  more information:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{lm}\NormalTok{(deaths }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{alcohol, }\DataTypeTok{data=}\NormalTok{wine) }\OperatorTok{\%>\%}\StringTok{ }\KeywordTok{summary}\NormalTok{()}
+\end{Highlighting}
+\end{Shaded}
+
+\end{frame}
+
+\begin{frame}[fragile]{OLS Results}
+\protect\hypertarget{ols-results-1}{}
+
+\footnotesize
+
+\begin{verbatim}
+## 
+## Call:
+## lm(formula = deaths ~ alcohol, data = wine)
+## 
+## Residuals:
+##     Min      1Q  Median      3Q     Max 
+## -171.81  -57.19   22.79   69.31  141.96 
+## 
+## Coefficients:
+##             Estimate Std. Error t value Pr(>|t|)    
+## (Intercept)  876.205     30.468  28.758   <2e-16 ***
+## alcohol      -16.264      8.199  -1.984   0.0619 .  
+## ---
+## Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+## 
+## Residual standard error: 90.13 on 19 degrees of freedom
+## Multiple R-squared:  0.1716, Adjusted R-squared:  0.128 
+## F-statistic: 3.935 on 1 and 19 DF,  p-value: 0.06194
+\end{verbatim}
+
+\end{frame}
+
+\begin{frame}{OLS Results}
+\protect\hypertarget{ols-results-2}{}
+
+The regression output can be written as:
+
+\[deaths = \underset{(30.47)}{876.21} - \underset{(8.2)}{16.26} \times alcohol\]
+
+\begin{itemize}
+\tightlist
+\item
+  The \(R^2\) for the regression is reported as ``Multiple R-squared''
+  (0.17 in our example)
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Exercise}
+\protect\hypertarget{exercise}{}
+
+\begin{itemize}
+\tightlist
+\item
+  Using the \texttt{df} dataframe that we created earlier, regress the
+  log of deaths against the log of alcohol consumption
+\end{itemize}
+
+\end{frame}
+
+\end{document}
