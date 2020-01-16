@@ -1,0 +1,24 @@
+Question
+========
+A consumer has four consumption bundles available to them, labeled $W$, $X$, $Y$, and $Z$. the consumer has the following preferences over these bundles:
+
+$$W \succ X$$
+
+$$X \succ Y$$
+
+$$Y \sim Z$$
+
+Which of the following must be true if the consumer has rational preferences?
+
+Answerlist
+----------
+* $W \succ Z$
+* $W \sim Y$
+* $Y \succ Y$
+* $W \sim Z$
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

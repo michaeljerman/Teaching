@@ -1,0 +1,27 @@
+Question
+========
+A consumer has four consumption bundles available to them, labeled $W$, $X$, $Y$, and $Z$. the consumer has the following preferences over these bundles:
+
+$$W \succ X$$
+
+$$X \succ Y$$
+
+$$Y \sim Z$$
+
+$$Z \succ W$$
+
+True or false: This consumer has rational preferences.
+
+Answerlist
+----------
+* True
+* False 
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 01
+<!-- exshuffle: 2 -->

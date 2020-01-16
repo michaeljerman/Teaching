@@ -1,0 +1,23 @@
+Question
+======
+Consider the model:
+
+$$y_i = \beta_0 + u_i$$
+
+Find the OLS estimate for $\beta_0$. In other words, find the value of $\hat{\beta}_0$ that minimizes the expression:
+
+$$\sum_{i=1}^n \hat{u}_i^2$$
+
+Answerlist
+========
+* $\frac{1}{n} \sum_{i=1}^n y_i$
+* $\dfrac{\sum_{i=1}^n (x_i - \bar{x})(y_i - \bar{y})}{\sum_{i=1}^n (x_i - \bar{x})^2}$
+* $\frac{1}{n} \sum_{i=1}^n u_i$
+* $\bar{y} - \hat{\beta}_1 \bar{x}$
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
+
