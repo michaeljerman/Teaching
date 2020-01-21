@@ -1,0 +1,19 @@
+Question
+========
+Which  of  the  following  can  cause  OLS  estimators  to  be biased?  (Hint:  Think about whether they violate any of the assumptions required to establish unbiasedness of OLS.)
+
+Answerlist
+---------
+* Omitting an important variable
+* Heteroscedasticity 
+* A high sample correlation between two independent variables in the model
+* A high variance in one of the independent variables
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
+

@@ -1,0 +1,13 @@
+Question
+========
+Suppose a researcher wants to study the causal effect of police on crime using data from a random sample of U.S. counties.  The researcher plans to regress crime rate ($crimrate$) on the (per capita) size of the county’s police force ($policepc$): 
+
+$$crimrate=\beta_0+\beta_1policepc+u$$ 
+
+Explain why excluding county per capita income (incpc) as an explanatory variable from the regression might lead to omitted variable bias.
+
+Meta-information
+================
+extype: num
+exsolution: 1
+extol: 0.1

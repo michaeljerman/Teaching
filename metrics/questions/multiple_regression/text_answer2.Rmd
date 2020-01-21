@@ -1,0 +1,17 @@
+Question
+========
+The data in the `wage2` dataset from the `wooldridge` packages was used to estimate the following equation:̂
+
+$$\hat{educ}= 10.36−0.094sibs+0.131meduc+0.210feduc,$$ 
+
+$$R^2=0.214, ~~n= 722$$
+
+where $educ$ is years of schooling, $sibs$ is number of siblings, $meduc$ is mother’s years of schooling, and $feduc$ is father’s years of schooling (there are only men in the sample).
+
+Interpret (in words) the meaning of the estimated coefficient on $meduc$.
+
+Meta-information
+================
+extype: num
+exsolution: 1
+extol: 0.1

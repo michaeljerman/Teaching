@@ -1,0 +1,17 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(wage2)
+sol <- sum(is.na(wage2$feduc))
+```
+
+Question
+========
+Consider the `wage2` dataset from the `wooldridge` package.
+
+How many missing observations are there for the `feduc` variable?
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.1

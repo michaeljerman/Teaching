@@ -1,0 +1,22 @@
+```{r data generation, echo=F, results="hide"}
+sol <- 0.131*4 + 0.210*4
+```
+
+Question
+========
+The data in the `wage2` dataset from the `wooldridge` packages was used to estimate the following equation:̂
+
+$$\hat{educ}= 10.36−0.094sibs+0.131meduc+0.210feduc,$$ 
+
+$$R^2=0.214, ~~n= 722$$
+
+where $educ$ is years of schooling, $sibs$ is number of siblings, $meduc$ is mother’s years of schooling, and $feduc$ is father’s years of schooling (there are only men in the sample).
+
+Suppose that man $A$ has no siblings and his mother and father each have 12 years of education. Man $B$ has no siblings, and his mother and father each have 16 years of education. What is the predicted difference in years of education between $B$ and $A$?
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.1
