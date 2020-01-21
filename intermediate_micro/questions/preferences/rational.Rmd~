@@ -1,0 +1,64 @@
+
+```{r data generation, echo=F, results="hide"}
+library(tidyverse)
+p1 <- 2
+p2 <- 1
+x <- seq(0, 20, .1)
+y1 <- 30 - p1*x
+y2 <- 20 - p2*x
+y3 <- 30 - 3/2*x
+y <- sapply(1:length(x), function(i) max(y1[i], y2[i]))
+p1 <- ggplot(data.frame(x=x, y=y)) + 
+  geom_line(aes(x=x, y=y)) + 
+  scale_x_continuous(expand=c(0,0)) + 
+  scale_y_continuous(expand=c(0,0)) + 
+  xlab("Rice") +
+  ylab("Composite Good") +
+  theme_bw()
+  
+p2 <- ggplot(data.frame(x=x, y=y1)) + 
+  geom_line(aes(x=x, y=y1)) + 
+  scale_x_continuous(expand=c(0,0)) + 
+  scale_y_continuous(expand=c(0,0)) + 
+  xlab("Rice") +
+  ylab("Composite Good") +
+  theme_bw()
+
+p3 <- ggplot(data.frame(x=x, y=y2)) + 
+  geom_line(aes(x=x, y=y2)) + 
+  scale_x_continuous(expand=c(0,0)) + 
+  scale_y_continuous(expand=c(0,0)) + 
+  xlab("Rice") +
+  ylab("Composite Good") +
+  theme_bw()
+
+p4 <- ggplot(data.frame(x=x, y=y3)) + 
+  geom_line(aes(x=x, y=y3)) + 
+  scale_x_continuous(expand=c(0,0)) + 
+  scale_y_continuous(expand=c(0,0)) + 
+  xlab("Rice") +
+  ylab("Composite Good") +
+  theme_bw()
+
+```
+
+Question
+========
+*Rudy’s Rice Shop* is a store that sells rice. Rudy prices the rice such that the first 10 pounds purchased cost $2.00 per pound, and $1.00 for each pound greater than 10. Assume that consumers are deciding between rice and a composite good. 
+
+Which figure shows the budget line for this consumer?
+
+Answerlist
+----------
+* `r p1`
+* `r p2`
+* `r p3`
+* `r p4`
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

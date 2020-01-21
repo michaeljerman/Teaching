@@ -1,0 +1,22 @@
+Question
+========
+
+An economic agent can purchase quantities of three different goods, $x_1$, $x_2$, and $x_3$. The agent has income $m = 77$ and observes prices $p_1 = 3$, $p_2 = 2.5$, and $p_3 = 15$. What is the agent's budget constraint?
+
+
+Answerlist
+----------
+
+* $3x_1 + 2.5x_2 \leq 77$
+* $3x_1 + 2.5x_2 + 15x_3 \leq 77$
+* $3x_1 + 2.5x_2 \leq \dfrac{77}{15}$
+* $3x_1 + 15x_3 \leq 77$
+* $3x_1 + 2.5x_2 \leq (77)(15)$
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 01000
+exshuffle: 4
