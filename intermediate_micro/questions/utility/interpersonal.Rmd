@@ -1,0 +1,24 @@
+Question
+========
+
+Michael and Llewelyn each have preferences over cats $c$ and dogs $d$. Michael's preferences are represented by the function $u^M(c,d) = c^2d^2$ and Llewelyn's preferences are represented by the function $u^L(c,d) = ln(cd)$. Who prefers the bundle $(c,d) = (1,1)$ more?
+
+
+
+
+
+Answerlist
+----------
+* Michael
+* Llewelyn
+* Their preference is the same
+* There is not enough information to answer this question.
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 0001
+<!-- exshuffle: 4 -->

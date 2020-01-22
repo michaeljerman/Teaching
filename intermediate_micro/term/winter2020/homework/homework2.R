@@ -1,30 +1,23 @@
 library(exams)
 
-qdir_bc <- ("~/Teaching/intermediate_micro/questions/budget_sets/")
+qdir <- ("~/Teaching/intermediate_micro/questions/utility/")
 
-q_vec_bc <- c(
-  "equation.Rmd",
-  "quantity.Rmd",
-  "slope.Rmd"
+q_vec <- c(
+  "mrs1.Rmd",
+  "mrs2.Rmd",
+  "mrs3.Rmd",
+  "interpersonal.Rmd"
 )
 
-qdir_pref <- ("~/Teaching/intermediate_micro/questions/preferences/")
 
-q_vec_pref <- c(
-  "rational.Rmd",
-  "violated1.Rmd"
-)
+q_list <- as.list(paste0(qdir, q_vec))
 
-q__list_bc <- as.list(paste0(qdir_bc, q_vec_bc))
-q_list_pref <- as.list(paste0(qdir_pref, q_vec_pref))
-
-qlist <- c(q_list_bc, q_list_pref)
 
 exams2canvas(
   q_list, 
-  n=1, 
-  dir="~/Teaching/intermediate__micro/term/winter2020/homework", 
-  name="homework2",
+  n=20, 
+  dir="~/Teaching/intermediate_micro/term/winter2020/homework", 
+  name="homework3",
   points=2,
   maxattempts=100
 )
