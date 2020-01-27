@@ -19,5 +19,5 @@ Round your answer to two decimal places.
 Meta-information
 ================
 extype: num
-exsolution: `r tenure_new`
+exsolution: `r mean(tenure_new)`
 extol: 0.1
