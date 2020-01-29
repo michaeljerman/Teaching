@@ -1,0 +1,79 @@
+---
+title: "Graph Submissions"
+author: "ECON 424/427"
+date: "Winter 2020"
+output: 
+  beamer_presentation:
+    fonttheme: "structurebold"
+    fig_caption: no
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## 
+
+![](~/Downloads/submissions (2)/blackjoseph_6166408_77935905_E427hw3-JTB.png)
+
+## 
+
+![](~/Downloads/submissions (2)/cheungmichael_6321765_77948450_Rplot.png)
+
+## 
+
+![](~/Downloads/submissions (2)/blackjoseph_6166408_77935905_E427hw3-JTB.png)
+
+## 
+
+![](~/Downloads/submissions (2)/ciuannastasya_6241825_77941007_Rplot HW3-1.png)
+
+## 
+
+![](~/Downloads/submissions (2)/cranglekalie_6041235_77947745_HW3.png)
+
+## 
+
+![](~/Downloads/submissions (2)/gatesduncan_6226441_77927857_HeatMapWageEduc.png)
+
+## 
+
+![](~/Downloads/submissions (2)/gunternolan_6221273_77908131_Scatterplot PNG HW3.png)
+
+
+## 
+
+![](~/Downloads/submissions (2)/herreradrake_6207278_77934608_Rplot01.png)
+
+## 
+
+![](~/Downloads/submissions (2)/knackstedtchristopher_6198090_77942096_wag2butfancier.png)
+
+## 
+
+![](~/Downloads/submissions (2)/lebrandon_6285129_77948821_Rplot01.png)
+
+## 
+
+![](~/Downloads/submissions (2)/parkhogyun_6212207_77930592_ECON437_HW3-b2.png)
+
+## 
+
+![](~/Downloads/submissions (2)/sajidhussainmuhammedhaaris_6213265_77949675_muhammed haaris (hw-3).png)
+
+## 
+
+![](~/Downloads/submissions (2)/sunluochen_6210569_77909935_Rplot03.png)
+
+## 
+
+![](~/Downloads/submissions (2)/thorntonliam_6220517_77894621_Homework 3 part2 Liam.pdf)
+
+## 
+
+![](~/Downloads/submissions (2)/zhangandy_6196804_77938225_Rplot.png)
+
+
+## 
+
+![](~/Downloads/submissions (2)/zhaoyi_6178047_77949411_homework3-part2 from Yi Zhao.png)
