@@ -1,0 +1,13 @@
+Question
+========
+
+Suppose we are considering a consumer's optimal consumption of good 1 against the optimal consumption of a composite good. The agent has an income of $m=30$ and the price of good 1 is $3 per unit. What is the price of the composite good?
+
+
+
+
+Meta-information
+================
+extype: num
+exsolution: 1
+

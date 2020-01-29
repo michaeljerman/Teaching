@@ -1,0 +1,25 @@
+
+```{r data generation, echo=F, results="hide"}
+pc <- sample(c(2,3,4), 1)
+pb <- sample(c(2,3,4), 1)
+m <- sample(c(15, 20, 30), 1)
+sol <- -pb/pc
+```
+
+
+Question
+========
+
+Consider an economy that consists of just two goods, butter ($b$) and chocolate ($c$). The price of butter is $`r pb` per pound and the price of chocolate is $`r pc` per pound. A consumer in this economy has an income of $m=`r m`$.
+
+Suppose you graph the budget line with $c$ on the vertical axis and $b$ on the horizontal axis. What is the slope of the budget line? 
+
+Round your answer to two decimal places.
+
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.1

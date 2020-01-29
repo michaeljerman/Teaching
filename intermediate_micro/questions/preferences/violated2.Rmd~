@@ -1,0 +1,26 @@
+Question
+========
+
+The following shows a set of preferences for a single consumer:
+
+$$(2, 3) \succ (3, 4)$$
+
+$$(3, 4) \succ (1, 5)$$
+
+Which assumption is violated?
+
+
+Answerlist
+----------
+* Completeness
+* Reflexivity
+* Transitivity
+* Monotonicity
+* Convexity
+* No assumptions are violated
+
+Meta-information
+================
+extype: schoice
+exsolution: 000100
+exshuffle: 6

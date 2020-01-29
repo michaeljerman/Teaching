@@ -1,0 +1,28 @@
+Question
+========
+The shaded are below represents a consumer's budget set. 
+
+```{r, echo=F, results="hide"}
+include_supplement("rationing.png",
+                          dir="~/Teaching/intermediate_micro/images")
+```
+![](rationing.png)
+
+Which of the following best describes the shape of set?
+
+
+Answerlist
+----------
+* $x$ is rationed in a way that consumers are unable to purchase quantities greater than $x1$
+* There is a subsidy on $x$
+* There is a tax on $x$
+* The price of $x$ decreases when a quantity greater than $x1$ is purchased (quantity pricing)
+* $x$ and $c$ are substitutes
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 10000
+exshuffle: 5

@@ -1,0 +1,13 @@
+Question
+========
+Suppose a consumer always consumes 2 spoons of sugar with each cup of coffee. If the price of sugar is $0.10 per spoonful and the price of coffee is $1.00 per cup and the consumer has $6, how many cups of coffee with they want to purchase?
+
+
+
+
+
+Meta-information
+================
+extype: num
+exsolution: 5
+

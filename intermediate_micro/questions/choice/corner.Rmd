@@ -1,0 +1,18 @@
+Question
+========
+The following diagram shows three indifference curves and a budget constraint for a consumer:
+	
+```{r, echo=F, results="hide"}
+include_supplement("corner.png",
+                          dir="~/Teaching/intermediate_micro/images")
+```
+![](corner.png)
+
+What amount of $x$ will the agent consume?
+
+
+Meta-information
+================
+extype: num
+exsolution: 0
+

@@ -1,0 +1,26 @@
+Question
+========
+
+The following shows a set of preferences for a single consumer:
+
+$$(0, 10) \sim (10, 0)$$
+
+$$(10, 0) \succ (5, 5)$$
+
+Which assumption is violated?
+
+
+Answerlist
+----------
+* Completeness
+* Reflexivity
+* Transitivity
+* Monotonicity
+* Convexity
+* No assumptions are violated
+
+Meta-information
+================
+extype: schoice
+exsolution: 000010
+exshuffle: 6

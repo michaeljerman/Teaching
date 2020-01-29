@@ -1,0 +1,21 @@
+Question
+========
+
+Consider an economy that consists of just two goods, butter ($b$) and chocolate ($c$). The price of butter is $2.00 per pound and the price of chocolate is $6.00 per pound. A consumer in this economy has an income of $m=30$.
+
+What is the equation for the budget line for this consumer?
+
+Answerlist
+----------
+* $2b + 6c = 30$
+* $2c + 6b = 30$
+* $30b + 30c = 2b + 6c$
+* $30m + 2b = 6c$
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

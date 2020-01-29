@@ -1,0 +1,27 @@
+Question
+========
+The following diagram shows three indifference curves for a consumer:
+
+```{r, echo=F, results="hide"}
+include_supplement("nonconves.png",
+                          dir="~/Teaching/intermediate_micro/images")
+```
+![](nonconves.png)
+
+What can we say about this consumer's preferences?
+	
+
+
+Answerlist
+----------
+* They are *not* convex
+* They are well-behaved
+* They are *not* monotonic
+* They are irrational
+* They are linear
+
+Meta-information
+================
+extype: schoice
+exsolution: 10000
+exshuffle: 5

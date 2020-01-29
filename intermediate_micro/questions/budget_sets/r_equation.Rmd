@@ -1,0 +1,29 @@
+
+```{r data generation, echo=F, results="hide"}
+pc <- sample(c(2,3,4), 1)
+pb <- sample(c(2,3,4), 1)
+m <- sample(c(15, 20, 30), 1)
+```
+
+
+Question
+========
+
+Consider an economy that consists of just two goods, butter ($b$) and chocolate ($c$). The price of butter is $`r pb` per pound and the price of chocolate is $`r pc` per pound. A consumer in this economy has an income of $m=`r m`$.
+
+What is the equation for the budget line for this consumer?
+
+Answerlist
+----------
+* $`r pb`b + `r pc`c = `r m`$
+* $`r pc`b + `r pb`c = `r m`$
+* $`r m`b + `r m`c = `r pb`b + `r pc`c$
+* $`r m`m + `r pb`b = `r pc`c$
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

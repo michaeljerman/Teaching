@@ -1,0 +1,29 @@
+Question
+========
+The following diagram shows three indifference curves for a consumer:
+
+```{r, echo=F, results="hide"}
+include_supplement("satiated.png",
+                          dir="~/Teaching/intermediate_micro/images")
+```
+![](satiated.png)
+	
+What can we say about this consumer?
+	
+
+
+
+Answerlist
+----------
+* Their preferences are *not* monotonic
+* Their preferences are non-satiated 
+* $x$ and $y$ are perfect complements
+* $x$ and $y$ are perfect substitutes
+* Their preferences are non-linear
+	
+
+Meta-information
+================
+extype: schoice
+exsolution: 10000
+exshuffle: 5

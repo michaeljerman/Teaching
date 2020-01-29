@@ -1,0 +1,25 @@
+```{r data generation, echo=F, results="hide"}
+a <- sample(c(2,4,6), 1)
+b <- sample(c(3,5,7), 1)
+p1 <- 2*a
+m <- 4*(a+b)
+p2 <- b
+```
+
+
+Question
+========
+A consumer has the Cobb-Douglas utility function
+
+$$u(x_1, x_2) = x_1^{`r a`}x_2^{`r b`}$$
+
+The price of good 1 is `r p1` and the price of good 2 is `r p2`. The consumer has an income of `r m`. 
+
+What amount of good 1 will the consumer choose to consume?
+
+
+Meta-information
+================
+extype: num
+exsolution: 2
+
