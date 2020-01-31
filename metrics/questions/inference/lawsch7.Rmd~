@@ -1,0 +1,40 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+library(car)
+data(lawsch85)
+lm <- lm(lsalary ~ LSAT + GPA, data=lawsch85)
+sol <- exp(predict(lm, newdata=data.frame(LSAT=158, GPA=3.5)))
+```
+
+
+Question
+========
+Consider the `lawsch85` dataset from the `wooldridge` package in R. 
+
+Using OLS, estimate the equation:
+$$log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + u$$
+
+Suppose the median LSAT score for the students of a law school is 158 and their median college GPA is 3.5. What is the expected average salary for graduates of this law school?
+
+Hint: Note that the question is asking for average salary, not the average of $log(salary)$.
+
+Round your answer to two decimal places.
+
+
+
+<!-- Answerlist -->
+<!-- ------------ -->
+<!-- *  -->
+<!-- * -->
+<!-- * -->
+<!-- * -->
+
+Meta-information
+================
+<!-- extype: schoice -->
+<!-- exsolution: 1000 -->
+<!-- exshuffle: 4 -->
+extype: num
+exsolution: `r sol`
+extol: 1
+

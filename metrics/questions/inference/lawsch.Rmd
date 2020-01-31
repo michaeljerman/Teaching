@@ -1,0 +1,29 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(lawsch85)
+## lm <- lm(I(log(deaths)) ~ I(log(alcohol)), data=lawsch85)
+```
+
+
+Question
+========
+Consider the `lawsch85` dataset from the `wooldridge` package in R. 
+
+What does the variable `GPA` refer to?
+
+  
+Answerlist
+----------
+
+* Median college GPA
+* Median high school GPA
+* Median GPA in law school
+* GPA of each student in high school
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

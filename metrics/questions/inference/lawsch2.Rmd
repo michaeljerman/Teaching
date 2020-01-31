@@ -1,0 +1,26 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(lawsch85)
+lm <- lm(lsalary ~ LSAT + GPA + rank, data=lawsch85)
+sol <- summary(lm)$coefficients["GPA", "Std. Error"]
+```
+
+
+Question
+========
+Consider the `lawsch85` dataset from the `wooldridge` package in R. 
+
+Using OLS, estimate the equation:
+$$log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$$
+What is the standard error associated with the OLS estimate of $\beta_2$?
+
+Round your answer to two decimal places.
+
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.01
+

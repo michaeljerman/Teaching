@@ -1,0 +1,44 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+library(car)
+data(lawsch85)
+lm <- lm(lsalary ~ LSAT + GPA + rank + lcost + llibvol, data=lawsch85)
+hyp <- linearHypothesis(lm, c("LSAT = 0", "lcost = 0"))
+sol <- hyp[["Pr(>F)"]][2]
+```
+
+
+Question
+========
+Consider the `lawsch85` dataset from the `wooldridge` package in R. 
+
+Using OLS, estimate the equation:
+$$log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 rank + \beta_4 lcost + \beta_5 llibvol + u$$
+
+Suppose you want to test the hypothesis:
+
+$$H_0: \beta_1 = 0 \text{ and } \beta_4 = 0$$
+$$H_1: \beta_1 \neq 0 \text{ or } \beta_4 \neq 0$$
+
+What is the p-value associated with this test?
+
+Round your answer to two decimal places.
+
+
+
+<!-- Answerlist -->
+<!-- ------------ -->
+<!-- *  -->
+<!-- * -->
+<!-- * -->
+<!-- * -->
+
+Meta-information
+================
+<!-- extype: schoice -->
+<!-- exsolution: 1000 -->
+<!-- exshuffle: 4 -->
+extype: num
+exsolution: `r sol`
+extol: 0.01
+

@@ -1,0 +1,27 @@
+```{r data generation, echo=F, results="hide"}
+sol <- -293.531/107.81
+```
+
+
+Question
+========
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+
+$$\widehat{yield} = \underset{(1314)}{2053.434} - \underset{(107.81)}{293.531} ozone$$
+
+The standard errors are reported in parentheses underneath the coefficient estimates.
+
+Suppose we want to test the hypothesis
+$$H_0: \beta_{ozone} = 0$$
+$$H_1: \beta_{ozone} \neq 0$$
+where $\beta_{ozone}$ is the coefficient on the $ozone$ variable. 
+
+In a few sentences, describe in words (no math) what this hypothesis test means. 
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.1
+

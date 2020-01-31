@@ -1,0 +1,38 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(lawsch85)
+lm <- lm(lsalary ~ LSAT + GPA + rank, data=lawsch85)
+sol <- summary(lm)$coefficients["GPA", 4]
+```
+
+
+Question
+========
+Consider the `lawsch85` dataset from the `wooldridge` package in R. 
+
+Using OLS, estimate the equation:
+$$log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$$
+
+Suppose you want to test the hypothesis:
+
+$$H_0: \beta_2 = 0$$
+$$H_1: \beta_2 \neq 0$$
+
+What is the result of this test at the 5% significance level?
+
+
+
+Answerlist
+------------
+* Reject $H_0$, conclude that $GPA$ has a significant effect on salary
+* Reject $H_0$, conclude that $GPA$ has **no** significant effect on salary
+* Fail to reject $H_0$, conclude that $GPA$ has a significant effect on salary
+* Fail to reject $H_0$, conclude that $GPA$ has **no** significant effect on salary
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
+
+
