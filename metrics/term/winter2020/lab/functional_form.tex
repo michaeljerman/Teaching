@@ -1,0 +1,145 @@
+\documentclass[ignorenonframetext,]{beamer}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\usepackage{fixltx2e} % provides \textsubscript
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+\else % if luatex or xelatex
+  \ifxetex
+    \usepackage{mathspec}
+  \else
+    \usepackage{fontspec}
+  \fi
+  \defaultfontfeatures{Ligatures=TeX,Scale=MatchLowercase}
+\fi
+% use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+% use microtype if available
+\IfFileExists{microtype.sty}{%
+\usepackage{microtype}
+\UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\newif\ifbibliography
+\hypersetup{
+            pdftitle={Functional Form},
+            pdfauthor={ECON 424/427},
+            pdfborder={0 0 0},
+            breaklinks=true}
+\urlstyle{same}  % don't use monospace font for urls
+
+% Prevent slide breaks in the middle of a paragraph:
+\widowpenalties 1 10000
+\raggedbottom
+
+\AtBeginPart{
+  \let\insertpartnumber\relax
+  \let\partname\relax
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \let\insertsectionnumber\relax
+    \let\sectionname\relax
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \let\insertsubsectionnumber\relax
+  \let\subsectionname\relax
+  \frame{\subsectionpage}
+}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt plus 2pt minus 1pt}
+\setlength{\emergencystretch}{3em}  % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{0}
+
+\title{Functional Form}
+\author{ECON 424/427}
+\date{Winter 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Goals for this week}
+
+\begin{itemize}
+\tightlist
+\item
+  Learn how to interpret coefficients in regressions with quadratic
+  terms
+\item
+  Learn how to interpret coefficients in regressions with interaction
+  terms
+\end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Data and Packages}
+
+\begin{itemize}
+\tightlist
+\item
+  We will use the \texttt{sleep75} dataset from the \texttt{wooldridge}
+  package
+\item
+  Starting with a new R script, load the \texttt{wooldridge} package and
+  the data (as well as the \texttt{tidyverse}, which should always be
+  your first line)
+\end{itemize}
+
+\begin{verbatim}
+library(tidyverse)
+library(wooldridge)
+data("sleep75")
+\end{verbatim}
+
+\end{frame}
+
+\begin{frame}[fragile]{Using and Interpreting Quadratic Terms}
+
+\begin{itemize}
+\tightlist
+\item
+  Let's allow experience to enter the wage equation quadratically:
+  \[log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + u\]
+\item
+  R won't let us enter \texttt{exper\^{}2} directly into the
+  \texttt{lm()} function (the \texttt{\^{}} symbol has special meaning
+  in an R formula)
+\item
+  We can create a new variable in our dataframe called
+  \texttt{expersqu}:
+\end{itemize}
+
+\begin{verbatim}
+sleep75 <- sleep75 %>%
+  mutate(expersqu = exper^2)
+lm1 <- lm(lhrwage~educ+exper+expersqu, data=sleep75)
+\end{verbatim}
+
+\begin{itemize}
+\tightlist
+\item
+  Or we can use the \texttt{I()} function to tell R to interpret an
+  expression in a formula ``as is'':
+\end{itemize}
+
+\begin{verbatim}
+lm2 <- lm(lhrwage~educ+exper+I(exper^2), data=sleep75)
+summary(lm1) 
+summary(lm2)    # Compare to results from lm1
+\end{verbatim}
+
+\end{frame}
+
+\end{document}

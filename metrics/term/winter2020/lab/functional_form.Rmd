@@ -1,0 +1,42 @@
+---
+title: "Functional Form"
+author: "ECON 424/427"
+date: "Winter 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## Goals for this week
+- Learn how to interpret coefficients in regressions with quadratic terms
+- Learn how to interpret coefficients in regressions with interaction terms
+
+
+
+## Data and Packages
+- We will use the `sleep75` dataset from the `wooldridge` package
+- Starting with a new R script, load the `wooldridge` package and the data (as well as the `tidyverse`, which should always be your first line)
+```{r}
+library(tidyverse)
+library(wooldridge)
+data("sleep75")
+```
+## Using and Interpreting Quadratic Terms
+- Let's allow experience to enter the wage equation quadratically:
+$$log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + u$$
+- R won't let us enter `exper^2` directly into the `lm()` function (the "`^`" symbol has special meaning in an R formula)
+- We can create a new variable in our dataframe called `expersqu`:
+```{r}
+sleep75 <- sleep75 %>%
+  mutate(expersqu = exper^2)
+lm1 <- lm(lhrwage~educ+exper+expersqu, data=sleep75)
+```
+- Or we can use the `I()` function to tell R to interpret an expression in a formula "as is":
+```{r}
+lm2 <- lm(lhrwage~educ+exper+I(exper^2), data=sleep75)
+summary(lm1) 
+summary(lm2)    # Compare to results from lm1
+```
