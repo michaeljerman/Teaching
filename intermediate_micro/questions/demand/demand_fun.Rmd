@@ -23,10 +23,10 @@ Find an expression for the consumer's demand for good 1, $x_1(p_1)$.
 
 Answerlist
 ----------
-* 
-* 
-* 
-* 
+* $\dfrac{`r num`}{`r demom` p_1}$
+* $\dfrac{`r num` p_1}{`r demom`}$
+* $\dfrac{`r c` p_1}{`r d`}$
+* $\dfrac{`r c` p_1}{`r d`}$
 
 
 
