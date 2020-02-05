@@ -1,0 +1,25 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(sleep75)
+```
+
+Question
+========
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$\log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + u$$. 
+
+Are the estimated returns to experience increasing, diminishing, or constant?
+
+Answerlist
+--------
+* Increasing
+* Diminishing
+* Constant
+
+Meta-information
+================
+extype: schoice
+exsolution: 010
+extol: 0.1

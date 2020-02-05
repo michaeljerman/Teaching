@@ -1,0 +1,23 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(sleep75)
+lm1 <- lm(lhrwage ~ educ + exper + I(exper^2), data=sleep75)
+x <- 10
+sol <- -lm1$coefficients[3]/(2*lm1$coefficients[4])
+```
+
+Question
+========
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$\log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + u$$. 
+
+After how many years of experience does the estimated marginal return to experience turn from positive to negative?
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 1

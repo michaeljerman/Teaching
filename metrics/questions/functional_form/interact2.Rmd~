@@ -1,0 +1,26 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(sleep75)
+lm_sleep <- lm(lhrwage ~ educ + exper + I(exper^2) + I(sleep/60) + educ:I(sleep/60), data=sleep75)
+sol <- lm_sleep$coefficients[6]*2
+```
+
+Question
+========
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$\log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + $$ 
+
+$$~~~~~~ + \beta_4sleep\_hours + \beta_5educ*sleep\_hours + u$$ 
+
+Consider two workers, A and B. Both workers have the same education, but worker A gets 2 more hours of sleep per night than worker B. How much larger are worker A's returns to education than worker B's? Round your answer to 2 decimal places.
+
+Note that your answer may be negative if worker A's returns to education are less than worker B's. 
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .1

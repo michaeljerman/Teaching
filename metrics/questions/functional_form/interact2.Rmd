@@ -1,0 +1,23 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(sleep75)
+lm_sleep <- lm(lhrwage ~ educ + exper + I(exper^2) + I(sleep/60) + educ:I(sleep/60), data=sleep75)
+sol <- linearHypothesis(lm_sleep, "educ:I(sleep/60) = 0")["Pr(>F)"][2,1]
+```
+
+Question
+========
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$\log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + $$ 
+
+$$~~~~~~ + \beta_4sleep\_hours + \beta_5educ*sleep\_hours + u$$ 
+
+Suppose we want to test the hypothesis that workers with the same amount of education but different amounts of sleep have the same returns to education against a two-sided alternative hypothesis. What is the p-value associated with this test?
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .1

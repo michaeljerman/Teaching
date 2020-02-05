@@ -40,3 +40,62 @@ lm2 <- lm(lhrwage~educ+exper+I(exper^2), data=sleep75)
 summary(lm1) 
 summary(lm2)    # Compare to results from lm1
 ```
+
+## Marginal Effects
+- Recall that the marginal effect of experience on log wages in this regression is:
+$$\dfrac{\Delta \log(wage)}{\Delta exper} = \hat{\beta}_2 + 2\hat{\beta}_3 exper$$
+- View the vector (list) of estimated coefficients with:
+```{r, eval=T, echo=F}
+library(wooldridge)
+library(tidyverse)
+data("sleep75")
+sleep75 <- sleep75 %>%
+  mutate(expersqu = exper^2)
+lm1 <- lm(lhrwage~educ+exper+expersqu, data=sleep75)
+```
+```{r, eval=T}
+lm1$coefficients
+```
+- We see that the variables of interest (`exper` and `expersqu`) are the 3rd and 4th elements of the vector
+
+## Calculating Marginal Effects
+- Calculate the marginal effect for $x$ years of experience with:
+```{r}
+x <- 7 # years of experience
+lm1$coefficients[3] + 2*lm1$coefficients[4]*x
+```
+
+## Turning Points
+- Recall the turning point at which the marginal effect of experience on log wages changes sign is:
+$$\dfrac{-\hat{\beta}_2}{2\hat{\beta}_3} = exper^*$$
+- In R:
+```{r}
+## Note the parentheses! R follows PEMDAS
+-lm1$coefficients[3]/(2*lm1$coefficients[4])
+```
+
+## Interaction Terms
+- The `sleep75` data set contains measures of time allocation, such as average nightly minutes of sleep per week. We can check if the amount of sleep a person gets affects earnings:
+\begin{align*}\log(wage) = &\beta_0 + \beta_1 educ + \beta_2exper + \beta_3 exper^2 + \\ &\beta_4sleep\_hours + \beta_5educ*sleep\_hours + u\end{align*}
+- We use the "`:`" for interactions in R formulas (not "`*`")
+```{r}
+## Convert minutes of sleep to hours of sleep for
+##   easier interpretation
+sleep75 <- sleep75 %>%
+    mutate(sleep_hours = sleep/60)
+
+lm_sleep <- lm(lhrwage ~ educ + exper + expersqu +
+                   sleep_hours + educ:sleep_hours,
+               data = sleep75)
+summary(lm_sleep)
+```
+                   
+## Marginal Effects with Interactions
+- With interaction terms, the marginal effect of education on wage is:
+$$\dfrac{\Delta \log(wage)}{\Delta educ} = \hat{\beta}_1 + \hat{\beta}_5 sleep\_hours$$
+- In R:
+```{r}
+lm_sleep$coefficients # Print coefficients to get index
+x <- 7 # hours of sleep
+lm_sleep$coefficients[2] + lm_sleep$coefficients[6]*x
+```

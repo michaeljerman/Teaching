@@ -1,0 +1,449 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usecolortheme{rose}
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Asymptotics in R},
+  pdfauthor={Introduction to Econometrics},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.77,0.63,0.00}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Asymptotics in R}
+\author{Introduction to Econometrics}
+\date{Winter 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Don't Repeat Yourself}
+\protect\hypertarget{dont-repeat-yourself}{}
+\begin{itemize}
+\tightlist
+\item
+  There are often programming tasks that we want to perform over and
+  over again
+\item
+  ``Don't repeat yourself'' is a common piece of advice in programming
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Code gets longer, harder to read
+  \item
+    Easier to make errors
+  \item
+    Harder to find errors
+  \end{itemize}
+\item
+  When possible, try to automate tasks that you will repeat
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{User Functions}
+\protect\hypertarget{user-functions}{}
+\begin{itemize}
+\tightlist
+\item
+  Functions are a great way to perform the same task many times
+\item
+  In R, functions transform objects into other objects
+\item
+  Example: a function that transforms a number into another number:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{my\_function <{-}}\StringTok{ }\ControlFlowTok{function}\NormalTok{(x)\{}
+\NormalTok{    y <{-}}\StringTok{ }\NormalTok{x }\OperatorTok{+}\StringTok{ }\DecValTok{2}
+    \KeywordTok{return}\NormalTok{(y)}
+\NormalTok{\}}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  \texttt{my\_function} is the name of the function
+\item
+  \texttt{x} is the input variable
+\item
+  The function takes whatever is input for \texttt{x}, then adds 2, and
+  finally saves it as a new variable called \texttt{y}
+\item
+  \texttt{return(y)} tells R what to output when the function is called
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Using Functions}
+\protect\hypertarget{using-functions}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{my\_function}\NormalTok{(}\DecValTok{3}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## [1] 5
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{y <{-}}\StringTok{ }\DecValTok{2}
+\KeywordTok{my\_function}\NormalTok{(y)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## [1] 4
+\end{verbatim}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{z <{-}}\StringTok{ }\KeywordTok{my\_function}\NormalTok{(}\DecValTok{2}\NormalTok{)}
+\KeywordTok{my\_function}\NormalTok{(z)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## [1] 6
+\end{verbatim}
+\end{frame}
+
+\begin{frame}{Simulations}
+\protect\hypertarget{simulations}{}
+\begin{itemize}
+\tightlist
+\item
+  We usually don't get to observe the performance of our estimators in
+  the real world
+\item
+  In R we can simulate data and test our estimators in a controlled
+  environment
+\item
+  We can generate model parameters (\(\beta s\)) and create data based
+  on the parameters
+\item
+  We can then apply our econometric tools, to see how well the uncover
+  the model parameters
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Creating Model Parameters}
+\protect\hypertarget{creating-model-parameters}{}
+\begin{itemize}
+\tightlist
+\item
+  Let's estimate a simple linear regression model:
+  \[Y = \beta_0 + \beta_1 X + u\] \[u \sim N(0,\sigma)\]
+\item
+  Let's choose \(\beta_0=0\), \(\beta_1 = 1\), \(\sigma=1\)
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{beta0 <{-}}\StringTok{ }\DecValTok{0}
+\NormalTok{beta1 <{-}}\StringTok{ }\DecValTok{1}
+\NormalTok{sigma <{-}}\StringTok{ }\DecValTok{1}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Creating Data}
+\protect\hypertarget{creating-data}{}
+\begin{itemize}
+\tightlist
+\item
+  We can create a ``population'' of any size that we want
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Let's choose \(N=100,000\)
+  \end{itemize}
+\item
+  We will allow R to randomly choose the independent variable \(X\) and
+  the error \(u\)
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{N <{-}}\StringTok{ }\FloatTok{1e5} \CommentTok{\# 1 times 10\^{}5}
+\NormalTok{X <{-}}\StringTok{ }\KeywordTok{runif}\NormalTok{(N) }\CommentTok{\# Create N observations of X}
+\NormalTok{u <{-}}\StringTok{ }\KeywordTok{rnorm}\NormalTok{(N, }\DataTypeTok{mean=}\DecValTok{0}\NormalTok{, }\DataTypeTok{sd=}\NormalTok{sigma)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Now set the dependent variable as a function of model parameters and
+  independent variables:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{Y <{-}}\StringTok{ }\NormalTok{beta0 }\OperatorTok{+}\StringTok{ }\NormalTok{beta1}\OperatorTok{*}\NormalTok{X }\OperatorTok{+}\StringTok{ }\NormalTok{u}
+\CommentTok{\#\# Save as dataframe:}
+\NormalTok{df <{-}}\StringTok{ }\KeywordTok{data.frame}\NormalTok{(}\DataTypeTok{Y=}\NormalTok{Y, }\DataTypeTok{X=}\NormalTok{X)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}{Consistency}
+\protect\hypertarget{consistency}{}
+\begin{itemize}
+\tightlist
+\item
+  An estimator is \emph{consistent} if it converges (in probability) to
+  the true parameter as the sample size increases
+\item
+  Consistent estimators get closer and closer to the true parameter
+  value as \(n\rightarrow \infty\)
+\item
+  Let's check the consistency of OLS by estimating \(\beta_1\) on
+  subsets of our ``real'' data
+\item
+  We'll want to run OLS multiple times for different sample sizes
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Don't repeat yourself!
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{OLS Function}
+\protect\hypertarget{ols-function}{}
+\begin{itemize}
+\tightlist
+\item
+  Let's create a function that takes a sample size \(n\) and returns an
+  estimate of \(\hat{\beta}_1\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{}
+\protect\hypertarget{section}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{beta1\_est <{-}}\StringTok{ }\ControlFlowTok{function}\NormalTok{(n)\{}
+    \CommentTok{\#\# Create a new data frame from the original}
+    \CommentTok{\#\# Subset df, take the first n observations}
+    \CommentTok{\#\# The filter() function will create a subset}
+    \CommentTok{\#\# The row\_number() function does exactly}
+    \CommentTok{\#\#   what you think it does}
+\NormalTok{    df\_temp <{-}}\StringTok{ }\NormalTok{df }\OperatorTok{\%>\%}
+\StringTok{        }\KeywordTok{filter}\NormalTok{(}\KeywordTok{row\_number}\NormalTok{() }\OperatorTok{<=}\StringTok{ }\NormalTok{n)}
+    \CommentTok{\#\# Run OLS on this sample}
+\NormalTok{    lm\_temp <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(Y }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{X, }\DataTypeTok{data=}\NormalTok{df\_temp)}
+    \CommentTok{\#\# Save the beta1 coefficient}
+\NormalTok{    beta1hat <{-}}\StringTok{ }\NormalTok{lm\_temp}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{2}\NormalTok{]}
+    \CommentTok{\#\# Return beta1hat as the output of the function}
+    \KeywordTok{return}\NormalTok{(beta1hat)}
+\NormalTok{\}}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Test the function}
+\protect\hypertarget{test-the-function}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#\# OLS estimate of beta1,}
+\CommentTok{\#\#   using first 10 observations}
+\KeywordTok{beta1\_est}\NormalTok{(}\DecValTok{10}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+##        X 
+## 1.482899
+\end{verbatim}
+
+\begin{itemize}
+\tightlist
+\item
+  What happens as \(n\) gets bigger?
+\item
+  Is OLS consistent?
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Mapping functions}
+\protect\hypertarget{mapping-functions}{}
+\begin{itemize}
+\tightlist
+\item
+  Let's run the function on every sample size \(10 \leq n \leq 1,000\)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    We don't want to run the function 9,990 times
+  \end{itemize}
+\item
+  We will \emph{map} the function over a sequence of numbers using the
+  \texttt{sapply()} function in R
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#\# Create vector of sample sizes}
+\CommentTok{\#\# seq() function creates a vector of}
+\CommentTok{\#\#   number in a sequence}
+\NormalTok{samp\_size <{-}}\StringTok{ }\KeywordTok{seq}\NormalTok{(}\DecValTok{10}\NormalTok{, }\DecValTok{1000}\NormalTok{) }\CommentTok{\# from 10 to 1,000}
+\NormalTok{beta1\_vec <{-}}\StringTok{ }\KeywordTok{sapply}\NormalTok{(samp\_size, beta1\_est)}
+
+\CommentTok{\#\# Combine the vectors into a dataframe}
+\NormalTok{df\_estimation <{-}}\StringTok{ }\KeywordTok{data.frame}\NormalTok{(}\DataTypeTok{beta1 =}\NormalTok{ beta1\_vec,}
+                            \DataTypeTok{n =}\NormalTok{ samp\_size)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{}
+\protect\hypertarget{section-1}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{qplot}\NormalTok{(}\DataTypeTok{x=}\NormalTok{n, }\DataTypeTok{y=}\NormalTok{beta1, }\DataTypeTok{data=}\NormalTok{df\_estimation,}
+      \DataTypeTok{geom=}\StringTok{"line"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\includegraphics{consistency_files/figure-beamer/unnamed-chunk-11-1.pdf}
+\end{frame}
+
+\end{document}

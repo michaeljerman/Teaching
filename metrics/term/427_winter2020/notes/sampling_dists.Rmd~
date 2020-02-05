@@ -1,0 +1,22 @@
+---
+title: "Sampling Distributions and Inference"
+author: "Introduction to Econometrics"
+date: "Winter 2020"
+output: beamer_presentation
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+## Simple Regression Model
+$$Y = \beta_0 + \beta_1 X + u$$
+
+- $\beta_0$ and $\beta_1$ are population parameters
+  - Nonrandom
+  - Unknown to us
+  
+- We draw $n$ samples from $X$ and $Y$ and construct an estimator:
+$$\hat{\beta}_1 = \dfrac{\sum_{i=1}^n (x_i - \bar{x})(y_i - \bar{y})}{\sum_{i=1}^n (x_i - \bar{x})^2}$$
+
+

@@ -1,0 +1,210 @@
+---
+title: "Sampling Distributions and Inference"
+author: "Introduction to Econometrics"
+date: "Winter 2020"
+output: beamer_presentation
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+library(tidyverse)
+library(latex2exp)
+library(pbapply)
+```
+
+## Simple Regression Model
+$$Y = \beta_0 + \beta_1 X + u$$
+
+- $\beta_0$ and $\beta_1$ are population parameters
+  - Nonrandom
+  - Unknown to us
+  
+- We draw $n$ samples from $X$ and $Y$ and construct an estimator:
+$$\hat{\beta}_1 = \dfrac{\sum_{i=1}^n (x_i - \bar{x})(y_i - \bar{y})}{\sum_{i=1}^n (x_i - \bar{x})^2}$$
+
+
+## Sampling Distribution
+- Assumption 6:
+$$u_i \sim N(0, \sigma^2)$$
+- Variance the same for each observation $i$
+- Errors are normally distributed
+
+## Example
+- In the real world we never know the true value of $\beta_0$ and $\beta_1$
+- But we can simulate the real world using R
+- We can choose the model parameters to be anything we want, then see what happens when we sample the data and perform OLS
+- Let's set:
+$$\beta_0 = 3$$
+$$\beta_1 = 2$$
+$$\sigma = 10$$
+$$N = 10,000$$
+$$Y = 3 + 2X + u$$
+
+## The Simulated "Real World"
+```{r, echo=F}
+X <- runif(10000)*100 + 20
+beta0 <- 3
+beta1 <- 2
+sigma <- 50
+u <- rnorm(10000, sd=sigma)
+Y <- beta0 + beta1*X+u
+df <- data.frame(X = X, Y=Y)
+
+p.rw <- ggplot(df) + 
+	geom_point(aes(x=X, y=Y), alpha=0.5, shape=20, size=.5) + 
+	geom_abline(intercept=beta0, slope=beta1, size=1.5) + 
+	annotate("text", x=25, y=400, label=TeX("$\\beta_0 = 3$")) +
+	annotate("text", x=25, y=375, label=TeX("$\\beta_1 = 2$")) +
+	theme_bw() 
+p.rw
+```
+
+## Sampling
+- We don't observe all $N=10,000$ individuals
+- Instead we get a random sample of $n=50$
+- Calculate $\hat{\beta}_0$, $\hat{\beta}_1$ based on that sample
+
+## The Real World
+```{r, echo=F}
+p.rw
+```
+
+## The Sample
+```{r, echo=F}
+ind <- sample(1:10000, 50)
+df.samp <- df[ind,]
+p.samp <- p.rw + 
+    geom_point(data=df.samp, aes(x=X, y=Y), color="red", shape=1, size=3,
+	           stroke=2)
+p.samp
+```
+
+## OLS Estimates
+```{r, echo=F}
+b <- round(lm(Y ~ X, data=df.samp)$coefficients, 2)
+p.samp.ols <- p.samp + geom_smooth(data=df.samp, aes(x=X, y=Y),
+                     method="lm", color="red", se=F) +
+    annotate("text", x=25, y=350, label=TeX(paste0("$\\hat{\\beta}_0 =", b[1], "$")), color="red") +
+    annotate("text", x=25, y=325, label=TeX(paste0("$\\hat{\\beta}_1 =", b[2], "$")), color="red") 	
+p.samp.ols
+```
+
+## A Different Sample
+```{r, echo=F}
+ind <- sample(1:10000, 50)
+df.samp <- df[ind,]
+b <- round(lm(Y ~ X, data=df.samp)$coefficients, 2)
+p.samp.ols.2 <- p.samp.ols + 
+    geom_point(data=df.samp, aes(x=X, y=Y), color="blue", shape=1, size=3,
+	           stroke=2) + geom_smooth(data=df.samp, aes(x=X, y=Y),
+                     method="lm", color="blue", se=F) +
+    annotate("text", x=25, y=300, label=TeX(paste0("$\\hat{\\beta}_0 =", b[1], "$")), color="blue") +
+    annotate("text", x=25, y=275, label=TeX(paste0("$\\hat{\\beta}_1 =", b[2], "$")), color="blue") 	
+p.samp.ols.2
+```
+
+## One More...
+```{r, echo=F}
+ind <- sample(1:10000, 50)
+df.samp <- df[ind,]
+b <- round(lm(Y ~ X, data=df.samp)$coefficients, 2)
+p.samp.ols.3 <- p.samp.ols.2 + 
+    geom_point(data=df.samp, aes(x=X, y=Y), color="orange", shape=1, size=3,
+	           stroke=2) + geom_smooth(data=df.samp, aes(x=X, y=Y),
+                     method="lm", color="orange", se=F) +
+    annotate("text", x=25, y=250, label=TeX(paste0("$\\hat{\\beta}_0 =", b[1], "$")), color="orange") +
+    annotate("text", x=25, y=225, label=TeX(paste0("$\\hat{\\beta}_1 =", b[2], "$")), color="orange") 	
+p.samp.ols.3
+```
+
+## OLS Estimates
+- We know that OLS estimates will never be equal to the true population values
+- But we can still say something about them if our assumptions A1-A6 are true:
+$$\dfrac{\hat{\beta}_1 - \beta_1}{se\left(\hat{\beta_1}\right)} \sim t_{n-k-1}$$
+- In the real world, we usually only get one sample to work with
+- In our simulation we can use as many samples as we want
+
+## Histogram of 10,000 Estimates of $\beta_1$
+```{r, echo=F, cache=T, warning=F, message=F}
+samp <- function(i){
+	ind <- sample(1:10000, 50)
+	df.samp <- df[ind,]
+	ols <- lm(Y ~ X, data=df.samp)
+	b1 <- ols$coefficients[2]
+	se <- summary(ols)$coefficients[2,2]
+	data.frame(est = b1, se = se, exp = i)
+}
+l <- pblapply(1:15000, function(x) samp(x), cl=3)
+samps1 <- do.call(rbind, l)
+p.hist <- ggplot(samps1) +
+	geom_histogram(aes(x = est)) + 
+	theme_bw() + 
+	geom_vline(xintercept=2, linetype="dashed") +
+	xlab(TeX("$\\hat{\\beta}_1$")) + 
+	ylab("Frequency")
+p.hist
+```
+
+## Hypothesis Testing
+$$H_0: \beta_1 = 2$$
+$$H_0: \beta_1 \neq 2$$
+- In our simulation, we *know* that $H_0$ is true
+- Let's sample from the population, perform OLS, and conduct this hypothesis test at the 5% level
+
+## Conduct OLS on 200 Samples of the Population (n=50)
+```{r, echo=F}
+qcrit <- qt(0.975, 48)
+samps <- samps1 %>%
+	sample_n(200) %>%
+	mutate(upper = est + qcrit*se, 
+	       lower = est - qcrit*se,
+		   number = row_number())
+p.hyp <- ggplot(samps) +
+	geom_point(aes(x = number, y=est)) +
+	xlab("Sample") +
+	ylim(c(0, max(samps$upper))) + 
+	ylab(TeX("$\\hat{\\beta}_1$")) + 
+	geom_hline(yintercept=2, linetype="dashed") +
+	theme_bw()
+p.hyp
+```
+
+## Add 95% Confidence Intervals
+```{r, echo=F}
+p.hyp.2 <- p.hyp + 
+	geom_errorbar(aes(x=number, ymin=upper, ymax=lower))
+p.hyp.2
+```
+
+## Reject $H_0$ when CI does not contain 2
+```{r, echo=F}
+reject <- samps %>%
+	filter(lower > 2 | upper < 2)
+num <- dim(reject)[1]
+pct <- round(100*num/200, 2)
+p.hyp.3 <- p.hyp.2 + 
+    geom_point(data=reject, aes(x=number, y=est), color="red") + 
+	geom_errorbar(data=reject, aes(x=number, ymin=upper, ymax=lower), color="red") +
+	annotate("text", x=150, y=0.25, label=TeX(paste0("Reject $H_0$ ", num, " times out of 200 samples (", pct, "%)")),
+	         color="red")
+p.hyp.3
+```
+
+## How often do we reject true hypotheses?
+```{r, echo=F}
+reject2 <- samps1 %>%
+	mutate(upper = est + qcrit*se, 
+	       lower = est - qcrit*se,
+		   reject = as.numeric(lower > 2 | upper < 2),
+	       num = cumsum(reject),
+		   pct = 100*num/row_number())
+p.hyp.4 <- ggplot(reject2) +
+    geom_line(aes(x=exp, y=pct), color="blue") + 
+	ylab("Percentage of times the null is rejected") +
+	xlab("Number of samples") +
+	geom_hline(yintercept=5, linetype="dashed") +
+	theme_bw()
+p.hyp.4
+```
+
+
