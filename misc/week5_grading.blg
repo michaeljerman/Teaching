@@ -1,0 +1,9 @@
+[0] Config.pm:302> INFO - This is Biber 2.9
+[0] Config.pm:305> INFO - Logfile is 'week5_grading.blg'
+[78] biber:313> INFO - === Wed Feb  5, 2020, 11:57:35
+[160] Biber.pm:371> INFO - Reading 'week5_grading.bcf'
+[236] Biber.pm:857> INFO - Found 0 citekeys in bib section 0
+[246] Utils.pm:169> WARN - The file 'week5_grading.bcf' does not contain any citations!
+[254] bbl.pm:617> INFO - Writing 'week5_grading.bbl' with encoding 'UTF-8'
+[254] bbl.pm:720> INFO - Output to week5_grading.bbl
+[254] Biber.pm:110> INFO - WARNINGS: 1

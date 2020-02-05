@@ -1,0 +1,33 @@
+#+latex_header: \usepackage{caption} 
+#+latex_header: \usepackage{rotating}
+#+latex_header: \usepackage[backend=biber, style=authoryear, natbib=true, url=false, doi=false, eprint=false]{biblatex}
+#+latex_header: \addbibresource{bib.bib}
+#+latex_header: \usepackage{graphicx}
+#+latex_header: \usepackage{subcaption}
+#+latex_header: \usepackage{caption}
+#+latex_header: \usepackage{setspace}
+#+latex_header: \usepackage[nomarkers, notablist, nofiglist]{endfloat}
+#+latex_header: \doublespacing
+#+options: toc:nil 
+#+title: Week 5 Grading
+#+date: \today
+#+author: Winter 2020
+
+* Intermediate Microeconomics
+Nothing.
+
+* Intro to Econometrics
+** Homework 4 -- Part 2
+*** Question 1
+- Full credit for everyone
+
+* Intro to Econometrics with Calculus
+** Homework 4 -- Part 2
+*** Question 1
+- Students should identify a variable that is correlated with both GPA and class attendance 
+- Examples: effort, ability, health, etc.
+- Be generous
+*** Question 2
+- An increase in mother's education of one year will increase education by 0.131 years, on average
+
+
