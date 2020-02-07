@@ -1,0 +1,33 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+library(car)
+data(lawsch85)
+lm1 <- lm(lsalary ~ LSAT + GPA + lcost + llibvol, data=lawsch85)
+b <- sample(c(1,2,3,4), 2)
+coef <- c("LSAT","GPA", "lcost", "llibvol")
+hyp <- linearHypothesis(lm1, paste0(coef[b[1]],"=",coef[b[2]]))
+sol <- hyp$F[2]
+```
+
+
+Question
+========
+Consider the `lawsch85` dataset from the `wooldridge` package in R (you can load this dataset using `data(lawsch85)` after loading the `wooldridge` package).
+
+Using R, estimate the following equation:
+$$lsalary = \beta_0 + \beta_1 LSAT + \beta_2 GPA +$$
+$$~~~~~~~~+ \beta_3 lcost + \beta_4 llibvol + u$$
+
+Using a 1% level of significance, test the hypothesis:
+$$H_0: \beta_{`r b[1]`} = \beta_{`r b[2]`}$$
+$$H_1: \beta_{`r b[1]`} \neq \beta_{`r b[2]`}$$
+
+What is the F statistic associated with this test?
+
+Round your answer to two decimal places.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .1

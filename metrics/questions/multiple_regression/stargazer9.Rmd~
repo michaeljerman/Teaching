@@ -1,0 +1,33 @@
+```{r data generation, echo=F, results="hide"}
+library(stargazer)
+library(tidyverse)
+library(AER)
+data("CPS1985")
+df <- CPS1985 %>%
+    as.data.frame()
+lm1 lm(wage ~ education + experience + age, data=df)
+```
+
+
+Question
+========
+Suppose you are reading an economics paper published in an economics journal that contains the following table:
+
+```{r, echo=F, asis=T}
+stargazer(lm1, keep.stat=c("n", "rsq"), type="html")
+```
+
+What model is being estimated?
+
+Answerlist
+---------
+* $wage = \beta_0 + \beta_1 education + \beta_2 experience + \beta_3 age + u$
+* $education = \beta_0 + \beta_1 experience + \beta_2 age + u$
+* $education = \beta_1 experience + \beta_2 age + u$
+* $wage = \beta_1 education + \beta_2 experience + \beta_3 age + u$
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

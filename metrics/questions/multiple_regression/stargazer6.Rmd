@@ -1,0 +1,37 @@
+```{r data generation, echo=F, results="hide"}
+library(stargazer)
+library(tidyverse)
+library(AER)
+data("CASchools")
+df <- CASchools %>%
+    as.data.frame() 
+lm1 <- lm(math ~ students + teachers + computer, data=df)
+```
+
+
+Question
+========
+Suppose you are reading an economics paper published in an economics journal that contains the following table:
+
+```{r, echo=F, results="asis"}
+stargazer(lm1, keep.stat=c("n", "rsq"), type="html",
+          notes="<span>&#42;&#42;&#42;</span>: p<0.01; <span>&#42;&#42;</span>: p<0.05; <span>&#42;</span>: p<0.1",
+          notes.append=F)
+```
+
+<hr>
+
+Suppose you wish to test the hypothesis that the coefficient on the *students* variable is equal to 0 against a two-sided alternative. What would you conclude?
+
+Answerlist
+--------
+* Reject $H_0$ at the 1% level
+* Reject $H_0$ at the 5% level
+* Reject $H_0$ at the 10% level
+* None of the above
+
+Meta-information
+================
+extype: schoice
+exsolution: 0010
+exshuffle: 4

@@ -1,0 +1,32 @@
+```{r data generation, echo=F, results="hide"}
+library(stargazer)
+library(tidyverse)
+library(AER)
+data("CigarettesB")
+df <- CigarettesB %>%
+    as.data.frame() %>%
+	sample_frac(.75)
+lm1 <- lm(packs ~ price + income, data=df)
+sol <- lm1$coefficients[2]*5
+```
+
+
+Question
+========
+Suppose you are reading an economics paper published in an economics journal that contains the following table:
+
+```{r, echo=F, asis=T}
+stargazer(lm1, keep.stat=c("n", "rsq"), type="html")
+```
+
+where *packs* refers to the logarithm of the number of packs of cigarettes smoked per year, *price* is the logarithm of the price of a pack of cigarettes, and *income* is the logarithm of income. 
+
+Suppose the government institutes a 5% ad-valorem tax on cigarettes (the price of each pack would increase by 5%). According to the model, by what percentage would we expect the number of packs of cigarettes smoked to decrease? (The question is asking about the decrease in consumption, so your answer should be a positive number).
+
+Round your answer to two decimal places.
+
+Meta-information
+================
+extype: num
+exsolution: 0010
+extol: .1

@@ -1,0 +1,21 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(return)
+sol1 <- mean(return$rok)
+```
+
+
+Question
+========
+Consider the `return` dataset from the `wooldridge` package in R (you can load this dataset using `data(return)` after loading the `wooldridge` package).
+
+According to the data, what is the average capital return in 1990?
+
+Round your answer to two decimal places.
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol1`
+extol: .1

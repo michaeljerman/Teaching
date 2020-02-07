@@ -1,0 +1,31 @@
+```{r data generation, echo=F, results="hide"}
+library(stargazer)
+library(tidyverse)
+library(AER)
+data("CartelStability")
+n <- sample(seq(100, 200), 1)
+df <- CartelStability %>%
+    as.data.frame() %>%
+	sample_n(n) %>%
+	mutate(cartel = as.numeric(cartel),
+	       ice = as.numeric(ice))
+lm1 <- lm(price ~ cartel + quantity + ice, data=df)
+sol <- summary(lm1)$df[2]
+```
+
+
+Question
+========
+Suppose you are reading an economics paper published in an economics journal that contains the following table:
+
+```{r, echo=F, asis=T}
+stargazer(lm1, keep.stat=c("n", "rsq"), type="html")
+```
+
+How many degrees of freedom ($n-k-1$) are there in this regression? Note that the variable "Constant" in the table refers to the estimate of the intercept $\beta_0$.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .1

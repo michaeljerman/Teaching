@@ -1,0 +1,26 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(lawsch85)
+lm1 <- lm(lsalary ~ LSAT + GPA + lcost + llibvol, data=lawsch85)
+b <- sample(seq(1:4), 1)
+sol <- summary(lm1)$coefficients[b+1,3]
+```
+
+
+Question
+========
+Consider the `lawsch85` dataset from the `wooldridge` package in R (you can load this dataset using `data(lawsch85)` after loading the `wooldridge` package).
+
+Using R, estimate the following equation:
+$$lsalary = \beta_0 + \beta_1 LSAT + \beta_2 GPA +$$
+$$~~~~~~~~+ \beta_3 lcost + \beta_4 llibvol + u$$
+
+What is the t statistic associated with the OLS estimate of $\beta_{`r b`}$?
+
+Round your answer to two decimal places.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .1

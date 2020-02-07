@@ -1,0 +1,39 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+library(car)
+data(lawsch85)
+lm1 <- lm(lsalary ~ LSAT + GPA + lcost + llibvol, data=lawsch85)
+coef <- c("LSAT", "GPA", "lcost", "llibvol")
+q <- sample(c(0.2, 0.25, 0.75, 0.8), 4)
+df <- data.frame(LSAT = round(quantile(lawsch85$LSAT, q[1], na.rm=T),1),
+                 GPA = round(quantile(lawsch85$GPA, q[2], na.rm=T),1),
+                 lcost = round(quantile(lawsch85$lcost, q[3], na.rm=T),1),
+                 llibvol = round(quantile(lawsch85$llibvol, q[4], na.rm=T),1))
+sol <- predict(lm1, df)
+```
+
+
+Question
+========
+Consider the `lawsch85` dataset from the `wooldridge` package in R (you can load this dataset using `data(lawsch85)` after loading the `wooldridge` package).
+
+Using R, estimate the following equation:
+$$lsalary = \beta_0 + \beta_1 LSAT + \beta_2 GPA +$$
+$$~~~~~~~~+ \beta_3 lcost + \beta_4 llibvol + u$$
+
+Suppose an observation $i$ has the following values for the independent variables:
+
+- $LSAT = `r round(quantile(lawsch85$LSAT, q[1], na.rm=T),1)`$
+- $GPA = `r round(quantile(lawsch85$GPA, q[2], na.rm=T),1)`$
+- $lcost = `r round(quantile(lawsch85$lcost, q[3], na.rm=T),1)`$
+- $llibvol = `r round(quantile(lawsch85$llibvol, q[4], na.rm=T),1)`$
+
+What value of $lsalary$ do we expect this observation to have?
+
+Round your answer to two decimal places.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 1

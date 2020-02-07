@@ -1,0 +1,35 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(lawsch85)
+lm1 <- lm(lsalary ~ LSAT + GPA + lcost + llibvol, data=lawsch85)
+b <- sample(seq(2:4), 1)
+sol <- summary(lm1)$coefficients[b+1,2]
+```
+
+
+Question
+========
+Consider the `lawsch85` dataset from the `wooldridge` package in R (you can load this dataset using `data(lawsch85)` after loading the `wooldridge` package).
+
+Using R, estimate the following equation:
+$$lsalary = \beta_0 + \beta_1 LSAT + \beta_2 GPA +$$
+$$~~~~~~~~+ \beta_3 lcost + \beta_4 llibvol + u$$
+
+Using a 1% level of significance, test the hypothesis:
+$$H_0: \beta_{`r b`} = 0$$
+$$H_1: \beta_{`r b`} \neq 0$$
+
+What is your conclusion?
+
+Answerlist
+-----------
+* Reject $H_0$
+* Fail to reject $H_0$
+* Reject $H_1$
+* Accept $H_1$
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

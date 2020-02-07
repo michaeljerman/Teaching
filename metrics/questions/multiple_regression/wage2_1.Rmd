@@ -1,0 +1,19 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(lawsch85)
+sol <- 
+```
+
+
+Question
+========
+Consider the `lawsch85` dataset from the `wooldridge` package in R (you can load this dataset using `data(lawsch85)` after loading the `wooldridge` package).
+
+Using R, estimate the following equation:
+$$\log(wage) = \beta_0 + \beta_1
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .1

@@ -1,0 +1,21 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(wagepan)
+sol <- mean(log(wagepan$hours))
+```
+
+
+Question
+========
+Consider the `wagepan` dataset from the `wooldridge` package in R (you can load this dataset using `data(wagepan)` after loading the `wooldridge` package).
+
+Calculate the mean of the natural log of the variable `hours`.
+
+Round your answer to the nearest 2 decimal places.
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .1

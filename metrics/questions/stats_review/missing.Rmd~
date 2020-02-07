@@ -1,0 +1,20 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(wagepan)
+sol <- mean(return$rok, na.rm=T)
+```
+
+
+Question
+========
+Consider the `wagepan` dataset from the `wooldridge` package in R (you can load this dataset using `data(wagepan)` after loading the `wooldridge` package).
+
+How many missing observations of the variable `hours` appear in the data?
+
+
+
+
+Meta-information
+================
+extype: num
+exsolution: 0

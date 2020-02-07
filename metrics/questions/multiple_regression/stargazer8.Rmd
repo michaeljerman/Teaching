@@ -1,0 +1,38 @@
+```{r data generation, echo=F, results="hide"}
+library(stargazer)
+library(tidyverse)
+library(AER)
+data("CollegeDistance")
+df <- CollegeDistance %>%
+    as.data.frame() %>%
+	sample_frac(.1) %>%
+    mutate(gender=as.numeric(gender),
+           income=as.numeric(income),
+           fcollege=as.numeric(fcollege),
+           mcollege=as.numeric(mcollege))
+lm1 <- lm(distance ~ gender + income + fcollege + mcollege, data=df)
+sol <- summary(lm1)$r.squared
+```
+
+
+Question
+========
+Suppose you are reading an economics paper published in an economics journal that contains the following table:
+
+```{r, echo=F, results="asis"}
+stargazer(lm1, keep.stat=c("n", "rsq"), type="html",
+          notes="<span>&#42;&#42;&#42;</span>: p<0.01; <span>&#42;&#42;</span>: p<0.05; <span>&#42;</span>: p<0.1",
+          notes.append=F)
+```
+
+<hr>
+
+What proportion of the variation in $distance$ is explained by the variation in *gender*, *income*, *fcollege*, and *mcollege*?
+
+Your answer (a proportion) should be a number between 0 and 1.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .001

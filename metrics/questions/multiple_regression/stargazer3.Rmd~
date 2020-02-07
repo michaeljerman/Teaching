@@ -1,0 +1,32 @@
+```{r data generation, echo=F, results="hide"}
+library(stargazer)
+library(tidyverse)
+library(AER)
+data("CartelStability")
+df <- CartelStability %>%
+    as.data.frame() %>%
+	sample_frac(.5) %>%
+	mutate(cartel = as.numeric(cartel),
+	       ice = as.numeric(ice))
+lm1 <- lm(price ~ cartel + quantity + ice, data=df)
+b <- lm1$coefficients[2]
+se <- summary(lm1)$coefficients[2,2]
+sol <- b/se
+```
+
+
+Question
+========
+Suppose you are reading an economics paper published in an economics journal that contains the following table:
+
+```{r, echo=F, asis=T}
+stargazer(lm1, keep.stat=c("n", "rsq"), type="html")
+```
+
+What is the t statistic associated with the test that the coefficient on *cartel* is equal to zero?
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 1

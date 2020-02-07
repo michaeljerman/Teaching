@@ -1,0 +1,28 @@
+```{r data generation, echo=F, results="hide"}
+library(stargazer)
+library(tidyverse)
+library(AER)
+data("BenderlyZwick")
+df <- BenderlyZwick %>%
+    as.data.frame() %>%
+	sample_frac(.5)
+lm1 <- lm(returns ~ growth + inflation, data=df)
+sol <- summary(lm1)$coefficients[3,2]
+```
+
+
+Question
+========
+Suppose you are reading an economics paper published in an economics journal that contains the following table:
+
+```{r, echo=F, asis=T}
+stargazer(lm1, keep.stat=c("n", "rsq"))
+```
+
+What is the estimated standard error of the estimate of the *inflation* variable?
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .01
