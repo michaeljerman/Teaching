@@ -17,5 +17,5 @@ Round your answer to two decimal places.
 Meta-information
 ================
 extype: num
-exsolution: `r sol1`
+exsolution: 13.71127
 extol: .1

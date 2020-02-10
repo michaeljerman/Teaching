@@ -1,0 +1,26 @@
+Question
+========
+
+You are the manager of a factory that makes a single output good. You are in charge of scheduling workers, and get to choose the number of worker-hours utilized in the production process. You collect data on the amount of output produced per day and the number of worker-hours used each day.
+
+Let $output$ be the quantity of the output good produced and $workers$ be the number of worker hours (both measured per day). Which  of  the  following  models  would  allow  for diminishing  marginal product of labor?
+
+
+
+
+  
+Answerlist
+----------
+
+* $output = \beta_0 + \beta_1 workers + u$
+* $workers = \beta_0 + \beta_1 output + u$
+* $output = \beta_0 + \beta_1 workers + \beta_2 workers^2 + u$
+* $workers = \beta_0 + \beta_1 output + \beta_2 output^2 + u$
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 0010
+exshuffle: 4

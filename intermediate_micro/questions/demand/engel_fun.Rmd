@@ -1,0 +1,38 @@
+```{r data generation, echo=F, results="hide"}
+library(MASS)
+c <- sample(c(3,5,7), 1)
+d <- sample(c(2,4,6), 1)
+p1 <- sample(c(2,3), 1)
+p2 <- sample(c(4,5), 1)
+m <- sample(c(10,20,30), 1)
+num <- MASS:::.rat(c/(c+d)*p1)$rat[1]
+denom <- MASS:::.rat(c/(c+d)*p1)$rat[2]
+```
+
+
+Question
+========
+A consumer has preferences represented by the utility function:
+
+$$u(x_1, x_2) = x_1^{`r c`} x_2^{`r d`}$$
+
+Market prices are $p_1 = `r p1`$ and $p_2 = `r p2`$. The consumer has an income $m = `r m`$. 
+
+Find an expression for the consumer's Engel curve for good 1, $x_1(m)$.
+
+
+Answerlist
+----------
+* $\dfrac{`r num` m}{`r denom`}$
+* $\dfrac{`r num` }{`r denom` m}$
+* $\dfrac{`r c` m}{`r d`}$
+* $\dfrac{`r c` }{`r d` m}$
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

@@ -1,0 +1,27 @@
+Question
+========
+The following diagram illustrates two different optimal bundles for a consumer under two different budget sets:
+
+```{r, echo=F, results="hide"}
+include_supplement("giffen.png",
+                          dir="~/Teaching/intermediate_micro/images")
+```
+![](giffen.png)
+
+What can we say about good $x$? 
+
+Answerlist
+----------
+* Good $x$ is a Giffen good and an inferior good
+* The law of demand holds for good $x$
+* Good $x$ is a normal good
+* $x$ and $c$ are complements
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

@@ -10,9 +10,9 @@ Question
 
 Using the `sleep75` data set from the `wooldridge` package, estimate the equation
 
-$$\log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + $$ 
+$$\log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + $$ 
 
-$$~~~~~~ + \beta_4sleep\_hours + \beta_5educ*sleep\_hours + u$$ 
+$$~~~~~~~~~ + \beta_4sleep\_hours + \beta_5educ*sleep\_hours + u$$ 
 
 Suppose we want to test the hypothesis that workers with the same amount of education but different amounts of sleep have the same returns to education against a two-sided alternative hypothesis. What is the p-value associated with this test?
 

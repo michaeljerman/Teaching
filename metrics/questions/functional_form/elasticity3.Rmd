@@ -1,0 +1,24 @@
+Question
+========
+
+You  are  an  analyst  for  a  retail  company.   Your  boss  asks  you  to determine if access to public transportation is associated with customer spending.  As a first step, you formulate the following model: 
+
+$$\log(spend_i) = \underset{(1.45)}{4.6} + \underset{(0.70)}{1.32} \log(income_i) + \underset{(0.75)}{0.46} hhsize_i + \underset{(0.32)}{0.56} public_i + u_i$$
+
+where $i$ indexes customers; $spend$ is customer spending at the nearest company store; $income$ is household income; $hhsize$ is household size; and $public$ is a dummy variable that  equals  1  if  the  customer  used  public  transportation  to  arrive  at  the  store,  0 otherwise.
+
+The model is estimated on a sample of $n=3,000$ customers.
+
+Suppose you wish to test the hypothesis that elasticity of spending with respect to household income is equal to one. What would you conclude at the 5% level of significance?
+
+Answerlist
+------
+* Reject $H_0$
+* Fail to reject $H_0$
+* There is not enough information to answer this question
+
+Meta-information
+================
+extype: schoice
+exsolution: 010
+
