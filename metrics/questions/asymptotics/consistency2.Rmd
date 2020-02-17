@@ -1,0 +1,16 @@
+Question
+========
+
+Suppose you are interested in estimating the equation
+
+$$colgpa = \beta_0 + \beta_1 hsperc + \beta_2 sat + u$$
+
+where $colgpa$ is college grade point average, $hsperc$ is the high school percentile rank (from the top), and $sat$ is the SAT score. 
+
+Suppose you estimate the equation twice, once with a sample size of $n=100$ and again with a sample size of $n=10,000$. Which sample size will result in more robust hypothesis tests? Briefly explain your answer. 
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 100

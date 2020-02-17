@@ -1,0 +1,15 @@
+Question
+========
+The R script titled *simulation.R* (in the week 7 module) simulates an OLS estimation for sample sizes ranging from $n=100$ to $n=10,000$ to demonstrate the consistency of OLS. 
+
+Open the *simulation.R* in RStudio. Then edit the script to estimate OLS when the true population parameter of $\beta_1$ is equal to 5. Complete the simulation and create a plot of the estimated $\hat{\beta}_1$ against the sample size $n$. From the "Plots" tab in RStudio, click "Export" and "Save as Image" to save the plot. Next, upload the graph to Canvas using the button below. 
+
+
+Answerlist
+----------
+
+Meta-information
+================
+exname: asymptotics_1
+extype: schoice
+exsolution: 0010

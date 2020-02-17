@@ -1,0 +1,16 @@
+Question
+========
+
+Suppose you are interested in estimating the equation
+
+$$colgpa = \beta_0 + \beta_1 hsperc + \beta_2 sat + u$$
+
+where $colgpa$ is college grade point average, $hsperc$ is the high school percentile rank (from the top), and $sat$ is the SAT score. Is the error term $u$ likely to be normally distributed? Briefly explain.
+
+
+
+
+Meta-information
+================
+extype: num
+exsolution: 100
