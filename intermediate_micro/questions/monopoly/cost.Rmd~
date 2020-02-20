@@ -1,0 +1,33 @@
+```{r data generation, echo=F, results="hide"}
+A <- 20
+B <- 0.5
+alpha <- 3
+```
+
+
+Question
+========
+A monopolist firm has the cost function
+
+$$`r alpha` y^2$$
+
+The market demand for the monopolist's product is given by
+
+$$D(p) = `r A` - `r B`p$$
+
+Find the expression for the firm's marginal cost $c'(y)$.
+
+Answerlist
+----------
+* $`r 2*alpha` y$
+* $`r 2*alpha` y^2$
+* $`r alpha` y^2$
+* $y$
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

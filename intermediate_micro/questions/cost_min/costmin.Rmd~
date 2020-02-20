@@ -1,0 +1,38 @@
+```{r data generation, echo=F, results="hide"}
+a <- 0.5
+b <- 2
+r <- 4
+w <- 8
+y <- 16
+K <- y*(a*w/(r*b))^b
+L <- r*b*K/(a*w)
+TC <- r*K + w*L
+ATC <- TC/y
+
+sol <- K
+```
+
+
+Question
+========
+
+Consider a firm with technology given by the production function
+
+$$y = K^{`r a`}L^{`r b}$$
+
+The firm can by factors from competitive markets at prices $w = `r w`$ and $r = `r r`$. The firm is targeting an output level of $y^* = `r y`$.
+
+Calculate the firm's optimal employment of capital $K^*$
+
+
+
+
+
+
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+<!-- exshuffle: 4 -->

@@ -5,8 +5,8 @@ d <- sample(c(2,4,6), 1)
 p1 <- sample(c(2,3), 1)
 p2 <- sample(c(4,5), 1)
 m <- sample(c(10,20,30), 1)
-num <- MASS:::.rat(c/(c+d)*p1)$rat[1]
-denom <- MASS:::.rat(c/(c+d)*p1)$rat[2]
+num <- MASS:::.rat(c/((c+d)*p1))$rat[1]
+denom <- MASS:::.rat(c/((c+d)*p1))$rat[2]
 ```
 
 

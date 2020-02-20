@@ -1,0 +1,32 @@
+```{r data generation, echo=F, results="hide"}
+A <- 20
+B <- 0.5
+alpha <- 3
+```
+
+
+Question
+========
+A monopolist firm has the cost function
+
+$$c(y) = `r alpha` y^2$$
+
+The market demand for the monopolist's product is given by
+
+$$D(p) = `r A` - `r B`p$$
+
+Find the expression for the firm's total revenue function $R(y)$.
+
+Answerlist
+----------
+* $`r A/B` y - `r 1/B` y^2$
+* $`r B/A` y - `r 1/B` y^2$
+* $`r A/B` y - `r A` y^2$
+* $`r A/B` - `r 1/B` y$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
