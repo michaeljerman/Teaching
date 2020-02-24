@@ -1,0 +1,91 @@
+---
+title: "Dummy Variables"
+author: "ECON 424/427"
+date: "Winter 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## Goals for this lab:
+- Learn how to estimate and interpret models with dummy variables.
+- Learn how to estimate and interpret linear probability models.
+
+## Setup
+- Open the dataset `beauty`.
+- Examine the data by using the `summary()` function
+- Examine the distribution of the variable `looks` by typing `table(beauty$looks)`.
+
+## Using Looks to Explain Wages
+- First, we will estimate a regression of log wages on education, experience and looks in which we restrict the effect of looks to be linear. 
+- Then, we will re-estimate the model and allow the effect of looks to be non-linear.
+- Finally, we will again restrict the effect of looks to be linear, but allow the effect of looks for females to differ from that for males. (The variable looks represents the judgment of an interviewer of subjects in a household survey; looks are rated on a 5-point scale, where 1 is ugliest and 5 is best-looking).
+
+## OLS
+Estimate the following regression:
+
+$$log(wage) = \beta_0+\beta_1 educ + \beta_2 exper+\beta_3exper^2 +\beta_4looks + u ~~~(1)$$
+
+```{r}
+lm1 <- lm(lwage ~ educ + exper + expersq + looks, beauty)
+```
+## Dummy variables
+- Estimate with dummy variables:
+
+```{r}
+lm2 <- lm(lwage ~ educ + exper + expersq + factor(looks), beauty)
+```
+- The `factor()` function transforms the categorical data into a sequence of dummy variables
+
+- Which factor does R consider as the baseline?
+
+## Nonlinearity
+- Re-estimate the model allowing for a non-linear effect of looks on wages, with \texttt{looks} as the base group:
+
+$$log(wage) =\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4looks^2 +$$
+$$\beta_5looks^3 +\beta_6looks^4 +\beta_7looks^5 + u (2)$$
+
+** 
+Create an interaction term between looks and female by typing:
+\texttt{generate femlooks=female*looks}
+** 
+Estimate a new version of the original model in which the intercept and return to looks can differ for females:
+$$log(wage) =\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4female+\beta_5looks+\beta_6femlooks+u~~~(3)$$
+* A Linear Probability Model of Marriage
+In this section, we will estimate and analyze a linear probability model of marriage.
+** 
+Estimate the following linear probability model by OLS:
+
+$$married=\beta_0+\beta_1lwage+\beta_2exper+\beta_3looks+u ~~~ (4)$$
+** 
+Obtain the predicted probability of being married conditional on log wages, experience and looks by typing:
+
+\texttt{predict marriedprob, xb}
+
+** 
+Check  if  the  predicted  probability  of  being  married  is  ever  outside  the  unit  interval (i.e., less than 0 or greater than 1) by typing:
+
+\texttt{summarize marriedprob} (check the min/max values here)
+
+\texttt{count if marriedprob<0}
+\texttt{count if marriedprob>1}
+** 
+Create a new variable called \texttt{marriedpred} that predicts whether someone will be married or not based on their predicted probability of marriage from our model.  If their predicted probability of marriage is at least 50%, we will predict that they are married (\texttt{marriedpred}$
+= 1$); if their predicted probability of marriage is less than 50%, we will predict that they are not married (\texttt{marriedpred} $= 0$).  To do so, type:
+
+\texttt{generate marriedpred=0}
+
+\texttt{replace marriedpred=1 if marriedprob>=.5}
+** 
+Now, check how many of your predictions from the previous step are correct.  Type:
+
+\texttt{generate correct=0}
+
+\texttt{replace correct=1 if married==1 & marriedpred==1}
+
+\texttt{replace correct=1 if married==0 & marriedpred==0}
+
+Use \texttt{summarize correct} or \texttt{tabulate correct} to see how many of your predictions were correct.
