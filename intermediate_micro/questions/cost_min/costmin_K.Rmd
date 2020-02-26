@@ -1,11 +1,13 @@
 ```{r data generation, echo=F, results="hide"}
-a <- 0.5
-b <- 1.5
-r <- 2
-w <- 24
-y <- 8
-K <- sqrt(y*(a*w/(r*b))^b)
-L <- r*b*K/(a*w)
+ind <- sample(seq(1:9))
+yvec <- rep(c(12, 18, 32), each=3)
+rvec <- c(4,8,12,9,18,27,16,32,64)
+wvec <- rep(c(1,2,3), 3)
+r <- rvec[ind]
+w <- wvec[ind]
+y <- yvec[ind]
+K <- y*sqrt(w/r)
+L <- K*r/w
 TC <- r*K + w*L
 ATC <- TC/y
 
@@ -18,17 +20,11 @@ Question
 
 Consider a firm with technology given by the production function
 
-$$y = K^{`r a`}L^{`r b`}$$
+$$y = K^{1/2}L^{1/2}$$
 
 The firm can by factors from competitive markets at prices $r = `r r`$ and $w = `r w`$. The firm is targeting an output level of $y^* = `r y`$.
 
 Calculate the firm's optimal employment of capital $K^*$
-
-
-
-
-
-
 
 
 Meta-information

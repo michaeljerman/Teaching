@@ -1,0 +1,42 @@
+```{r data generation, echo=F, results="hide"}
+d <- c(seq(-5,-1), seq(1,5))
+sol <- ifelse(d < 0, "Good one and good 2 are complements",
+              "Good one and good 2 are substitutes")
+wrongsol <- ifelse(d < 0, "Good one and good 2 are complements",
+                  "Good one and good 2 are substitutes")
+```
+
+
+Question
+========
+
+Suppose a consumer's optimal consumption of a good is determined by the equation 
+
+$$x_1^* = x_1(p_1, p_2, m)$$
+
+where $p_1$ is the price of good 1, $p_2$ is the price of good 2, and $m$ is the consumer's income. If
+
+$$\dfrac{\partial x_1}{\partial p_2 } = `r d`$$
+
+which of the following must be true? (Choose the *best* answer). 
+
+
+Answerlist
+----------
+* `r sol`
+* `r wrongsol`
+* `r "Good 1 is a Giffen good"`
+* `r "Good 1 is not a Giffen good"`
+* `r "Good 1 is not an inferior good"`
+* `r "Good 1 is not a normal good"`
+
+
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 100000
+exshuffle: 6

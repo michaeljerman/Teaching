@@ -1,0 +1,19 @@
+library(exams)
+
+qdir <- ("~/Teaching/intermediate_micro/questions/")
+	
+q_vec <- c(
+
+)
+
+q_list <- as.list(paste0(qdir, q_vec))
+
+exams2canvas(
+  q_list, 
+  n=1, 
+  dir="~/Teaching/intermediate_micro/term/winter2020/exams", 
+  name="midterm2",
+  maxattempts=1
+)
+
+

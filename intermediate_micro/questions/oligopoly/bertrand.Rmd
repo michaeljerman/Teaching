@@ -1,0 +1,16 @@
+Question
+========
+Suppose two firms are engaged in price competition (also known as Bertrand competition). Neither firm has capacity constraints, and both firms have identical cost structures given by
+
+$c(y) = 10 + 2y^3$
+
+What are the equilibrium profits for each firm?
+
+
+
+
+Meta-information
+================
+extype: num
+exsolution: 0
+

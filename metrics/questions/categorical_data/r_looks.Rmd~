@@ -1,0 +1,24 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(beauty)
+lm1 <- lm(lwage ~ educ + exper + I(exper^2) + looks, data=beauty)
+sol <- coefficients(lm1)[5]
+```
+
+Question
+========
+
+Using the `beauty` data set from the `wooldridge` package, estimate the equation
+
+$$log(wage) = \beta_0+\beta_1 educ + \beta_2 exper+\beta_3exper^2 +\beta_4looks + u ~~~(1)$$
+
+Suppose someone were to obtain cosmetic surgery that increased their looks rating by 1 point. What amount would you expect that person's $log(wage)$ to increase?
+
+Round your answer to two decimal places.
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.1

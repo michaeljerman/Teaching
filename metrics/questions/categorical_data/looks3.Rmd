@@ -1,0 +1,33 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(beauty)
+lm1 <- lm(lwage ~ educ + exper + I(exper^2) + looks, data=beauty)
+sol <- coefficients(lm1)[5]
+```
+
+Question
+========
+
+Consider the following equation: 
+
+$$log(wage) = \beta_0+\beta_1 educ + \beta_2 exper+\beta_3exper^2 +\beta_4looks + u ~~~(1)$$
+
+Now suppose that you would like to estimate the above equation using individual dummy variables for each level of the looks variable. Using the `beauty` data set from the `wooldridge` package, estimate the equation using `factor(looks)` in the model instead of `looks`. 
+
+Which level of `looks` does R consider as the baseline?
+
+
+Answerlist
+--------
+* $looks=1$
+* $looks=2$
+* $looks=3$
+* $looks=4$
+* $looks=5$
+
+Meta-information
+================
+extype: schoice
+exsolution: 10000
+
+

@@ -1,0 +1,28 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(beauty)
+lm1 <- lm(lwage ~ educ + exper + I(exper^2) + looks, data=beauty)
+sol <- coefficients(lm1)[5]
+```
+
+Question
+========
+
+Using the `beauty` data set from the `wooldridge` package, estimate the equation
+
+$$log(wage) = \beta_0+\beta_1 educ + \beta_2 exper+\beta_3exper^2 +\beta_4looks + u ~~~(1)$$
+
+Suppose an additional year of schooling costs the same amount as cosmetic surgery that would increase your looks rating by 1 point. Which investment would generate the higher wage return, according to the model?
+
+Answerlist
+--------
+* Cosmetic surgery
+* Education
+* There is not enough information to answer this question
+
+Meta-information
+================
+extype: schoice
+exsolution: 010
+
+

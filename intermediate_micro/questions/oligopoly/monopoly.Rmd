@@ -1,0 +1,18 @@
+Question
+========
+The market for a particular good is served by a single monopolistic firm. This firm earns a profit of $5,000$. Now suppose another firm enters the market and engages in Cournot competition with the existing firm. Let $\pi_1^C$ and $\pi_2^C$ represent the profits to the firms. Which of the following \textit{must} be true?
+
+Answerlist
+---------
+* $\pi_1^C + \pi_2^C > 5,000$
+* $\pi_1^C + \pi_2^C < 5,000$
+* $\pi_1^C + \pi_2^C = 5,000$
+* $\pi_1^C = \pi_2^C =0$
+* $\pi_1^C > \pi_2^C$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 01000
+

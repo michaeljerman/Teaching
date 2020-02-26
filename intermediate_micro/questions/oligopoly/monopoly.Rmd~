@@ -1,0 +1,25 @@
+```{r data generation, echo=F, results="hide"}
+b <- sample(seq(2,4))
+a <- 6*b
+sol <- a/(3*b)
+```
+
+
+Question
+========
+Suppose two firms (Firm 1 and Firm 2) are engaged in Cournot competition. Firm 1's best response function is
+
+$$y_1(y_2) = \dfrac{`r a` - `r b` y_2}{`r 2*b`}$$
+
+and firm 2's best response function is
+
+$$y_2(y_1) = \dfrac{`r a` - `r b` y_1}{`r 2*b`}$$
+
+What is the Nash equilibrium level of output for firm 2?
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 1

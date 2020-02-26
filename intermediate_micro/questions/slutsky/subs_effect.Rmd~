@@ -1,0 +1,31 @@
+```{r data generation, echo=F, results="hide"}
+m <- sample(10, 15, 25)
+p1 <- sample(2,3,4)
+x1 <- 15 + m/(5*p1)
+dm <- -x1
+mprime <- m + dm
+p1prime <- p1 - 1
+xc <- 15 + mprime/(5*p1prime)
+sol <- xc - x1
+```
+
+
+Question
+========
+
+A consumer has the demand function
+
+$$x_1(p_1, m) = 15 + \dfrac{m}{5p_1}$$
+
+Suppose the consumer has an income of `r m` and the price of the good is `r p1`. Now suppose that the price of the good decreases to `r p1 - 1`. Calculate the substitution effect for this consumer. 
+
+Recall that the formula for calculating the substitution effect is
+
+$$\Delta x_1^s = x_1(p_1\prime, m\prime) - x_1(p_1, m)$$
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.5

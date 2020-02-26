@@ -1,0 +1,33 @@
+```{r data generation, echo=F, results="hide"}
+A <- 20
+B <- 0.5
+alpha <- 3
+y <- (A/B)*(1/(2*alpha + 2/B))
+p <- A/B - 1/B*y
+tc <- alpha*y^2
+atc <- tc/y
+pi <- y*(p-atc)
+
+sol <- p
+```
+
+
+Question
+========
+A monopolist firm has the cost function
+
+$$c(y) = `r alpha` y^2$$
+
+The market demand for the monopolist's product is given by
+
+$$D(p) = `r A` - `r B`p$$
+
+What price will the firm charge?
+
+
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`

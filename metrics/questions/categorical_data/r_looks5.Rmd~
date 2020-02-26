@@ -1,0 +1,28 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+library(car)
+data(beauty)
+lm1 <- lm(lwage ~ educ + exper + I(exper^2) + factor(looks), data=beauty)
+sol <- linearHypothesis(lm1, "factor(looks)4 = factor(looks)5")[["Pr(>F)"]][2]
+```
+
+Question
+========
+
+Consider the following equation: 
+
+$$log(wage) = \beta_0+\beta_1 educ + \beta_2 exper+\beta_3exper^2 +\beta_4looks + u ~~~(1)$$
+
+Now suppose that you would like to estimate the above equation using individual dummy variables for each level of the looks variable. Using the `beauty` data set from the `wooldridge` package, estimate the equation using `factor(looks)` in the model instead of `looks`. 
+
+Test the hypothesis that someone with a looks rating of 5 earns a different amount of income than a person with a looks rating of 4. What is the p-value associated with that test?
+
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.1
+
+

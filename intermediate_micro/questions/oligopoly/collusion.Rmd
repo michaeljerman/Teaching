@@ -1,0 +1,21 @@
+Question
+========
+Suppose two firms sell identical products in a market. The firms are currently colluding--that is, they have agreed to each produce half of the monopoly quantity and split the monopoly profits between them.
+
+True or false: One of the two firms could increase their profits by changing their production decision. 
+
+
+Answerlist
+-----
+* True
+* False
+
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 10
+

@@ -1,0 +1,24 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+lm4 <- lm(married ~ lwage + exper + looks, beauty)
+married_hat <- lm4$fitted.values
+sol <- sum(married_hat > 1) + sum(married_hat < 0) 
+```
+
+Question
+========
+
+Using the `beauty` data set from the `wooldridge` package, estimate the equation
+
+$$married=\beta_0+\beta_1lwage+\beta_2exper+\beta_3looks+u$$
+
+How many of your predicted probabilities fall outside the unit interval? In other words, how many of the predicted probabilities are either greater than one or less than 0?
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.1
+
+

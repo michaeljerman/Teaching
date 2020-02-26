@@ -1,5 +1,5 @@
 ```{r data generation, echo=F, results="hide"}
-A <- 20
+A <- sample(c(5,10))
 B <- 0.5
 alpha <- 3
 y <- (A/B)*(1/(2*alpha + 2/B))

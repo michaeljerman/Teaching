@@ -1,0 +1,21 @@
+```{r data generation, echo=F, results="hide"}
+sol <- sample(seq(10,20, by=2),1)
+
+```
+
+
+Question
+========
+Suppose two firms (Firm 1 and Firm 2) are engaged in Cournot competition. Firm 1's best response function is
+
+$$y_1(y_2) = 36 - \dfrac{2 y_2}{3}$$
+
+If firm 2 produces 6 units of output, what is firm 1's profit maximizing quantity?
+
+
+
+Meta-information
+================
+extype: num
+exsolution: 32
+extol: 1

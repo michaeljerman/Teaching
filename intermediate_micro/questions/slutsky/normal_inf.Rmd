@@ -1,0 +1,25 @@
+```{r data generation, echo=F, results="hide"}
+subs <- sample(seq(-5, -3), 1)
+inc <- sample(c(seq(-2, -1), seq(1, 2)), 1)
+sol <- ifelse(inc < 0, "Good 1 is inferior", "Good 1 is normal")
+wrongsol <- ifelse(inc > 0, "Good 1 is inferior", "Good 1 is normal")
+```
+
+
+Question
+========
+
+A consumer has the demand function $x_1^* = x_1(p_1, m)$. When the price of good one decreases, we observe a substitution effect of `r subs` and an income effect of `r inc`. What can we say about good 1?
+
+Answerlist
+--------
+* `r sol`
+* `r wrongsol`
+* `r "Good 1 is a Giffen good"`
+* `r "Good 1 and good 2 are substitutes"`
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

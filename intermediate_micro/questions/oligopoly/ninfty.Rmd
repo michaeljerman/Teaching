@@ -1,0 +1,16 @@
+Question
+========
+Consider a market where $n$ firms are engaged in quantity competition (also known as Cournot competition), where $n$ is a natural number. Each firm has the same cost structures given by
+
+$c(y) = 10 + 2y^3$
+
+What will the profits for each firm be as $n$ gets larger and larger? In other words, what will the profits of each firm be as $n$ approaches infinity?
+
+
+
+
+Meta-information
+================
+extype: num
+exsolution: 0
+

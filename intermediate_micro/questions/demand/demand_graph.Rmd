@@ -1,0 +1,32 @@
+```{r data generation, echo=F, results="hide"}
+
+include_supplement("demand.png",
+  dir="~/Teaching/intermediate_micro/images")
+```
+
+
+Question
+========
+Consider the following diagram:
+
+![](giffen.png)
+
+What can we say about good $x$? (Choose the *best* answer).
+
+Answerlist
+----------
+* Good $x$ is a Giffen good and an inferior good
+* Good $x$ is a Giffen good 
+* The law of demand holds for good $x$
+* Good $x$ is an inferior good
+* Good $x$ is a normal good
+* $x$ and $c$ are complements
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 100000
+exshuffle: 6

@@ -1,0 +1,32 @@
+```{r data generation, echo=F, results="hide"}
+m <- sample(c(10, 15, 25),1 )
+p1 <- sample(c(2,3,4),1)
+x1 <- 15 + m/(5*p1)
+dm <- -x1
+mprime <- m + dm
+p1prime <- p1 - 1
+xc <- 15 + mprime/(5*p1prime)
+xprime <- 15 + m/(5*p1prime)
+sol <- xprime - xc
+```
+
+
+Question
+========
+
+A consumer has the demand function
+
+$$x_1(p_1, m) = 15 + \dfrac{m}{5p_1}$$
+
+Suppose the consumer has an income of `r m` and the price of the good is `r p1`. Now suppose that the price of the good decreases to `r p1 - 1`. Calculate the income effect for this consumer. 
+
+Recall that the formula for calculating the income effect is
+
+$$\Delta x_1^n = x_1(p_1\prime, m) - x_1(p_1\prime, m\prime)$$
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.5

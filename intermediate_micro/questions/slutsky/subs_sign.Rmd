@@ -1,0 +1,19 @@
+Question
+========
+
+Suppose a consumer faces prices $p_1=3$, $p_2 = 4$, and has an income of $I=21.5$. The consumer's optimal bundle at these price and income is $(x_1^*, x_2^*) = (2.5, 3.5)$ Now suppose the price of good 1 decreases to $p_1\prime = 2$ and income simultaneously decreases to $I\prime=19$ (note that $I\prime = p_1\prime x_1^* + p_2x_2^*$). At this new price and income, the consumer chooses to consume $z$ units of good 1. What can we say about $z$?
+
+Answerlist
+------------
+* $z<2.5$
+* $z>2.5$
+* $z=2.5$
+* $z>3.5$
+* $z<3.5$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 10000
+exshuffle: 5
