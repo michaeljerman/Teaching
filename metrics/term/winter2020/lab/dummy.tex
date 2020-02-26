@@ -1,0 +1,358 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Dummy Variables},
+  pdfauthor={ECON 424/427},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.77,0.63,0.00}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Dummy Variables}
+\author{ECON 424/427}
+\date{Winter 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Goals for this lab:}
+\protect\hypertarget{goals-for-this-lab}{}
+\begin{itemize}
+\tightlist
+\item
+  Learn how to estimate and interpret models with dummy variables.
+\item
+  Learn how to estimate and interpret linear probability models.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Setup}
+\protect\hypertarget{setup}{}
+\begin{itemize}
+\tightlist
+\item
+  We will use the \texttt{beauty} dataset from the \texttt{wooldridge}
+  package
+\item
+  Starting with a new R script, load the \texttt{wooldridge} package and
+  the data (as well as the \texttt{tidyverse}, which should always be
+  your first line)
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{library}\NormalTok{(tidyverse)}
+\KeywordTok{library}\NormalTok{(wooldridge)}
+\KeywordTok{data}\NormalTok{(}\StringTok{"beauty"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Examine the distribution of the variable \texttt{looks} by typing
+  \texttt{table(beauty\$looks)}.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Using Looks to Explain Wages}
+\protect\hypertarget{using-looks-to-explain-wages}{}
+\begin{itemize}
+\tightlist
+\item
+  First, we will estimate a regression of log wages on education,
+  experience and looks in which we restrict the effect of looks to be
+  linear.
+\item
+  Then, we will re-estimate the model and allow the effect of looks to
+  be non-linear.
+\item
+  Finally, we will again restrict the effect of looks to be linear, but
+  allow the effect of looks for females to differ from that for males.
+  (The variable looks represents the judgment of an interviewer of
+  subjects in a household survey; looks are rated on a 5-point scale,
+  where 1 is ugliest and 5 is best-looking).
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{OLS}
+\protect\hypertarget{ols}{}
+Estimate the following regression:
+
+\[log(wage) = \beta_0+\beta_1 educ + \beta_2 exper+\beta_3exper^2 +\beta_4looks + u ~~~(1)\]
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lm1 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{expersq }\OperatorTok{+}\StringTok{ }\NormalTok{looks, beauty)}
+\KeywordTok{summary}\NormalTok{(lm1)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Dummy variables}
+\protect\hypertarget{dummy-variables}{}
+\begin{itemize}
+\tightlist
+\item
+  Estimate with dummy variables:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lm2 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{expersq }\OperatorTok{+}\StringTok{ }\KeywordTok{factor}\NormalTok{(looks),}
+\NormalTok{          beauty)}
+\KeywordTok{summary}\NormalTok{(lm2)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\item
+  The \texttt{factor()} function transforms the categorical data into a
+  sequence of dummy variables
+\item
+  R calls the dummy variables \texttt{factor(looks)i}, where \texttt{i}
+  is a possible score of the \texttt{looks} variable (1 through 5)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Which factor does R consider as the baseline?
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Interactions}
+\protect\hypertarget{interactions}{}
+\begin{itemize}
+\tightlist
+\item
+  Suppose we are interested in whether or not looks have a different
+  effect for men and women
+\item
+  Estimate a new version of the original model in which the intercept
+  and return to looks can differ for females:
+\end{itemize}
+
+\[log(wage) =\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4female+\]
+\[+\beta_5looks+\beta_6female \times looks+u~~~(3)\]
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lm3 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{exper}\OperatorTok{\^{}}\DecValTok{2} \OperatorTok{+}\StringTok{ }\NormalTok{female }\OperatorTok{+}
+\StringTok{              }\NormalTok{looks }\OperatorTok{+}\StringTok{ }\KeywordTok{I}\NormalTok{(female}\OperatorTok{*}\NormalTok{looks), beauty)}
+\KeywordTok{summary}\NormalTok{(lm3)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{A Linear Probability Model of Marriage}
+\protect\hypertarget{a-linear-probability-model-of-marriage}{}
+\begin{itemize}
+\item
+  In this section, we will estimate and analyze a linear probability
+  model of marriage.
+\item
+  Estimate the following linear probability model by OLS:
+\end{itemize}
+
+\[married=\beta_0+\beta_1lwage+\beta_2exper+\beta_3looks+u ~~~ (4)\]
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lm4 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(married }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{lwage }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{looks, beauty)}
+\KeywordTok{summary}\NormalTok{(lm4)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Obtain the predicted probability of being married conditional on log
+  wages, experience and looks with
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{married\_hat <{-}}\StringTok{ }\NormalTok{lm4}\OperatorTok{$}\NormalTok{fitted.values}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Predictions}
+\protect\hypertarget{predictions}{}
+\begin{itemize}
+\tightlist
+\item
+  Check if the predicted probability of being married is ever outside
+  the unit interval (i.e., less than 0 or greater than 1) with:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{summary}\NormalTok{(married\_hat) }\CommentTok{\# check the min/max values here}
+
+\KeywordTok{sum}\NormalTok{(married\_hat }\OperatorTok{>}\StringTok{ }\DecValTok{1}\NormalTok{) }\CommentTok{\# Count number of preds > 1}
+\KeywordTok{sum}\NormalTok{(married\_hat }\OperatorTok{<}\StringTok{ }\DecValTok{0}\NormalTok{) }\CommentTok{\# Count number < 0}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Predictions, continued}
+\protect\hypertarget{predictions-continued}{}
+\begin{itemize}
+\tightlist
+\item
+  Create a new variable called \texttt{marriedpred} that predicts
+  whether someone will be married or not based on their predicted
+  probability of marriage from our model.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    If their predicted probability of marriage is at least 50\%, we will
+    predict that they are married If their predicted probability of
+    marriage is less than 50\%, we will predict that they are not
+    married
+  \end{itemize}
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{married\_pred <{-}}\StringTok{ }\KeywordTok{ifelse}\NormalTok{(married\_hat }\OperatorTok{<}\StringTok{ }\FloatTok{0.5}\NormalTok{, }\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Now, check how many of your predictions from the previous step are
+  correct
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{sum}\NormalTok{(beauty}\OperatorTok{$}\NormalTok{married }\OperatorTok{==}\StringTok{ }\NormalTok{married\_pred) }\CommentTok{\# number correct}
+\KeywordTok{sum}\NormalTok{(beauty}\OperatorTok{$}\NormalTok{married }\OperatorTok{!=}\StringTok{ }\NormalTok{married\_pred) }\CommentTok{\# number incorrect}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\end{document}

@@ -3,8 +3,8 @@ a <- 0.5
 b <- 1.5
 r <- 2
 w <- 24
-y <- 5
-K <- y*(a*w/(r*b))^b
+y <- 8
+K <- sqrt(y*(a*w/(r*b))^b)
 L <- r*b*K/(a*w)
 TC <- r*K + w*L
 ATC <- TC/y

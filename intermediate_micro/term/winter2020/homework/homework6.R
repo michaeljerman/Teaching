@@ -3,7 +3,16 @@ library(exams)
 qdir <- ("~/Teaching/intermediate_micro/questions/")
 
 q_vec <- c(
-
+  "cost_min/costmin_K.Rmd",
+  "cost_min/costmin_L.Rmd",
+  "cost_min/costmin_tc.Rmd",
+  "cost_min/costmin_atc.Rmd",
+  "monopoly/revenue.Rmd",
+  "monopoly/mr.Rmd",
+  "monopoly/cost.Rmd",
+  "monopoly/output.Rmd",
+  "monopoly/price.Rmd",
+  "monopoly/profit.Rmd"
 )
 
 

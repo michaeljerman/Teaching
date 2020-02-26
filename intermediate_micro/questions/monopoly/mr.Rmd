@@ -19,10 +19,10 @@ Find the expression for the firm's marginal revenue function $R'(y)$.
 
 Answerlist
 ----------
-* $\dfrac{`r A`}{`r B`} - `r 2*1/B`y$
-* $\dfrac{`r B`}{`r A`} - `r 2*1/B`y$
-* $\dfrac{`r A`}{`r B`} - `r A`y^2$
-* $\dfrac{`r A`}{`r B`} - `r 1/B`y$
+* $`r A/B` - `r 2*1/B`y$
+* $`r B/A` - `r 2*1/B`y$
+* $`r A/B` - `r A`y^2$
+* $`r A/B` - `r 1/B`y$
 
 
 Meta-information
