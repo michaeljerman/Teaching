@@ -1,0 +1,111 @@
+---
+title: "Heteroscedasticity"
+author: "ECON 424/427"
+date: "Winter 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## Goals for this lab
+- Calculate and compare conventional and heteroscedasticity-robust standard errors
+- Perform tests for heteroscedasticity
+
+## New packages for this week
+- The regression method in the base version of R (the `lm()` function) doesn't report heteroscedastic-robust standard errors
+- There are many packages that will do this, but we will use the "`felm()`" function from the `lfe` package. Install this package from the package tab in RStudio, or enter "`install.package("lfe")`" into the console
+- Fortunately, the `felm()` function works exactly the same way as the `lm()` function, so we don't have to learn any new syntax 
+
+## Setup
+- We will use the `hprice3` dataset from the `wooldridge` package
+- Starting with a new R script, load the `lfe` and `wooldridge` packages, and the data (as well as the `tidyverse`, which should always be your first line)
+```{r}
+library(tidyverse)
+library(lfe)
+library(wooldridge)
+data("hprice3")
+```
+
+## Conventional vs. Heteroscedastic-Robust Standard Errors
+We will estimate the following model to predict house prices:
+
+$$log(price) = \beta_0 + \beta_1 log(area) + \beta_2 rooms +$$
+$$~~~~~ + \beta_3 baths + \beta_4 age + \beta_5 age^2 + u ~~~ (1)$$
+
+We will compare the standard errors of regression coefficients under the assumptions of homoskedasticity and heteroscedasticity.
+
+## Visualize the data
+- Begin by examining the scatterplot of log(price) and log(area) for evidence of heteroscedasticity. To do this, type:
+
+```{r}
+qplot(x=larea, y=lprice, data=hprice3) +
+    geom_smooth(method="lm")
+```
+
+- Repeat the step above but replace log(area) with the other explanatory variables in the model: rooms, baths, and age.
+
+## Estimating the model
+- Stata’s default is to estimate conventional standard errors, i.e., standard errors under the assumption of homoskedasticity. Estimate the regression model above with conventional standard errors:
+
+```{r}
+lm1 <- felm(lprice ~ larea + rooms +
+              baths + age + agesq, hprice3)
+summary(lm1)
+```
+
+- To re-estimate the model with heteroscedastic-robust standard errors, type "`robust=TRUE`" in the `summary()` function:
+
+```{r}
+summary(lm1, robust=TRUE)
+```
+
+- Note that this will only work if the `lm1` object was created by `felm()`
+
+## Testing for Heteroscedasticity
+- Next we will test for heteroscedasticity using the model above. 
+
+- The first test for heteroscedasticity we will conduct is the Breusch-Pagan (BP) test. To conduct the test, follow these steps:
+  1. Estimate the regression model (1) with the `felm()` function
+  2. Get the regression residuals with the `residuals()` function
+  3. Add a new variable called `uhatsq` that represents the squared residuals
+  4. Regress the squared residuals on all of the explanatory variables included in model (1)
+
+## Testing for Heteroscedasticity
+```{r}
+lm1 <- felm(lprice ~ larea + rooms +
+              baths + age + agesq, hprice3)
+
+hprice3 <- hprice3 %>%
+    mutate(uhatsq = residuals(lm1)^2)
+
+lm_bp <- felm(uhatsq ~ larea + rooms +
+                  baths + age + agesq, hprice3)
+summary(lm_bp)
+```
+
+## Testing for Heteroscedasticity
+- The null hypothesis of the BP test is that the squared residuals are not significantly related to the explanatory variables, indicating homoskedasticity. To conduct the BP test, conduct an F test for the joint significance of all the explanatory variables in the regression above 
+
+- The p-value associated with this test is reported automatically by R from the summary command
+  - The p-value reported after "`F-statistic(full model):`" is the one we are looking for (it should be 0.343)
+
+## White Test
+- We can alternatively use the White test to allow for nonlinear effects between the covariates and the errors
+```{r}
+# Add predicted values to dataframe
+hprice3 <- hprice3 %>%
+    mutate(yhat = fitted.values(lm1),
+           yhatsq = yhat^2)
+
+lm_white <- lm(uhatsq ~ yhat + yhatsq, hprice3)
+summary(lm_white)
+```
+
+## White Test
+- The null hypothesis of the White test is that the squared residuals are not significantly related to the the fitted values and their squares, indicating homoskedasticity. To conduct the White test, conduct an F test for the joint significance of the fitted values and their squares in the regression above as you did for the BP test
+
+
+

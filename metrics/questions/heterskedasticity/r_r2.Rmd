@@ -1,0 +1,46 @@
+```{r data generation, echo=F, results="hide"}
+library(lfe)
+library(wooldridge)
+data(hprice3)
+lm1 <- felm(lprice ~ larea + rooms +
+                baths + age + agesq, hprice3)
+hprice3 <- hprice3 %>%
+    mutate(uhatsq = residuals(lm1)^2)
+
+lm_ur <- felm(uhatsq ~ larea + rooms +
+                  baths + age + agesq, hprice3)
+lm_r <- felm(uhatsq ~ 1, hprice3)
+
+
+```
+
+
+Question
+========
+
+Consider the `hprice3` dataset from the `wooldridge` package in R. 
+
+Estimate the following equation with OLS:
+
+$$log(price) = \beta_0 + \beta_1 log(area) + \beta_2 rooms +$$
+$$+ \beta_3 baths + \beta_4 age + \beta_5 age^2 + u$$
+
+Next, regress the squared residuals against the original covariates. First, estimate the unrestricted model:
+
+$$\hat{u}^2 = \delta_0 + \delta_1 log(area) + \delta_2 rooms +$$
+$$+ \delta_3 baths + \delta_4 age + \delta_5 age^2 + v$$
+
+Then estimate the restricted model:
+$$\hat{u}^2 = \delta_0 + v$$
+
+Let $R^2_{ur}$ be the $R^2$ from the estimation of the unrestricted model, and let $R^2_{u}$ be the $R^2$ from the unrestricted model. Calculate:
+
+$$R^2_{ur} - R^2_{u}$$
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+
+

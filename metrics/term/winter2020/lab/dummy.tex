@@ -201,7 +201,7 @@ Estimate the following regression:
 
 \begin{Shaded}
 \begin{Highlighting}[]
-\NormalTok{lm1 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{expersq }\OperatorTok{+}\StringTok{ }\NormalTok{looks, beauty)}
+\NormalTok{lm1 \textless{}{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{expersq }\OperatorTok{+}\StringTok{ }\NormalTok{looks, beauty)}
 \KeywordTok{summary}\NormalTok{(lm1)}
 \end{Highlighting}
 \end{Shaded}
@@ -217,7 +217,7 @@ Estimate the following regression:
 
 \begin{Shaded}
 \begin{Highlighting}[]
-\NormalTok{lm2 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{expersq }\OperatorTok{+}\StringTok{ }\KeywordTok{factor}\NormalTok{(looks),}
+\NormalTok{lm2 \textless{}{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{expersq }\OperatorTok{+}\StringTok{ }\KeywordTok{factor}\NormalTok{(looks),}
 \NormalTok{          beauty)}
 \KeywordTok{summary}\NormalTok{(lm2)}
 \end{Highlighting}
@@ -256,7 +256,7 @@ Estimate the following regression:
 
 \begin{Shaded}
 \begin{Highlighting}[]
-\NormalTok{lm3 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{exper}\OperatorTok{\^{}}\DecValTok{2} \OperatorTok{+}\StringTok{ }\NormalTok{female }\OperatorTok{+}
+\NormalTok{lm3 \textless{}{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{exper}\OperatorTok{\^{}}\DecValTok{2} \OperatorTok{+}\StringTok{ }\NormalTok{female }\OperatorTok{+}
 \StringTok{              }\NormalTok{looks }\OperatorTok{+}\StringTok{ }\KeywordTok{I}\NormalTok{(female}\OperatorTok{*}\NormalTok{looks), beauty)}
 \KeywordTok{summary}\NormalTok{(lm3)}
 \end{Highlighting}
@@ -277,7 +277,7 @@ Estimate the following regression:
 
 \begin{Shaded}
 \begin{Highlighting}[]
-\NormalTok{lm4 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(married }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{lwage }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{looks, beauty)}
+\NormalTok{lm4 \textless{}{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(married }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{lwage }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{looks, beauty)}
 \KeywordTok{summary}\NormalTok{(lm4)}
 \end{Highlighting}
 \end{Shaded}
@@ -291,7 +291,7 @@ Estimate the following regression:
 
 \begin{Shaded}
 \begin{Highlighting}[]
-\NormalTok{married\_hat <{-}}\StringTok{ }\NormalTok{lm4}\OperatorTok{$}\NormalTok{fitted.values}
+\NormalTok{married\_hat \textless{}{-}}\StringTok{ }\NormalTok{lm4}\OperatorTok{$}\NormalTok{fitted.values}
 \end{Highlighting}
 \end{Shaded}
 \end{frame}
@@ -309,8 +309,8 @@ Estimate the following regression:
 \begin{Highlighting}[]
 \KeywordTok{summary}\NormalTok{(married\_hat) }\CommentTok{\# check the min/max values here}
 
-\KeywordTok{sum}\NormalTok{(married\_hat }\OperatorTok{>}\StringTok{ }\DecValTok{1}\NormalTok{) }\CommentTok{\# Count number of preds > 1}
-\KeywordTok{sum}\NormalTok{(married\_hat }\OperatorTok{<}\StringTok{ }\DecValTok{0}\NormalTok{) }\CommentTok{\# Count number < 0}
+\KeywordTok{sum}\NormalTok{(married\_hat }\OperatorTok{\textgreater{}}\StringTok{ }\DecValTok{1}\NormalTok{) }\CommentTok{\# Count number of preds \textgreater{} 1}
+\KeywordTok{sum}\NormalTok{(married\_hat }\OperatorTok{\textless{}}\StringTok{ }\DecValTok{0}\NormalTok{) }\CommentTok{\# Count number \textless{} 0}
 \end{Highlighting}
 \end{Shaded}
 \end{frame}
@@ -336,7 +336,7 @@ Estimate the following regression:
 
 \begin{Shaded}
 \begin{Highlighting}[]
-\NormalTok{married\_pred <{-}}\StringTok{ }\KeywordTok{ifelse}\NormalTok{(married\_hat }\OperatorTok{<}\StringTok{ }\FloatTok{0.5}\NormalTok{, }\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{)}
+\NormalTok{married\_pred \textless{}{-}}\StringTok{ }\KeywordTok{ifelse}\NormalTok{(married\_hat }\OperatorTok{\textless{}}\StringTok{ }\FloatTok{0.5}\NormalTok{, }\DecValTok{0}\NormalTok{, }\DecValTok{1}\NormalTok{)}
 \end{Highlighting}
 \end{Shaded}
 

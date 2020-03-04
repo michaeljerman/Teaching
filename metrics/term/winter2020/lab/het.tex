@@ -1,0 +1,363 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Heteroscedasticity},
+  pdfauthor={ECON 424/427},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.77,0.63,0.00}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Heteroscedasticity}
+\author{ECON 424/427}
+\date{Winter 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Goals for this lab}
+\protect\hypertarget{goals-for-this-lab}{}
+\begin{itemize}
+\tightlist
+\item
+  Calculate and compare conventional and heteroscedasticity-robust
+  standard errors
+\item
+  Perform tests for heteroscedasticity
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{New packages for this week}
+\protect\hypertarget{new-packages-for-this-week}{}
+\begin{itemize}
+\tightlist
+\item
+  The regression method in the base version of R (the \texttt{lm()}
+  function) doesn't report heteroscedastic-robust standard errors
+\item
+  There are many packages that will do this, but we will use the
+  ``\texttt{felm()}'' function from the \texttt{lfe} package. Install
+  this package from the package tab in RStudio, or enter
+  ``\texttt{install.package("lfe")}'' into the console
+\item
+  Fortunately, the \texttt{felm()} function works exactly the same way
+  as the \texttt{lm()} function, so we don't have to learn any new
+  syntax
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Setup}
+\protect\hypertarget{setup}{}
+\begin{itemize}
+\tightlist
+\item
+  We will use the \texttt{hprice3} dataset from the \texttt{wooldridge}
+  package
+\item
+  Starting with a new R script, load the \texttt{lfe} and
+  \texttt{wooldridge} packages, and the data (as well as the
+  \texttt{tidyverse}, which should always be your first line)
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{library}\NormalTok{(tidyverse)}
+\KeywordTok{library}\NormalTok{(lfe)}
+\KeywordTok{library}\NormalTok{(wooldridge)}
+\KeywordTok{data}\NormalTok{(}\StringTok{"hprice3"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}{Conventional vs.~Heteroscedastic-Robust Standard Errors}
+\protect\hypertarget{conventional-vs.-heteroscedastic-robust-standard-errors}{}
+We will estimate the following model to predict house prices:
+
+\[log(price) = \beta_0 + \beta_1 log(area) + \beta_2 rooms +\]
+\[~~~~~ + \beta_3 baths + \beta_4 age + \beta_5 age^2 + u ~~~ (1)\]
+
+We will compare the standard errors of regression coefficients under the
+assumptions of homoskedasticity and heteroscedasticity.
+\end{frame}
+
+\begin{frame}[fragile]{Visualize the data}
+\protect\hypertarget{visualize-the-data}{}
+\begin{itemize}
+\tightlist
+\item
+  Begin by examining the scatterplot of log(price) and log(area) for
+  evidence of heteroscedasticity. To do this, type:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{qplot}\NormalTok{(}\DataTypeTok{x=}\NormalTok{larea, }\DataTypeTok{y=}\NormalTok{lprice, }\DataTypeTok{data=}\NormalTok{hprice3) }\OperatorTok{+}
+\StringTok{    }\KeywordTok{geom\_smooth}\NormalTok{(}\DataTypeTok{method=}\StringTok{"lm"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Repeat the step above but replace log(area) with the other explanatory
+  variables in the model: rooms, baths, and age.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Estimating the model}
+\protect\hypertarget{estimating-the-model}{}
+\begin{itemize}
+\tightlist
+\item
+  Stata's default is to estimate conventional standard errors, i.e.,
+  standard errors under the assumption of homoskedasticity. Estimate the
+  regression model above with conventional standard errors:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lm1 \textless{}{-}}\StringTok{ }\KeywordTok{felm}\NormalTok{(lprice }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{larea }\OperatorTok{+}\StringTok{ }\NormalTok{rooms }\OperatorTok{+}
+\StringTok{              }\NormalTok{baths }\OperatorTok{+}\StringTok{ }\NormalTok{age }\OperatorTok{+}\StringTok{ }\NormalTok{agesq, hprice3)}
+\KeywordTok{summary}\NormalTok{(lm1)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  To re-estimate the model with heteroscedastic-robust standard errors,
+  type ``\texttt{robust=TRUE}'' in the \texttt{summary()} function:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{summary}\NormalTok{(lm1, }\DataTypeTok{robust=}\OtherTok{TRUE}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Note that this will only work if the \texttt{lm1} object was created
+  by \texttt{felm()}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Testing for Heteroscedasticity}
+\protect\hypertarget{testing-for-heteroscedasticity}{}
+\begin{itemize}
+\item
+  Next we will test for heteroscedasticity using the model above.
+\item
+  The first test for heteroscedasticity we will conduct is the
+  Breusch-Pagan (BP) test. To conduct the test, follow these steps:
+
+  \begin{enumerate}
+  \tightlist
+  \item
+    Estimate the regression model (1) with the \texttt{felm()} function
+  \item
+    Get the regression residuals with the \texttt{residuals()} function
+  \item
+    Add a new variable called \texttt{uhatsq} that represents the
+    squared residuals
+  \item
+    Regress the squared residuals on all of the explanatory variables
+    included in model (1)
+  \end{enumerate}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Testing for Heteroscedasticity}
+\protect\hypertarget{testing-for-heteroscedasticity-1}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lm1 \textless{}{-}}\StringTok{ }\KeywordTok{felm}\NormalTok{(lprice }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{larea }\OperatorTok{+}\StringTok{ }\NormalTok{rooms }\OperatorTok{+}
+\StringTok{              }\NormalTok{baths }\OperatorTok{+}\StringTok{ }\NormalTok{age }\OperatorTok{+}\StringTok{ }\NormalTok{agesq, hprice3)}
+
+\NormalTok{hprice3 \textless{}{-}}\StringTok{ }\NormalTok{hprice3 }\OperatorTok{\%\textgreater{}\%}
+\StringTok{    }\KeywordTok{mutate}\NormalTok{(}\DataTypeTok{uhatsq =} \KeywordTok{residuals}\NormalTok{(lm1)}\OperatorTok{\^{}}\DecValTok{2}\NormalTok{)}
+
+\NormalTok{lm\_bp \textless{}{-}}\StringTok{ }\KeywordTok{felm}\NormalTok{(uhatsq }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{larea }\OperatorTok{+}\StringTok{ }\NormalTok{rooms }\OperatorTok{+}
+\StringTok{                  }\NormalTok{baths }\OperatorTok{+}\StringTok{ }\NormalTok{age }\OperatorTok{+}\StringTok{ }\NormalTok{agesq, hprice3)}
+\KeywordTok{summary}\NormalTok{(lm\_bp)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Testing for Heteroscedasticity}
+\protect\hypertarget{testing-for-heteroscedasticity-2}{}
+\begin{itemize}
+\item
+  The null hypothesis of the BP test is that the squared residuals are
+  not significantly related to the explanatory variables, indicating
+  homoskedasticity. To conduct the BP test, conduct an F test for the
+  joint significance of all the explanatory variables in the regression
+  above
+\item
+  The p-value associated with this test is reported automatically by R
+  from the summary command
+
+  \begin{itemize}
+  \tightlist
+  \item
+    The p-value reported after ``\texttt{F-statistic(full\ model):}'' is
+    the one we are looking for (it should be 0.343)
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{White Test}
+\protect\hypertarget{white-test}{}
+\begin{itemize}
+\tightlist
+\item
+  We can alternatively use the White test to allow for nonlinear effects
+  between the covariates and the errors
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Add predicted values to dataframe}
+\NormalTok{hprice3 \textless{}{-}}\StringTok{ }\NormalTok{hprice3 }\OperatorTok{\%\textgreater{}\%}
+\StringTok{    }\KeywordTok{mutate}\NormalTok{(}\DataTypeTok{yhat =} \KeywordTok{fitted.values}\NormalTok{(lm1),}
+           \DataTypeTok{yhatsq =}\NormalTok{ yhat}\OperatorTok{\^{}}\DecValTok{2}\NormalTok{)}
+
+\NormalTok{lm\_white \textless{}{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(uhatsq }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{yhat }\OperatorTok{+}\StringTok{ }\NormalTok{yhatsq, hprice3)}
+\KeywordTok{summary}\NormalTok{(lm\_white)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}{White Test}
+\protect\hypertarget{white-test-1}{}
+\begin{itemize}
+\tightlist
+\item
+  The null hypothesis of the White test is that the squared residuals
+  are not significantly related to the the fitted values and their
+  squares, indicating homoskedasticity. To conduct the White test,
+  conduct an F test for the joint significance of the fitted values and
+  their squares in the regression above as you did for the BP test
+\end{itemize}
+\end{frame}
+
+\end{document}

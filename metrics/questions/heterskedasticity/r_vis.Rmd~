@@ -1,0 +1,27 @@
+Question
+========
+
+Consider the `hprice3` dataset from the `wooldridge` package in R. 
+
+Suppose you wish to estimate the following equation:
+
+$$log(price) = \beta_0 + \beta_1 log(area) + \beta_2 rooms +$$
+$$+ \beta_3 baths + \beta_4 age + u$$
+
+Use a scatterplot to compare $log(price)$ against each of the covariates in the regression. Which independent variable seems to exhibit the strongest visual evidence of heteroscedastic errors?
+
+
+  
+Answerlist
+----------
+* `age`
+* `rooms`
+* `baths`
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 100
+exshuffle: 3

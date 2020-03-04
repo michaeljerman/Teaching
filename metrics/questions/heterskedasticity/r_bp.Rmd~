@@ -1,0 +1,25 @@
+Question
+========
+
+Consider the `hprice3` dataset from the `wooldridge` package in R. 
+
+Suppose you wish to estimate the following equation:
+
+$$log(price) = \beta_0 + \beta_1 log(area) + \beta_2 rooms +$$
+$$+ \beta_3 baths + \beta_4 age + \beta_5 age^2 + u$$
+
+Conduct a Breusch-Pagan test for heteroscedasticity. At a 5% significance level, what do you conclude?
+
+Answerlist
+-----
+* Fail to reject $H_0$. There is *no* statistical evidence of heteroscedasticity in the regression.
+* Fail to reject $H_0$. There is statistical evidence of heteroscedasticity in the regression.
+* Reject $H_0$. There is *no* statistical evidence of heteroscedasticity in the regression.
+* Reject $H_0$. There is no statistical evidence of heteroscedasticity in the regression.
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
+
