@@ -1,0 +1,27 @@
+Question
+========
+
+Suppose a firm in a perfectly competitive market has the  cost function
+
+  $$c(y) = y^2 + 2y + 9$$
+
+  What is the firm's marginal cost?
+  
+  
+
+Answerlist
+---------
+* $2y + 2$
+* $y + 2 + \frac{9}{y}$
+* $9$
+* $2y$
+* $y + 2$
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 10000
+exshuffle: 5

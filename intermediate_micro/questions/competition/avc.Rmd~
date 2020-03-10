@@ -1,0 +1,28 @@
+Question
+========
+
+  \question[2] Suppose a firm in a perfectly competitive market has the  cost function
+
+  $$c(y) = y^2 + 2y + 9$$
+
+  What is the firm's average variable cost?
+  
+  
+
+Answerlist
+---------
+* $y + 2$
+* $2y + 2$
+* $y + 2 + \frac{9}{y}$
+* $9$
+* $2y$
+
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 10000
+exshuffle: 5
