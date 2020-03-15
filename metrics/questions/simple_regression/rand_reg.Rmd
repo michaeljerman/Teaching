@@ -1,0 +1,25 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+plist <- c("
+sol <- summary(lm(deaths ~ alcohol, data=wine))$coefficients[2,1]
+```
+
+Question
+========
+
+Consider the model 
+
+$$deaths_i = \beta_0 + \beta_1 alcohol_i + u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita. 
+
+Using the `wine` dataset from the `wooldridge` package in R, regress the death rate on alcohol. What is the estimated coefficient on alcohol ($\hat{\beta}_1$)?
+
+Round your answer to two decimal places.
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.1

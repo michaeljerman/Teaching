@@ -1,0 +1,17 @@
+Question
+========
+
+At the Mercado San Juan in Mexico City there are numerous independent vendors selling various types of food. Hungry for lunch, Michael must choose a combination of food from two such vendors. The first vendor serves *tacos al pastor* for $1 per taco, and the other vendor serves *ceviche* for $2 per serving. Michael's lunch budget (the most he is willing to spend) is $10. However, the *al pastor* vendor imposes a two-taco minimum order, meaning that you can consume any quantity of tacos greater than (or equal to) two.
+
+Suppose Michael would like to consume 3 *tacos al pastor* and 2 servings of *ceviche*. Is this consumption bundle feasible for Michael? 
+
+Answerlist
+----------
+* Yes
+* No
+
+Meta-information
+================
+extype: schoice
+exsolution: 10
+

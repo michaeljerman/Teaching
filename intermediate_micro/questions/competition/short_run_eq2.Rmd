@@ -3,7 +3,7 @@ Question
 
 Suppose a firm in a perfectly competitive market has the  cost function
 
-  $$c(y) = y^2 + 2y + 9$$
+$$c(y) = y^2 + 2y + 9$$
 
   Now suppose that there is a sudden increase in demand that raises the market price to $p=10$. What are the firm's profits at this price?
 

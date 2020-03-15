@@ -1,0 +1,15 @@
+Question
+========
+
+The economic model of crime discussed in class presumes that criminals will reduce the number of offenses in response to harsher punishments, such as longer prison terms. True or false: This prediction appears to hold in the real world.
+
+Answerlist
+----
+* True
+* False
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 10

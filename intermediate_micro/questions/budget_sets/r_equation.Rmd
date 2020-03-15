@@ -1,7 +1,7 @@
 
 ```{r data generation, echo=F, results="hide"}
-pc <- sample(c(2,3,4), 1)
-pb <- sample(c(2,3,4), 1)
+pc <- sample(c(2,4,6), 1)
+pb <- sample(c(3,5,7), 1)
 m <- sample(c(15, 20, 30), 1)
 ```
 

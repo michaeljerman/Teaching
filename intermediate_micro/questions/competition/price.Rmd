@@ -3,7 +3,7 @@ Question
 
 Suppose a firm in a perfectly competitive market has the  cost function
 
-  $$c(y) = y^2 + 2y + 9$$
+$$c(y) = y^2 + 2y + 4$$
 
 What is the long-run equilibrium price in this market?
 
@@ -11,4 +11,4 @@ What is the long-run equilibrium price in this market?
 Meta-information
 ================
 extype: num
-exsolution: 8
+exsolution: 6

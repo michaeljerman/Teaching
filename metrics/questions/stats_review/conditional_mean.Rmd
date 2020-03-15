@@ -1,0 +1,21 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(k401ksubs)
+sol <- mean(k401ksubs$pira[k401ksubs$male==1])
+```
+
+
+Question
+========
+Consider the `k401ksubs` dataset from the `wooldridge` package in R (you can load this dataset using `data(k401ksubs)` after loading the `wooldridge` package).
+
+According to the data, what proportion of men in the sample have an IRA savings account?
+
+Round your answer to two decimal places.
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .1

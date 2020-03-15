@@ -1,15 +1,25 @@
+```{r data generation, echo=F, results="hide"}
+c <- sample(c(2,3,4), 1)
+d <- sample(c(3,4,5), 1)
+p1 <- c
+x2 <- sample(c(3,6,7),1)
+x1 <- sample(c(2,3,4), 1)
+sol <- ((c+d)/c)*p1*x1
+```
+
 Question
 ========
 Consider a utility function $u(x_1, x_2)$ where:
 
-$$\dfrac{\partial u(x_1, x_2)}{\partial x_1} = 2x_1 x_2^3$$
-$$\dfrac{\partial u(x_1, x_2)}{\partial x_2} = 3x_1^2 x_2^2$$
+$$\dfrac{\partial u(x_1, x_2)}{\partial x_1} = `r c`x_1^{`r c-1`} x_2^{`r d`}$$
+$$\dfrac{\partial u(x_1, x_2)}{\partial x_2} = `r d`x_1^{`r c`} x_2^{`r d-1`}$$
 
-The consumer with this utility function is consuming an optimal bundle $(x_1^*, x_2^*) = (5, 5)$ when the price of good 2 is $p_2 = 6$. What is the consumer's income?
+The consumer with this utility function is consuming an optimal bundle $(x_1^*, x_2^*) = (`r x1`, `r x2`)$ when the price of good 2 is $p_1 = `r p1`$. What is the consumer's income?
 
 
 Meta-information
 ================
 extype: num
-exsolution: 50
+exsolution: `r sol`
+extol: 0.9
 

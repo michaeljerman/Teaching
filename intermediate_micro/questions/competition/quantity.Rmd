@@ -3,12 +3,12 @@ Question
 
 Suppose a firm in a perfectly competitive market has the  cost function
 
-  $$c(y) = y^2 + 2y + 9$$
+$$c(y) = y^2 + 2y + 4$$
 
-  What is the quantity that the firm will produce in the long run?
+What is the quantity that the firm will produce in the long run?
 
 
 Meta-information
 ================
 extype: num
-exsolution: 3
+exsolution: 2

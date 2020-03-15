@@ -1,0 +1,16 @@
+Question
+========
+Suppose two firms (Firm 1 and Firm 2) are engaged in Cournot competition. Both firms are currently producing the Nash equilibrium quantities. If firm 1 were to unilaterally reduce their production by one unit, what would happen to firm 1's profit?
+
+Answerlist
+----
+* Firm 1's profit would decrease
+* Firm 1's profit would increase
+* Firm 1's profit would stay the same
+* There is not enough information to answer this question
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+

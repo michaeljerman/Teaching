@@ -1,6 +1,6 @@
 ```{r data generation, echo=F, results="hide"}
 c <- sample(c(3,5,7), 1)
-d <- c + sample(c(-2, -1, 1), 1)
+d <- sample(c(-5, -4, -3), 1)
 ```
 
 
