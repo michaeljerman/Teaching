@@ -1,0 +1,18 @@
+Question
+========
+
+Suppose you regress log wages on years of schooling, work experience, and work experience squared. After conducting tests for heteroskedasticity, you decide to re-estimate the model using heteroskedasticity-robust standard errors. Denote the coefficient on years of schooling in the model with conventional (homoskedastic) standard errors as
+$\hat{\beta}_{educ}^0$ and the coefficient on years of schooling in the model with heteroscedastic-robust standard errors as $\hat{\beta}_{educ}^1$. What must be true of the relationship relationship between $se\left(\hat{\beta}_{educ}^0\right)$ and $se\left(\hat{\beta}_{educ}^1\right)$?
+
+Answerlist
+----------
+* $se\left(\hat{\beta}_{educ}^0\right) > se\left(\hat{\beta}_{educ}^1\right)$
+* $se\left(\hat{\beta}_{educ}^0\right) < se\left(\hat{\beta}_{educ}^1\right)$
+* $se\left(\hat{\beta}_{educ}^0\right) = se\left(\hat{\beta}_{educ}^1\right)$
+* There is not information information to know.
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 0001

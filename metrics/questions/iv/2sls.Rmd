@@ -1,0 +1,30 @@
+```{r data generation, echo=F, results="hide"}
+library(lfe)
+library(wooldridge)
+plist <- c("card", "htv", "mroz")
+df.str <- sample(plist, 1)
+data(list=df.str)
+df <- eval(parse(text=df.str))
+lm1 <- felm(lwage ~ 1 | 0 | (educ ~ motheduc), df)
+sol <- summary(lm1, robust=TRUE)$coefficients[2, 1]
+```
+
+
+Question
+========
+
+Consider the `r df.str` dataset from the `wooldridge` package in R. 
+
+Suppose you wish to estimate the following equation:
+
+$$lwage = \beta_0 + \beta_1 educ + u$$
+
+You are concerned that the assumption $E(u|educ) \neq 0$, so you decide to use mother's education (`motheduc`) as an instrumental variable for education. 
+
+Using the R function `felm()`, calculate the two-stage least squares estimate of $\beta_1$.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+

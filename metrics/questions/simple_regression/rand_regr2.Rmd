@@ -1,0 +1,28 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+plist <- c("beauty", "card", "cps78_85", "cps91", "engin", "htv", "mroz")
+df.str <- sample(plist, 1)
+data(list=df.str)
+df <- eval(parse(text=df.str))
+lm1 <- lm(lwage ~ educ, df)
+sol <- summary(lm1)$r.squared
+```
+
+Question
+========
+
+Consider the model 
+
+$$lwage = \beta_0 + \beta_1 educ + u$$
+
+where $educ$ is a person's education (in years) and $lwage=\log(wage)$ is the log of annual earnings. 
+
+Using the `r df.str` dataset from the `wooldridge` package in R, regress log wage on education. 
+
+What proportion of the variation in log wage is explained by the variation in education? Your answer should be a number between zero and one, rounded to two decimal places.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .1

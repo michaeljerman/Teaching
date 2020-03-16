@@ -1,25 +1,31 @@
 ```{r data generation, echo=F, results="hide"}
 library(wooldridge)
-plist <- c("
-sol <- summary(lm(deaths ~ alcohol, data=wine))$coefficients[2,1]
+plist <- c("beauty", "card", "cps78_85", "cps91", "engin", "htv", "mroz")
+df.str <- sample(plist, 1)
+data(list=df.str)
+df <- eval(parse(text=df.str))
+lm1 <- lm(lwage ~ educ, df)
+sol <- coefficients(lm1)[2]
 ```
+
+
 
 Question
 ========
 
 Consider the model 
 
-$$deaths_i = \beta_0 + \beta_1 alcohol_i + u_i$$
+$$lwage = \beta_0 + \beta_1 educ + u$$
 
-where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita. 
+where $educ$ is a person's education (in years) and $lwage=\log(wage)$ is the log of annual earnings. 
 
-Using the `wine` dataset from the `wooldridge` package in R, regress the death rate on alcohol. What is the estimated coefficient on alcohol ($\hat{\beta}_1$)?
+Using the `r df.str` dataset from the `wooldridge` package in R, regress log wage on education. What is the estimated coefficient on education ($\hat{\beta}_1$)?
 
-Round your answer to two decimal places.
+Round your answer to three decimal places.
 
 
 Meta-information
 ================
 extype: num
 exsolution: `r sol`
-extol: 0.1
+extol: 0.01

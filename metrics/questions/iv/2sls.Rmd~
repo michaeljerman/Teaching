@@ -1,0 +1,34 @@
+```{r data generation, echo=F, results="hide"}
+library(lfe)
+library(wooldridge)
+plist <- c("beauty", "card", "cps78_85", "cps91", "engin", "htv", "mroz")
+df.str <- sample(plist, 1)
+data(list=df.str)
+df <- eval(parse(text=df.str))
+lm1 <- felm(lwage ~ educ, df)
+sol <- summary(lm1, robust=TRUE)$coefficients["educ", 3]
+```
+
+
+Question
+========
+
+Consider the `r df.str` dataset from the `wooldridge` package in R. 
+
+Suppose you wish to estimate the following equation:
+
+$$lwage = \beta_0 + \beta_1 educ + u$$
+
+Using heteroscedastic-robust standard errors, conduct the hypothesis test
+
+$$H_0: \beta_{1} = 0$$
+$$H_1: \beta_{1} \neq 0$$
+
+What is the t-value associated with this test?
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+

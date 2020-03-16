@@ -1,0 +1,30 @@
+Question
+========
+The following R code simulates samples from a normal distribution in order to assess the asymptotic properties of the sample mean $\bar{x}$:
+
+```{r, eval=F}
+mu <- 400
+sd <- 20
+k <- 1000
+df <- data.frame(x = rnorm(k, mean=mu, sd=sd))
+xbar_est <- function(n){
+    df_temp <- df %>%
+        dplyr::filter(row_number() <= n)
+    xbar <- mean(df_temp$x)
+    return(xbar)
+}
+
+samp_size <- seq(1, 1000) 
+xbar_vec <- sapply(samp_size, xbar_est)
+
+df_estimation <- data.frame(xbar = xbar_vec,
+                            n = samp_size)
+```
+
+What is the largest sample size that this algorithm uses to calculate the sample mean?
+
+
+Meta-information
+================
+extype: num
+exsolution: 1000
