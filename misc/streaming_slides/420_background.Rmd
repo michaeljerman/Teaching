@@ -1,0 +1,25 @@
+---
+title: "Background Image"
+author: ""
+date: ""
+output: 
+  beamer_presentation:
+    colortheme: "cormorant"
+classoption: "aspectratio=169"
+header-includes:
+    - \definecolor{orange}{HTML}{D73F09}
+    - \setbeamercolor{background canvas}{bg=black}
+    - \setbeamercolor{title}{bg=orange}
+    - \setbeamercolor{normal text}{fg=orange}	
+---
+
+```{r setup, include=FALSE}
+##  convert -density 600 420_begin.pdf 420_begin.png
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+\begin{center}
+ECON 420 \\ Game Theory \\ 8:00am--9:50am
+\end{center}
+

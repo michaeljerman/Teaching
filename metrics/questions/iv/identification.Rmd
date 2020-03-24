@@ -1,0 +1,3 @@
+As quoted by Angrist and Pischke in their article The Credibility Revolution in Economics, the economist Zvi Griliches states that "if the data were perfect, collected from well-designed randomized experiments, there would hardly be room for a separate field of econometrics."
+
+In a paragraph or two, discuss what Griliches means by this statement and how it applies to the topics covered during this course. 

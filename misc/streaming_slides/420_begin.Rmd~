@@ -1,0 +1,16 @@
+---
+title: "ECON 420: Game Theory"
+author: "8:00am--9:50am"
+date: "The Lecture Will Begin Shortly"
+output: 
+  beamer_presentation:
+    colortheme: "cormorant"
+header-includes:
+    - \setbeamercolor{background canvas}{bg=black}
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+

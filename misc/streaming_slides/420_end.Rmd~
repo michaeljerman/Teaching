@@ -1,0 +1,21 @@
+---
+title: "ECON 420: Game Theory"
+author: "The lecture has completed. Enjoy the rest of your day!"
+date: "Up next: ECON 311"
+output: 
+  beamer_presentation:
+    colortheme: "cormorant"
+header-includes:
+    - \setbeamercolor{background canvas}{bg=black}
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+## ECON 420
+\begin{center}
+ECON 420 \\ Game Theory \\ 8:00am--9:50am
+\end{center}
+

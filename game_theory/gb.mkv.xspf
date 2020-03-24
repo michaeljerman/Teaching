@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<playlist xmlns="http://xspf.org/ns/0/" xmlns:vlc="http://www.videolan.org/vlc/playlist/ns/0/" version="1">
+	<title>Playlist</title>
+	<trackList>
+		<track>
+			<location>https://r1---sn-nx5s7n7d.googlevideo.com/videoplayback?expire=1584449404&amp;ei=HHNwXqqyEZmRkgaLt534DQ&amp;ip=67.189.44.238&amp;id=o-AJBk4O0yr8n3CkFp6_19PgOEMZBr_C9dkzNCucO3G-o8&amp;itag=18&amp;source=youtube&amp;requiressl=yes&amp;mh=fh&amp;mm=31%2C26&amp;mn=sn-nx5s7n7d%2Csn-n4v7knls&amp;ms=au%2Conr&amp;mv=m&amp;mvi=0&amp;pl=17&amp;initcwndbps=2272500&amp;vprv=1&amp;mime=video%2Fmp4&amp;gir=yes&amp;clen=10371205&amp;ratebypass=yes&amp;dur=233.639&amp;lmt=1533412228898165&amp;mt=1584427719&amp;fvip=1&amp;fexp=23842630&amp;c=WEB&amp;sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cvprv%2Cmime%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&amp;sig=ADKhkGMwRgIhAJRxspiBrOo-FHcnR_nVO8HWh8e2vP3GoPXK_dB3dKdBAiEA6jxlj3_JULo_bv1Td5Or1VTpMwXU_4KfhMlkq36iKMw%3D&amp;lsparams=mh%2Cmm%2Cmn%2Cms%2Cmv%2Cmvi%2Cpl%2Cinitcwndbps&amp;lsig=ABSNjpQwRgIhAOGSIOe1Zo35mJeZLouospcItb120Hi7eiychZn7mNRYAiEAyJ7qZV05-h1Noe8uycivCPnzzEk2g5j6ud1jxeVXtmE%3D</location>
+			<title>Golden Balls - £100,000 Split Or Steal? 14/03/08</title>
+			<creator>GoldenBoIIocks</creator>
+			<annotation>How long before the person that gets robbed literally stangles the other one to death?</annotation>
+			<info>https://www.youtube.com/watch?v=p3Uos2fzIJ0</info>
+			<image>file:///home/mj/.cache/vlc/art/arturl/b653ec0be74a8e892c3cea926b55eaf9/art</image>
+			<duration>233639</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>0</vlc:id>
+			</extension>
+		</track>
+	</trackList>
+	<extension application="http://www.videolan.org/vlc/playlist/0">
+		<vlc:item tid="0"/>
+	</extension>
+</playlist>
