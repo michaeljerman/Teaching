@@ -1,0 +1,78 @@
+---
+title: "ECON 311: Intermediate Microeconomics"
+author: "Oregon State University"
+date: "Spring 2020"
+output: 
+  html_document
+---
+
+## Instructor
+Michael Jerman
+
+- Remote office hours: MW 12:00pm-1:00pm, or by appointment
+- Email: [michael.jerman@oregonstate.edu](michael.jerman@oregonstate.edu)
+- Zoom Personal Meeting ID: [297-626-2177](https://oregonstate.zoom.us/j/2976262177)
+
+## Course Structure
+Due to current quarantine restrictions, this course will be 100% online. The scheduled meeting time (MW 2:00pm--3:50am) will be used primarily for class discussion and answering questions.
+
+The primary lecture source will be pre-recorded videos from a variety of sources. Links to each topic's lectures will be provided on Canvas each week.
+
+Course discussion will occur on Slack. The allotted class time will be devoted to discussing the content of the lecture videos and/or readings. It is therefore recommended (but not required) that you watch the lecture videos during the scheduled class time in order to receive instantaneous feedback on questions as they come up.
+
+
+## Course Catalog Description
+An examination of demand theory, production and cost theory, game theory, behavioral economics, competitive and imperfectly competitive markets, and general equilibrium and welfare economics.
+
+
+## Course Content 
+The objective of this course is to provide an overview of the most important concepts of microeconomics. The material in this course serves as the foundation for many fields in economics, including labor, health, education, industrial organization, trade, environmental economics, and even macro.
+
+We start by studying consumer theory, gaining an understanding of how consumers’ preferences and budgets lead to their consumption choices and the derivation of individual and market demand curves. We then study producer theory and will learn how available technologies lead to cost functions and supply curves. Having gained an understanding of both the demand and the supply sides of economies, we proceed by studying the interactions of consumers and firms in different types of markets.
+
+## Learning Outcomes
+Students will gain proficiency in basic microeconomic concepts and a proficiency in microeconomic analysis. This builds on the basic microeconomic concepts and requires the ability to examine models of agents’ decisions, including consumer utility maximization and firm profit maximization, using mathematical tools.
+
+## Prerequisites
+The prerequisites for this course are ECON 201 or ECON 201H (introduction to microeconomics).
+
+## Textbook
+There is no required textbook for this course, though the course content will very closely follow *Intermediate Microeconomics: A Modern Approach* by Hal Varian. This text is considered the "gold standard" in intermediate microeconomics textbooks, and will be very useful for you throughout your economics career (I use it frequently as a reference). Older editions are good substitutes and are inexpensive online. In addition, pdf versions of the 8th edition can be easily found using Google, and an example Google search is provided on Canvas (I do not link to the pdf versions themselves due to copyright concerns). 
+
+## Canvas 
+All assignments and grades will be will be posted on Canvas (canvas.oregonstate.edu). This is the official website for the course, and you will be responsible for any and all information that is posted there. Therefore if you have any difficulties accessing Canvas it is imperative that you resolve them as quickly as possible by contacting the Canvas support at canvas@oregonstate.edu.
+
+## Slack
+Questions regarding the course material or general questions about the course should be posted on the Slack workspace for this course (osu-econ311). Slack allows for messages on public channels and direct messages to other users. I encourage most questions to be posted publicly so everyone in the course can benefit from the answers. 
+
+Instructions for installing and signing up for Slack are provided on the Canvas homepage.
+
+## Homework 
+There will be weekly homework assignments throughout the term, assigned and submitted on Canvas. No late assignments will be accepted. You are encouraged to work in together in groups, but each person must submit their own assignment. 
+
+## Exams 
+There will be two midterm examinations (week 4 and week 8) and one comprehensive final examination, both assigned and submitted on Canvas. There will be no time limit on the exams, but they will need to be submitted before the due date and time. No makeup exams will be given. If the midterm is not submitted due to a *documented* emergency, the weight of the exam will be placed on final. An documented emergency that causes the final to not be submitted will result in an incomplete for the course. Failure to submit any exam for a reason other than a documented emergency will result in a score of zero.
+
+## Grades
+Your grade will be calculated based on the following weights:
+
+- Homework: 50%
+- Midterm: 20%
+- Final: 30%
+
+The *minimum* letter grade that you will receive based on your weighted total of points earned is given below:
+
+| A | A- | B+ | B | B- | C+ | C | C- | D+ | D | D- |
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| 93 | 90 | 87 | 83 | 80 | 77 | 73 | 70 | 67 | 63 | 60 |
+
+## Statement Regarding Students with Disabilities 
+Accommodations for students with disabilities are determined and approved by Disability Access Services (DAS). If you, as a student, believe you are eligible for accommodations but have not obtained approval please contact DAS immediately at 541-737-4098 or at http://ds.oregonstate.edu. DAS notifies students and faculty members of approved academic accommodations and coordinates implementation of those accommodations. While not required, students and faculty members are encouraged to discuss details of the implementation of individual accommodations.
+
+## Student Conduct 
+
+You are expected to adhere to the university's [Code of Student Conduct](https://studentlife.oregonstate.edu/sites/studentlife.oregonstate.edu/files/edited_code_of_student_conduct.pdf)
+
+At a minimum, any incidence of academic misconduct (as defined by the above code) will result in a grade of "F" for the course.
+
+

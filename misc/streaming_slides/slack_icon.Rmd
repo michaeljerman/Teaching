@@ -1,0 +1,94 @@
+---
+title: "ECON 420: Game Theory"
+author: "8:00am--9:50am"
+date: "The Lecture Will Begin Shortly"
+output: 
+  beamer_presentation:
+    colortheme: "cormorant"
+classoption: "aspectratio=169"
+header-includes:
+    - \definecolor{orange}{HTML}{D73F09}
+    - \setbeamercolor{background canvas}{bg=orange}
+    - \setbeamercolor{title}{bg=orange}
+---
+
+```{r setup, include=FALSE}
+##  convert -density 600 420_begin.pdf 420_begin.png
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+##
+
+\begin{center} \huge \textbf{ECON} \\ \textbf{420} \end{center}
+
+##
+
+\begin{center} \huge \textbf{ECON} \\ \textbf{311} \end{center}
+
+##
+
+\begin{center} \huge \textbf{ECON} \\ \textbf{383} \end{center}
+
+
+Hello everyone!
+
+I want to give you all a brief description of what to expect in our Game Theory class that begins next week. As you all know, we won't be meeting on campus at all this term, and will instead be holding class remotely. Here's how I've decided to structure the course:
+
+- Each day's lecture will be live streamed via YouTube (or some other streaming platform) during our regularly scheduled class times (MW 8:00am-9:50am). The link to the live stream will be provided on Canvas before each class.
+- We will use the program "Slack" to replace in-class (and out-of-class) interactions. 
+- Exams and homework will be given and submitted on Canvas.
+- Office hours will be conducted by Slack or by Zoom video chat. Zoom will be optional--at no point in the class will you be required to video chat with anyone, myself included.
+- The (free) textbook will be provided on Canvas.
+
+Live streaming and Slack are tools that are new to me, so I anticipate that we will encounter many road bumps along the way. But if we all make an effort to remain flexible and optimistic, I'm confident that we will have an engaging and fulfilling experience. 
+
+The Canvas site for this course is now active, which includes instructions on how to set up the Slack "workspace" for this class. Our first assignment will be to get Slack up and running on our computers/phones. Given how isolated many of us feel recently, I want to encourage everyone to use Slack frequently and to think of it as a place for informal conversation about the course rather than as a strict academic message board, with the only caveat being that the OSU Student Code of Conduct will apply to all of our interactions there. 
+
+Thank you all for your patience and flexibility during this uncertain and challenging time. Please don't hesitate to ask if there's anything I can do to make this experience easier for you.
+
+Michael
+
+
+
+
+
+Hello everyone!
+
+I want to give you all a brief description of what to expect in our Intermediate Micro class that begins next week. As you all know, we won't be meeting on campus at all this term, and will instead be holding class remotely. Here's how I've decided to structure the course:
+
+- Pre-recorded video lectures will be posted to Canvas each week that can be watched at your convenience.
+- We will use the program "Slack" to replace in-class (and out-of-class) interactions. 
+- During our scheduled class time (MW 2:00pm-3:50pm), I will be available by Slack chat or Zoom video chat to answer questions or clarify any material from the lectures.
+- Exams and homework will be given and submitted on Canvas.
+- There is no required text, and the "recommended" text is freely available on the internet
+
+Many of the lecture videos will be provided by the economics department at UCSD, who have graciously opened their library of very well-produced videos about intermediate microeconomics. I will supplement these videos with examples and additional topics that I will record and upload to Canvas.
+
+The Canvas site for this class is now active, which includes instructions on how to set up the Slack "workspace" for this class. Our first assignment will be to get Slack up and running on our computers/phones. Given how isolated many of us feel recently, I want to encourage everyone to use Slack frequently and to think of it as a place for informal conversation about the course rather than as a strict academic message board, with the only caveat being that the OSU Student Code of Conduct will apply to all of our interactions there. 
+
+Thank you all for your patience and flexibility during this uncertain and challenging time. Please don't hesitate to ask if there's anything I can do to make this experience easier for you.
+
+Michael
+
+
+
+Hello everyone!
+
+First off, apologies for the multiple emails to everyone who is enrolled in more than one of my courses! Please read the following closely though, the structure of each of my classes will be somewhat different.
+
+I want to give you all a brief description of what to expect in our Economics of Discrimination class that begins next week. As you all know, we won't be meeting on campus at all this term, and will instead be holding class remotely. Here's how I've decided to structure the course:
+
+- On most days we will have a lecture that will be live streamed via YouTube (or some other streaming platform) during our regularly scheduled class times (MW 4:00pm-5:50pm). The link to the live stream will be provided on Canvas before each class.
+- We will use the program "Slack" to replace in-class (and out-of-class) interactions. 
+- Exams and homework will be given and submitted on Canvas.
+- Office hours will be conducted by Slack or by Zoom video chat. Zoom will be optional--at no point in the class will you be required to video chat with anyone, myself included.
+- There is no required textbook for this course
+
+This is a class that becomes considerably more enjoyable and engaging when there is lively discussion. So while I anticipate that we will encounter many technological hurdles along the way, we should all remain optimistic and help each other engage with the platforms and course material so that we can get the most out of the class.
+
+The Canvas site for this class is now active, which includes instructions on how to set up the Slack "workspace" for this class (for those of you enrolled in multiple courses with me, you will need to set up a different workspace for each class). Our first assignment will be to get Slack up and running on our computers/phones. Given how isolated many of us feel recently, I want to encourage everyone to use Slack frequently and to think of it as a place for informal conversation about the course rather than as a strict academic message board, with the only caveat being that the OSU Student Code of Conduct will apply to all of our interactions there. 
+
+Thank you all for your patience and flexibility during this uncertain and challenging time. Please don't hesitate to ask if there's anything I can do to make this experience easier for you.
+
+Michael
