@@ -8,7 +8,7 @@ output:
 classoption: "aspectratio=169"
 header-includes:
     - \definecolor{orange}{HTML}{D73F09}
-    - \setbeamercolor{background canvas}{bg=black}
+    - \setbeamercolor{background canvas}{bg=white}
     - \setbeamercolor{title}{bg=orange}
 ---
 
@@ -18,3 +18,8 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 library(tidyverse)
 ```
 
+## 
+\begin{center}
+\includegraphics[scale=0.85]{osu.png}
+\end{center}
+	

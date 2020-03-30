@@ -29,8 +29,6 @@ Answerlist
 * $\dfrac{`r c`}{`r d` p_1}$
 
 
-
-
 Meta-information
 ================
 extype: schoice
