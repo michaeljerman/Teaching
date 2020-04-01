@@ -3,7 +3,7 @@ title: "ECON 383: Economics of Discrimination"
 author: "Oregon State University"
 date: "Spring 2020"
 output: 
-  html_document
+  pdf_document
 ---
 
 ## Instructor

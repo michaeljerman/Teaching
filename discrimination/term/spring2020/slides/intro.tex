@@ -1,0 +1,506 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Introduction},
+  pdfauthor={ECON 383: Economics of Discrimination},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Introduction}
+\author{ECON 383: Economics of Discrimination}
+\date{Spring 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}[fragile]{Course Structure}
+\protect\hypertarget{course-structure}{}
+\begin{itemize}
+\tightlist
+\item
+  Live streamed lectures, MW 4:00pm--5:50pm
+
+  \begin{itemize}
+  \tightlist
+  \item
+    I will monitor the \texttt{\#lecture-discussion} channel on Slack
+  \end{itemize}
+\item
+  Treat it like a ``normal'' class, plan on ``showing up'' each day
+\item
+  Video presence not required
+
+  \begin{itemize}
+  \tightlist
+  \item
+    No excuse not to show up!
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Office Hours}
+\protect\hypertarget{office-hours}{}
+\begin{itemize}
+\tightlist
+\item
+  MW 12:00pm--1:00pm
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Or by appointment
+  \end{itemize}
+\item
+  I will be available by Slack and Zoom during that time
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Send me a direct message on Slack for text chat
+  \item
+    Connect to my Zoom meeting (link on Canvas)
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{A Note on Professionalism}
+\protect\hypertarget{a-note-on-professionalism}{}
+\begin{itemize}
+\tightlist
+\item
+  Our primary goal is simply to get though this
+\item
+  Don't worry about webcam background, formality in written
+  communication, etc
+\item
+  Student Code of Conduct still applies
+\end{itemize}
+\end{frame}
+
+\begin{frame}{A Note on Speech/Conduct}
+\protect\hypertarget{a-note-on-speechconduct}{}
+\begin{itemize}
+\tightlist
+\item
+  We will be dealing with many sensitive issues that might cause
+  discomfort
+\item
+  Be respectful!
+\item
+  My policy on speech and censorship:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Hurtful language/comments will be removed and discouraged
+  \item
+    Censorship is bad if it prevents us from expressing ideas
+  \item
+    If we can express ideas without being hurtful, we should always
+    choose to do so
+  \item
+    I reserve the right to censor \emph{words}, but I will avoid
+    censoring \emph{ideas}
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Textbook}
+\protect\hypertarget{textbook}{}
+\begin{itemize}
+\tightlist
+\item
+  None!
+\item
+  All readings will be provided on Canvas
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Attendance}
+\protect\hypertarget{attendance}{}
+\begin{itemize}
+\tightlist
+\item
+  Strongly suggested, not required
+\item
+  This course works best when everyone gets involved in the discussion
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Individual perspectives are valuable!
+  \end{itemize}
+\item
+  Occasional in-class exercises, extra credit possibilities
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Homework}
+\protect\hypertarget{homework}{}
+\begin{itemize}
+\tightlist
+\item
+  Weekly
+\item
+  Posted and submitted on Canvas
+\item
+  Working together is encouraged (use Slack to coordinate)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Exams}
+\protect\hypertarget{exams}{}
+\begin{itemize}
+\tightlist
+\item
+  Midterm, week 5
+\item
+  Final, week 11 (finals week)
+\item
+  ``Take home,'' on Canvas
+
+  \begin{itemize}
+  \tightlist
+  \item
+    No proctoring required
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Grades}
+\protect\hypertarget{grades}{}
+\begin{itemize}
+\tightlist
+\item
+  Homework: 50\%
+\item
+  Midterm: 20\%
+\item
+  Final: 30\%
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Accommodations}
+\protect\hypertarget{accommodations}{}
+\begin{itemize}
+\tightlist
+\item
+  Contact DAS as you would for an in-person class
+\item
+  Online format gives us flexibility, contact me to discuss options
+\end{itemize}
+\end{frame}
+
+\begin{frame}{What is discrimination?}
+\protect\hypertarget{what-is-discrimination}{}
+We often observe different outcomes for different groups. Why?
+
+\begin{enumerate}
+\tightlist
+\item
+  People may be prejudiced against certain groups
+\item
+  People may have incomplete information about groups
+\item
+  Different groups may have different opportunities
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Discrimination vs prejudice}
+\protect\hypertarget{discrimination-vs-prejudice}{}
+\begin{itemize}
+\tightlist
+\item
+  Discrimination:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    ``Treating people differently on the basis of their membership in a
+    class'' (Lang, 2007)
+  \end{itemize}
+\item
+  Prejudice:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    ``Dislike, distaste, or misperception based on innate
+    characteristics'' (ibid)
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Example}
+\protect\hypertarget{example}{}
+\begin{itemize}
+\tightlist
+\item
+  Two people apply for the same job. The applicants are identical in
+  every way except one is a member of class ``A'' and the other is a
+  member of class ``B''
+\item
+  The manager (class ``A'') chooses to hire the class ``A'' applicant
+\item
+  Is there discrimination? Prejudice?
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Example}
+\protect\hypertarget{example-1}{}
+\begin{itemize}
+\tightlist
+\item
+  We observe that most firms in an industry hire type ``A'' workers over
+  type ``B'' workers when both are available
+\item
+  Is there discrimination? Prejudice?
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Example}
+\protect\hypertarget{example-2}{}
+\begin{itemize}
+\tightlist
+\item
+  Type B workers are statistically more likely to quit their jobs after
+  1 year. Knowing this, firms prefer to hire type A workers.
+\item
+  Is there discrimination? Prejudice?
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Uncovering discrimination}
+\protect\hypertarget{uncovering-discrimination}{}
+\begin{itemize}
+\tightlist
+\item
+  It can often be very difficult to determine if discrimination (or
+  prejudice) has occurred
+\item
+  Sometimes the same outcomes can be created by different behaviors and
+  attitudes
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Segregation}
+\protect\hypertarget{segregation}{}
+\begin{itemize}
+\tightlist
+\item
+  People may \emph{sort} into different neighborhoods, jobs
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Type A people may live and work near other type A people
+  \item
+    Possible (but perhaps not likely) to have segregation without
+    discrimination
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Discrimination in Economics}
+\protect\hypertarget{discrimination-in-economics}{}
+\begin{itemize}
+\tightlist
+\item
+  We can't have a class about the ``Economics of Discrimination''
+  without discussing ``discrimination in economics''
+\item
+  The discipline of economics has a long and complicated relationship
+  with discrimination and prejudice
+\item
+  Foundations in moral philosophy/classical liberalism (``all
+  \textbf{men} are created equal'')
+\item
+  White men are overly represented in the field relative to the
+  population
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Observe Noble Prize winners
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{The ``Dismal Science''}
+\protect\hypertarget{the-dismal-science}{}
+Thomas Carlyle, 1849:
+
+\begin{quote}
+``Not a `gay science', I should say, like some we have heard of; no, a
+dreary, desolate and, indeed, quite abject and distressing one; what we
+might call, by way of eminence, the dismal science\ldots{[}economists{]}
+find the secret of this Universe in `supply and demand', and reducing
+the duty of human governors to that of letting men alone.''
+\end{quote}
+
+\begin{itemize}
+\tightlist
+\item
+  Unlike economists of the time, Carlyle believed ``idle Black man in
+  the West Indies {[}should be{]} compelled to work as he was fit, and
+  to do the Maker's will who had constructed him''
+\end{itemize}
+\end{frame}
+
+\begin{frame}{American Economic Association, 1896}
+\protect\hypertarget{american-economic-association-1896}{}
+\begin{quote}
+``There lie at the root of all social difficulties or problems, racial
+traits and tendencies which make for good or ill in the fate of nations
+as well as of individuals.''
+\end{quote}
+\end{frame}
+
+\begin{frame}{Economics today}
+\protect\hypertarget{economics-today}{}
+Noah Smith, 2014, \emph{Economics is a Dismal Science for Women}
+
+\begin{quote}
+``It's time for economics to acknowledge that it has a sexism problem
+and to fix it. The American Economic Association, and other powers that
+be within the profession, need to start working to make the field more
+welcoming to women''
+\end{quote}
+\end{frame}
+
+\begin{frame}{Wu, 2017}
+\protect\hypertarget{wu-2017}{}
+\begin{itemize}
+\tightlist
+\item
+  Analyzed posts from an internet forum popular with economists
+\item
+  Used machine learning tools to classify posts as ``male'' or
+  ``female'' based on the subject of the comment
+\item
+  Rank the words that are most commonly associated with comments about
+  men and comments about women
+\item
+  Note: The language on the next slide is not pleasant.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{}
+\protect\hypertarget{section}{}
+\begin{center}
+\includegraphics[scale=0.5]{../img/ejmr2.png}
+\end{center}
+\end{frame}
+
+\begin{frame}{George Borjas, Harvard:}
+\protect\hypertarget{george-borjas-harvard}{}
+\begin{quote}
+``I personally find the forum refreshing. There's still hope for mankind
+when many of the posts written by a bunch of over-educated young social
+scientists illustrate a throwing off of the shackles of political
+correctness and reflect mundane concerns that more normal human beings
+share: prestige, sex, money, landing a job, sex, professional
+misconduct, gossip, sex\ldots{}''
+\end{quote}
+\end{frame}
+
+\begin{frame}{This class}
+\protect\hypertarget{this-class}{}
+\begin{itemize}
+\tightlist
+\item
+  We will use the tools and methods of economics to uncover the
+  existence, causes, and consequences of discrimination
+\item
+  We must acknowledge that some of the tools and methods were developed
+  by deeply flawed individuals
+\item
+  We will pay careful attention to the \emph{assumptions} and
+  \emph{limitations} of the our methods
+\item
+  It is important that we do not draw conclusions that are not supported
+  by the data
+\end{itemize}
+\end{frame}
+
+\end{document}

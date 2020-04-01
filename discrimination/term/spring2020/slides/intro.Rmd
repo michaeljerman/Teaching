@@ -1,0 +1,151 @@
+---
+title: "Introduction"
+author: "ECON 383: Economics of Discrimination"
+date: "Spring 2020"
+output: 
+  beamer_presentation
+---
+
+## Course Structure
+- Live streamed lectures, MW 4:00pm--5:50pm
+  - I will monitor the `#lecture-discussion` channel on Slack
+- Treat it like a "normal" class, plan on "showing up" each day
+- Video presence not required
+  - No excuse not to show up!
+  
+## Office Hours
+- MW 12:00pm--1:00pm
+  - Or by appointment
+- I will be available by Slack and Zoom during that time
+  - Send me a direct message on Slack for text chat
+  - Connect to my Zoom meeting (link on Canvas)
+  
+## A Note on Professionalism
+- Our primary goal is simply to get though this
+- Don't worry about webcam background, formality in written communication, etc
+- Student Code of Conduct still applies
+
+## A Note on Speech/Conduct
+- We will be dealing with many sensitive issues that might cause discomfort 
+- Be respectful!
+- My policy on speech and censorship:
+  - Hurtful language/comments will be removed and discouraged
+  - Censorship is bad if it prevents us from expressing ideas
+  - If we can express ideas without being hurtful, we should always choose to do so
+  - I reserve the right to censor *words*, but I will avoid censoring *ideas*
+
+## Textbook 
+- None!
+- All readings will be provided on Canvas
+
+## Attendance
+- Strongly suggested, not required
+- This course works best when everyone gets involved in the discussion
+  - Individual perspectives are valuable!
+- Occasional in-class exercises, extra credit possibilities
+
+## Homework 
+- Weekly
+- Posted and submitted on Canvas
+- Working together is encouraged (use Slack to coordinate)
+
+## Exams
+- Midterm, week 5
+- Final, week 11 (finals week)
+- "Take home," on Canvas
+  - No proctoring required
+
+## Grades
+- Homework: 50%
+- Midterm: 20%
+- Final: 30%
+
+## Accommodations 
+- Contact DAS as you would for an in-person class
+- Online format gives us flexibility, contact me to discuss options
+
+## What is discrimination?
+We often observe different outcomes for different groups. Why?
+
+1. People may be prejudiced against certain groups
+2. People may have incomplete information about groups
+3. Different groups may have different opportunities
+
+## Discrimination vs prejudice
+
+- Discrimination:
+  - "Treating people differently on the basis of their membership in a class" (Lang, 2007)
+- Prejudice:
+  - "Dislike, distaste, or misperception based on innate characteristics" (ibid)
+
+## Example
+
+- Two people apply for the same job. The applicants are identical in every way except one is a member of class "A" and the other is a member of class "B"
+- The manager (class "A") chooses to hire the class "A" applicant
+- Is there discrimination? Prejudice?
+
+## Example
+- We observe that most firms in an industry hire type "A" workers over type "B" workers when both are available
+- Is there discrimination? Prejudice?
+
+## Example
+- Type B workers are statistically more likely to quit their jobs after 1 year. Knowing this, firms prefer to hire type A workers.
+- Is there discrimination? Prejudice?
+
+## Uncovering discrimination
+- It can often be very difficult to determine if discrimination (or prejudice) has occurred
+- Sometimes the same outcomes can be created by different behaviors and attitudes
+	  
+## Segregation
+- People may *sort* into different neighborhoods, jobs
+  - Type A people may live and work near other type A people
+  - Possible (but perhaps not likely) to have segregation without discrimination
+
+## Discrimination in Economics
+- We can't have a class about the "Economics of Discrimination" without discussing "discrimination in economics"
+- The discipline of economics has a long and complicated relationship with discrimination and prejudice
+- Foundations in moral philosophy/classical liberalism ("all **men** are created equal")
+- White men are overly represented in the field relative to the population
+  - Observe Noble Prize winners
+
+## The "Dismal Science"
+Thomas Carlyle, 1849:
+
+> "Not a 'gay science', I should say, like some we have heard of; no, a dreary, desolate and, indeed, quite abject and distressing one; what we might call, by way of eminence, the dismal science...[economists] find the secret of this Universe in 'supply and demand', and reducing the duty of human governors to that of letting men alone."
+
+- Unlike economists of the time, Carlyle believed "idle Black man in the West Indies [should be] compelled to work as he was fit, and to do the Maker's will who had constructed him"
+
+## American Economic Association, 1896
+
+> "There lie at the root of all social difficulties or problems, racial traits and tendencies which make for good or ill in the fate of nations as well as of individuals."
+
+## Economics today
+Noah Smith, 2014, *Economics is a Dismal Science for Women* 
+
+> "It's time for economics to acknowledge that it has a sexism problem and to fix it. The American Economic Association, and other powers that be within the profession, need to start working to make the field more welcoming to women"
+
+## Wu, 2017
+- Analyzed posts from an internet forum popular with economists
+- Used machine learning tools to classify posts as "male" or "female" based on the subject of the comment
+- Rank the words that are most commonly associated with comments about men and comments about women
+- Note: The language on the next slide is not pleasant. 
+
+## 
+
+\begin{center}
+\includegraphics[scale=0.5]{../img/ejmr2.png}
+\end{center}
+
+## George Borjas, Harvard:
+> "I personally find the forum refreshing. There’s still hope for mankind when many of the posts written by a bunch of over-educated young social scientists illustrate a throwing off of the shackles of political correctness and reflect mundane concerns that more normal human beings share: prestige, sex, money, landing a job, sex, professional misconduct, gossip, sex..."
+
+## This class
+- We will use the tools and methods of economics to uncover the existence, causes, and consequences of discrimination
+- We must acknowledge that some of the tools and methods were developed by deeply flawed individuals
+- We will pay careful attention to the *assumptions* and *limitations* of the our methods
+- It is important that we do not draw conclusions that are not supported by the data 
+
+
+
+
+

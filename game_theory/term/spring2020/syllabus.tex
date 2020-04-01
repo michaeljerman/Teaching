@@ -1,0 +1,257 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+]{article}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={ECON 420: Game Theory},
+  pdfauthor={Oregon State University},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\usepackage[margin=1in]{geometry}
+\usepackage{longtable,booktabs}
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\def\maxwidth{\ifdim\Gin@nat@width>\linewidth\linewidth\else\Gin@nat@width\fi}
+\def\maxheight{\ifdim\Gin@nat@height>\textheight\textheight\else\Gin@nat@height\fi}
+\makeatother
+% Scale images if necessary, so that they will not overflow the page
+% margins by default, and it is still possible to overwrite the defaults
+% using explicit options in \includegraphics[width, height, ...]{}
+\setkeys{Gin}{width=\maxwidth,height=\maxheight,keepaspectratio}
+% Set default figure placement to htbp
+\makeatletter
+\def\fps@figure{htbp}
+\makeatother
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{ECON 420: Game Theory}
+\author{Oregon State University}
+\date{Spring 2020}
+
+\begin{document}
+\maketitle
+
+\hypertarget{instructor}{%
+\subsection{Instructor}\label{instructor}}
+
+Michael Jerman
+
+\begin{itemize}
+\tightlist
+\item
+  Remote office hours: MW 12:00pm-1:00pm, or by appointment
+\item
+  Email: \url{michael.jerman@oregonstate.edu}
+\item
+  Zoom Personal Meeting ID:
+  \href{https://oregonstate.zoom.us/j/2976262177}{297-626-2177}
+\end{itemize}
+
+\hypertarget{course-structure}{%
+\subsection{Course Structure}\label{course-structure}}
+
+Due to current quarantine restrictions, this course will be 100\%
+online. The scheduled meeting time (MW 8:00am--9:50am) will be used for
+live-streamed lectures and online group activities.
+
+Live-streamed lectures will utilize YouTube (or similar streaming
+platform). Links to each class's lecture will be provided on Canvas
+before the start of class.
+
+Course discussion will occur on Slack. Questions during the lecture can
+be posted to the relevant Slack channel and will be visible to the
+instructor during the live stream.
+
+\hypertarget{course-description}{%
+\subsection{Course Description}\label{course-description}}
+
+Throughout much of the history of economics the discipline focused on
+matters of decision theory. What goods and services should consumers buy
+to maximize their utility subject to their budget constraints? What
+products should firms make, how should they make them, and how many
+should they make?
+
+In the mid-twentieth century it became clear that many economic
+decisions had strategic dimensions: That is, outcomes depended not only
+on the choices of agents, but on the choices of other agents as well.
+This requires all of the involved agents (or players) to think about
+what their counterparts care about, predict what they are going to do,
+and respond accordingly. Game theory is the study of these interactions
+
+\hypertarget{learning-outcomes}{%
+\subsection{Learning Outcomes}\label{learning-outcomes}}
+
+Upon completion of the course, students will:
+
+\begin{itemize}
+\tightlist
+\item
+  Gain knowledge of the fundamental principles of game theory
+\item
+  Become familiar with basic classes of games
+\item
+  Apply mathematical skills to solve for equilibrium
+\item
+  Recognize real-world applications and limitations of game theory
+\end{itemize}
+
+\hypertarget{prerequisites}{%
+\subsection{Prerequisites}\label{prerequisites}}
+
+The prerequisite for this course is ECON 311 or ECON 411 (intermediate
+micro).
+
+\hypertarget{textbook}{%
+\subsection{Textbook}\label{textbook}}
+
+The required textbook for this course is \emph{Game Theory} by Giacomo
+Bonanno. The digital version of the textbook is provided by the author
+free of charge. A pdf copy of the textbook will be posted on Canvas.
+
+\hypertarget{canvas}{%
+\subsection{Canvas}\label{canvas}}
+
+All assignments and grades will be will be posted on Canvas
+(canvas.oregonstate.edu). This is the official website for the course,
+and you will be responsible for any and all information that is posted
+there. Therefore if you have any difficulties accessing Canvas it is
+imperative that you resolve them as quickly as possible by contacting
+the Canvas support at
+\href{mailto:canvas@oregonstate.edu}{\nolinkurl{canvas@oregonstate.edu}}.
+
+\hypertarget{slack}{%
+\subsection{Slack}\label{slack}}
+
+Questions regarding the course material or general questions about the
+course should be posted on the Slack workspace for this course
+(osu-econ420). Slack allows for messages on public channels and direct
+messages to other users. I encourage most questions to be posted
+publicly so everyone in the course can benefit from the answers.
+
+Instructions for installing and signing up for Slack are provided on the
+Canvas homepage.
+
+\hypertarget{attendance}{%
+\subsection{Attendance}\label{attendance}}
+
+Participation in periodic in-class exercises will be recorded and may
+account for up 10\% extra credit.
+
+\hypertarget{homework}{%
+\subsection{Homework}\label{homework}}
+
+There will be weekly homework assignments throughout the term, assigned
+and submitted on Canvas. No late assignments will be accepted. You are
+encouraged to work in together in groups, but each person must submit
+their own assignment.
+
+\hypertarget{exams}{%
+\subsection{Exams}\label{exams}}
+
+There will be one midterm examination and one comprehensive final
+examination, both assigned and submitted on Canvas. There will be no
+time limit on the exams, but they will need to be submitted before the
+due date and time. No makeup exams will be given. If the midterm is not
+submitted due to a \emph{documented} emergency, the weight of the exam
+will be placed on final. An documented emergency that causes the final
+to not be submitted will result in an incomplete for the course. Failure
+to submit any exam for a reason other than a documented emergency will
+result in a score of zero.
+
+\hypertarget{grades}{%
+\subsection{Grades}\label{grades}}
+
+Your grade will be calculated based on the following weights:
+
+\begin{itemize}
+\tightlist
+\item
+  Homework: 50\%
+\item
+  Midterm: 20\%
+\item
+  Final: 30\%
+\end{itemize}
+
+The \emph{minimum} letter grade that you will receive based on your
+weighted total of points earned is given below:
+
+\begin{longtable}[]{@{}ccccccccccc@{}}
+\toprule
+A & A- & B+ & B & B- & C+ & C & C- & D+ & D & D-\tabularnewline
+\midrule
+\endhead
+93 & 90 & 87 & 83 & 80 & 77 & 73 & 70 & 67 & 63 & 60\tabularnewline
+\bottomrule
+\end{longtable}
+
+\hypertarget{statement-regarding-students-with-disabilities}{%
+\subsection{Statement Regarding Students with
+Disabilities}\label{statement-regarding-students-with-disabilities}}
+
+Accommodations for students with disabilities are determined and
+approved by Disability Access Services (DAS). If you, as a student,
+believe you are eligible for accommodations but have not obtained
+approval please contact DAS immediately at 541-737-4098 or at
+\url{http://ds.oregonstate.edu}. DAS notifies students and faculty
+members of approved academic accommodations and coordinates
+implementation of those accommodations. While not required, students and
+faculty members are encouraged to discuss details of the implementation
+of individual accommodations.
+
+\hypertarget{student-conduct}{%
+\subsection{Student Conduct}\label{student-conduct}}
+
+You are expected to adhere to the university's
+\href{https://studentlife.oregonstate.edu/sites/studentlife.oregonstate.edu/files/edited_code_of_student_conduct.pdf}{Code
+of Student Conduct}
+
+At a minimum, any incidence of academic misconduct (as defined by the
+above code) will result in a grade of ``F'' for the course.
+
+\end{document}

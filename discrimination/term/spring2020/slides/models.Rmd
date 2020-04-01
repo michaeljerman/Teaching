@@ -1,0 +1,8 @@
+---
+title: "Introduction"
+author: "ECON 383: Economics of Discrimination"
+date: "Spring Quaranterm"
+output: 
+  beamer_presentation
+---
+

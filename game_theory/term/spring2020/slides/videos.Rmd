@@ -1,0 +1,19 @@
+---
+title: "Video Links"
+author: "ECON 420: Game Theory"
+date: "Spring 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+##  convert -density 600 420_begin.pdf 420_begin.png
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+## 
+
+\begin{center}
+Please watch the two videos linked below before we begin. We'll meet back here at 8:10am.
+\end{center}

@@ -1,0 +1,67 @@
+---
+title: "Introduction"
+author: "ECON 211: Intermediate Microeconomics"
+date: "Spring 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+##  convert -density 600 420_begin.pdf 420_begin.png
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+## Course Structure
+- Lecture material posted on Canvas each Monday and Wednesday before 2pm
+  - I will monitor the `#lecture-discussion` channel on Slack from 2:00pm--3:50pm
+  - I recommend (not required) to view the lecture material during the scheduled class time so we can address questions in real time
+- Videos will be from a variety of sources, some "professionally" produced and some recorded by me from my living room
+
+## Office Hours
+- MW 12:00pm--1:00pm
+  - Or by appointment
+- I will be available by Slack and Zoom during that time
+  - Send me a direct message on Slack for text chat
+  - Connect to my Zoom meeting (link on Canvas)
+  
+## Textbook 
+- Varian: *Intermediate Microeconomics*
+- 8th editions are cheap online
+- Free pdf versions can be found on Google 
+- Very dense book, think of it more as a reference
+
+## Attendance
+- We'll treat this as an "asynchronous" online class
+- Attendance will usually not be required at any specific time
+
+## Homework 
+- Weekly
+- Posted and submitted on Canvas
+- Working together is encouraged (use Slack to coordinate)
+
+## Exams
+- Midterms, week 4 and week 8
+- Final, week 11 (finals week)
+- "Take home," on Canvas
+  - No proctoring required
+
+## Grades
+- Homework: 30%
+- Midterm 1: 20%
+- Midterm 2: 20%
+- Final: 30%
+
+## Accommodations 
+- Contact DAS as you would for an in-person class
+- Online format gives us flexibility, contact me to discuss options
+
+## Goal for this week
+- Figure out how the course will work
+- Math "review"
+- Lecture material: Posted on Canvas
+- Reading: Mathematical Appendix
+  - Omit A3, A5, A9, A12, A14, A15, A16
+  - Don't worry if the calculus doesn't make sense at this point, we'll cover it in a video on Wednesday
+- Homework: Due next Monday
+  - Posted on Canvas on Wednesday/Thursday

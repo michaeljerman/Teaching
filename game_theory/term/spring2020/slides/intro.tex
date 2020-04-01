@@ -1,0 +1,262 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Introduction},
+  pdfauthor={ECON 420: Game Theory},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Introduction}
+\author{ECON 420: Game Theory}
+\date{Spring 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}[fragile]{Course Structure}
+\protect\hypertarget{course-structure}{}
+\begin{itemize}
+\tightlist
+\item
+  Live streamed lectures, MW 8:00am--9:50am
+
+  \begin{itemize}
+  \tightlist
+  \item
+    I will monitor the \texttt{\#lecture-discussion} channel on Slack
+  \end{itemize}
+\item
+  Treat it like a ``normal'' class, plan on ``showing up'' each day
+\item
+  Video presence not required
+
+  \begin{itemize}
+  \tightlist
+  \item
+    No excuse not to show up!
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Office Hours}
+\protect\hypertarget{office-hours}{}
+\begin{itemize}
+\tightlist
+\item
+  MW 12:00pm--1:00pm
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Or by appointment
+  \end{itemize}
+\item
+  I will be available by Slack and Zoom during that time
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Send me a direct message on Slack for text chat
+  \item
+    Connect to my Zoom meeting (link on Canvas)
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{A Note on Professionalism}
+\protect\hypertarget{a-note-on-professionalism}{}
+\begin{itemize}
+\tightlist
+\item
+  Our primary goal is simply to get though this
+\item
+  Don't worry about webcam background, formality in written
+  communication, etc
+\item
+  Student Code of Conduct still applies
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Textbook}
+\protect\hypertarget{textbook}{}
+\begin{itemize}
+\tightlist
+\item
+  Bonano: \emph{Game Theory}
+\item
+  Free! (pdf on Canvas)
+\item
+  Rigorous and advanced
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Attendance}
+\protect\hypertarget{attendance}{}
+\begin{itemize}
+\tightlist
+\item
+  We'll play interactive games during class (technology permitting)
+\item
+  Participation in these games will be recorded and will count as extra
+  credit
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Homework}
+\protect\hypertarget{homework}{}
+\begin{itemize}
+\tightlist
+\item
+  Weekly
+\item
+  Posted and submitted on Canvas
+\item
+  Working together is encouraged (use Slack to coordinate)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Exams}
+\protect\hypertarget{exams}{}
+\begin{itemize}
+\tightlist
+\item
+  Midterm, week 5
+\item
+  Final, week 11 (finals week)
+\item
+  ``Take home,'' on Canvas
+
+  \begin{itemize}
+  \tightlist
+  \item
+    No proctoring required
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Grades}
+\protect\hypertarget{grades}{}
+\begin{itemize}
+\tightlist
+\item
+  Homework: 50\%
+\item
+  Midterm: 20\%
+\item
+  Final: 30\%
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Accommodations}
+\protect\hypertarget{accommodations}{}
+\begin{itemize}
+\tightlist
+\item
+  Contact DAS as you would for an in-person class
+\item
+  Online format gives us flexibility, contact me to discuss options
+\end{itemize}
+\end{frame}
+
+\begin{frame}{This Week}
+\protect\hypertarget{this-week}{}
+\begin{itemize}
+\tightlist
+\item
+  Introduction to games
+\item
+  Reading: Chapter 1.1--1.2
+\item
+  Homework: Due next Monday
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Posted on Canvas after Wednesday's lecture
+  \end{itemize}
+\item
+  Before Wednesday: Watch the YouTube videos posted on Canvas
+\end{itemize}
+\end{frame}
+
+\end{document}
