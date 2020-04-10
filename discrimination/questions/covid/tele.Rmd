@@ -1,0 +1,16 @@
+Question
+========
+
+In the United States, men are more likely than women to have jobs that allow them to work remotely.
+
+Answerlist
+----------
+* True
+* False
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 10
+exshuffle: 2

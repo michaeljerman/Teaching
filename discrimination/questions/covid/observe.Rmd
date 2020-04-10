@@ -1,0 +1,16 @@
+Question
+========
+
+In the research paper *The Impact of COVID-19 on Gender Equality*, the authors use data about the current economic downturn caused by COVID-19 to show that women are disproportionately affected by the decline in working hours and wages.
+
+Answerlist
+----------
+* True
+* False
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 01
+exshuffle: 2
