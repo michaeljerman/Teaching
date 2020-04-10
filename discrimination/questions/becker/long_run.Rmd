@@ -1,0 +1,17 @@
+Question
+========
+
+In the Becker employer-prejudice model, discrimination will exist in the long run in competitive markets.
+
+
+Answerlist
+----------
+* True
+* False
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 01
+exshuffle: 2

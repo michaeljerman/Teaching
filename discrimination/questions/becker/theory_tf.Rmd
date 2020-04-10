@@ -1,0 +1,17 @@
+Question
+========
+
+Economists only use theory to analyze the world.
+
+
+Answerlist
+----------
+* True
+* False
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 01
+exshuffle: 2

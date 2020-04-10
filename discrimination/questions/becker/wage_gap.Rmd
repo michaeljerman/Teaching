@@ -1,0 +1,16 @@
+Question
+========
+
+In the Becker model of employee discrimination (where type A workers don't want to work with type B workers), firms are more likely to be integrated (both A and B workers) when the wage gap is  $\rule{1cm}{0.15mm}$.
+
+Answerlist
+----------
+* Small
+* Large
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 01
+

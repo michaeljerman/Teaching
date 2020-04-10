@@ -1,0 +1,22 @@
+Question
+========
+
+Consider the function 
+
+$$y = K^3L^{1/2}$$
+
+Calculate $\dfrac{\partial y}{\partial L}$.
+
+Answerlist
+----------
+* $\dfrac{1}{2} K^3 L^{-1/2}$
+* $-\dfrac{1}{2} K^3 L^{1/2}$
+* $3K^2 L^{1/2}$
+* $3K^2 L^{-1/2}$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

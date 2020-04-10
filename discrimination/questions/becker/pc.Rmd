@@ -1,0 +1,26 @@
+```{r data generation, echo=F, results="hide"}
+pc <- sample(c(3,5,7,9), 1)
+wB <- sample(c(12, 14, 16, 18, 20), 1)
+sA <- wB + sample(c(4,6,8), 1)
+sol <- ifelse(wB + pc < wA, "Type B", "Type A")
+wrongsol <- ifelse(wB + pc > wA, "Type B", "Type A")
+```
+
+
+Question
+========
+
+Suppose a firm is prejudiced against type B workers, with a prejudice coefficient of `r pc`. If the wage rate of type A workers is `r wA` and the wage rate of type B workers is `r wB`, which type of worker will they employ?
+
+Answerlist
+----------
+* `r sol`
+* `r wrongsol`
+* Both types
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 100
+exshuffle: 3

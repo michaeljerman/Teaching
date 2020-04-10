@@ -1,9 +1,9 @@
 ---
 title: "Introduction"
-	author: "ECON 383: Economics of Discrimination"
-	date: "Spring Quaranterm"
-	output: 
-	beamer_presentation
+author: "ECON 383: Economics of Discrimination"
+date: "Spring Quaranterm"
+output: 
+  beamer_presentation
 ---
 	
 
@@ -169,69 +169,69 @@ $$ pMPL = w $$
 		
 		
 		
-## Hiring decisions
+<!-- ## Hiring decisions -->
 
-Firms will employ only type B workers if:
+<!-- Firms will employ only type B workers if: -->
 
-$$ w_A > w_B + PC $$
+<!-- $$ w_A > w_B + PC $$ -->
 	
-## Hiring decisions, cont
+<!-- ## Hiring decisions, cont -->
 
-Firms will hire only type A workers if:
+<!-- Firms will hire only type A workers if: -->
 
-$$ w_A < w_b + PC $$
+<!-- $$ w_A < w_b + PC $$ -->
 		
 
 
-## Unprejudiced firms
+<!-- ## Unprejudiced firms -->
 
-- If $PC = 0$, firms will simply hire the cheapest labor available
-- If $w_B < w_A$, only type B workers will be hired
-- This can cause firms to be *segregated*
-  - Each firm (job) might only employ type A or type B, but not both
+<!-- - If $PC = 0$, firms will simply hire the cheapest labor available -->
+<!-- - If $w_B < w_A$, only type B workers will be hired -->
+<!-- - This can cause firms to be *segregated* -->
+<!--   - Each firm (job) might only employ type A or type B, but not both -->
 		
 
 		
-## Prejudice and profits
+<!-- ## Prejudice and profits -->
 
-- Firms with $PC>0$ will underemploy labor relative to the profit-maximizing level
-- Prejudiced firms have lower profits than non-prejudiced firms
-- In this model, *prejudice does not pay!*
+<!-- - Firms with $PC>0$ will underemploy labor relative to the profit-maximizing level -->
+<!-- - Prejudiced firms have lower profits than non-prejudiced firms -->
+<!-- - In this model, *prejudice does not pay!* -->
 		
 
 		
-## Competitive markets
+<!-- ## Competitive markets -->
 
-- When markets are *competitive*, firms may enter and exit whenever they choose
-- If there are positive profits, firms enter the market
-- More firms = more supply, profits decrease
-- Long-run (economic) profits are zero in competitive markets
+<!-- - When markets are *competitive*, firms may enter and exit whenever they choose -->
+<!-- - If there are positive profits, firms enter the market -->
+<!-- - More firms = more supply, profits decrease -->
+<!-- - Long-run (economic) profits are zero in competitive markets -->
 		
 
 		
-## Discrimination in competitive markets
+<!-- ## Discrimination in competitive markets -->
 
-- Prejudiced firms have lower profits than non-prejudiced firms
-- Competition induces non-prejudiced firms to enter industry (high profits)
-- Profits of prejudiced firms decrease below zero
-- Long run: prejudiced firms are driven out of the market
+<!-- - Prejudiced firms have lower profits than non-prejudiced firms -->
+<!-- - Competition induces non-prejudiced firms to enter industry (high profits) -->
+<!-- - Profits of prejudiced firms decrease below zero -->
+<!-- - Long run: prejudiced firms are driven out of the market -->
 
-## Interpreting the model
-- The model predicts that no prejudiced firms will be in the market
-  - Any observed differences in wages (discrimination) must be caused by something other than prejudice
-- Does this mean that there is no prejudice in real world labor markets?
-  - No!
-  - The prediction of the model relies on its assumptions (perfect competition in labor markets and goods markets)
-  - Prejudice *can* exist of markets are perfectly competitive
+<!-- ## Interpreting the model -->
+<!-- - The model predicts that no prejudiced firms will be in the market -->
+<!--   - Any observed differences in wages (discrimination) must be caused by something other than prejudice -->
+<!-- - Does this mean that there is no prejudice in real world labor markets? -->
+<!--   - No! -->
+<!--   - The prediction of the model relies on its assumptions (perfect competition in labor markets and goods markets) -->
+<!--   - Prejudice *can* exist of markets are perfectly competitive -->
 
 		
-## Example: Rent seeking
+<!-- ## Example: Rent seeking -->
 
-- Suppose prejudiced firms know that non-prejudiced firms will enter the market
-- They have an incentive to make the market less competitive
-- They can create *barriers to entry* and make *economic rents*
-- Make it more costly for non-prejudiced firms to hire B workers
-  - Prejudice can *cause* markets to be non-competitive 
-- Easier to do if politicians and policymakers also have prejudice! 
+<!-- - Suppose prejudiced firms know that non-prejudiced firms will enter the market -->
+<!-- - They have an incentive to make the market less competitive -->
+<!-- - They can create *barriers to entry* and make *economic rents* -->
+<!-- - Make it more costly for non-prejudiced firms to hire B workers -->
+<!--   - Prejudice can *cause* markets to be non-competitive  -->
+<!-- - Easier to do if politicians and policymakers also have prejudice!  -->
 		
 		

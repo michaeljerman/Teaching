@@ -1,0 +1,250 @@
+---
+title: "Prejudice in Competitive Markets"
+author: "ECON 383: Economics of Discrimination"
+date: "Spring Quaranterm"
+output: 
+  beamer_presentation
+---
+	
+
+## Employer discrimination, review
+
+- Suppose there are two classes of workers, A and B
+- Workers have the same productivity
+- Some firms dislike type B workers, would rather not hire them
+- Becker: These firms behave *as if* type B workers are more costly than their wage rate
+- There is a dollar amount that captures the firm's distaste for B workers ("I'll only hire a B worker if they are $5/hr cheaper than an A worker")
+- Call this amount the *prejudice coefficient* (PC)
+		
+		
+## Hiring decisions
+
+Firms will employ only type B workers if:
+
+$$ w_A > w_B + PC $$
+	
+## Hiring decisions, cont
+
+Firms will hire only type A workers if:
+
+$$ w_A < w_b + PC $$
+		
+
+
+## Unprejudiced firms
+
+- If $PC = 0$, firms will simply hire the cheapest labor available
+- If $w_B < w_A$, only type B workers will be hired
+- This can cause firms to be *segregated*
+  - Each firm (job) might only employ type A or type B, but not both
+		
+
+		
+## Prejudice and profits
+
+- Firms with $PC>0$ will underemploy labor relative to the profit-maximizing level
+- Prejudiced firms have lower profits than non-prejudiced firms
+- In this model, *prejudice does not pay!*
+		
+
+		
+## Competitive markets
+
+- When markets are *competitive*, firms may enter and exit whenever they choose
+- If there are positive profits, firms enter the market
+- More firms = more supply, profits decrease
+- Long-run (economic) profits are zero in competitive markets
+		
+
+		
+## Discrimination in competitive markets
+
+- Prejudiced firms have lower profits than non-prejudiced firms
+- Competition induces non-prejudiced firms to enter industry (high profits)
+- Profits of prejudiced firms decrease below zero
+- Long run: prejudiced firms are driven out of the market
+
+## Interpreting the model
+- The model predicts that no prejudiced firms will be in the market
+  - Any observed differences in wages (discrimination) must be caused by something other than prejudice
+- Does this mean that there is no prejudice in real world labor markets?
+  - No!
+  - The prediction of the model relies on its assumptions (perfect competition in labor markets and goods markets)
+  - Prejudice *can* exist of markets are perfectly competitive
+
+		
+## Example: Rent seeking
+
+- Suppose prejudiced firms know that non-prejudiced firms will enter the market
+- They have an incentive to make the market less competitive
+- They can create *barriers to entry* and make *economic rents*
+- Make it more costly for non-prejudiced firms to hire B workers
+  - Prejudice can *cause* markets to be non-competitive
+- Easier to do if politicians and policymakers also have prejudice!
+		
+		
+
+	
+## Other prejudice
+
+- Hiring managers may not be the only discriminating agents in the market
+- Prejudice against customers
+- Employee prejudice
+- Customer prejudice
+	
+
+	
+## Prejudice against customers
+
+- Assume, as before, that firms receive a dissatisfaction penalty for selling to type B consumers
+- Each unit sold to a type B consumer gives them $p-PC$ revenue
+- Firms try to maximize their (adjusted) profit
+	
+
+	
+## Firm supply
+
+- In competitive markets, firms take price $p$ as given
+- They can sell all of their product at the given price, no consumers will buy at less than that price
+- Firms make production decisions on the margin, choose output such that marginal revenue = marginal cost
+	
+	
+	
+## Market power
+
+- Non-prejudiced firms will choose the *profit maximizing* price and quantity to sell to all customers
+- Charging more to type B customers (or not selling to them) will necessarily reduce profits
+- Non-discriminating firms out-compete prejudiced firms in long run
+- With market power, may see segregated market
+	
+
+	
+## Civil Rights Act (1964)
+
+Title II:
+
+> All persons shall be entitled to the full and equal enjoyment of the goods, services, facilities, privileges, advantages, and accommodations of any place of public accommodation, as defined in this section, without discrimination or segregation on the ground of race, color, religion, or national origin. 
+	
+
+	
+## Legality today?
+
+	  
+> "In Narrow Decision, Supreme Court Sides With Baker Who Turned Away Gay Couple"
+
+- New York Times, 2018
+	
+
+	
+## Price discrimination
+
+- *Price discrimination* occurs whenever a firm charges different prices to different customers
+- Can increase profits if firms can distinguish between customers
+- Examples: Student discounts, senior citizen discounts, bulk prices, airline tickets, etc
+	
+
+	
+## Price discrimination and prejudice
+
+- There can be price discrimination without prejudice
+- Price discrimination results in lower prices for groups with lower willingness to pay
+- Groups with lower income will tend to pay less than groups with higher income
+- Similar in nature to *statistical discrimination* (next class?)
+	
+
+	
+## Employee discrimination
+
+- Suppose type A workers don't like working with type B workers
+- Each type A worker has a prejudice coefficient PC
+- Market wage rate for A workers: $w_A$
+- Market wage rate for B workers: $w_B$
+- Type A workers will only work with type B workers if they earn $w_A + PC$ (they will quit and move to a type A firm)
+	
+	
+	
+## Hiring
+
+- Suppose $w_A > w_B$
+- Type A firms decide to hire another worker
+- If they hire type A, pay $w_A$
+- If they hire type B, pay $w_B + N_APC$, where $N_A$ is number of A workers (type A workers must be compensated for B coworker)
+- Hire type B worker (integrate) if $w_B + N_APC < w_A$
+- May be integrated firms if wage gap is large
+	
+
+	
+## Segregated firms
+
+- Suppose firm integrates because wage gap is high
+- Competitive labor markets, firm decision does not affect $w_A$ or $w_B$
+- Consider the *last* type A worker that was hired
+- The firm can replace them with a type B worker and costs will decrease
+
+$$w_B + (N_A-1)PC < wA$$
+
+- Profits increase if they replace all of their workforce with type B workers!		      
+	
+
+	
+## Equilibrium
+
+- Large wage gaps can exist in the short run
+- In the long run, any wage gap will mean type B firms are more profitable than type A firms
+- Type A firms transition to type B firms, increasing demand for B workers
+- No wage gap in the long run
+- Firms still segregated
+	
+
+	
+## The long run
+
+- In the Becker model, competition generally eliminates discrimination in the long run
+- But we see short-run discrimination even when workers are economically identical (same productivity)
+- How do workers gain productivity?
+	
+	
+	
+## Adjustment costs
+
+- If the long run is "long," short-run outcome gaps may be passed on to future generations
+- If a short-run wage gap persists for 20 years, type B workers will have less to invest in their children
+- Productivity gaps may be created by initial prejudice
+- Discrimination may exist based on skills/productivity *even if* initial prejudice disappears
+	
+
+	
+## Measurement
+
+- It can be very difficult to measure productivity
+- Also difficult to measure prejudice
+- Difficult empirically to identify source of discrimination
+- Results from other fields suggest prejudice exists and can have long-lasting effects
+	
+## Healthcare access
+
+\begin{center}
+\includegraphics[scale=.3]{../img/infant_mortality.png}
+\end{center}
+	
+
+	
+## Examples from medical literature:
+
+- Doctors treat black and white pain differently (harder to work when in pain)
+  - http://www.pnas.org/content/113/16/4296.full?utm_source=TrendMD&utm_medium=cpc&utm_campaign=Proc_Natl_Acad_Sci_U_S_A_TrendMD_0) 
+- Black women less likely to receive postpartum care (harder to get to doctor when income is low, less healthy children as a result)
+  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3733216/
+- Discrimination discourages follow-up care
+  - https://www.ncbi.nlm.nih.gov/pubmed/28692572
+
+	
+	
+
+	
+## Policy
+
+- Promoting competition can be a powerful force to reduce discrimination
+- May not be enough to overcome prejudice
+- What can be done?
+	

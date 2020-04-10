@@ -1,0 +1,556 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Prejudice in Competitive Markets},
+  pdfauthor={ECON 383: Economics of Discrimination},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Prejudice in Competitive Markets}
+\author{ECON 383: Economics of Discrimination}
+\date{Spring Quaranterm}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Employer discrimination, review}
+\protect\hypertarget{employer-discrimination-review}{}
+\begin{itemize}
+\tightlist
+\item
+  Suppose there are two classes of workers, A and B
+\item
+  Workers have the same productivity
+\item
+  Some firms dislike type B workers, would rather not hire them
+\item
+  Becker: These firms behave \emph{as if} type B workers are more costly
+  than their wage rate
+\item
+  There is a dollar amount that captures the firm's distaste for B
+  workers (``I'll only hire a B worker if they are \$5/hr cheaper than
+  an A worker'')
+\item
+  Call this amount the \emph{prejudice coefficient} (PC)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Hiring decisions}
+\protect\hypertarget{hiring-decisions}{}
+Firms will employ only type B workers if:
+
+\[ w_A > w_B + PC \]
+\end{frame}
+
+\begin{frame}{Hiring decisions, cont}
+\protect\hypertarget{hiring-decisions-cont}{}
+Firms will hire only type A workers if:
+
+\[ w_A < w_b + PC \]
+\end{frame}
+
+\begin{frame}{Unprejudiced firms}
+\protect\hypertarget{unprejudiced-firms}{}
+\begin{itemize}
+\tightlist
+\item
+  If \(PC = 0\), firms will simply hire the cheapest labor available
+\item
+  If \(w_B < w_A\), only type B workers will be hired
+\item
+  This can cause firms to be \emph{segregated}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Each firm (job) might only employ type A or type B, but not both
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Prejudice and profits}
+\protect\hypertarget{prejudice-and-profits}{}
+\begin{itemize}
+\tightlist
+\item
+  Firms with \(PC>0\) will underemploy labor relative to the
+  profit-maximizing level
+\item
+  Prejudiced firms have lower profits than non-prejudiced firms
+\item
+  In this model, \emph{prejudice does not pay!}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Competitive markets}
+\protect\hypertarget{competitive-markets}{}
+\begin{itemize}
+\tightlist
+\item
+  When markets are \emph{competitive}, firms may enter and exit whenever
+  they choose
+\item
+  If there are positive profits, firms enter the market
+\item
+  More firms = more supply, profits decrease
+\item
+  Long-run (economic) profits are zero in competitive markets
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Discrimination in competitive markets}
+\protect\hypertarget{discrimination-in-competitive-markets}{}
+\begin{itemize}
+\tightlist
+\item
+  Prejudiced firms have lower profits than non-prejudiced firms
+\item
+  Competition induces non-prejudiced firms to enter industry (high
+  profits)
+\item
+  Profits of prejudiced firms decrease below zero
+\item
+  Long run: prejudiced firms are driven out of the market
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Interpreting the model}
+\protect\hypertarget{interpreting-the-model}{}
+\begin{itemize}
+\tightlist
+\item
+  The model predicts that no prejudiced firms will be in the market
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Any observed differences in wages (discrimination) must be caused by
+    something other than prejudice
+  \end{itemize}
+\item
+  Does this mean that there is no prejudice in real world labor markets?
+
+  \begin{itemize}
+  \tightlist
+  \item
+    No!
+  \item
+    The prediction of the model relies on its assumptions (perfect
+    competition in labor markets and goods markets)
+  \item
+    Prejudice \emph{can} exist of markets are perfectly competitive
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Example: Rent seeking}
+\protect\hypertarget{example-rent-seeking}{}
+\begin{itemize}
+\tightlist
+\item
+  Suppose prejudiced firms know that non-prejudiced firms will enter the
+  market
+\item
+  They have an incentive to make the market less competitive
+\item
+  They can create \emph{barriers to entry} and make \emph{economic
+  rents}
+\item
+  Make it more costly for non-prejudiced firms to hire B workers
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Prejudice can \emph{cause} markets to be non-competitive
+  \end{itemize}
+\item
+  Easier to do if politicians and policymakers also have prejudice!
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Other prejudice}
+\protect\hypertarget{other-prejudice}{}
+\begin{itemize}
+\tightlist
+\item
+  Hiring managers may not be the only discriminating agents in the
+  market
+\item
+  Prejudice against customers
+\item
+  Employee prejudice
+\item
+  Customer prejudice
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Prejudice against customers}
+\protect\hypertarget{prejudice-against-customers}{}
+\begin{itemize}
+\tightlist
+\item
+  Assume, as before, that firms receive a dissatisfaction penalty for
+  selling to type B consumers
+\item
+  Each unit sold to a type B consumer gives them \(p-PC\) revenue
+\item
+  Firms try to maximize their (adjusted) profit
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Firm supply}
+\protect\hypertarget{firm-supply}{}
+\begin{itemize}
+\tightlist
+\item
+  In competitive markets, firms take price \(p\) as given
+\item
+  They can sell all of their product at the given price, no consumers
+  will buy at less than that price
+\item
+  Firms make production decisions on the margin, choose output such that
+  marginal revenue = marginal cost
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Market power}
+\protect\hypertarget{market-power}{}
+\begin{itemize}
+\tightlist
+\item
+  Non-prejudiced firms will choose the \emph{profit maximizing} price
+  and quantity to sell to all customers
+\item
+  Charging more to type B customers (or not selling to them) will
+  necessarily reduce profits
+\item
+  Non-discriminating firms out-compete prejudiced firms in long run
+\item
+  With market power, may see segregated market
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Civil Rights Act (1964)}
+\protect\hypertarget{civil-rights-act-1964}{}
+Title II:
+
+\begin{quote}
+All persons shall be entitled to the full and equal enjoyment of the
+goods, services, facilities, privileges, advantages, and accommodations
+of any place of public accommodation, as defined in this section,
+without discrimination or segregation on the ground of race, color,
+religion, or national origin.
+\end{quote}
+\end{frame}
+
+\begin{frame}{Legality today?}
+\protect\hypertarget{legality-today}{}
+\begin{quote}
+``In Narrow Decision, Supreme Court Sides With Baker Who Turned Away Gay
+Couple''
+\end{quote}
+
+\begin{itemize}
+\tightlist
+\item
+  New York Times, 2018
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Price discrimination}
+\protect\hypertarget{price-discrimination}{}
+\begin{itemize}
+\tightlist
+\item
+  \emph{Price discrimination} occurs whenever a firm charges different
+  prices to different customers
+\item
+  Can increase profits if firms can distinguish between customers
+\item
+  Examples: Student discounts, senior citizen discounts, bulk prices,
+  airline tickets, etc
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Price discrimination and prejudice}
+\protect\hypertarget{price-discrimination-and-prejudice}{}
+\begin{itemize}
+\tightlist
+\item
+  There can be price discrimination without prejudice
+\item
+  Price discrimination results in lower prices for groups with lower
+  willingness to pay
+\item
+  Groups with lower income will tend to pay less than groups with higher
+  income
+\item
+  Similar in nature to \emph{statistical discrimination} (next class?)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Employee discrimination}
+\protect\hypertarget{employee-discrimination}{}
+\begin{itemize}
+\tightlist
+\item
+  Suppose type A workers don't like working with type B workers
+\item
+  Each type A worker has a prejudice coefficient PC
+\item
+  Market wage rate for A workers: \(w_A\)
+\item
+  Market wage rate for B workers: \(w_B\)
+\item
+  Type A workers will only work with type B workers if they earn
+  \(w_A + PC\) (they will quit and move to a type A firm)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Hiring}
+\protect\hypertarget{hiring}{}
+\begin{itemize}
+\tightlist
+\item
+  Suppose \(w_A > w_B\)
+\item
+  Type A firms decide to hire another worker
+\item
+  If they hire type A, pay \(w_A\)
+\item
+  If they hire type B, pay \(w_B + N_APC\), where \(N_A\) is number of A
+  workers (type A workers must be compensated for B coworker)
+\item
+  Hire type B worker (integrate) if \(w_B + N_APC < w_A\)
+\item
+  May be integrated firms if wage gap is large
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Segregated firms}
+\protect\hypertarget{segregated-firms}{}
+\begin{itemize}
+\tightlist
+\item
+  Suppose firm integrates because wage gap is high
+\item
+  Competitive labor markets, firm decision does not affect \(w_A\) or
+  \(w_B\)
+\item
+  Consider the \emph{last} type A worker that was hired
+\item
+  The firm can replace them with a type B worker and costs will decrease
+\end{itemize}
+
+\[w_B + (N_A-1)PC < wA\]
+
+\begin{itemize}
+\tightlist
+\item
+  Profits increase if they replace all of their workforce with type B
+  workers!
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Equilibrium}
+\protect\hypertarget{equilibrium}{}
+\begin{itemize}
+\tightlist
+\item
+  Large wage gaps can exist in the short run
+\item
+  In the long run, any wage gap will mean type B firms are more
+  profitable than type A firms
+\item
+  Type A firms transition to type B firms, increasing demand for B
+  workers
+\item
+  No wage gap in the long run
+\item
+  Firms still segregated
+\end{itemize}
+\end{frame}
+
+\begin{frame}{The long run}
+\protect\hypertarget{the-long-run}{}
+\begin{itemize}
+\tightlist
+\item
+  In the Becker model, competition generally eliminates discrimination
+  in the long run
+\item
+  But we see short-run discrimination even when workers are economically
+  identical (same productivity)
+\item
+  How do workers gain productivity?
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Adjustment costs}
+\protect\hypertarget{adjustment-costs}{}
+\begin{itemize}
+\tightlist
+\item
+  If the long run is ``long,'' short-run outcome gaps may be passed on
+  to future generations
+\item
+  If a short-run wage gap persists for 20 years, type B workers will
+  have less to invest in their children
+\item
+  Productivity gaps may be created by initial prejudice
+\item
+  Discrimination may exist based on skills/productivity \emph{even if}
+  initial prejudice disappears
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Measurement}
+\protect\hypertarget{measurement}{}
+\begin{itemize}
+\tightlist
+\item
+  It can be very difficult to measure productivity
+\item
+  Also difficult to measure prejudice
+\item
+  Difficult empirically to identify source of discrimination
+\item
+  Results from other fields suggest prejudice exists and can have
+  long-lasting effects
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Healthcare access}
+\protect\hypertarget{healthcare-access}{}
+\begin{center}
+\includegraphics[scale=.3]{../img/infant_mortality.png}
+\end{center}
+\end{frame}
+
+\begin{frame}{Examples from medical literature:}
+\protect\hypertarget{examples-from-medical-literature}{}
+\begin{itemize}
+\tightlist
+\item
+  Doctors treat black and white pain differently (harder to work when in
+  pain)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \url{http://www.pnas.org/content/113/16/4296.full?utm_source=TrendMD\&utm_medium=cpc\&utm_campaign=Proc_Natl_Acad_Sci_U_S_A_TrendMD_0})
+  \end{itemize}
+\item
+  Black women less likely to receive postpartum care (harder to get to
+  doctor when income is low, less healthy children as a result)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \url{https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3733216/}
+  \end{itemize}
+\item
+  Discrimination discourages follow-up care
+
+  \begin{itemize}
+  \tightlist
+  \item
+    \url{https://www.ncbi.nlm.nih.gov/pubmed/28692572}
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Policy}
+\protect\hypertarget{policy}{}
+\begin{itemize}
+\tightlist
+\item
+  Promoting competition can be a powerful force to reduce discrimination
+\item
+  May not be enough to overcome prejudice
+\item
+  What can be done?
+\end{itemize}
+\end{frame}
+
+\end{document}

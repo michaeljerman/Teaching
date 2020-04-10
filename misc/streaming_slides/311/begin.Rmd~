@@ -1,0 +1,23 @@
+---
+title: "ECON 383: Economics of Discrimination"
+author: "4:00pm--5:50pm"
+date: "The Lecture Will Begin Shortly"
+output: 
+  beamer_presentation:
+    colortheme: "cormorant"
+classoption: "aspectratio=169"
+header-includes:
+    - \definecolor{orange}{HTML}{D73F09}
+    - \setbeamercolor{background canvas}{bg=black}
+    - \setbeamercolor{title}{bg=orange}
+---
+
+```{r setup, include=FALSE}
+##  convert -density 600 420_begin.pdf 420_begin.png
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+##
+
+\begin{center} \textcolor{orange}{ECON} \\ \textcolor{orange}{420} \end{center}

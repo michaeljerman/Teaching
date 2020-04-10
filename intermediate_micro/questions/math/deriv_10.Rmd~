@@ -1,0 +1,22 @@
+Question
+========
+
+Consider the function 
+
+$$u = x_1x_2$$
+
+Calculate $\dfrac{\partial u }{\partial x_1}$.
+
+Answerlist
+----------
+* $x_2$
+* $x_1$
+* $x_1x_2$
+* $x_1^2 x_2^2$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
