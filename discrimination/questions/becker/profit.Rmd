@@ -1,7 +1,7 @@
 Question
 ========
 
-In the Becker model, prejudiced firms will be $\rule{1cm}{0.15mm}$ profitable than non-prejudiced firms.
+In the Becker model, prejudiced firms will be $\underline{\phantom{xxxxxxxx}}$ profitable than non-prejudiced firms.
 
 Answerlist
 ----------
