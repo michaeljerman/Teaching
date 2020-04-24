@@ -14,7 +14,7 @@ Consider a utility function $u(x_1, x_2)$ where:
 $$\dfrac{\partial u(x_1, x_2)}{\partial x_1} = `r c`x_1^{`r c-1`} x_2^{`r d`}$$
 $$\dfrac{\partial u(x_1, x_2)}{\partial x_2} = `r d`x_1^{`r c`} x_2^{`r d-1`}$$
 
-The consumer with this utility function is consuming an optimal bundle $(x_1^*, x_2^*) = (`r x1`, `r x2`)$ when the price of good 2 is $p_1 = `r p1`$. What is the consumer's income?
+The consumer with this utility function is consuming an optimal bundle $(x_1^*, x_2^*) = (`r x1`, `r x2`)$ when the price of good 1 is $p_1 = `r p1`$. What is the consumer's income?
 
 
 Meta-information

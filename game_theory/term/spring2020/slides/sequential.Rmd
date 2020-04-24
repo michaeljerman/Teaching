@@ -1,0 +1,20 @@
+---
+title: "Sequential Move Games"
+author: "ECON 420: Game Theory"
+date: "Spring 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+##  convert -density 600 420_begin.pdf 420_begin.png
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+## 
+![](./img/GAMES4_FIG03_07.jpg)
+
+## 
+![](./img/GAMES4_FIG03_08.jpg)
+
