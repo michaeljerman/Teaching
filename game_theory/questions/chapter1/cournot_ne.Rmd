@@ -1,0 +1,19 @@
+Question
+================
+
+Two profit-maximizing firms (firm A and B) are engaged in *Cournot competition*. Each firm chooses the quantity of the output product that they would like to supply to the market, $Q_A$ and $Q_B$. The price is then determined by market demand which is determined by consumer preferences (the firms have no control over market demand). 
+
+Each firm maximizes profit by choosing an output quantity so that marginal revenue equals marginal cost. Each firm's marginal revenue function is given as 
+
+$$MR_i = 10 - 6Q_{i} - 3Q_{-i}$$
+
+For simplicity, assume marginal cost is equal to zero.
+
+---
+
+What are the Nash equilibrium strategies for each firm?
+
+Meta-information
+================
+extype: num
+exsolution: 0

@@ -1,0 +1,17 @@
+Question
+========
+
+Consider the following game expressed in extensive form:
+
+```{r, echo=F, results="hide"}
+include_supplement("tinman.png",
+                          dir="~/Teaching/game_theory/questions/img")
+```
+![](tinman.png)
+
+What are the strategies for each player?
+
+Meta-information
+================
+extype: num
+exsolution: 1

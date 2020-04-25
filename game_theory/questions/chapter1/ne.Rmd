@@ -1,0 +1,17 @@
+Question
+========
+
+Consider the following game expressed in strategic form:
+
+```{r, echo=F, results="hide"}
+include_supplement("3x3.png",
+                          dir="~/Teaching/game_theory/questions/img")
+```
+![](3x3.png)
+
+What are the Nash equilibrium for this game?
+
+Meta-information
+================
+extype: num
+exsolution: 1
