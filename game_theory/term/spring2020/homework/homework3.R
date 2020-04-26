@@ -20,7 +20,7 @@ exams2canvas(
     dir="~/Teaching/game_theory/term/spring2020/homework", 
     name="homework3",
     maxattempts=100,
-    points=2
+    points=3
 )
 
 
