@@ -1,0 +1,14 @@
+Question
+========
+
+Recall the Cournot game from the last homework assignment. Two profit-maximizing firms are competing in a duopolistic market by choosing output quantites $Q_i$ (for $i=1,2$). Let $s = (Q_1^*, Q_2^*)$ be the Nash equilibrium strategy profile for the game. 
+
+Suppose both firms are producing their Nash equilibrium quantities given in $s$, when suddenly firm 1 decides to increase their production by 1 unit ($s=Q_1^* + 1$). Will firm 1's profits increase, decrease, or stay the same? Explain.
+
+Meta-information
+================
+extype: num
+exsolution: 1
+
+
+

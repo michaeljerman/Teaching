@@ -1,0 +1,19 @@
+Question
+========
+
+Consider a trade game between the United States and Japan:
+
+```{r, echo=F, results="hide"}
+include_supplement("9_4.jpg",
+                          dir="~/Teaching/game_theory/questions/img")
+```
+![](9_4.jpg)
+  
+Find the pure strategy Nash equilibrium to this game. Is there another outcome that the US would prefer?
+
+
+
+Meta-information
+================
+extype: num
+exsolution: 1

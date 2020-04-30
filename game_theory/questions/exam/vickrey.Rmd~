@@ -1,0 +1,18 @@
+Question
+========
+
+Consider a trade game between the United States and Japan:
+
+```{r, echo=F, results="hide"}
+include_supplement("9_4.jpg",
+                          dir="~/Teaching/game_theory/questions/img")
+```
+![](9_4.jpg)
+  
+Explain how the United States can do better by changing the rules of the game by utilizing a promise or a threat. Would the treat be credible? Explain.
+
+
+Meta-information
+================
+extype: num
+exsolution: 1

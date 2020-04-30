@@ -1,0 +1,18 @@
+Question
+========
+
+Consider the following two-player game: there is a single pile of 4 coins. Player 1 moves first and selects either one or two coins to remove from the pile. Player 2 then moves and selects one or two coins from the pile. If there are any coins remaining, player one moves again (the available actions are the same for each player each time it is there turn to move). 
+
+The game ends when the last coin is removed from the pile. The player who removes the last coin wins the game and earns a payoff of 1, while the losing player earns a payoff of $-1$. 
+
+Identify a roll-back equilibrium strategy for each player.
+
+*Hint: You'll likely want to write the game in extensive form using a game tree.*
+
+Meta-information
+================
+extype: num
+exsolution: 1
+
+
+

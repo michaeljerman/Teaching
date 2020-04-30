@@ -1,0 +1,24 @@
+Question
+========
+
+Consider the following simultaneous game expressed in normal form:
+
+```{r, echo=F, results="hide"}
+include_supplement("2.jpg",
+                          dir="~/Teaching/game_theory/questions/img")
+```
+![](2.jpg)
+
+
+
+
+Identify all of the Nash equilibrium for this game.
+
+
+Meta-information
+================
+extype: num
+exsolution: 1
+
+
+

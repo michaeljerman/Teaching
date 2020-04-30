@@ -1,0 +1,19 @@
+Question
+========
+
+Suppose a single good is being sold in an sealed-bid auction (no bidder can observe the bids of other bidders). The rules of the auction are such that the person who bids the highest value for the good wins, but the winner only has to pay the value of the second highest bid submitted. 
+
+Assume that there are three people bidding for the good ($i=1,2,3$), and each values the good according to:
+
+- $v_1 = \$12$
+- $v_2 = \$16$
+- $v_3 = \$3$
+
+where $v_i$ is the maximum willingness to pay for the good for player $i$. 
+
+What is the Nash equilibrium bid for each player? Who will win the auction? How much will the winner pay?
+
+Meta-information
+================
+extype: num
+exsolution: 1
