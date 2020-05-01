@@ -4,10 +4,10 @@ Question
 Consider the following sequential game expressed in extensive form:
 
 ```{r, echo=F, results="hide"}
-include_supplement("1.jpg",
+include_supplement("3.jpg",
                           dir="~/Teaching/game_theory/questions/img")
 ```
-![](1.jpg)
+![](3.jpg)
 
 Identify the roll-back equilibrium strategies for each player.
 

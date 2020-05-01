@@ -9,7 +9,7 @@ include_supplement("9_4.jpg",
 ```
 ![](9_4.jpg)
   
-Explain how the United States can do better by changing the rules of the game by utilizing a promise or a threat. Would the treat be credible? Explain.
+Explain how the United States can do better by utilizing a promise or a threat. Would the treat be credible? Explain.
 
 
 Meta-information

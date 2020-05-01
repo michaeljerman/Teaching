@@ -1,0 +1,14 @@
+Question
+========
+
+Recall the video on the Cuban Missile Crisis that we watched in class. Using the tools that we have learned so far in this course, describe the Cuban Missile Crisis as a game. In other words, who were the players and what were their strategies and payoffs. What were the most preferred outcomes for each player? What were the least preferred outcomes for each player?
+
+*Note: I am not looking for a specific answer to this question. Perfect historical accuracy or rigorous consideration of all the nuances of this time are not expected.*
+
+Meta-information
+================
+extype: num
+exsolution: 1
+
+
+
