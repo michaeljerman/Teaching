@@ -1,0 +1,22 @@
+---
+title: "Instructions"
+author: "ECON 420: Game Theory"
+date: "Spring 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+##  convert -density 600 420_begin.pdf 420_begin.png
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+## Participation exercise
+
+- Open a new browser tab (or use another device) 
+- Navigate to [bit.ly/econ420](https://bit.ly/econ420)
+
+- Enter your student ID as the "Participant Label"
+
+- Wait for the exercise to begin

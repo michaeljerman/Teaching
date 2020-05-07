@@ -1,0 +1,15 @@
+participant.id_in_session,participant.code,participant.label,participant._is_bot,participant._index_in_pages,participant._max_page_index,participant._current_app_name,participant._current_page_name,participant.time_started,participant.visited,participant.mturk_worker_id,participant.mturk_assignment_id,participant.payoff,player.id_in_group,player.payoff,group.id_in_subsession,subsession.round_number,session.code,session.label,session.experimenter_name,session.mturk_HITId,session.mturk_HITGroupId,session.comment,session.is_demo
+1,64u5z9h9,933345330,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.413661+00:00,1,,,3,1,0,1,1,r080jd3h,,,,,,0
+2,rnjge5oq,932936501,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.692834+00:00,1,,,0,2,0,1,1,r080jd3h,,,,,,0
+3,0kqkgy2h,932779005,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.460356+00:00,1,,,3,3,0,1,1,r080jd3h,,,,,,0
+4,d8b1uki6,933342357,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.540991+00:00,1,,,0,4,0,1,1,r080jd3h,,,,,,0
+5,51ei5eqw,932725109,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.524003+00:00,1,,,2,5,0,1,1,r080jd3h,,,,,,0
+6,dbqdaqti,932843621,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.559902+00:00,1,,,2,6,0,1,1,r080jd3h,,,,,,0
+7,n233rtfw,932685668,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.676760+00:00,1,,,0,7,0,1,1,r080jd3h,,,,,,0
+8,lmug22p3,933345755,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.647775+00:00,1,,,3,8,0,1,1,r080jd3h,,,,,,0
+9,7w2zhv2j,933187430,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.685736+00:00,1,,,0,9,0,1,1,r080jd3h,,,,,,0
+10,3zrztj0t,932544497,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.765146+00:00,1,,,3,10,0,1,1,r080jd3h,,,,,,0
+11,vp4qv4cz,933315041,0,4,5,prisoner,Results,2020-05-06 16:11:02.193282+00:00,1,,,3,11,0,1,1,r080jd3h,,,,,,0
+12,a5ti7e8b,934267347,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:02.395478+00:00,1,,,0,12,0,1,1,r080jd3h,,,,,,0
+13,0fi6fe7n,932443061,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:01.788065+00:00,1,,,1,13,0,1,1,r080jd3h,,,,,,0
+14,j2mim5qc,931775520,0,5,5,payment_info,PaymentInfo,2020-05-06 16:11:02.547133+00:00,1,,,1,14,0,1,1,r080jd3h,,,,,,0

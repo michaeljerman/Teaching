@@ -1,0 +1,108 @@
+---
+title: "Racial Prejudice and Discrimination"
+author: "ECON 383: Economics of Discrimination"
+date: "Spring Quaranterm"
+output: 
+  beamer_presentation
+---
+
+## Productivity and wages
+- In competitive markets, workers are paid the value of their marginal product
+- More productive workers make higher wages
+- Labor-market prejudice alone likely can't explain all of the black/white wage gap (~21%)
+- Productivity likely a factor
+
+## Determining productivity
+- Productivity a combination of innate "ability" and "skills" (education)
+- Ability determined by environment, genes, opportunities, etc
+* Ability tests
+- Various tests that measure cognitive "ability"
+- IQ, standardized tests, AFQE, etc 
+- American Psychological Association: 75% of variance in adult IQ is genetic 
+
+## Black/white test gap
+- We observe substantial test gaps between black and white students
+- What explains these gaps?
+  - Genetics?
+  - Environment?
+  - Cultural bias?
+
+## Genetics 
+- Historically common explanation for test gaps
+- Commonly used to justify discrimination, prejudice, immigration restrictions, etc
+
+## IQ over time
+- IQ increases substantially over time
+- Black/white IQ gap today the same as 50-year IQ gap (10-15 points)
+  - Average black IQ score today same as average white IQ score in 1969
+- Genetics unlikely to have "improved" over such short time spans
+- Environmental differences likely explain a lot
+  - How does the environment experienced by the average black American today compare to that experienced by the average white American in 1969? 
+
+## IQ gaps over time
+- The black/white test gap has *decreased* substantially over past 50 years
+- Genetics unlikely to explain this
+- Gap increases as children age, suggesting environmental causes
+
+## Fryer and Levitt (2004)
+- Use standardized test data to compare "ability" across races
+- Data contains environmental information on students, including economics status of parents, background, etc
+- Is it race that explains test gaps, or other environmental variables correlated with race?
+
+## 
+
+\begin{center}
+\includegraphics[scale=.4]{../img/fryer_tab2.png}
+\end{center}
+
+
+## Fryer and Levitt (2004)
+- Black/white test gap almost entirely explained by environmental variables
+- Gap increases after entering school, "probably" caused by school quality (they can't identify this properly)
+
+
+## Bertrand and Mullainathan (2004)
+
+> "We study race in the labor market by sending fictitious resumes to help-wanted adsin Boston and Chicago newspapers. To manipulate perceived race, resumes are randomly assigned African-American or White-sounding names. White names receive 50 percent more callbacks for interviews. Callbacks are also more responsive to resume quality for White names than for African-American ones. The racial gap is uniform across occupation, industry, and employer size. We also find little evidence that employers are inferring social class from the names. Differential treatment by race still appears to still be prominent in the U.S. labor market."
+
+
+## Questions to answer
+Every time you pick up a research article, you should be able to answer the following questions:
+
+1. What is the main research question?
+2. What methodology does the paper use?
+3. What are the main results? 
+4. What are the limitations of the main results?
+5. What are some ideas for future research?
+
+
+
+## What is the main research question?
+- Are firms more likely to hire applicants with "white-sounding names" than "black-sounding names"?
+- More generally, does racial prejudice exist in the labor market?
+
+## What methodology is used?
+- Empirical paper
+- Real-world experiment
+- Create fake resumes and send them to potential employers
+- Randomly assign each resume a name that is either "white" or "black"
+
+## Methods, continued
+- Find jobs from newspaper advertisements in Boston and Chicago
+- Send 4 resumes to each job: high skill/low skill and black/white
+- Record which jobs respond to resume to set up interview
+- The identification assumption is that black/white resumes would have the same call-back rates if not for the names
+
+## Potential limitations
+- Not identifying hiring rates, simply interviews
+- Discrimination may occur *after* interview (or may be less likely to occur after interview)
+- "Most black" names and "most white" names are (by definition) not representative of the *average* black or white applicant
+- It's unclear *why* employers are discriminating (statistical discrimination?)
+- Does not suggest that black names are *in general* harmful (i.e. naming patterns are not necessarily irrational -- see Fryer and Levitt (2003), Fryer and Austen-Smith (2005)) 
+
+## Future research
+- Randomize gender
+- Use trained actors to interview 
+- Consider the effects of policy changes on callbacks/job offers
+
+
