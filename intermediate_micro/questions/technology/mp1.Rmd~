@@ -1,0 +1,24 @@
+Question
+========
+
+Question
+========
+Consider a firm technology given by the production function $f(x_1,x_2)$. What is the economic interpretation of $\frac{\partial f(x_1,x_2)}{\partial x_1}$?
+
+
+
+Answerlist
+----------
+* The amount production changes as a result of a change in output
+* The change in output that results from a small change in the quantity of $x_1$ employed
+* How much the firm prefers $x_1$ to $x_2$
+* How much the firm prefers $x_1$ to all other factors
+* The amount of factor $x_1$ the firm is willing to give up for a unit of factor $x_2$
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 01000
+exshuffle: 5

@@ -15,5 +15,5 @@ Answerlist
 Meta-information
 ================
 extype: schoice
-exsolution: 10000
+exsolution: 01000
 exshuffle: 5

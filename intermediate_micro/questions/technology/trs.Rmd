@@ -1,0 +1,30 @@
+```{r data generation, echo=F, results="hide"}
+c <- sample(c(3,5,7), 1)
+d <- sample(c(-3, -2), 1)
+```
+
+
+Question
+========
+Consider the production function
+
+$$f(x_1, x_2) = x_1^{`r c`} x_2^{`r d`}$$
+
+Calculate the marginal product of factor 1.
+
+
+Answerlist
+----------
+* $`r c`x_1^{`r c-1`}x_2^{`r d`}$
+* $`r d`x_1^{`r c`}x_2^{`r d-1`}$
+* $`r c`x_1^{`r c`}x_2^{`r d-1`}$
+* $`r c`x_1^{`r c-1`}x_2^{`r d-1`}$
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
