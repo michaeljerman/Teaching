@@ -1,0 +1,49 @@
+% Created 2020-05-09 Sat 14:06
+% Intended LaTeX compiler: pdflatex
+\documentclass[12pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\author{May 9, 2020}
+\date{}
+\title{Peer Observation of Teaching}
+\hypersetup{
+ pdfauthor={May 9, 2020},
+ pdftitle={Peer Observation of Teaching},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.3 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\noindent \textbf{Instructor:} Michael Nelson \\
+\textbf{Class:} ECON202, Intro to Macroeconomics \\
+\textbf{Evaluation Date:} Friday May 8, 2020 \\
+\textbf{Observer:} Michael Jerman \\
+
+
+
+
+
+
+
+
+\vspace{5cm}
+
+\begin{tabular}{lrclr}
+\cline{1-2} \cline{4-5}
+Faculty Member \phantom{aaaaaaaaaaaaaa} & Date & & Reviewer \phantom{aaaaaaaaaaaaaaaaaaaaaaa} & Date \\
+\end{tabular}
+\end{document}

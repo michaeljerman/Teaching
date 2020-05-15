@@ -10,6 +10,31 @@
 *Evaluation Date:* Friday May 8, 2020 \\
 *Observer:* Michael Jerman \\
 
+I observed Michael's course during week 6 of the spring term (the class is taught remotely due to quarantine restrictions). Michael began the Zoom lecture by taking a few minutes to ensure that all of the students were connected and able to hear the lecture. Next, a short poll was administered to the students based on their reading assignment for the day, which incentives students to be prepared for class as well as offering real-time feedback for the instructor to tailor the rest of the lecture toward concepts that students had difficulty with. By beginning the class in this way, Michael is able to emphasize active engagement rather than passive lecturing, as it is made clear to the students that he is responding to their needs in real time. This strategy paid off in the form of active student participation throughout the lecture.
+
+The primary lecture topic for the day was aggregate demand. Michael began the lecture on the new material by offering a brief overview of future topics and how the current topic fits in to the broader course objectives. This set a clear goal for the day's lecture and contextualizes the narrow concepts introduced during the lecture. Next, the concept of aggregate demand is introduced gently with clear references to early lectures and topics. Each new idea is presented as a logical continuation of previous ideas, making the lectures feel organic in their flow rather than a disjointed collection of bullet points. In addition, Michael periodically pauses to conduct real-time polls of the students, ensuring that the students are actively engaged and simultaneously offering feedback on concepts that might need more explanation. 
+
+
+
+- Transition to remote
+- Course structure on Canvas
+  - Outline
+  - Practice exam questions
+    - Video solutions
+  - Lecture videos
+  - Lecture Slides
+  - Optional material
+- Outline on Canvas
+  - Learning outcomes
+  - Task list
+  - Clear expectations
+- Multiple assignment types
+  - Adaptive assignments
+- Lecture on Zoom
+  - Interactive polls
+  - Worksheets ahead of time for priming
+- Supplemental material
+  - Applications, advanced concepts
 
 
 
