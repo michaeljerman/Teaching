@@ -1,0 +1,34 @@
+```{r data generation, echo=F, results="hide"}
+ind <- sample(seq(1:9), 1)
+yvec <- rep(c(12, 18, 32), each=3)
+w2vec <- c(4,8,12,9,18,27,16,32,64)
+w1vec <- rep(c(1,2,3), 3)
+w2 <- w2vec[ind]
+w1 <- w1vec[ind]
+y <- yvec[ind]
+x2 <- y*sqrt(w1/w2)
+x1 <- x2*w2/w1
+TC <- w2*x2 + w1*x1
+ATC <- TC/y
+
+sol <- x2
+```
+
+
+Question
+========
+
+Consider a firm with technology given by the production function
+
+$$y = x_1^{1/2}x_2^{1/2}$$
+
+The firm can by factors from competitive markets at prices $r = `r w2`$ and $w = `r w1`$. The firm is targeting an output level of $y^* = `r y`$.
+
+Calculate the firm's optimal employment of the second factor $x_2^*$
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+<!-- exshuffle: 4 -->

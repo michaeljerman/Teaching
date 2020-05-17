@@ -20,7 +20,9 @@ Consider a firm with technology given by the production function
 
 $$y = K^{`r a`}L^{`r b`}$$
 
-The firm can by factors from competitive markets at prices $r = `r r`$ and $w = `r w`$. The firm is targeting an output level of $y^* = `r y`$.
+where *K* is the amount of physical capital employed by the firm and *L* is the amount of labor employed.
+
+The firm can buy factors from competitive markets at prices $r = `r r`$ (the rental rate of capital) and $w = `r w`$ (the wage rate). The firm is targeting an output level of $y^* = `r y`$.
 
 Calculate the firm's optimal employment of labor $L^*$
 
