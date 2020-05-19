@@ -1,0 +1,460 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Neighborhoods},
+  pdfauthor={ECON 383: Economics of Discrimination},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Neighborhoods}
+\author{ECON 383: Economics of Discrimination}
+\date{Spring Quaranterm}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Human capital}
+\protect\hypertarget{human-capital}{}
+\begin{itemize}
+\tightlist
+\item
+  The skills that people can invest in that improve productivity are
+  called \emph{human capital}
+\item
+  Job training, education, experience, etc
+\item
+  Human capital investments are the primary way people increase wages in
+  the market (that's why we're all here!)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Labor market discrimination}
+\protect\hypertarget{labor-market-discrimination}{}
+\begin{itemize}
+\tightlist
+\item
+  Wage gaps shrink when controlling for ``observables''
+\item
+  Black/white and Hispanic/white wage gaps shrinks \textasciitilde20\%
+  when controlling for education
+\item
+  Differences in education (human capital) are the \emph{primary} reason
+  we see differences in labor market outcomes
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Human capital acquisition in theory}
+\protect\hypertarget{human-capital-acquisition-in-theory}{}
+\begin{itemize}
+\tightlist
+\item
+  Human capital is an investment
+\item
+  Agents will invest so long as return (in present value) is greater
+  than cost
+\item
+  Homogeneous agents (all the same) will invest in the same amount of
+  human capital, have the same wages in equilibrium
+\item
+  To generate differences, we need a \emph{friction} that affects agents
+  differently
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Intergenerational human capital investments}
+\protect\hypertarget{intergenerational-human-capital-investments}{}
+\begin{itemize}
+\tightlist
+\item
+  In the ``baseline'' model, agents choose their own level of human
+  capital
+\item
+  Real world human capital is determined by parents and environment
+\item
+  2nd graders don't have access to credit markets, can't change
+  schools/buy better books etc
+\item
+  Parents face constraints (frictions): wages, debt, time, etc
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Early childhood education}
+\protect\hypertarget{early-childhood-education}{}
+\begin{itemize}
+\tightlist
+\item
+  Education investments have substantial returns when children are very
+  young (preschool)
+\item
+  Parental involvement (mothers) also affects later-life outcomes
+\item
+  Low income parents have less money to invest in preschool, less free
+  time to spend with children
+\item
+  Significant gaps occur before children reach school
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Concentrated poverty}
+\protect\hypertarget{concentrated-poverty}{}
+\begin{itemize}
+\tightlist
+\item
+  Affluent communities have many resources available for parents and
+  children (quality childcare/schools, financial institutions,
+  low-crime, job connections, etc)
+\item
+  Poor communities often lack these things (geographic statistical
+  discrimination)
+\item
+  Areas of \emph{concentrated poverty} will lack opportunities for
+  parents/children relative to areas of \emph{concentrated privilege}
+\item
+  Prejudice laws/restrictions segregate races into concentrated areas,
+  frictions prevent people from moving out of concentrated poverty
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Segregation in American cities}
+\protect\hypertarget{segregation-in-american-cities}{}
+\url{https://www.nytimes.com/interactive/2015/07/08/us/census-race-map.html}
+\end{frame}
+
+\begin{frame}{Neighborhood effects}
+\protect\hypertarget{neighborhood-effects}{}
+\begin{itemize}
+\tightlist
+\item
+  Ability to move up skill/wage ladder is highly correlated with
+  neighborhood characteristics
+\item
+  Likelihood of making more money than your parents is much smaller when
+  county is more segregated
+\item
+  Areas with higher fraction of black residents have less upward
+  mobility
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Causality}
+\protect\hypertarget{causality}{}
+\begin{itemize}
+\tightlist
+\item
+  Do neighborhoods \emph{cause} people to be less able?
+\item
+  Do less able people sort into neighborhoods?
+\item
+  To isolate effects of neighborhoods, need a source of exogenous
+  variation (an ``experiment'')
+\item
+  Can't simply look at people who \emph{choose} to move out of
+  neighborhoods
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Moving to Opportunity (MTO)}
+\protect\hypertarget{moving-to-opportunity-mto}{}
+\begin{itemize}
+\tightlist
+\item
+  Program administered by Department of Housing and Urban Development
+\item
+  4,604 families enrolled in Baltimore, Boston, Chicago, Los Angeles,
+  New York
+\item
+  1994-1998
+\item
+  Families all have children and resided in public/project-based
+  housing, high-poverty communities (\(>40\%\) poverty)
+\item
+  Predominantly black and Hispanic families
+\end{itemize}
+\end{frame}
+
+\begin{frame}{MTO Program}
+\protect\hypertarget{mto-program}{}
+\begin{itemize}
+\tightlist
+\item
+  Families randomized into three groups:
+
+  \begin{enumerate}
+  \tightlist
+  \item
+    Housing vouchers to move into private housing in low-poverty area
+    (\(<10\%\) poverty)
+  \item
+    Housing vouchers to move to any area (Section 8)
+  \item
+    Control (no voucher)
+  \end{enumerate}
+\item
+  Random assignment \(\rightarrow\) causal estimates
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Initial results}
+\protect\hypertarget{initial-results}{}
+\begin{itemize}
+\tightlist
+\item
+  No average increase in wages/labor market outcomes after 5 years
+\item
+  Slight changes in mental health for first group
+\item
+  Boys were significantly worse off after moving than girls (more
+  behavioral problems, etc)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Chetty, Hendren, Katz (2015)}
+\protect\hypertarget{chetty-hendren-katz-2015}{}
+\begin{itemize}
+\tightlist
+\item
+  \emph{The Effects of Exposure to Better Neighborhoods on Children: New
+  Evidence from the Moving to Opportunity Experiment}
+\item
+  Authors hypothesized that effects of MTO should be strongest for
+  younger children, who have more exposure to better neighborhoods
+\item
+  Link MTO participants to individual tax data many years later (MTO
+  recorded SSNs)
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Data}
+\protect\hypertarget{data}{}
+\begin{itemize}
+\item
+  Tax data contains information on:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Earnings
+  \item
+    College attendance
+  \item
+    Marital status
+  \item
+    Address
+  \end{itemize}
+\item
+  Combine with other data on neighborhood characteristics, school
+  quality, etc
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Neighborhood exposure}
+\protect\hypertarget{neighborhood-exposure}{}
+\begin{itemize}
+\tightlist
+\item
+  Children who received the voucher were able to spend their childhoods
+  in lower-poverty neighborhoods
+\item
+  Younger children spent a longer time in these neighborhoods
+\item
+  Authors speculate the neighborhood effects might be cumulative, longer
+  time \(=\) more benefit
+\item
+  We would expect outcomes to be better for kids who received the
+  vouchers early in life
+\end{itemize}
+\end{frame}
+
+\begin{frame}{}
+\protect\hypertarget{section}{}
+\begin{center}
+\includegraphics[scale=.5]{../img/mto_fig1.png}
+\end{center}
+\end{frame}
+
+\begin{frame}{Income}
+\protect\hypertarget{income}{}
+\begin{itemize}
+\tightlist
+\item
+  Children that received voucher had substantially higher incomes
+\item
+  Older children had \emph{lower} incomes (moving in high school is
+  hard)
+\item
+  Children of parents who used the voucher did even better, 31\%
+  increase in wages (\$3,477)
+\item
+  Section 8 group also saw increases, but smaller
+\end{itemize}
+\end{frame}
+
+\begin{frame}{College attendance}
+\protect\hypertarget{college-attendance}{}
+\begin{itemize}
+\tightlist
+\item
+  Children 5.2\% more likely to attend college
+\item
+  Effects strongest for younger children
+\item
+  Children also attended better colleges
+\end{itemize}
+\end{frame}
+
+\begin{frame}{}
+\protect\hypertarget{section-1}{}
+\begin{center}
+\includegraphics[scale=.5]{../img/mto_fig2.png}
+\end{center}
+\end{frame}
+
+\begin{frame}{Marriage and fertility}
+\protect\hypertarget{marriage-and-fertility}{}
+\begin{itemize}
+\tightlist
+\item
+  Program participants 1.9\% more likely to be married
+\item
+  Double for young girls
+\item
+  No effect on fertility
+\item
+  6.8\% increase in fathers present at birth
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Adult neighborhood choice}
+\protect\hypertarget{adult-neighborhood-choice}{}
+\begin{itemize}
+\tightlist
+\item
+  Children who receive voucher live as adults in places with:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Lower poverty
+  \item
+    Less racial segregation
+  \item
+    Higher mean income
+  \item
+    Lower percentage of female-headed households
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Short-run vs long-run}
+\protect\hypertarget{short-run-vs-long-run}{}
+\begin{itemize}
+\tightlist
+\item
+  What about the increase in behavioral problems among boys?
+\item
+  Effects are completely reversed by adulthood
+\item
+  Moving is difficult on children, but new communities might give more
+  second chances/rehabilitation opportunities
+\item
+  Youth behavioral problems do not cause poor outcomes in adulthood!
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Cost/benefit}
+\protect\hypertarget{costbenefit}{}
+\begin{itemize}
+\tightlist
+\item
+  Lifetime earnings of children increases \$302,000 as a result of the
+  program (\$99,000 in present value)
+\item
+  This implies an additional tax revenue of \$11,000 (PV)
+\item
+  Program costs \$3,783 per family
+\item
+  Huge returns on public investment!
+\end{itemize}
+\end{frame}
+
+\end{document}
