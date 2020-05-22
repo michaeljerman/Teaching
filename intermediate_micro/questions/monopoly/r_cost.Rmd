@@ -15,7 +15,7 @@ The market demand for the monopolist's product is given by
 
 $$D(p) = `r A` - `r B`p$$
 
-Find the expression for the firm's marginal cost $c'(y)$.
+Find the expression for the firm's marginal cost $\frac{d c(y)}{d y}$.
 
 Answerlist
 ----------

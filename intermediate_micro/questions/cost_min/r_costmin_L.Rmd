@@ -22,13 +22,16 @@ Consider a firm with technology given by the production function
 
 $$y = K^{1/2}L^{1/2}$$
 
-The firm can by factors from competitive markets at prices $r = `r r`$ and $w = `r w`$. The firm is targeting an output level of $y^* = `r y`$.
+where $K$ is the quantity of physical capital employed by the firm and $L$ is the amount of labor employed. The firm can by factors from competitive markets at prices $r = `r r`$ (the rental rate of capital) and $w = `r w`$. The firm is targeting an output level of $y^* = `r y`$.
 
-Calculate the firm's optimal employment of labor $L^*$
+Calculate the firm's optimal employment of labor $L^*$.
+
+Round your answer to two decimal places.
 
 
 Meta-information
 ================
 extype: num
 exsolution: `r sol`
+extol: 0.1
 <!-- exshuffle: 4 -->

@@ -18,7 +18,7 @@ $$u(x_1, x_2) = x_1^{`r c`} x_2^{`r d`}$$
 
 Market prices are $p_1 = `r p1`$ and $p_2 = `r p2`$. The consumer has an income $m = `r m`$. 
 
-Find an expression for the consumer's general demand curve for good 1, $x_1(p_1, m)$.
+Find an expression for the consumer's general demand curve for good 1, $x_1(p_1, m)$. Note that a "general demand curve" is a multivariate function with inputs $p_1$ and $m$ and an output of $x_1^*$, the optimal consumption of $x_1$.
 
 
 Answerlist
