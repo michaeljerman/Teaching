@@ -15,7 +15,7 @@ and firm 2's best response function is
 
 $$y_2(y_1) = \dfrac{`r a` - `r b` y_1}{`r 2*b`}$$
 
-What is the Nash equilibrium level of output for firm 2?
+What is the equilibrium level of output for firm 2?
 
 
 Meta-information
