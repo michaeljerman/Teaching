@@ -1,0 +1,79 @@
+---
+title: "Repeated Games"
+author: "ECON 420: Game Theory"
+date: "Spring 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+##  convert -density 600 420_begin.pdf 420_begin.png
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+## Prisoners' Dilemma
+- Player either *cooperate* (stay silent) or *defect*
+- Defectors get payoff of 2 when they meet each other
+- Cooperators get payoff of 3 when they meet each other
+- When defectors meet cooperators:
+  - C gets 1
+  - D gets 4
+
+## Repeated games
+- Now suppose players meet one another and play the game numerous times against the same opponent
+- Strategies can be extremely complicated in repeated games 
+  - Strategies can contain infinitely many moves if the game is repeated forever!
+- Often useful to simplify the strategy to a "rule"
+  - *Contingent strategies*: Choose action based on action of opponent in previous round
+
+## Backward induction
+- Suppose the game is played a finite number of times
+  - What is the SPNE?
+- Suppose the game is played an infinite number of times
+  - What is the SPNE?
+
+## Tit-for-tat
+- Strategy: Cooperate in first round, then do whatever opponent does in previous round
+- Allows for cooperative outcomes, but "punishes" opponent for defecting
+
+## Grim-trigger
+- Strategy: Cooperate in every round if opponent also cooperates, defect forever if opponent defects once
+- Most severe punishment for opponent
+
+## Experiments with repeated games
+- Robert Axelrod created a computer "tournament" where teams could submit computer programs to play a repeated prisoners' dilemma
+- Teams chose a strategy for the programs, then they play other randomly selected programs
+  - Which strategy was best?
+- After first round, teams could submit *new* strategies knowing what the optimum was
+  - Which strategy was the best this time?
+
+## Axelrod:
+- "Don't be envious. Don't be the first to defect. Reciprocate both cooperation and defection. Don't be too clever."
+
+## Evolutionary games
+- Suppose the strategy chosen by a player is always the same
+  - Each player is a *phenotype*: They do the same thing every time
+- Each round, players are randomly matched with some other player
+- Phenotypes that get higher payoffs will be more *fit*
+  - They will "reproduce" more than phenotypes with lower payoffs
+  
+## Example
+- Two phenotypes: Type D (always defect) and type C (always cooperate)
+- If population is all type D:
+  - D types get 2 each time they meet each other
+  - If a single C type is introduced, they will get 1
+  - C types cannot *invade* a population of D types
+- If population is all type C:
+  - C types get 3 each time they meet each other
+  - A single D type will get 4 each round
+  - D types more fit, can invade
+- Equilibrium: All D types
+
+## Example
+- Suppose phenotypes play a prisoner's dilemma 3 times against each opponent
+- Two phenotypes: Tit-for-tat players, always defect players
+
+
+
+ 

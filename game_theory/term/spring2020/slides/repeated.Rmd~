@@ -1,0 +1,68 @@
+---
+title: "Introduction"
+author: "ECON 420: Game Theory"
+date: "Spring 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+##  convert -density 600 420_begin.pdf 420_begin.png
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+## Course Structure
+- Live streamed lectures, MW 8:00am--9:50am
+  - I will monitor the `#lecture-discussion` channel on Slack
+- Treat it like a "normal" class, plan on "showing up" each day
+- Video presence not required
+  - No excuse not to show up!
+  
+## Office Hours
+- MW 12:00pm--1:00pm
+  - Or by appointment
+- I will be available by Slack and Zoom during that time
+  - Send me a direct message on Slack for text chat
+  - Connect to my Zoom meeting (link on Canvas)
+  
+## A Note on Professionalism
+- Our primary goal is simply to get though this
+- Don't worry about webcam background, formality in written communication, etc
+- Student Code of Conduct still applies
+
+## Textbook 
+- Bonano: *Game Theory*
+- Free! (pdf on Canvas)
+- Rigorous and advanced
+
+## Attendance
+- We'll play interactive games during class (technology permitting)
+- Participation in these games will be recorded and will count as extra credit
+
+## Homework 
+- Weekly
+- Posted and submitted on Canvas
+- Working together is encouraged (use Slack to coordinate)
+
+## Exams
+- Midterm, week 5
+- Final, week 11 (finals week)
+- "Take home," on Canvas
+  - No proctoring required
+
+## Grades
+- Homework: 50%
+- Midterm: 20%
+- Final: 30%
+
+## Accommodations 
+- Contact DAS as you would for an in-person class
+- Online format gives us flexibility, contact me to discuss options
+
+## This Week
+- Introduction to games
+- Reading: Chapter 1.1--1.2
+- Homework: Due next Monday
+  - Posted on Canvas after Wednesday's lecture
+- Before Wednesday: Watch the YouTube videos posted on Canvas
