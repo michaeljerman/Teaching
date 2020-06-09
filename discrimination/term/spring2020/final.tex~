@@ -1,0 +1,55 @@
+% Created 2020-06-08 Mon 20:59
+% Intended LaTeX compiler: pdflatex
+\documentclass[11pt]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{grffile}
+\usepackage{longtable}
+\usepackage{wrapfig}
+\usepackage{rotating}
+\usepackage[normalem]{ulem}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{amssymb}
+\usepackage{capt-of}
+\usepackage{hyperref}
+\usepackage{fullpage}
+\author{ECON 383}
+\date{Due Saturday, June 13 at 11:59pm}
+\title{Final Exam}
+\hypersetup{
+ pdfauthor={ECON 383},
+ pdftitle={Final Exam},
+ pdfkeywords={},
+ pdfsubject={},
+ pdfcreator={Emacs 26.3 (Org mode 9.1.9)}, 
+ pdflang={English}}
+\begin{document}
+
+\maketitle
+\textbf{Instructions:} Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers through Canvas (your answers may be either typed or hand-written). There are four question, worth 25 points each (for a total of 100 points). Each (sub)question can be sufficiently answered in one or two paragraphs. \textbf{The exam is due on Saturday, June 13 at 11:59PM.}
+
+The exam is optional. If you do not submit the exam by the due date, your midterm score will serve as your final exam score. 
+
+
+\begin{enumerate}
+\item \textbf{Identification} (25 points) This question is based on the paper \emph{The Impact of the Mariel Boatlift on the Miami Labor Market} by David Card. The paper is available on Canvas. 
+\begin{enumerate}
+\item (5 points) Explain the main research question that this paper attempts to answer.
+\item (5 points) What are the main results that the authors find?
+\item (5 points) Explain what is meant by the term "identification assumption." \emph{Note that this question is asking for the general definition of the term, not the specific identification assumption used in this paper (see the next part of this question).}
+\item (10 points) How did the author identify the causal effect in question? What are the specific identification assumptions used in this paper?
+\end{enumerate}
+\item \textbf{Immigration} (25 points) In the \emph{Macro Musings} podcast with guest Noah Smith (from Wednesday of week 10), Smith says that low-skill immigrants are a financial burden to the United States and he therefore favors some restrictions on low-skill immigration. Which policies have been discussed in this class might be targeted at low-skill immigrants that could transform them into a net financial benefit?
+\item \textbf{Economic Growth} 
+\begin{enumerate}
+\item (15 points) The following figure shows the relationship between the level of income in 1500 (as measured by urbanization rates) and the level of income in 1995 for a collection of countries. \begin{center}
+\includegraphics[width=.9\linewidth]{./img/ajr_r_figure1.png}
+\end{center} We observe that countries that were relatively rich in 1500 are now relatively poor today. What do all of these countries have in common? What caused their "reversal of fortunes?"
+\item (10 points) In the data, there is a strong correlation between the percentage of the population with European ancestry and the average income. According to the economic research discussed in class, what is the most likely cause of this empirical relationship?
+\end{enumerate}
+\item \textbf{Race and Policing}
+\end{enumerate}
+(25 points) Referencing the topics and academic literature discussed in class, describe how racially biased policing might contribute to the persistent income gap between black and white Americans.
+\end{document}

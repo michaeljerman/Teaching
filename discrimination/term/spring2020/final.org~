@@ -1,0 +1,34 @@
+#+latex_header: \usepackage{fullpage} 
+#+options: toc:nil num:nil 
+#+title: Final Exam
+#+date: Due Saturday, June 13 at 11:59pm
+#+author: ECON 383
+
+*Instructions:* Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers through Canvas (your answers may be either typed or hand-written). There are four question, worth 25 points each (for a total of 100 points). Each (sub)question can be sufficiently answered in one or two paragraphs. *The exam is due on Saturday, June 13 at 11:59PM.*
+
+The exam is optional. If you do not submit the exam by the due date, your midterm score will serve as your final exam score. 
+
+
+1. *Identification* (25 points) This question is based on the paper /The Impact of the Mariel Boatlift on the Miami Labor Market/ by David Card. The paper is available on Canvas. 
+   1. (5 points) Explain the main research question that this paper attempts to answer.
+   2. (5 points) What are the main results that the authors find?
+   3. (5 points) Explain what is meant by the term "identification assumption." /Note that this question is asking for the general definition of the term, not the specific identification assumption used in this paper (see the next part of this question)./
+   4. (10 points) How did the author identify the causal effect in question? What are the specific identification assumptions used in this paper?
+
+2. *Immigration*
+
+(25 points) In the /Macro Musings/ podcast with guest Noah Smith (from Wednesday of week 10), Smith says that low-skill immigrants are a financial burden to the United States and he therefore favors some restrictions on low-skill immigration.
+
+Which policies have been discussed in this class might be targeted at low-skill immigrants that could transform them into a net financial benefit?
+   
+3. *Economic Growth*
+  1. (15 points) The following figure shows the relationship between the level of income in 1500 (as measured by urbanization rates) and the level of income in 1995 for a collection of countries.
+[[./slides/img/ajr_r_figure1.png]]
+We observe that countries that were relatively rich in 1500 are now relatively poor today. What do all of these countries have in common? What caused their "reversal of fortunes?"
+  2. (10 points) In the data, there is a strong correlation between the percentage of the population with European ancestry and the average income. According to the economic research discussed in class, what is the most likely cause of this empirical relationship?
+
+
+4. *Race and Policing*
+
+(25 points) Referencing the topics and academic literature discussed in class, describe how racially biased policing might contribute to the persistent income gap between black and white Americans.
+

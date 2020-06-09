@@ -1,0 +1,20 @@
+---
+title: "ECON 383: Economics of Discrimination"
+author: "Midterm Solution Key"
+date: "Spring 2020"
+output: 
+  pdf_document
+---
+
+## Question 1
+
+
+The sport of Archery was featured at the 2016 Olympic games in Rio de Janeiro, Brazil. The event is segregated by gender, with women competing for one set of medals and men competing for a separate set of medals. Medals are determined by a head-to-head tournament, but before the tournament begins all of the archers compete in a "ranking round" where they are simply trying to earn the highest score possible. Both the male and female competitors shoot 72 arrows from a distance of 70 meters, which allows us to directly compare the results of the top female archers with the top male archers. Despite the fact that many more men are involved in competitive archery worldwide, 12 of the 64 women who competed in the event scored higher than the lowest male score, and 3 women had scores that would have placed them in the top half of the male field had they competed with the men. This suggests that many of the top female archers possess skills comparable to those of the top male archers. 
+
+Use Claudia Goldin's pollution model of discrimination to explain why the Olympics segregates male and female archers despite the fact that female archers may be able to compete at the same level as men.
+
+#### Solution
+- 
+
+## Question 2
+Consider a theoretical model of discrimination where the workers are prejudiced. In particular, type A workers do not like to work with type B workers. Let $w_A$ and $w_B$ denote the wage levels of type A and type B workers, respectively (assume perfectly competitive labor markets). Type A workers have a "prejudice coefficient" of value $PC$ . In other words, type A workers are only willing to work with type B workers if their wage if they are paid a wage premium of at least $w_A + PC$. If their employer pays them less than this, type A workers will quit and begin working for firms that do not employ type B workers (where they will earn $w_A$). What will happen in the long run in this labor market? What type of workers will firms employ? Will workers work together at the same firms? Are some firms more profitable than others? Explain your reasoning.
