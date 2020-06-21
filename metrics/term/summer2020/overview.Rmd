@@ -1,7 +1,7 @@
 ---
 title: "Course Overview"
 author: "ECON 424"
-date: "Winter 2020"
+date: "Summer 2020"
 output: beamer_presentation
 ---
 
