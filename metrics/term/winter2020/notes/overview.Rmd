@@ -62,8 +62,8 @@ $$\beta_6 hrswork + \beta_7 HHincome + \beta_8 classyr + error$$
 
 ## Syllabus overview
 - This is an online class.
-- The primary place for course discussion is Piazza (link available on Canvas)
-- Piazza is for:
+- The primary place for course discussion is Slack (link available on Canvas)
+- Slack is for:
   - Asking and answering questions 
   - Discussing homework problems
   - Help with lab work
@@ -102,9 +102,10 @@ $$\beta_6 hrswork + \beta_7 HHincome + \beta_8 classyr + error$$
 
 ## What to do next
 1. Install R and RStudio on your own computer
-2. Register with Piazza
+  - Alternatively: Set up a free account with rstudio.cloud
+2. Complete the Week 0 assignment
 2. Review the Syllabus
-3. Complete Canvas Week 1 module
+3. Complete Canvas Week 1 module (to be posted on Monday)
 
 
 
