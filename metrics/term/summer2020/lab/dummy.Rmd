@@ -1,0 +1,112 @@
+---
+title: "Dummy Variables"
+author: "ECON 424/427"
+date: "Winter 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## Goals for this lab:
+- Learn how to estimate and interpret models with dummy variables.
+- Learn how to estimate and interpret linear probability models.
+
+## Setup
+- We will use the `beauty` dataset from the `wooldridge` package
+- Starting with a new R script, load the `wooldridge` package and the data (as well as the `tidyverse`, which should always be your first line)
+```{r}
+library(tidyverse)
+library(wooldridge)
+data("beauty")
+```
+
+- Examine the distribution of the variable `looks` by typing `table(beauty$looks)`.
+
+
+## Using Looks to Explain Wages
+- First, we will estimate a regression of log wages on education, experience and looks in which we restrict the effect of looks to be linear. 
+- Then, we will re-estimate the model and allow the effect of looks to be non-linear.
+- Finally, we will again restrict the effect of looks to be linear, but allow the effect of looks for females to differ from that for males. (The variable looks represents the judgment of an interviewer of subjects in a household survey; looks are rated on a 5-point scale, where 1 is ugliest and 5 is best-looking).
+
+## OLS
+Estimate the following regression:
+
+$$log(wage) = \beta_0+\beta_1 educ + \beta_2 exper+\beta_3exper^2 +\beta_4looks + u ~~~(1)$$
+
+```{r}
+lm1 <- lm(lwage ~ educ + exper + expersq + looks, beauty)
+summary(lm1)
+```
+## Dummy variables
+- Estimate with dummy variables:
+
+```{r}
+lm2 <- lm(lwage ~ educ + exper + expersq + factor(looks),
+          beauty)
+summary(lm2)
+```
+- The `factor()` function transforms the categorical data into a sequence of dummy variables
+
+
+- R calls the dummy variables `factor(looks)i`, where `i` is a possible score of the `looks` variable (1 through 5)
+  - Which factor does R consider as the baseline?
+
+## Interactions
+- Suppose we are interested in whether or not looks have a different effect for men and women
+- Estimate a new version of the original model in which the intercept and return to looks can differ for females:
+
+$$log(wage) =\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4female+$$
+$$+\beta_5looks+\beta_6female \times looks+u~~~(3)$$
+
+```{r}
+lm3 <- lm(lwage ~ educ + exper + exper^2 + female +
+              looks + I(female*looks), beauty)
+summary(lm3)
+```
+
+## A Linear Probability Model of Marriage
+- In this section, we will estimate and analyze a linear probability model of marriage.
+
+- Estimate the following linear probability model by OLS:
+
+$$married=\beta_0+\beta_1lwage+\beta_2exper+\beta_3looks+u ~~~ (4)$$
+
+```{r}
+lm4 <- lm(married ~ lwage + exper + looks, beauty)
+summary(lm4)
+```
+
+- Obtain the predicted probability of being married conditional on log wages, experience and looks with 
+
+```{r}
+married_hat <- lm4$fitted.values
+```
+
+## Predictions
+- Check  if  the  predicted  probability  of  being  married  is  ever  outside  the  unit  interval (i.e., less than 0 or greater than 1) with:
+
+```{r}
+summary(married_hat) # check the min/max values here
+
+sum(married_hat > 1) # Count number of preds > 1
+sum(married_hat < 0) # Count number < 0
+```
+
+## Predictions, continued
+- Create a new variable called `marriedpred` that predicts whether someone will be married or not based on their predicted probability of marriage from our model.
+  - If their predicted probability of marriage is at least 50%, we will predict that they are married 
+  If their predicted probability of marriage is less than 50%, we will predict that they are not married 
+  
+```{r}
+married_pred <- ifelse(married_hat < 0.5, 0, 1)
+```
+
+- Now, check how many of your predictions from the previous step are correct
+
+```{r}
+sum(beauty$married == married_pred) # number correct
+sum(beauty$married != married_pred) # number incorrect
+```

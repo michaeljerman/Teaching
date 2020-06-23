@@ -1,0 +1,157 @@
+---
+title: "Multiple Linear Regression in R"
+author: "ECON 424/427"
+date: "Winter 2020"
+output: beamer_presentation
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## Goals for this week
+- Identifying and handling missing data
+- Estimating multiple regression models
+- Understanding the consequences of omitted variable bias
+
+## Data
+- We will use the `wage2` dataset from the `wooldridge` package
+- You can learn the details of any package by clicking on it's name in the "Packages" tab in RStudio
+  - Click on "wooldridge", then scroll down to "wage2" for more information on this dataset
+- Starting with a new R script, load the package and the data (as well as the `tidyverse`, which should always be your first line)
+```{r, eval=F}
+library(tidyverse)
+library(wooldridge)
+data(wage2)
+```
+
+## Missing data
+- Get the summary statistics for the data by typing:
+```{r, eval=F}
+summary(wage2)
+## Same command, using pipes:
+wage2 %>% summary()
+```
+- You'll see that some of the variables list `NA` in the summary. This is R's way of telling us that there are missing values for these variables
+  - For instance, the variable `brthord` has 83 missing values (`NA's   :83`)
+  
+## Replacing missing observations
+- Suppose we know something about how the data was constructed. In particular, imagine we know that all the missing values in the `brthord` variable are people without siblings. 
+- Using this information, we might want to create a new variable that replaces the missing observations with a value of 1:
+```{r, eval=F}
+wage2 <- wage2 %>%
+  mutate(brthord_new = ifelse(is.na(brthord), 1, brthord))
+```
+
+## Understanding the code
+- The first line begins `wage2 <- wage2`, which looks strange. We are telling R to overwrite the existing `wage2` object with a new one that is a transformation of the original.
+  - We could instead just create a new dataframe and begin the line `df <- wage2` (we did this last week). There's no "correct" way--whichever makes sense to you
+- Next we pipe the existing `wage2` data through the `mutate()` function, which adds new variables. In this case, we're making a new variable called `brthord_new`. 
+- The `ifelse()` function is a *conditional* statement that takes three arguments.
+  - First argument: `is.na(brthord)`. This expression simply checks to see if each observation in brthord is `NA` or not
+  - Second argument: What to do if the first statement is **true**. In this case, we want the variable `brthord_new` to take a value of "1" if `brthord` is `NA`.
+  - Third argument: What to do if the first statement is **false**. In this case, we want the variable `brthord_new` to take the same value as `brthord`, if `brthord` is **not** `NA`.
+  
+## Conditional statements
+- Conditional statements are common in programming, but can be difficult to wrap your head around at first.
+- Practice using the `ifelse()` by making up some examples:
+```{r}
+## Define an arbitrary variable
+x <- 2
+## Write some sample ifelse statements
+ifelse(is.na(x), 1, 0)
+ifelse(x == 3, 1, 0) # Note the double equals sign
+ifelse(x < 1, "cat", "dog")
+ifelse(x + 7 < 10000, "yes", "no")
+ifelse(x >= 2, TRUE, FALSE)
+```
+
+## Fixing nonsensical data
+- Consider the variables `exper` and `tenure`. Logically, `tenure`$\leq$`exper` for all observations (why?)
+- To fix this, let's create a new variable that is defined as:
+
+$$tenure\_new_i = \begin{cases} tenure_i &\text{ if } tenure_i \leq exper_i \\ exper_i &\text{ if } tenure_i > exper_i \end{cases}$$
+
+```{r}
+wage2 <- wage2 %>%
+  mutate(tenure_new = ifelse(tenure > exper, 
+                             exper, tenure))
+```
+- Use `summary()` to check if this variable is different than the original `tenure` variable.
+
+## Multiple regression
+- Consider a simple regression of log wages on age:
+```{r, eval=F}
+lm(lwage ~ age, data=wage2) %>% summary()
+```
+- Adding independent variables is simple. Let's regress log wages on age and education:
+```{r, eval=F}
+lm(lwage ~ age + educ, data=wage2) %>% summary()
+```
+- We can add as many variables as we want using the plus sign
+
+## Saving regression results
+- In R, all functions and their outputs are *objects*. This means we can store them as variables
+```{r}
+simple_reg_model <- lm(lwage ~ age, data=wage2)
+multiple_reg_model <- lm(lwage ~ age + educ, data=wage2)
+```
+- We can check the structure of these objects with the `str()` function:
+```{r}
+str(simple_reg_model)
+```
+- R tells us that the `simple_reg_model` is a list. We can extract elements of the list with the `$`:
+```{r}
+beta_hat <- simple_reg_model$coefficients
+```
+
+## Saving regression results (continued)
+- The variable `beta_hat` is simply a vector of the estimated coefficients
+  - Check the value of `beta_hat` against the output of `summary(simple_reg_model)`
+- The $\beta$ estimate for the `age` variable is therefore `beta_hat[2]` (or alternatively `beta_hat["age"]`)
+
+## Omitted variable bias
+Suppose we have the true model:
+
+$$Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + u,$$
+
+but we instead estimate:
+
+$$y = \tilde{\beta}_0 + \tilde{\beta}_1 x_1 + \tilde{u}$$
+
+We know that the estimate $\tilde{\beta}_1$ is:
+
+$$\tilde{\beta}_1 = \hat{\beta}_1 + \hat{\beta_2} \hat{\delta}_1$$
+
+where $\hat{\delta}_1$ is from the regression:
+
+$$x_2 = \hat{\delta}_0 + \hat{\delta}_1 x_1 + \hat{u}$$
+
+## Omitted variable bias
+- The term $\hat{\beta_2} \hat{\delta}_1$ is the *omitted variable bias* from the simple linear regression model
+
+- We can calculate this in R. First, suppose the true model is:
+
+$$lwage_i = \beta_0 + \beta_1 age_i + \beta_2 IQ_i + u_i$$
+
+- We want to calculate the omitted variable bias of our estimate $\tilde{\beta}_1$ in the estimation equation:
+
+$$lwage_i = \tilde{\beta}_0 + \tilde{\beta}_1 age_i + \tilde{u}_i$$
+
+## OVB in R
+```{r}
+simple_model <- lm(lwage ~ age, data=wage2)
+
+## Save beta_1 estimate:
+beta_1_tilde <- simple_model$coefficients["age"]
+
+true_model <- lm(lwage ~ age + IQ, data=wage2)
+
+## Save beta_1 estimate:
+beta_1_hat <- true_model$coefficients["age"]
+
+## OVB is difference between estimates:
+beta_1_tilde - beta_1_hat
+```
+
+

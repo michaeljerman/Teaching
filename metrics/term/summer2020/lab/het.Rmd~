@@ -1,0 +1,15 @@
+---
+title: "Heteroscedasticity"
+author: "ECON 424/427"
+date: "Winter 2020"
+output: 
+  beamer_presentation
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## Goals for this lab:
+- Learn how to estimate and interpret models with dummy variables.
+- Learn how to estimate and interpret linear probability models.

@@ -1,0 +1,327 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Functional Form},
+  pdfauthor={ECON 424/427},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.77,0.63,0.00}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Functional Form}
+\author{ECON 424/427}
+\date{Winter 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Goals for this week}
+\protect\hypertarget{goals-for-this-week}{}
+\begin{itemize}
+\tightlist
+\item
+  Learn how to interpret coefficients in regressions with quadratic
+  terms
+\item
+  Learn how to interpret coefficients in regressions with interaction
+  terms
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Data and Packages}
+\protect\hypertarget{data-and-packages}{}
+\begin{itemize}
+\tightlist
+\item
+  We will use the \texttt{sleep75} dataset from the \texttt{wooldridge}
+  package
+\item
+  Starting with a new R script, load the \texttt{wooldridge} package and
+  the data (as well as the \texttt{tidyverse}, which should always be
+  your first line)
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{library}\NormalTok{(tidyverse)}
+\KeywordTok{library}\NormalTok{(wooldridge)}
+\KeywordTok{data}\NormalTok{(}\StringTok{"sleep75"}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Using and Interpreting Quadratic Terms}
+\protect\hypertarget{using-and-interpreting-quadratic-terms}{}
+\begin{itemize}
+\tightlist
+\item
+  Let's allow experience to enter the wage equation quadratically:
+  \[log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + u\]
+\item
+  R won't let us enter \texttt{exper\^{}2} directly into the
+  \texttt{lm()} function (the ``\texttt{\^{}}'' symbol has special
+  meaning in an R formula)
+\item
+  We can create a new variable in our dataframe called
+  \texttt{expersqu}:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{sleep75 <{-}}\StringTok{ }\NormalTok{sleep75 }\OperatorTok{\%>\%}
+\StringTok{  }\KeywordTok{mutate}\NormalTok{(}\DataTypeTok{expersqu =}\NormalTok{ exper}\OperatorTok{\^{}}\DecValTok{2}\NormalTok{)}
+\NormalTok{lm1 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lhrwage}\OperatorTok{\textasciitilde{}}\NormalTok{educ}\OperatorTok{+}\NormalTok{exper}\OperatorTok{+}\NormalTok{expersqu, }\DataTypeTok{data=}\NormalTok{sleep75)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Or we can use the \texttt{I()} function to tell R to interpret an
+  expression in a formula ``as is'':
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lm2 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lhrwage}\OperatorTok{\textasciitilde{}}\NormalTok{educ}\OperatorTok{+}\NormalTok{exper}\OperatorTok{+}\KeywordTok{I}\NormalTok{(exper}\OperatorTok{\^{}}\DecValTok{2}\NormalTok{), }\DataTypeTok{data=}\NormalTok{sleep75)}
+\KeywordTok{summary}\NormalTok{(lm1) }
+\KeywordTok{summary}\NormalTok{(lm2)    }\CommentTok{\# Compare to results from lm1}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Marginal Effects}
+\protect\hypertarget{marginal-effects}{}
+\begin{itemize}
+\tightlist
+\item
+  Recall that the marginal effect of experience on log wages in this
+  regression is:
+  \[\dfrac{\Delta \log(wage)}{\Delta exper} = \hat{\beta}_2 + 2\hat{\beta}_3 exper\]
+\item
+  View the vector (list) of estimated coefficients with:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lm1}\OperatorTok{$}\NormalTok{coefficients}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+##   (Intercept)          educ         exper      expersqu 
+##  0.0559550392  0.0788777248  0.0361209280 -0.0006329455
+\end{verbatim}
+
+\begin{itemize}
+\tightlist
+\item
+  We see that the variables of interest (\texttt{exper} and
+  \texttt{expersqu}) are the 3rd and 4th elements of the vector
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Calculating Marginal Effects}
+\protect\hypertarget{calculating-marginal-effects}{}
+\begin{itemize}
+\tightlist
+\item
+  Calculate the marginal effect for \(x\) years of experience with:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{x <{-}}\StringTok{ }\DecValTok{7} \CommentTok{\# years of experience}
+\NormalTok{lm1}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{3}\NormalTok{] }\OperatorTok{+}\StringTok{ }\DecValTok{2}\OperatorTok{*}\NormalTok{lm1}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{4}\NormalTok{]}\OperatorTok{*}\NormalTok{x}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Turning Points}
+\protect\hypertarget{turning-points}{}
+\begin{itemize}
+\tightlist
+\item
+  Recall the turning point at which the marginal effect of experience on
+  log wages changes sign is:
+  \[\dfrac{-\hat{\beta}_2}{2\hat{\beta}_3} = exper^*\]
+\item
+  In R:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#\# Note the parentheses! R follows PEMDAS}
+\OperatorTok{{-}}\NormalTok{lm1}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{3}\NormalTok{]}\OperatorTok{/}\NormalTok{(}\DecValTok{2}\OperatorTok{*}\NormalTok{lm1}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{4}\NormalTok{])}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Interaction Terms}
+\protect\hypertarget{interaction-terms}{}
+\begin{itemize}
+\tightlist
+\item
+  The \texttt{sleep75} data set contains measures of time allocation,
+  such as average nightly minutes of sleep per week. We can check if the
+  amount of sleep a person gets affects earnings:
+  \begin{align*}\log(wage) = &\beta_0 + \beta_1 educ + \beta_2exper + \beta_3 exper^2 + \\ &\beta_4sleep\_hours + \beta_5educ*sleep\_hours + u\end{align*}
+\item
+  We use the ``\texttt{:}'' for interactions in R formulas (not
+  ``\texttt{*}'')
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#\# Convert minutes of sleep to hours of sleep for}
+\CommentTok{\#\#   easier interpretation}
+\NormalTok{sleep75 <{-}}\StringTok{ }\NormalTok{sleep75 }\OperatorTok{\%>\%}
+\StringTok{    }\KeywordTok{mutate}\NormalTok{(}\DataTypeTok{sleep\_hours =}\NormalTok{ sleep}\OperatorTok{/}\DecValTok{60}\NormalTok{)}
+
+\NormalTok{lm\_sleep <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lhrwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{expersqu }\OperatorTok{+}
+\StringTok{                   }\NormalTok{sleep\_hours }\OperatorTok{+}\StringTok{ }\NormalTok{educ}\OperatorTok{:}\NormalTok{sleep\_hours,}
+               \DataTypeTok{data =}\NormalTok{ sleep75)}
+\KeywordTok{summary}\NormalTok{(lm\_sleep)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Marginal Effects with Interactions}
+\protect\hypertarget{marginal-effects-with-interactions}{}
+\begin{itemize}
+\tightlist
+\item
+  With interaction terms, the marginal effect of education on wage is:
+  \[\dfrac{\Delta \log(wage)}{\Delta educ} = \hat{\beta}_1 + \hat{\beta}_5 sleep\_hours\]
+\item
+  In R:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{lm\_sleep}\OperatorTok{$}\NormalTok{coefficients }\CommentTok{\# Print coefficients to get index}
+\NormalTok{x <{-}}\StringTok{ }\DecValTok{7} \CommentTok{\# hours of sleep}
+\NormalTok{lm\_sleep}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{2}\NormalTok{] }\OperatorTok{+}\StringTok{ }\NormalTok{lm\_sleep}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{6}\NormalTok{]}\OperatorTok{*}\NormalTok{x}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\end{document}

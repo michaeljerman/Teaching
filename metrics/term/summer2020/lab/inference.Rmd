@@ -1,0 +1,102 @@
+---
+title: "Multiple Linear Regression Inference in R"
+author: "ECON 424/427"
+date: "Winter 2020"
+output: 
+  beamer_presentation:
+    fonttheme: "structurebold"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## Goals for this week
+- Learn how to conduct hypothesis tests of individual regression coefficients
+- Learn how to conduct joint hypothesis tests involving multiple regression coefficients
+
+
+## Data and Packages
+- We will use the `lawsch85` dataset from the `wooldridge` package
+- We will also need to install the `car` package ("Companion to Applied Regression")
+```{r, eval=F}
+install.packages("car")
+```
+- Starting with a new R script, load the `car` and `wooldridge` packages and the data (as well as the `tidyverse`, which should always be your first line)
+```{r, eval=F}
+library(tidyverse)
+library(wooldridge)
+library(car)
+data(lawsch85)
+```
+## Regressions and Hypothesis Testing
+- Run the following regression: 
+$$log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$$
+```{r, eval=F}
+lm1 <- lm(lsalary ~ LSAT + GPA + rank, data=lawsch85) 
+summary(lm1)
+```
+- Note that we are regressing a dependent variable in log form on independent variables that are not in log form. Recall that in this case, we may interpret the coefficient on independent variable $j$ as:
+$$\hat{\beta}_j = \dfrac{ \%\Delta Y}{\Delta X} *\dfrac{1}{100}$$
+- In other words, $100\hat{\beta}_j$ is the predicted percentage change in $Y$ for a one-unit increase in $X$.
+
+
+## Regression Summary
+- In the regression output (from the `summary()` function), note how R reports the t-statistic (`t value`) and the p-value (`Pr(>|t|)`) for the test:
+$$H_0: \beta_j = 0$$
+$$H_1: \beta_j \neq 0$$
+- Note that the t-statistic is simply the coefficient estimate divided by the standard error
+
+## Conducting One-Tailed Tests
+- Suppose we wish to conduct a one-tailed test at the 5% significance level for the hypothesis test:
+$$H_0: \beta_{LSAT} = 0$$
+$$H_1: \beta_{LSAT} > 0$$
+- First, get the critical value $c$ for the test by typing
+```{r, eval = F}
+qt(0.95, 138)
+```
+- where $138=n-k-1$ is the degrees of freedom (reported by R), where $n$ is the sample size and $k$ is the number of variables included in the regression. The "0.95" in this command refers to the significance level ($1-0.05$). Then use the t-statistic to conduct the test using the regression output and the critical value.
+
+## Other Hypothesis Tests
+$$H_0: \beta_{LSAT}=\beta_{GPA}$$
+$$H_1: \beta_{LSAT}\neq\beta_{GPA}$$ 
+```{r, eval=F}
+linearHypothesis(lm1, "LSAT = GPA")
+```
+- `linearHypothesis()` function is from the `car` library
+- First argument: the fitted linear regression model object
+- Second argument: the hypothesis (or vector of hypotheses) to test
+- Use the reported p-value (`Pr(>F)`) to make your conclusions
+
+## More Hypothesis Tests
+$$H_0: \beta_{GPA} = 1$$
+$$H_1: \beta_{GPA} \neq 1$$ 
+```{r, eval=F}
+linearHypothesis(lm1, "GPA = 1")
+```
+
+$$H_0: \beta_{GPA} = \beta_{LSAT} = 0$$
+$$H_1: \beta_{GPA} \neq 0 \text{ or } \beta_{LSAT}\neq 0$$ 
+```{r, eval=F}
+linearHypothesis(lm1, c("GPA = 0", "LSAT = 0"))
+```
+
+## Example F-test
+- Let’s consider whether to augment the model to include the variables $log(cost)$ and $log(libvol)$ in the model (denoted `lcost` and `llibvol` in the dataset). In other words, we want to compare the following models:
+- Restricted model:
+$$log(salary) = \beta_0 +\beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$$ 
+
+- Unrestricted model:
+$$log(salary) = \beta_0 +\beta_1 LSAT + \beta_2 GPA + \beta_3 rank + \beta_4 lcost + \beta_5 llibvol + u$$ 
+
+- Want to test the joint hypothesis:
+$$H_0: \beta_{lcost} = 0 \text{ and } \beta_{llibvol} = 0$$
+$$H_1: \beta_{lcost} \neq 0 \text{ or } \beta_{llibvol} \neq 0$$
+
+## Example F-test
+```{r, eval=F}
+lm2 <- lm(lsalary ~ LSAT + GPA + rank + lcost + llibvol,
+	                     data=lawsch85)
+linearHypothesis(lm2, c("lcost=0", "llibvol=0")						 
+```						 
+

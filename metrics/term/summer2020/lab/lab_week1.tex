@@ -1,0 +1,583 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Introduction to R},
+  pdfauthor={ECON 424: Introduction to Econometrics},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.77,0.63,0.00}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Introduction to R}
+\author{ECON 424: Introduction to Econometrics}
+\date{Summer 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{The R Language}
+\protect\hypertarget{the-r-language}{}
+This class will use R and RStudio software
+
+\begin{itemize}
+\item
+  R is an free statistical software package that is commonly used in
+  many disciplines, including economics
+\item
+  RStudio is an ``integrated desktop environment'' that makes using R
+  much easier
+\end{itemize}
+\end{frame}
+
+\begin{frame}{RStudio}
+\protect\hypertarget{rstudio}{}
+\begin{itemize}
+\item
+  R is a command-line program. You type commands line-by-line into a
+  dialog box, then R displays the outputs of the those commands
+\item
+  RStudio provides a set of tools to make this process easier. Using
+  RStudio, we can:
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Execute R commands directly
+  \item
+    Write R \emph{scripts} (collections of R commands)
+  \item
+    View graphical output (plots and figures)
+  \item
+    Write technical reports
+  \item
+    And much, much more
+  \end{itemize}
+\item
+  RStudio aims to be a ``one-stop-shop'' for all of our statistical and
+  econometric work
+\end{itemize}
+\end{frame}
+
+\begin{frame}{R Basics}
+\protect\hypertarget{r-basics}{}
+\begin{itemize}
+\item
+  When you first open RStudio, you will see three windows in your
+  RStudio session, one on the left and two on the right (stacked on top
+  of one another)
+\item
+  Start with the window on the left (the highlighted tab should say
+  ``Console'')
+\item
+  This is where we interact with R directly
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Example}
+\protect\hypertarget{example}{}
+\begin{itemize}
+\tightlist
+\item
+  Place your cursor in the Console. You'll see a blinking cursor next to
+  a \texttt{\textgreater{}} symbol
+\item
+  Type the following, then press ``Enter'' on the keyboard:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\DecValTok{2} \OperatorTok{+}\StringTok{ }\DecValTok{2}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Note that whenever you see code in a box in these slides, you can copy
+  and paste the contents directly to the console
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{R Basics}
+\protect\hypertarget{r-basics-1}{}
+The output should look like:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\DecValTok{2} \OperatorTok{+}\StringTok{ }\DecValTok{2}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{verbatim}
+## [1] 4
+\end{verbatim}
+
+\begin{itemize}
+\tightlist
+\item
+  R was able to correctly calculate that \(2+2=4\)
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{R Basics}
+\protect\hypertarget{r-basics-2}{}
+Try typing some other expressions:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\DecValTok{2} \OperatorTok{{-}}\StringTok{ }\DecValTok{4}
+\DecValTok{{-}1} \OperatorTok{+}\StringTok{ }\DecValTok{3}
+\DecValTok{3}\OperatorTok{*}\DecValTok{4}
+\DecValTok{6}\OperatorTok{/}\DecValTok{2}
+\DecValTok{2}\OperatorTok{\^{}}\DecValTok{3}
+\DecValTok{2}\OperatorTok{\^{}}\NormalTok{(}\DecValTok{1}\OperatorTok{+}\DecValTok{3}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  The syntax should be familiar to you if you've used a scientific
+  calculator
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Variables}
+\protect\hypertarget{variables}{}
+\begin{itemize}
+\tightlist
+\item
+  R can store numbers (or any other object) as variables
+\item
+  In the console, type:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{x \textless{}{-}}\StringTok{ }\DecValTok{2}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  This expression takes the number 2 and \emph{assigns} it to the
+  variable \texttt{x}
+
+  \begin{itemize}
+  \tightlist
+  \item
+    The notation ``\texttt{\textless{}-}'' is the \emph{assignment
+    operator} in R. Think of it like an arrow---it takes the thing to
+    the right (the ``2'') and puts it into the thing on the left (the
+    ``\texttt{x}'').
+  \end{itemize}
+\item
+  Now any time you type \texttt{x} again in this session, R will know to
+  replace the \texttt{x} with 2 before it evaluates the statement
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Variables}
+\protect\hypertarget{variables-1}{}
+Try the following expressions after assigning \texttt{x}:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{x }
+\NormalTok{x}\OperatorTok{\^{}}\DecValTok{2} 
+\NormalTok{x }\OperatorTok{+}\StringTok{ }\DecValTok{7}
+\NormalTok{x}\OperatorTok{*}\NormalTok{x}\OperatorTok{*}\NormalTok{x}
+\NormalTok{x}\OperatorTok{/}\NormalTok{x}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Vectors}
+\protect\hypertarget{vectors}{}
+\begin{itemize}
+\tightlist
+\item
+  A vector is a list of numbers
+\item
+  Data can usually be thought of as a vector of observations
+\item
+  In R, type:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{y \textless{}{-}}\StringTok{ }\KeywordTok{c}\NormalTok{(}\DecValTok{5}\NormalTok{, }\DecValTok{3}\NormalTok{, }\DecValTok{7}\NormalTok{, }\DecValTok{8}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Here we have assigned a vector consisting of the numbers 5, 3, 7, and
+  8 to a variable named \texttt{y}
+\item
+  The command \texttt{c()} is a \emph{function}. It tells r to
+  \textbf{C}ombine the numbers inside the parentheses into a single
+  object
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Vectors}
+\protect\hypertarget{vectors-1}{}
+Try the following commands:
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{y}
+\NormalTok{y}\OperatorTok{+}\DecValTok{1}
+\NormalTok{y}\OperatorTok{\^{}}\DecValTok{2}
+\NormalTok{y }\OperatorTok{+}\StringTok{ }\KeywordTok{c}\NormalTok{(}\DecValTok{1}\NormalTok{,}\DecValTok{2}\NormalTok{,}\DecValTok{3}\NormalTok{,}\DecValTok{4}\NormalTok{)}
+\NormalTok{y[}\DecValTok{1}\NormalTok{]}
+\NormalTok{y[}\DecValTok{3}\NormalTok{]}
+\KeywordTok{mean}\NormalTok{(y)}
+\KeywordTok{subset}\NormalTok{(y, y}\OperatorTok{\textless{}}\DecValTok{7}\NormalTok{)}
+\KeywordTok{mean}\NormalTok{(}\KeywordTok{subset}\NormalTok{(y, y}\OperatorTok{\textless{}}\DecValTok{7}\NormalTok{))}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Note that \texttt{mean()} and \texttt{subset()} are both functions as
+  well. R allows us to nest functions within each other
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Opening Files}
+\protect\hypertarget{opening-files}{}
+\begin{itemize}
+\tightlist
+\item
+  RStudio allows us to edit and display many file types, including
+  markdown, presentations, and scripts
+\item
+  New files will open in a new window above the console
+\end{itemize}
+\end{frame}
+
+\begin{frame}{R Scripts}
+\protect\hypertarget{r-scripts}{}
+\begin{itemize}
+\tightlist
+\item
+  It's often useful to keep all of our R commands in a single document
+  to refer to later
+\item
+  If we type the commands in the order we want them to be executed in R,
+  we call this document a \emph{script}
+\item
+  RStudio executes commands from scripts in R automatically
+
+  \begin{itemize}
+  \tightlist
+  \item
+    This keeps us from having to type the same commands over and over
+    again
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{R Scripts}
+\protect\hypertarget{r-scripts-1}{}
+\begin{itemize}
+\tightlist
+\item
+  Open a new script in RStudio by selecting ``File'', then ``New File'',
+  then ``R Script''. A new window widow will open with a blank script
+\item
+  Try writing an R command in this script file, then press the ``Run''
+  button (or press ``Control + Enter'' on the keyboard)
+
+  \begin{itemize}
+  \tightlist
+  \item
+    RStudio will send the line of code from the script file to the
+    Console to be executed by R
+  \end{itemize}
+\item
+  R will ignore any line that begins with \texttt{\#}. This is useful if
+  we want to write notes or other comments in our scripts
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Example Script}
+\protect\hypertarget{example-script}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# This script creates a vector, then calculates }
+\CommentTok{\#  the mean of the positive elements of the vector}
+
+\CommentTok{\# Create the vector}
+\NormalTok{x \textless{}{-}}\StringTok{ }\KeywordTok{c}\NormalTok{(}\OperatorTok{{-}}\DecValTok{4}\NormalTok{, }\FloatTok{4.2}\NormalTok{, }\FloatTok{7.2}\NormalTok{, }\FloatTok{{-}0.2}\NormalTok{)}
+
+\CommentTok{\# Create a new vector that is just }
+\CommentTok{\#  the positive elements}
+\NormalTok{y \textless{}{-}}\StringTok{ }\KeywordTok{subset}\NormalTok{(x, x}\OperatorTok{\textgreater{}}\DecValTok{0}\NormalTok{)}
+
+\CommentTok{\# Calculate the mean}
+\KeywordTok{mean}\NormalTok{(y)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Hint: Try copying and pasting the above script directly into RStudio
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Random Variables}
+\protect\hypertarget{random-variables}{}
+\begin{itemize}
+\tightlist
+\item
+  R is able to generate (pseudo) random variables from a variety of
+  distributions
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Draw 500 observations from a random distribution }
+\CommentTok{\#  with mean 4 and standard deviation 2}
+\NormalTok{x \textless{}{-}}\StringTok{ }\KeywordTok{rnorm}\NormalTok{(}\DecValTok{500}\NormalTok{, }\DataTypeTok{mean=}\DecValTok{4}\NormalTok{, }\DataTypeTok{sd=}\DecValTok{2}\NormalTok{)}
+
+\CommentTok{\# Calculate the mean and standard devation of the }
+\CommentTok{\#  sample:}
+\KeywordTok{mean}\NormalTok{(x)}
+\KeywordTok{sd}\NormalTok{(x)}
+\KeywordTok{sqrt}\NormalTok{(}\KeywordTok{var}\NormalTok{(x))}
+
+\CommentTok{\# Plot the observations in a histogram}
+\KeywordTok{hist}\NormalTok{(x)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}{Sampling Distributions}
+\protect\hypertarget{sampling-distributions}{}
+\begin{itemize}
+\tightlist
+\item
+  Recall that the sample mean of a random variable \(X\) with mean
+  \(\mu\) and variance \(\sigma^2\) is:
+  \[\bar{x} = \frac{1}{n} \sum_{i=1}^{n} x_i\]
+\item
+  Since each sample \(x_i\) is itself a random variable, the sample mean
+  \(\bar{x}\) is a random variable. The variance of \(\bar{x}\) is:
+  \[var(\bar{x}) = \frac{\sigma^2}{n}\]
+\item
+  A (\(1-\alpha\)) confidence interval for \(\bar{x}\) is:
+  \[\left(\bar{x} - z_{\alpha/2}*\sqrt{\sigma^2/n},~~ \bar{x} + z_{\alpha/2}*\sqrt{\sigma^2/n} \right)\]
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Sampling Distributions in R}
+\protect\hypertarget{sampling-distributions-in-r}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Sample size}
+\NormalTok{n \textless{}{-}}\StringTok{ }\DecValTok{100}
+
+\CommentTok{\# mean and standard deviation of random variable}
+\NormalTok{mu \textless{}{-}}\StringTok{ }\DecValTok{10}
+\NormalTok{sigma \textless{}{-}}\StringTok{ }\DecValTok{4}
+
+\CommentTok{\# Significance level }
+\NormalTok{alpha =}\StringTok{ }\FloatTok{0.05}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Sampling Distributions in R, continued}
+\protect\hypertarget{sampling-distributions-in-r-continued}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Create random sample from normal distribution}
+\NormalTok{x \textless{}{-}}\StringTok{ }\KeywordTok{rnorm}\NormalTok{(n, }\DataTypeTok{mean=}\NormalTok{mu, }\DataTypeTok{sd=}\NormalTok{sigma)}
+
+\CommentTok{\# Calculate mean and variance of random variable}
+\NormalTok{xbar \textless{}{-}}\StringTok{ }\KeywordTok{mean}\NormalTok{(x)}
+\NormalTok{varx \textless{}{-}}\StringTok{ }\NormalTok{sigma}\OperatorTok{\^{}}\DecValTok{2}\OperatorTok{/}\NormalTok{n}
+
+\CommentTok{\# Find z alpha}
+\NormalTok{zalpha \textless{}{-}}\StringTok{ }\KeywordTok{qnorm}\NormalTok{(}\DecValTok{1}\OperatorTok{{-}}\NormalTok{alpha}\OperatorTok{/}\DecValTok{2}\NormalTok{)}
+
+\CommentTok{\# Confidence interval}
+\KeywordTok{c}\NormalTok{(xbar }\OperatorTok{{-}}\StringTok{ }\NormalTok{zalpha}\OperatorTok{*}\KeywordTok{sqrt}\NormalTok{(varx), xbar }\OperatorTok{+}\StringTok{ }\NormalTok{zalpha}\OperatorTok{*}\KeywordTok{sqrt}\NormalTok{(varx))}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Getting Help}
+\protect\hypertarget{getting-help}{}
+\begin{itemize}
+\tightlist
+\item
+  In the last script we used the function \texttt{qnorm()}
+\item
+  In the console, try typing:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\# Note that we omit the parentheses:}
+\NormalTok{?qnorm}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  We can also use Google. Try searching for ``calculating confidence
+  intervals with r''.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{General Notes}
+\protect\hypertarget{general-notes}{}
+\begin{itemize}
+\tightlist
+\item
+  This might all appear to be quite daunting, especially if you have not
+  had any programming experience before this class. That's OK! It will
+  get easier as the course goes along.
+\item
+  You should expect to make lots of mistakes and get lots of errors.
+  That's part of programming, even for professionals!
+\item
+  Ask questions early and often. The course instructor and your
+  classmates can answer questions on Piazza.
+\item
+  Google is your friend. There are many, many great resources on the
+  internet that can be found from a Google search.
+\item
+  If you use Twitter, ``\#rstats'' gets you access to a large and
+  welcoming pool of professional R developers and users
+\end{itemize}
+\end{frame}
+
+\end{document}

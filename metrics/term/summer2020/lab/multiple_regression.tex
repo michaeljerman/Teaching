@@ -1,0 +1,488 @@
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+%
+\documentclass[
+  ignorenonframetext,
+]{beamer}
+\usepackage{pgfpages}
+\setbeamertemplate{caption}[numbered]
+\setbeamertemplate{caption label separator}{: }
+\setbeamercolor{caption name}{fg=normal text.fg}
+\beamertemplatenavigationsymbolsempty
+% Prevent slide breaks in the middle of a paragraph
+\widowpenalties 1 10000
+\raggedbottom
+\setbeamertemplate{part page}{
+  \centering
+  \begin{beamercolorbox}[sep=16pt,center]{part title}
+    \usebeamerfont{part title}\insertpart\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{section page}{
+  \centering
+  \begin{beamercolorbox}[sep=12pt,center]{part title}
+    \usebeamerfont{section title}\insertsection\par
+  \end{beamercolorbox}
+}
+\setbeamertemplate{subsection page}{
+  \centering
+  \begin{beamercolorbox}[sep=8pt,center]{part title}
+    \usebeamerfont{subsection title}\insertsubsection\par
+  \end{beamercolorbox}
+}
+\AtBeginPart{
+  \frame{\partpage}
+}
+\AtBeginSection{
+  \ifbibliography
+  \else
+    \frame{\sectionpage}
+  \fi
+}
+\AtBeginSubsection{
+  \frame{\subsectionpage}
+}
+\usepackage{lmodern}
+\usepackage{amssymb,amsmath}
+\usepackage{ifxetex,ifluatex}
+\ifnum 0\ifxetex 1\fi\ifluatex 1\fi=0 % if pdftex
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math}
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+\usepackage{xcolor}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\IfFileExists{bookmark.sty}{\usepackage{bookmark}}{\usepackage{hyperref}}
+\hypersetup{
+  pdftitle={Multiple Linear Regression in R},
+  pdfauthor={ECON 424/427},
+  hidelinks,
+  pdfcreator={LaTeX via pandoc}}
+\urlstyle{same} % disable monospaced font for URLs
+\newif\ifbibliography
+\usepackage{color}
+\usepackage{fancyvrb}
+\newcommand{\VerbBar}{|}
+\newcommand{\VERB}{\Verb[commandchars=\\\{\}]}
+\DefineVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\}}
+% Add ',fontsize=\small' for more characters per line
+\usepackage{framed}
+\definecolor{shadecolor}{RGB}{248,248,248}
+\newenvironment{Shaded}{\begin{snugshade}}{\end{snugshade}}
+\newcommand{\AlertTok}[1]{\textcolor[rgb]{0.94,0.16,0.16}{#1}}
+\newcommand{\AnnotationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\AttributeTok}[1]{\textcolor[rgb]{0.77,0.63,0.00}{#1}}
+\newcommand{\BaseNTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\BuiltInTok}[1]{#1}
+\newcommand{\CharTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\CommentTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\CommentVarTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ConstantTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ControlFlowTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\DataTypeTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{#1}}
+\newcommand{\DecValTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\DocumentationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\ErrorTok}[1]{\textcolor[rgb]{0.64,0.00,0.00}{\textbf{#1}}}
+\newcommand{\ExtensionTok}[1]{#1}
+\newcommand{\FloatTok}[1]{\textcolor[rgb]{0.00,0.00,0.81}{#1}}
+\newcommand{\FunctionTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\ImportTok}[1]{#1}
+\newcommand{\InformationTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\newcommand{\KeywordTok}[1]{\textcolor[rgb]{0.13,0.29,0.53}{\textbf{#1}}}
+\newcommand{\NormalTok}[1]{#1}
+\newcommand{\OperatorTok}[1]{\textcolor[rgb]{0.81,0.36,0.00}{\textbf{#1}}}
+\newcommand{\OtherTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{#1}}
+\newcommand{\PreprocessorTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textit{#1}}}
+\newcommand{\RegionMarkerTok}[1]{#1}
+\newcommand{\SpecialCharTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\SpecialStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\StringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\VariableTok}[1]{\textcolor[rgb]{0.00,0.00,0.00}{#1}}
+\newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
+\newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+
+\title{Multiple Linear Regression in R}
+\author{ECON 424/427}
+\date{Winter 2020}
+
+\begin{document}
+\frame{\titlepage}
+
+\begin{frame}{Goals for this week}
+\protect\hypertarget{goals-for-this-week}{}
+\begin{itemize}
+\tightlist
+\item
+  Identifying and handling missing data
+\item
+  Estimating multiple regression models
+\item
+  Understanding the consequences of omitted variable bias
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Data}
+\protect\hypertarget{data}{}
+\begin{itemize}
+\tightlist
+\item
+  We will use the \texttt{wage2} dataset from the \texttt{wooldridge}
+  package
+\item
+  You can learn the details of any package by clicking on it's name in
+  the ``Packages'' tab in RStudio
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Click on ``wooldridge'', then scroll down to ``wage2'' for more
+    information on this dataset
+  \end{itemize}
+\item
+  Starting with a new R script, load the package and the data (as well
+  as the \texttt{tidyverse}, which should always be your first line)
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{library}\NormalTok{(tidyverse)}
+\KeywordTok{library}\NormalTok{(wooldridge)}
+\KeywordTok{data}\NormalTok{(wage2)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Missing data}
+\protect\hypertarget{missing-data}{}
+\begin{itemize}
+\tightlist
+\item
+  Get the summary statistics for the data by typing:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{summary}\NormalTok{(wage2)}
+\CommentTok{\#\# Same command, using pipes:}
+\NormalTok{wage2 }\OperatorTok{\%>\%}\StringTok{ }\KeywordTok{summary}\NormalTok{()}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  You'll see that some of the variables list \texttt{NA} in the summary.
+  This is R's way of telling us that there are missing values for these
+  variables
+
+  \begin{itemize}
+  \tightlist
+  \item
+    For instance, the variable \texttt{brthord} has 83 missing values
+    (\texttt{NA\textquotesingle{}s\ \ \ :83})
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Replacing missing observations}
+\protect\hypertarget{replacing-missing-observations}{}
+\begin{itemize}
+\tightlist
+\item
+  Suppose we know something about how the data was constructed. In
+  particular, imagine we know that all the missing values in the
+  \texttt{brthord} variable are people without siblings.
+\item
+  Using this information, we might want to create a new variable that
+  replaces the missing observations with a value of 1:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{wage2 <{-}}\StringTok{ }\NormalTok{wage2 }\OperatorTok{\%>\%}
+\StringTok{  }\KeywordTok{mutate}\NormalTok{(}\DataTypeTok{brthord\_new =} \KeywordTok{ifelse}\NormalTok{(}\KeywordTok{is.na}\NormalTok{(brthord), }\DecValTok{1}\NormalTok{, brthord))}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Understanding the code}
+\protect\hypertarget{understanding-the-code}{}
+\begin{itemize}
+\tightlist
+\item
+  The first line begins \texttt{wage2\ \textless{}-\ wage2}, which looks
+  strange. We are telling R to overwrite the existing \texttt{wage2}
+  object with a new one that is a transformation of the original.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    We could instead just create a new dataframe and begin the line
+    \texttt{df\ \textless{}-\ wage2} (we did this last week). There's no
+    ``correct'' way--whichever makes sense to you
+  \end{itemize}
+\item
+  Next we pipe the existing \texttt{wage2} data through the
+  \texttt{mutate()} function, which adds new variables. In this case,
+  we're making a new variable called \texttt{brthord\_new}.
+\item
+  The \texttt{ifelse()} function is a \emph{conditional} statement that
+  takes three arguments.
+
+  \begin{itemize}
+  \tightlist
+  \item
+    First argument: \texttt{is.na(brthord)}. This expression simply
+    checks to see if each observation in brthord is \texttt{NA} or not
+  \item
+    Second argument: What to do if the first statement is \textbf{true}.
+    In this case, we want the variable \texttt{brthord\_new} to take a
+    value of ``1'' if \texttt{brthord} is \texttt{NA}.
+  \item
+    Third argument: What to do if the first statement is \textbf{false}.
+    In this case, we want the variable \texttt{brthord\_new} to take the
+    same value as \texttt{brthord}, if \texttt{brthord} is \textbf{not}
+    \texttt{NA}.
+  \end{itemize}
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Conditional statements}
+\protect\hypertarget{conditional-statements}{}
+\begin{itemize}
+\tightlist
+\item
+  Conditional statements are common in programming, but can be difficult
+  to wrap your head around at first.
+\item
+  Practice using the \texttt{ifelse()} by making up some examples:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\CommentTok{\#\# Define an arbitrary variable}
+\NormalTok{x <{-}}\StringTok{ }\DecValTok{2}
+\CommentTok{\#\# Write some sample ifelse statements}
+\KeywordTok{ifelse}\NormalTok{(}\KeywordTok{is.na}\NormalTok{(x), }\DecValTok{1}\NormalTok{, }\DecValTok{0}\NormalTok{)}
+\KeywordTok{ifelse}\NormalTok{(x }\OperatorTok{==}\StringTok{ }\DecValTok{3}\NormalTok{, }\DecValTok{1}\NormalTok{, }\DecValTok{0}\NormalTok{) }\CommentTok{\# Note the double equals sign}
+\KeywordTok{ifelse}\NormalTok{(x }\OperatorTok{<}\StringTok{ }\DecValTok{1}\NormalTok{, }\StringTok{"cat"}\NormalTok{, }\StringTok{"dog"}\NormalTok{)}
+\KeywordTok{ifelse}\NormalTok{(x }\OperatorTok{+}\StringTok{ }\DecValTok{7} \OperatorTok{<}\StringTok{ }\DecValTok{10000}\NormalTok{, }\StringTok{"yes"}\NormalTok{, }\StringTok{"no"}\NormalTok{)}
+\KeywordTok{ifelse}\NormalTok{(x }\OperatorTok{>=}\StringTok{ }\DecValTok{2}\NormalTok{, }\OtherTok{TRUE}\NormalTok{, }\OtherTok{FALSE}\NormalTok{)}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Fixing nonsensical data}
+\protect\hypertarget{fixing-nonsensical-data}{}
+\begin{itemize}
+\tightlist
+\item
+  Consider the variables \texttt{exper} and \texttt{tenure}. Logically,
+  \texttt{tenure}\(\leq\)\texttt{exper} for all observations (why?)
+\item
+  To fix this, let's create a new variable that is defined as:
+\end{itemize}
+
+\[tenure\_new_i = \begin{cases} tenure_i &\text{ if } tenure_i \leq exper_i \\ exper_i &\text{ if } tenure_i > exper_i \end{cases}\]
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{wage2 <{-}}\StringTok{ }\NormalTok{wage2 }\OperatorTok{\%>\%}
+\StringTok{  }\KeywordTok{mutate}\NormalTok{(}\DataTypeTok{tenure\_new =} \KeywordTok{ifelse}\NormalTok{(tenure }\OperatorTok{>}\StringTok{ }\NormalTok{exper, }
+\NormalTok{                             exper, tenure))}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Use \texttt{summary()} to check if this variable is different than the
+  original \texttt{tenure} variable.
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Multiple regression}
+\protect\hypertarget{multiple-regression}{}
+\begin{itemize}
+\tightlist
+\item
+  Consider a simple regression of log wages on age:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{age, }\DataTypeTok{data=}\NormalTok{wage2) }\OperatorTok{\%>\%}\StringTok{ }\KeywordTok{summary}\NormalTok{()}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  Adding independent variables is simple. Let's regress log wages on age
+  and education:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{age }\OperatorTok{+}\StringTok{ }\NormalTok{educ, }\DataTypeTok{data=}\NormalTok{wage2) }\OperatorTok{\%>\%}\StringTok{ }\KeywordTok{summary}\NormalTok{()}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  We can add as many variables as we want using the plus sign
+\end{itemize}
+\end{frame}
+
+\begin{frame}[fragile]{Saving regression results}
+\protect\hypertarget{saving-regression-results}{}
+\begin{itemize}
+\tightlist
+\item
+  In R, all functions and their outputs are \emph{objects}. This means
+  we can store them as variables
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{simple\_reg\_model <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{age, }\DataTypeTok{data=}\NormalTok{wage2)}
+\NormalTok{multiple\_reg\_model <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{age }\OperatorTok{+}\StringTok{ }\NormalTok{educ, }\DataTypeTok{data=}\NormalTok{wage2)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  We can check the structure of these objects with the \texttt{str()}
+  function:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\KeywordTok{str}\NormalTok{(simple\_reg\_model)}
+\end{Highlighting}
+\end{Shaded}
+
+\begin{itemize}
+\tightlist
+\item
+  R tells us that the \texttt{simple\_reg\_model} is a list. We can
+  extract elements of the list with the \texttt{\$}:
+\end{itemize}
+
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{beta\_hat <{-}}\StringTok{ }\NormalTok{simple\_reg\_model}\OperatorTok{$}\NormalTok{coefficients}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\begin{frame}[fragile]{Saving regression results (continued)}
+\protect\hypertarget{saving-regression-results-continued}{}
+\begin{itemize}
+\tightlist
+\item
+  The variable \texttt{beta\_hat} is simply a vector of the estimated
+  coefficients
+
+  \begin{itemize}
+  \tightlist
+  \item
+    Check the value of \texttt{beta\_hat} against the output of
+    \texttt{summary(simple\_reg\_model)}
+  \end{itemize}
+\item
+  The \(\beta\) estimate for the \texttt{age} variable is therefore
+  \texttt{beta\_hat{[}2{]}} (or alternatively
+  \texttt{beta\_hat{[}"age"{]}})
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Omitted variable bias}
+\protect\hypertarget{omitted-variable-bias}{}
+Suppose we have the true model:
+
+\[Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + u,\]
+
+but we instead estimate:
+
+\[y = \tilde{\beta}_0 + \tilde{\beta}_1 x_1 + \tilde{u}\]
+
+We know that the estimate \(\tilde{\beta}_1\) is:
+
+\[\tilde{\beta}_1 = \hat{\beta}_1 + \hat{\beta_2} \hat{\delta}_1\]
+
+where \(\hat{\delta}_1\) is from the regression:
+
+\[x_2 = \hat{\delta}_0 + \hat{\delta}_1 x_1 + \hat{u}\]
+\end{frame}
+
+\begin{frame}{Omitted variable bias}
+\protect\hypertarget{omitted-variable-bias-1}{}
+\begin{itemize}
+\item
+  The term \(\hat{\beta_2} \hat{\delta}_1\) is the \emph{omitted
+  variable bias} from the simple linear regression model
+\item
+  We can calculate this in R. First, suppose the true model is:
+\end{itemize}
+
+\[lwage_i = \beta_0 + \beta_1 age_i + \beta_2 IQ_i + u_i\]
+
+\begin{itemize}
+\tightlist
+\item
+  We want to calculate the omitted variable bias of our estimate
+  \(\tilde{\beta}_1\) in the estimation equation:
+\end{itemize}
+
+\[lwage_i = \tilde{\beta}_0 + \tilde{\beta}_1 age_i + \tilde{u}_i\]
+\end{frame}
+
+\begin{frame}[fragile]{OVB in R}
+\protect\hypertarget{ovb-in-r}{}
+\begin{Shaded}
+\begin{Highlighting}[]
+\NormalTok{simple\_model <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{age, }\DataTypeTok{data=}\NormalTok{wage2)}
+
+\CommentTok{\#\# Save beta\_1 estimate:}
+\NormalTok{beta\_}\DecValTok{1}\NormalTok{\_tilde <{-}}\StringTok{ }\NormalTok{simple\_model}\OperatorTok{$}\NormalTok{coefficients[}\StringTok{"age"}\NormalTok{]}
+
+\NormalTok{true\_model <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{age }\OperatorTok{+}\StringTok{ }\NormalTok{IQ, }\DataTypeTok{data=}\NormalTok{wage2)}
+
+\CommentTok{\#\# Save beta\_1 estimate:}
+\NormalTok{beta\_}\DecValTok{1}\NormalTok{\_hat <{-}}\StringTok{ }\NormalTok{true\_model}\OperatorTok{$}\NormalTok{coefficients[}\StringTok{"age"}\NormalTok{]}
+
+\CommentTok{\#\# OVB is difference between estimates:}
+\NormalTok{beta\_}\DecValTok{1}\NormalTok{\_tilde }\OperatorTok{{-}}\StringTok{ }\NormalTok{beta\_}\DecValTok{1}\NormalTok{\_hat}
+\end{Highlighting}
+\end{Shaded}
+\end{frame}
+
+\end{document}
