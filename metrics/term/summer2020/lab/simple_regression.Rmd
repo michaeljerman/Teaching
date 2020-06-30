@@ -1,7 +1,7 @@
 ---
 title: "Simple Linear Regression in R"
-author: "ECON 424/427"
-date: "Winter 2020"
+author: "ECON 424"
+date: "Summer 2020"
 output: beamer_presentation
 ---
 
@@ -23,6 +23,7 @@ knitr::opts_chunk$set(echo = TRUE)
 install.packages("tidyverse")
 ```
 - Note that this might take quite a while to install (~15 minutes)
+  - If you have difficulty installing the tidyverse on your home computer, use rstudio.cloud instead
 - Next install the `wooldridge` package:
 ```{r, eval=F}
 install.packages("wooldridge")
