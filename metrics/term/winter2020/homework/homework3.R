@@ -4,7 +4,7 @@ qdir <- ("~/Teaching/metrics/questions/multiple_regression/")
 
 q_vec_1 <- c(
     "assumptions_bias.Rmd",
-    "r2.Rmd",
+    "obb.Rmd",
     "wagereg.Rmd",
     "wagereg2.Rmd",
     "wagereg3.Rmd",
