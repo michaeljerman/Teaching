@@ -128,7 +128,7 @@
 
 \title{Functional Form}
 \author{ECON 424/427}
-\date{Winter 2020}
+\date{Summer 2020}
 
 \begin{document}
 \frame{\titlepage}
@@ -186,9 +186,9 @@
 
 \begin{Shaded}
 \begin{Highlighting}[]
-\NormalTok{sleep75 <{-}}\StringTok{ }\NormalTok{sleep75 }\OperatorTok{\%>\%}
+\NormalTok{sleep75 \textless{}{-}}\StringTok{ }\NormalTok{sleep75 }\OperatorTok{\%\textgreater{}\%}
 \StringTok{  }\KeywordTok{mutate}\NormalTok{(}\DataTypeTok{expersqu =}\NormalTok{ exper}\OperatorTok{\^{}}\DecValTok{2}\NormalTok{)}
-\NormalTok{lm1 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lhrwage}\OperatorTok{\textasciitilde{}}\NormalTok{educ}\OperatorTok{+}\NormalTok{exper}\OperatorTok{+}\NormalTok{expersqu, }\DataTypeTok{data=}\NormalTok{sleep75)}
+\NormalTok{lm1 \textless{}{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lhrwage}\OperatorTok{\textasciitilde{}}\NormalTok{educ}\OperatorTok{+}\NormalTok{exper}\OperatorTok{+}\NormalTok{expersqu, }\DataTypeTok{data=}\NormalTok{sleep75)}
 \end{Highlighting}
 \end{Shaded}
 
@@ -201,7 +201,7 @@
 
 \begin{Shaded}
 \begin{Highlighting}[]
-\NormalTok{lm2 <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lhrwage}\OperatorTok{\textasciitilde{}}\NormalTok{educ}\OperatorTok{+}\NormalTok{exper}\OperatorTok{+}\KeywordTok{I}\NormalTok{(exper}\OperatorTok{\^{}}\DecValTok{2}\NormalTok{), }\DataTypeTok{data=}\NormalTok{sleep75)}
+\NormalTok{lm2 \textless{}{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lhrwage}\OperatorTok{\textasciitilde{}}\NormalTok{educ}\OperatorTok{+}\NormalTok{exper}\OperatorTok{+}\KeywordTok{I}\NormalTok{(exper}\OperatorTok{\^{}}\DecValTok{2}\NormalTok{), }\DataTypeTok{data=}\NormalTok{sleep75)}
 \KeywordTok{summary}\NormalTok{(lm1) }
 \KeywordTok{summary}\NormalTok{(lm2)    }\CommentTok{\# Compare to results from lm1}
 \end{Highlighting}
@@ -249,7 +249,7 @@
 
 \begin{Shaded}
 \begin{Highlighting}[]
-\NormalTok{x <{-}}\StringTok{ }\DecValTok{7} \CommentTok{\# years of experience}
+\NormalTok{x \textless{}{-}}\StringTok{ }\DecValTok{7} \CommentTok{\# years of experience}
 \NormalTok{lm1}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{3}\NormalTok{] }\OperatorTok{+}\StringTok{ }\DecValTok{2}\OperatorTok{*}\NormalTok{lm1}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{4}\NormalTok{]}\OperatorTok{*}\NormalTok{x}
 \end{Highlighting}
 \end{Shaded}
@@ -293,10 +293,10 @@
 \begin{Highlighting}[]
 \CommentTok{\#\# Convert minutes of sleep to hours of sleep for}
 \CommentTok{\#\#   easier interpretation}
-\NormalTok{sleep75 <{-}}\StringTok{ }\NormalTok{sleep75 }\OperatorTok{\%>\%}
+\NormalTok{sleep75 \textless{}{-}}\StringTok{ }\NormalTok{sleep75 }\OperatorTok{\%\textgreater{}\%}
 \StringTok{    }\KeywordTok{mutate}\NormalTok{(}\DataTypeTok{sleep\_hours =}\NormalTok{ sleep}\OperatorTok{/}\DecValTok{60}\NormalTok{)}
 
-\NormalTok{lm\_sleep <{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lhrwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{expersqu }\OperatorTok{+}
+\NormalTok{lm\_sleep \textless{}{-}}\StringTok{ }\KeywordTok{lm}\NormalTok{(lhrwage }\OperatorTok{\textasciitilde{}}\StringTok{ }\NormalTok{educ }\OperatorTok{+}\StringTok{ }\NormalTok{exper }\OperatorTok{+}\StringTok{ }\NormalTok{expersqu }\OperatorTok{+}
 \StringTok{                   }\NormalTok{sleep\_hours }\OperatorTok{+}\StringTok{ }\NormalTok{educ}\OperatorTok{:}\NormalTok{sleep\_hours,}
                \DataTypeTok{data =}\NormalTok{ sleep75)}
 \KeywordTok{summary}\NormalTok{(lm\_sleep)}
@@ -318,7 +318,7 @@
 \begin{Shaded}
 \begin{Highlighting}[]
 \NormalTok{lm\_sleep}\OperatorTok{$}\NormalTok{coefficients }\CommentTok{\# Print coefficients to get index}
-\NormalTok{x <{-}}\StringTok{ }\DecValTok{7} \CommentTok{\# hours of sleep}
+\NormalTok{x \textless{}{-}}\StringTok{ }\DecValTok{7} \CommentTok{\# hours of sleep}
 \NormalTok{lm\_sleep}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{2}\NormalTok{] }\OperatorTok{+}\StringTok{ }\NormalTok{lm\_sleep}\OperatorTok{$}\NormalTok{coefficients[}\DecValTok{6}\NormalTok{]}\OperatorTok{*}\NormalTok{x}
 \end{Highlighting}
 \end{Shaded}

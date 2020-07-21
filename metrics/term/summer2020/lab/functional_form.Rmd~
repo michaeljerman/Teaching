@@ -1,10 +1,9 @@
 ---
-title: "Multiple Linear Regression Inference in R"
+title: "Functional Form"
 author: "ECON 424/427"
 date: "Winter 2020"
 output: 
-  beamer_presentation:
-    fonttheme: "structurebold"
+  beamer_presentation
 ---
 
 ```{r setup, include=FALSE}
@@ -12,91 +11,91 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 ```
 
 ## Goals for this week
-- Learn how to conduct hypothesis tests of individual regression coefficients
-- Learn how to conduct joint hypothesis tests involving multiple regression coefficients
+- Learn how to interpret coefficients in regressions with quadratic terms
+- Learn how to interpret coefficients in regressions with interaction terms
+
 
 
 ## Data and Packages
-- We will use the `lawsch85` dataset from the `wooldridge` package
-- We will also need to install the `car` package ("Companion to Applied Regression")
-```{r, eval=F}
-install.packages("car")
-```
-- Starting with a new R script, load the `car` and `wooldridge` packages and the data (as well as the `tidyverse`, which should always be your first line)
-```{r, eval=F}
+- We will use the `sleep75` dataset from the `wooldridge` package
+- Starting with a new R script, load the `wooldridge` package and the data (as well as the `tidyverse`, which should always be your first line)
+```{r}
 library(tidyverse)
 library(wooldridge)
-library(car)
-data(lawsch85)
+data("sleep75")
 ```
-## Regressions and Hypothesis Testing
-- Run the following regression: 
-$$log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$$
-```{r, eval=F}
-lm1 <- lm(lsalary ~ LSAT + GPA + rank, data=lawsch85) 
-summary(lm1)
+## Using and Interpreting Quadratic Terms
+- Let's allow experience to enter the wage equation quadratically:
+$$log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 exper^2 + u$$
+- R won't let us enter `exper^2` directly into the `lm()` function (the "`^`" symbol has special meaning in an R formula)
+- We can create a new variable in our dataframe called `expersqu`:
+```{r}
+sleep75 <- sleep75 %>%
+  mutate(expersqu = exper^2)
+lm1 <- lm(lhrwage~educ+exper+expersqu, data=sleep75)
 ```
-- Note that we are regressing a dependent variable in log form on independent variables that are not in log form. Recall that in this case, we may interpret the coefficient on independent variable $j$ as:
-$$\hat{\beta}_j = \dfrac{ \%\Delta Y}{\Delta X} *\dfrac{1}{100}$$
-- In other words, $100\hat{\beta}_j$ is the predicted percentage change in $Y$ for a one-unit increase in $X$.
-
-
-## Regression Summary
-- In the regression output (from the `summary()` function), note how R reports the t-statistic (`t value`) and the p-value (`Pr(>|t|)`) for the test:
-$$H_0: \beta_j = 0$$
-$$H_1: \beta_j \neq 0$$
-- Note that the t-statistic is simply the coefficient estimate divided by the standard error
-
-## Conducting One-Tailed Tests
-- Suppose we wish to conduct a one-tailed test at the 5% significance level for the hypothesis test:
-$$H_0: \beta_{LSAT} = 0$$
-$$H_1: \beta_{LSAT} > 0$$
-- First, get the critical value $c$ for the test by typing
-```{r, eval = F}
-qt(0.95, 138)
-```
-- where $138=n-k-1$ is the degrees of freedom (reported by R), where $n$ is the sample size and $k$ is the number of variables included in the regression. The "0.95" in this command refers to the significance level ($1-0.05$). Then use the t-statistic to conduct the test using the regression output and the critical value.
-
-## Other Hypothesis Tests
-$$H_0: \beta_{LSAT}=\beta_{GPA}$$
-$$H_1: \beta_{LSAT}\neq\beta_{GPA}$$ 
-```{r, eval=F}
-linearHypothesis(lm1, "LSAT = GPA")
-```
-- `linearHypothesis()` function is from the `car` library
-- First argument: the fitted linear regression model object
-- Second argument: the hypothesis (or vector of hypotheses) to test
-- Use the reported p-value (`Pr(>F)`) to make your conclusions
-
-## More Hypothesis Tests
-$$H_0: \beta_{GPA} = 1$$
-$$H_1: \beta_{GPA} \neq 1$$ 
-```{r, eval=F}
-linearHypothesis(lm1, "GPA = 1")
+- Or we can use the `I()` function to tell R to interpret an expression in a formula "as is":
+```{r}
+lm2 <- lm(lhrwage~educ+exper+I(exper^2), data=sleep75)
+summary(lm1) 
+summary(lm2)    # Compare to results from lm1
 ```
 
-$$H_0: \beta_{GPA} = \beta_{LSAT} = 0$$
-$$H_1: \beta_{GPA} \neq 0 \text{ or } \beta_{LSAT}\neq 0$$ 
-```{r, eval=F}
-linearHypothesis(lm1, c("GPA = 0", "LSAT = 0"))
+## Marginal Effects
+- Recall that the marginal effect of experience on log wages in this regression is:
+$$\dfrac{\Delta \log(wage)}{\Delta exper} = \hat{\beta}_2 + 2\hat{\beta}_3 exper$$
+- View the vector (list) of estimated coefficients with:
+```{r, eval=T, echo=F}
+library(wooldridge)
+library(tidyverse)
+data("sleep75")
+sleep75 <- sleep75 %>%
+  mutate(expersqu = exper^2)
+lm1 <- lm(lhrwage~educ+exper+expersqu, data=sleep75)
+```
+```{r, eval=T}
+lm1$coefficients
+```
+- We see that the variables of interest (`exper` and `expersqu`) are the 3rd and 4th elements of the vector
+
+## Calculating Marginal Effects
+- Calculate the marginal effect for $x$ years of experience with:
+```{r}
+x <- 7 # years of experience
+lm1$coefficients[3] + 2*lm1$coefficients[4]*x
 ```
 
-## Example F-test
-- Let’s consider whether to augment the model to include the variables $log(cost)$ and $log(libvol)$ in the model (denoted `lcost` and `llibvol` in the dataset). In other words, we want to compare the following models:
-- Restricted model:
-$$log(salary) = \beta_0 +\beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$$ 
+## Turning Points
+- Recall the turning point at which the marginal effect of experience on log wages changes sign is:
+$$\dfrac{-\hat{\beta}_2}{2\hat{\beta}_3} = exper^*$$
+- In R:
+```{r}
+## Note the parentheses! R follows PEMDAS
+-lm1$coefficients[3]/(2*lm1$coefficients[4])
+```
 
-- Unrestricted model:
-$$log(salary) = \beta_0 +\beta_1 LSAT + \beta_2 GPA + \beta_3 rank + \beta_4 lcost + \beta_5 llibvol + u$$ 
+## Interaction Terms
+- The `sleep75` data set contains measures of time allocation, such as average nightly minutes of sleep per week. We can check if the amount of sleep a person gets affects earnings:
+\begin{align*}\log(wage) = &\beta_0 + \beta_1 educ + \beta_2exper + \beta_3 exper^2 + \\ &\beta_4sleep\_hours + \beta_5educ*sleep\_hours + u\end{align*}
+- We use the "`:`" for interactions in R formulas (not "`*`")
+```{r}
+## Convert minutes of sleep to hours of sleep for
+##   easier interpretation
+sleep75 <- sleep75 %>%
+    mutate(sleep_hours = sleep/60)
 
-- Want to test the joint hypothesis:
-$$H_0: \beta_{lcost} = 0 \text{ and } \beta_{llibvol} = 0$$
-$$H_1: \beta_{lcost} \neq 0 \text{ or } \beta_{llibvol} \neq 0$$
-
-## Example F-test
-```{r, eval=F}
-lm2 <- lm(lsalary ~ LSAT + GPA + rank + lcost + llibvol,
-	                     data=lawsch85)
-linearHypothesis(lm2, c("lcost=0", "llibvol=0")						 
-```						 
-
+lm_sleep <- lm(lhrwage ~ educ + exper + expersqu +
+                   sleep_hours + educ:sleep_hours,
+               data = sleep75)
+summary(lm_sleep)
+```
+                   
+## Marginal Effects with Interactions
+- With interaction terms, the marginal effect of education on wage is:
+$$\dfrac{\Delta \log(wage)}{\Delta educ} = \hat{\beta}_1 + \hat{\beta}_5 sleep\_hours$$
+- In R:
+```{r}
+lm_sleep$coefficients # Print coefficients to get index
+x <- 7 # hours of sleep
+lm_sleep$coefficients[2] + lm_sleep$coefficients[6]*x
+```

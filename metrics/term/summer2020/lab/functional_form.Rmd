@@ -1,7 +1,7 @@
 ---
 title: "Functional Form"
 author: "ECON 424/427"
-date: "Winter 2020"
+date: "Summer 2020"
 output: 
   beamer_presentation
 ---
