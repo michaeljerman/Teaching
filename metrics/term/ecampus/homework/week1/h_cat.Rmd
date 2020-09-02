@@ -1,0 +1,21 @@
+Question
+========
+
+Install the package `cowsay` in R. Load the package by entering `library(cowsay)` into the terminal. Next, execute the function:
+
+```{r}
+say("catfact")
+```
+
+Copy and paste the fact about cats that R generated into the answer box below.
+
+Answerlist
+----------
+* 1
+* 2
+* 3
+
+Meta-information
+================
+extype: schoice
+exsolution: 100

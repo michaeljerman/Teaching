@@ -1,0 +1,52 @@
+```{r data generation, echo=F, results="hide"}
+x <- round(runif(9, -10, 10), 1)
+xbar <- mean(x)
+sdx <- sd(x)
+n <- length(x)
+mu0 <- xbar - 2.5
+
+t <- (xbar - mu0)/(sdx/sqrt(n))
+
+tcrit <- -qt(0.95, n-1)
+
+correct <- ifelse(t > tcrit, "Reject $H_0$", "Fail to reject $H_0$")
+incorrect <- ifelse(t < tcrit, "Fail to reject $H_0$", "Reject $H_0$")
+```
+
+Question
+========
+Consider the following data:
+
+| $i$ | $x_i$ |
+|:---:|:---:|
+| 1 | `r x[1]` |
+| 2 | `r x[2]` | 
+| 3 | `r x[3]` | 
+| 4 | `r x[4]` | 
+| 5 | `r x[5]` | 
+| 6 | `r x[6]` |
+| 7 | `r x[7]` | 
+| 8 | `r x[8]` | 
+| 9 | `r x[9]` | 
+
+(Here are the data in text form so you can copy/paste if you wish)
+
+`r x`
+
+Suppose we wish to perform the hypothesis test: 
+
+$$H_0: \mu = `r mu0`$$
+$$H_1: \mu > `r mu0`$$
+
+If you perform the test at the 95% level, what is your conclusion?
+
+Answerlist
+----------
+* `r correct`
+* `r incorrect`
+* There is not enough information to answer this question
+
+Meta-information
+================
+extype: schoice
+exsolution: 100

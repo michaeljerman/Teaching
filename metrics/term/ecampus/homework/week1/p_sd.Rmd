@@ -1,0 +1,30 @@
+```{r data generation, echo=F, results="hide"}
+x <- round(runif(5, -10, 10), 1)
+sol <- sd(x)
+```
+
+Question
+========
+Consider the following data:
+
+| $i$ | $x_i$ |
+|:---:|:---:|
+| 1 | `r x[1]` |
+| 2 | `r x[2]` | 
+| 3 | `r x[3]` | 
+| 4 | `r x[4]` | 
+| 5 | `r x[5]` | 
+
+(Here are the data in text form so you can copy/paste if you wish)
+
+`r x`
+
+Use R to calculate the standard deviation of $x$.
+
+Round your answer to two decimal places.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.1

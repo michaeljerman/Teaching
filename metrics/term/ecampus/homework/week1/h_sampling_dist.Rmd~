@@ -1,0 +1,16 @@
+Question
+========
+Suppose $\bar{x}$ is the mean of a sample drawn from a random variable $X$, and let $(a, ~b)$ be a 99% confidence interval for $\bar{x}$. What is the probability that $a \leq \mu_X \leq b$, where $\mu_X = E(X)$?
+
+Answerlist
+----------
+* Exactly 99%
+* Approximately 99%
+* Exactly 1%
+* Approximately 1%
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

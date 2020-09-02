@@ -1,0 +1,21 @@
+```{r data generation, echo=F, results="hide"}
+x <- sample(c(90, 95), 1)
+a <- 100-x
+```
+
+Question
+========
+Suppose $\bar{x}$ is the mean of a sample drawn from a random variable $X$, and let $(a, ~b)$ be a `r x`% confidence interval for $\bar{x}$. What is the probability that $a \leq \mu_X \leq b$, where $\mu_X = E(X)$?
+
+Answerlist
+----------
+* Exactly `r x`%
+* Approximately `r x`%
+* Exactly `r a`%
+* Approximately `r a`%
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

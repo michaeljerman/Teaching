@@ -1,0 +1,16 @@
+library(exams)
+
+qdir <- ("~/Teaching/metrics/term/ecampus/homework/week1")
+
+q_vec <- c(
+    "h_sampling_dist.Rmd",
+)
+
+q_list <- as.list(paste0(qdir, q_vec))
+
+exams2canvas(
+  q_list, 
+  n=20, 
+  dir="~/Teaching/metrics/term/ecampus/homework/week1", 
+  name="homework_week1"
+)
