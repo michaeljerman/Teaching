@@ -1,0 +1,6 @@
+<p>Install the package "cowsay" in R. Load the package by entering</p>
+<pre>library(cowsay)</pre>
+<p>into the terminal. Next, execute the function:</p>
+<pre>say("catfact")</pre>
+<p>Copy and paste the fact about cats that R generated into the answer box below.</p>
+

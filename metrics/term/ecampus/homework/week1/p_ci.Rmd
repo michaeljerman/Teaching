@@ -30,10 +30,9 @@ Consider the following data:
 | 9 | | `r x[9]` | 
 | 10 | | `r x[10]` | 
 
-(Here are the data in text form so you can copy/paste if you wish)
+Here are the data represented as a vector (you should be able to copy/paste this into RStudio):
 
-`r x`
-
+$x=(`r x`)$
 
 The 90% confidence interval for $\mu$ (the mean of $x$) is given as
 
@@ -41,7 +40,7 @@ $$[a, `r sol[2]`]$$
 
 where $a$ is defined by
 
-$$P(a \leq \mu \leq `r sol[2]`) = 90\%$$.
+$$P(a \leq \mu \leq `r sol[2]`) = 90\%$$
 
 Calculate $a$. Round your answer to two decimal places.
 
