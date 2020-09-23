@@ -1,0 +1,232 @@
+\documentclass[12pt]{article}
+
+\usepackage{hyperref}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{times}
+\usepackage[backend=bibtex, natbib=true, style=authoryear]{biblatex}
+\addbibresource{templatebib.bib}
+\usepackage{url}
+\usepackage{float}
+\usepackage[nottoc, notlof]{tocbibind}
+\usepackage{graphicx}
+\usepackage{ctable}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{threeparttable}
+%\usepackage{subfigure}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumerate}
+\usepackage{setspace}
+\usepackage{epigraph}
+\usepackage{appendix}
+\usepackage{etoolbox}
+\usepackage{bm} %use \boldsymbol{} for greek bold
+\usepackage{mathrsfs} %$\mathscr{L}$ or B for script letters
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+\usepackage{chngcntr}
+\usepackage{framed}
+
+\newcommand{\diff}{\mbox{Diff}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathcal{P}}
+\newcommand{\e}{\varepsilon}
+\newcommand{\av}{\mbox{Av}}
+\renewcommand{\l}{\lim_{n\rightarrow\infty}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bS}{\mathbf{\Sigma}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bM}{\mathbf{M}}
+\renewcommand{\wp}{\succeq}
+\renewcommand{\sp}{\succ}
+\newcommand{\wlp}{\preceq}
+\newcommand{\slp}{\prec}
+\newcommand{\ind}{\sim}
+\newcommand{\B}{\mathscr{B}}
+\renewcommand{\L}{\mathscr{L}}
+\newcommand{\der}[2]{\ensuremath{\dfrac{\partial #1}{\partial 
+#2}}}
+\renewcommand{\a}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\anum}[1]{\begin{align}#1\end{align}}
+
+
+
+%\bibpunct{(}{)}{;}{a}{,}{,}
+
+
+\frenchspacing
+
+%\doublespace
+
+% \setcounter{secnumdepth}{0}
+
+% \renewcommand*\thechapter{\Roman{chapter}}
+% \renewcommand*\thepart{\Roman{part}}
+% %\renewcommand*\thesection{\arabic{section}.}
+% \renewcommand*\thesubsection{\Alph{subsection}.}
+% \renewcommand*\thesubsubsection{\roman{subsubsection}}
+% \renewcommand*\theparagraph{\thesubsubsection}
+% \renewcommand*\thesubparagraph{\thesubsubsection}
+% %\renewcommand*\subsection{\thesection.}
+% %\renewcommand*\subsubsection{\thesubsection.}
+% %\renewcommand*\paragraph{\thesubsubsection.}
+% %\renewcommand*\subparagraph{\theparagraph.}
+
+% \setcounter{tocdepth}{1}
+% 
+
+
+% \usepackage{titlesec}
+% \titleformat{\chapter}[display]{\normalfont\centering\bfseries}{\MakeUppercase{\chaptertitlename}~\MakeUppercase{\thechapter}}{12pt}{\MakeUppercase}
+% \titleformat{\section}[display]{\normalfont\centering\bfseries}{\thesection}{}{}
+% \titleformat{\subsection}[display]{\normalfont\bfseries}{\thesubsection}{}{}
+
+\usepackage[parfill]{parskip}
+
+\begin{document}
+
+\begin{center}
+  \textbf{\textsc{Case Study (100 points) \\ Industrial Organization Theory and Policy \\ ECON 460 }}
+\end{center}
+
+\bigskip
+
+\begin{itemize}
+\item Work on the case study will be throughout the entire course. Note the due dates and do not wait
+until the last minute to complete the assignments.
+\item You will be working in groups of 2-4.
+\end{itemize}
+
+Once assigned \textbf{CONTACT YOUR PARTNER ASAP} and exchange emails and phone numbers. \textit{You
+have 48 hours to respond back to your partner.} If you do not respond, you will be reassigned. Check
+your email or Canvas message when partners are assigned and connect with your partner!
+
+If a student reports that his/her partner(s) is not responding in a timely manner (within 48 hours), the
+partner(s) will automatically receive a personal 2-point deduction of the final case study grade. \textit{I
+encourage you to communicate regularly with your case study partner.}
+
+If you want to email me to discuss that your partner is being difficult, that’s fine and we can work
+through that. But if your partner is not responding, let me know ASAP!
+
+\paragraph{Case Study Topic:} There is a list of term paper topics on pg. 666-667 of the text. From this list, you may choose one of
+the following options:
+\begin{enumerate}
+\item[1.] Choose a real-world industry from Chapter 8 that has experienced considerable change in
+market structure. Document this change and explain its main causes.
+\item[2.] Choose a real-world cartel other than OPEC and explain the successes and failures of the cartel.
+In this particular cartel, what are the principle forces that make cooperation difficult?
+\item[4.] Choose two real-world oligopoly industries, one where market power is low and another where
+market power is high. Document and explain these differences.
+\item[8.] Choose a real-world industry in which government has imposed a marketing restriction.
+Explain the restriction. Discuss the (1) government motives, (2) economic consequences, and
+(3) social welfare implications of the restriction.
+\item[11.] In professional sports, leagues are given permission to cooperate in some areas but not others.
+Document this fact for one professional sport and explain which forms of cooperation are
+socially desirable and which are socially harmful.
+
+\item[16.] In Chapter 20, we discussed various reasons for government regulation that were motivated by
+evidence from behavioral economics. Discuss one particular regulation that is motivated by
+behavioral economic evidence and explain the social benefits and costs of the regulation.
+\end{enumerate}
+
+Recall that this is an economics class, so your paper should examine the economics of the particular
+topic you choose. There is a lot of room for you to be creative or find something that interests you.
+Ideas for choosing a topic:
+\begin{itemize}
+\item Scan some of the major journals in industrial organization theory.
+\item Read a local or national paper to find current events that are interesting or controversial that can
+be examined through the lens of one of the listed topics.
+\item Do a Google search of IO terms and economics, court cases, etc. or a combination of them all!
+  \end{enumerate}
+If you have questions about a possible topic,
+email me.
+
+\paragraph{Term Paper Requirements:} Your paper and other submissions should be professionally done. That is, they should be free from
+errors in logic, spelling, and grammar.
+\begin{itemize}
+\item \textbf{Length:} Quality is more important than length, however your paper should be at least 12-14
+pages, double-spaced, Times New Roman 12pt font, with 1-inch margins.
+\item \textbf{References:} You must reference at least 5 peer-reviewed economics journal articles (not
+business magazines). Try using an EconLit search to identify relevant literature from
+economics and other law or policy journals. You can get help with this from an OSU librarian.
+\item \textbf{Style:} Write your paper in the style of a journal article. The Rand Journal, the Journal of
+Industrial Economics, and the Review of Industrial Organization are good examples. I would
+suggest you search out a few of their articles to see how references/citations/etc. are done.
+\item \textbf{References:} Use Chicago Manual of Style Author-Date system for citations - do not just
+  provide the URL.
+  \begin{itemize}
+\item \href{https://www.aeaweb.org/journals/policies/sample-references}{https://www.aeaweb.org/journals/policies/sample-references}
+\item \href{http://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-2.html}{http://www.chicagomanualofstyle.org/tools_citationguide/citation-guide-2.html}
+\item \href{https://owl.english.purdue.edu/owl/resource/717/10/}{https://owl.english.purdue.edu/owl/resource/717/10/}
+  \end{itemize}
+\item \textbf{Structure:} Divide your paper into sections and/or subsections (for example, I. Introduction, II.
+Literature Review ... and VI. Conclusion). Include a cover page.
+\item \textbf{Topic:} On your cover page, please list which term paper topic you have chosen to address (for
+  example, “Term Paper Topic: 1. Choose a real-world industry from ...).
+  \end{itemize}
+
+\textbf{Deadlines:}
+\begin{itemize}
+\item \textbf{Proposal (5 pts):} Submit via Canvas, a 1-2 paragraph proposal that explains what term paper
+topic you have chosen. Provide some details which may include explaining what you believe
+(at this point) are the major conflicting interests, stakeholders, or points of view. This is due
+\textit{October 11th at 11:59pm PST.}
+\item \textbf{First Project Report (15 pts):} Submit via Canvas your First Project Report which is a
+description of the topic, accompanying literature review, and outline. This report will describe
+the topic and its context and explain why your group believes it is interesting and/or significant.
+The report will also contain an initial literature review related to your topic. Your goal is to
+begin to find out what is known about the topic you chose, as well as any previous research that
+has been done on a similar topic. The goal is to identify the “major” or “most significant”
+items, including major findings and how you are beginning to answer the topic question. The
+outline of the paper should be detailed - more than tag lines – with a sentence or two per item.
+Do NOT write “We plan to find out more information about company x.” Instead write,
+“Company X does is a leader in this industry...” Provide a greater explanation and use the
+literature review and research you have done to get a strong start on your outline. You should
+have quite a bit of information at this point! This is due \textit{November 1st at 11:59pm PST.}
+
+\item \textbf{Online Presentation/Report (25 pts):} Upload via Canvas a 10-15 minute report on your
+project. State the topic you have chosen, two or three of the economic issues you find most
+interesting, some of the most relevant/interesting economic considerations, and an expected
+summary of your conclusions (which could change, but base it off of what you’ve determined
+up to this point). Your presentation should be web accessible, i.e. all of your information
+should be visible if someone pushes play. This means you might have to add voice-overs, video
+recording, or effects to present the information. This can be done using Kaltura, Power Point,
+etc. Also post your Power Point in the group discussion board! This is due \textit{November 15th at 11:59pm PST.}
+
+\item \textbf{Comments on Presentations (5 pts):} This is an individual assignment – after presentations are
+posted for all groups in the discussion board, review the presentations and post a
+thoughtful/helpful/constructive criticism/etc. comment. Every student should post his/her own
+comment, on EACH presentation. Comments are due \textit{November 19th at 11:59pm PST.}
+
+\item \textbf{Rough Draft of Final Paper (5 pts):} Submit via Canvas a rough draft of your final paper.
+Your grade will come from submission of your rough draft (not content) but will provide the
+instructor an opportunity to provide constructive feedback prior to submission of your final
+paper. This is due \textit{November 29th at 11:59pm PST.}
+\item \textbf{Final Paper (35 pts):} The final version of your paper is due \textit{December 10th @ 11:59pm PST.}
+\item \textbf{Partner Review (10 pts):} These points are assigned via feedback from your partner, however
+the instructor makes the final decision on point allocation. You will use Google Form to fill out
+your partner evaluation, linked via Canvas. Be honest in assessing your partner! You are
+required to give feedback on your partner. This is especially important if you do not allocate
+your partner full points. The only person who will see this review is the instructor. If you do not
+complete the Partner Review you will automatically receive a 5-point deduction, regardless of
+your partner’s feedback. This is due December 12th @ 11:59pm PST, after you submit your
+final paper.
+\end{itemize}
+
+\textbf{GRADING STANDARDS FOR TERM PAPERS AND ESSAY EXAMS:}
+
+Your grade for the final term paper submission will be broken down into the following categories:
+Grammar (5 points), Clarity (5 points), Five sources (see 2.B. above) (5 points), Discussion (15
+points), Organization (5 points).
+
+
+
+
+
+
+\end{Document}
