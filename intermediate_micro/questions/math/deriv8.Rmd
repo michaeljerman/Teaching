@@ -5,7 +5,7 @@ Consider the function
 
 $$u = x_1^4x_2$$
 
-Calculate $\dfrac{partial u}{\partial x_2}$.
+Calculate $\dfrac{\partial u}{\partial x_2}$.
 
 Answerlist
 ----------
