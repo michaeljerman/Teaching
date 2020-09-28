@@ -78,4 +78,4 @@ qplot(x=educ, y=lwage, data=wage2)
 
 
 
-[Table of contents](2_0.html) | [Next](2_1.html) 
+[Table of contents](2_0.html) | [Next](2_2.html) 
