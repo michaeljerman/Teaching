@@ -1,0 +1,18 @@
+---
+title: "OLS Statistical Properties, Part II"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## Lecture Video
+
+**Embedded Video:**
+[https://media.oregonstate.edu/media/t/0_fdojvp6s](https://media.oregonstate.edu/media/t/0_fdojvp6s)
+
+
+
+
+[Back](2_7.html) | [Table of contents](2_0.html) | [Next](2_9.html) 

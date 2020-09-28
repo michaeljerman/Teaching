@@ -1,0 +1,28 @@
+---
+title: "Week 3: Multiple Regression Model"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## Table of contents
+1. [](3_1.html)
+2. [](3_2.html)
+3. [](3_3.html)
+4. [](3_4.html)
+5. [](3_5.html)
+6. [](3_6.html)
+7. [](3_7.html)
+8. [](3_8.html)
+9. [](3_9.html)
+10. [](3_10.html)
+11. [](3_11.html)
+12. [](3_12.html) 
+
+
+---
+
+[Begin](3_1.html)
+

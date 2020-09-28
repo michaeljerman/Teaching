@@ -19,3 +19,10 @@ wage_bar - beta1_hat*educ_bar
 
 ## OLS:
 wage_reg <- lm(wage ~ educ, data=wage2)
+summary(wage_reg)
+
+## Plot residuals
+qplot(x=wage2$educ, y=wage_reg$residuals)
+
+## Create logged variables
+wage2$leduc <- log(wage2$educ)

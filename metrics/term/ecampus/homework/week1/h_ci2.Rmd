@@ -18,7 +18,7 @@ Question
 Consider the following data:
 
 | $i$ | | $x_i$ |
-|:---:|:---::---:|
+|:---:|:---:|:---:|
 | 1 | | `r x[1]` |
 | 2 | | `r x[2]` | 
 | 3 | | `r x[3]` | 

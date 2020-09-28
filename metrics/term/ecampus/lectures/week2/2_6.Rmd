@@ -1,0 +1,42 @@
+---
+title: "Coefficient Interpretation"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+
+library(wooldridge)
+library(ggplot2)
+data(wage2)
+```
+
+## Lecture Video
+
+**Embedded Video:**
+[https://media.oregonstate.edu/media/t/0_0fzbr8q9](https://media.oregonstate.edu/media/t/0_0fzbr8q9)
+
+## Log-Log Regressions in R
+
+Suppose we wish to estimate the log-log model:
+
+$$\ln(wage) = \beta_0 + \beta_1 \ln(educ) + u$$
+
+In the `wage2` dataset, we have a variable that corresponds to $\ln(wage)$, called `lwage`. However, we don't have a variable for $\ln(educ)$. Let's add one to the data frame:
+
+```{r}
+wage2$leduc <- log(wage2$educ)
+```
+
+A new variable is added to the `wage2` data frame, called `leduc`. It is the natural log of the `educ` variable from the same data frame.
+
+Now we can run the log-log regression:
+
+```{r}
+lm(lwage ~ leduc, data=wage2)
+```
+
+
+
+
+[Back](2_5.html) | [Table of contents](2_0.html) | [Next](2_7.html) 

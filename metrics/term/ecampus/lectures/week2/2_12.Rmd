@@ -1,0 +1,54 @@
+---
+title: "Standard Errors"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+
+library(wooldridge)
+library(ggplot2)
+data(wage2)
+```
+
+## Lecture Video
+
+**Embedded Video:**
+[https://media.oregonstate.edu/media/t/0_fkoy2smg](https://media.oregonstate.edu/media/t/0_fkoy2smg)
+
+## Standard Error Estimation in R
+
+We've seen theoretically how to calculate the standard errors of the OLS estimate $\widehat{\beta}_1$. Luckily, R does most of the hard work for us when we want to calculate standard errors using real-world data. In fact, we've already seen them!
+
+```{r, eval=T}
+wage_reg <- lm(wage ~ educ, data=wage2)
+summary(wage_reg)
+```
+
+R reports the standard errors for the OLS estimates in the `Std. Error` column from the summary results. From the results, we see that $se(\widehat{\beta}_1) = 5.695$.
+
+## Practice Question
+
+Suppose we restrict our sample to people who have less than a college degree (education less than 16 years). What do we expect to happen to the standard error of $\widehat{\beta}_1$?
+
+<div id="spoiler" style="display:none">
+
+As we restrict the sample, SST\textsubscript{X}, the variance in education, will decrease. We therefore expect the standard error to increase. 
+
+We can test this directly in R by using the `subset()` function to create a new data frame:
+
+```{r}
+wage2_nocollege <- subset(wage2, educ < 16)
+nocollege_reg <- lm(wage ~ educ, data=wage2_nocollege)
+summary(nocollege_reg)
+```
+
+The standard error has increased to $se(\widehat{\beta}_1) = 11.44$
+
+
+</div>
+
+<button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler') .style.display=='none') {document.getElementById('spoiler') .style.display=''}else{document.getElementById('spoiler') .style.display='none'}">Show/Hide Solution</button>
+
+
+[Back](2_11.html) | [Table of contents](2_0.html) 
