@@ -17,20 +17,20 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 
 Continue using the previous data:
 
-```{r}
+```{r, eval=T}
 x <- c(15.6, 16.2, 22.5, 20.5, 16.4, 19.4, 16.6, 17.9, 12.7, 13.9)
 ```
 
 First we find the critical t-values for the two-sided test at the 95% confidence level. But since R does not have the ability to calculate two-sided tests, we can use the fact that a t-distribution is symmetric to find the one-sided critical values associated with a 97.5% confidence level (1 - 0.05/2). 
 
-```{r}
+```{r, eval=T}
 n <- length(x)
 tcrit <- qt(0.975, n-1)
 ```
 
 Now we can calculate the upper and lower bounds on our 95% confidence interval:
 
-```{r}
+```{r, eval=T}
 xbar <- mean(x)
 sdx <- sd(x)
 

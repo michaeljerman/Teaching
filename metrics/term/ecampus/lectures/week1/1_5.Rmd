@@ -17,7 +17,7 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 
 Let's begin by loading the data that Sal (from Khan Academy) uses in this video. Open a new script file in RStudio, and add the following code:
 
-```{r}
+```{r, eval=T}
 x <- c(15.6, 16.2, 22.5, 20.5, 16.4, 19.4, 16.6, 17.9, 12.7, 13.9)
 ```
 
