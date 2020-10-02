@@ -37,13 +37,13 @@ $x=(`r x`)$
 
 The 90% confidence interval for $\mu$ (the mean of $x$) is given as
 
-$$[`r sol[1]`, `r sol[2]`]$$
+$$(a, b)$$
 
 where $a$ is defined by
 
-$$P(`r sol[1]` \leq \mu \leq `r sol[2]`) = 90\%$$
+$$P(a \leq \mu \leq b) = 90\%$$
 
-Calculate $a$. Round your answer to two decimal places.
+Calculate $a$, the *lower* limit of the confidence interval. Round your answer to two decimal places.
 
 Meta-information
 ================

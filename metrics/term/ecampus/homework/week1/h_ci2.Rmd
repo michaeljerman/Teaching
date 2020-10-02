@@ -2,7 +2,7 @@
 x <- round(runif(10, -10, 10), 1)
 
 n <- length(x)
-tcrit <- qt(0.95, n-1)
+tcrit <- qt(0.975, n-1)
 
 xbar <- mean(x)
 sdx <- sd(x)
@@ -35,18 +35,18 @@ Here are the data represented as a vector (you should be able to copy/paste this
 $x=(`r x`)$
 
 
-The 90% confidence interval for $\mu$ (the mean of $x$) is given as
+The 95% confidence interval for $\mu$ (the mean of $x$) is given as
 
-$$[`r sol[1]`, `r sol[2]`]$$
+$$(a, b)$$
 
-where $a$ is defined by
+where $b$ is defined by
 
-$$P(`r sol[1]` \leq \mu \leq `r sol[2]`) = 90\%$$
+$$P(a \leq \mu \leq b) = 95\%$$
 
-Calculate $b$. Round your answer to two decimal places.
+Calculate $b$, the *upper* limit of the confidence interval. Round your answer to two decimal places.
 
 Meta-information
 ================
 extype: num
-exsolution: `r sol[1]`
+exsolution: `r sol[2]`
 extol: 0.1
