@@ -9,7 +9,7 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 
 ## Lecture Video
 
-**Embedded video:**[https://youtu.be/hV4pdjHCKuA](https://youtu.be/hV4pdjHCKuA)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/hV4pdjHCKuA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 [Click here to view the video on the Khan Academy website.](https://www.khanacademy.org/math/statistics-probability/confidence-intervals-one-sample/old-confidence-interval-videos/v/t-statistic-confidence-interval)
 

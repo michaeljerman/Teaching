@@ -11,6 +11,7 @@ q_vec <- c(
     "h_ci.Rmd",
     "h_ci2.Rmd",
     "h_ttest.Rmd",
+    "h_hyp_test.Rmd",
     "h_hyp_test.Rmd"
 )
 
@@ -18,7 +19,7 @@ q_list <- as.list(paste0(qdir, q_vec))
 
 exams2canvas(
   q_list, 
-  n=20, 
+  n=5, 
   dir=qdir,
   name="homework_week1"
 )

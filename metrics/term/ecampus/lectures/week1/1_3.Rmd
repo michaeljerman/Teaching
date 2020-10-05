@@ -11,7 +11,7 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 
 The following video was produced by R-Ladies Sydney as part of their online textbook [RYouWithMe](https://rladiessydney.org/courses/ryouwithme/).
 
-**Embedded Video**[https://youtu.be/v6VygIgvoZU](https://youtu.be/v6VygIgvoZU)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/v6VygIgvoZU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Econometrics Packages
 

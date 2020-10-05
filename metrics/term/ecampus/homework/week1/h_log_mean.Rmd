@@ -1,5 +1,5 @@
 ```{r data generation, echo=F, results="hide"}
-x <- round(runif(10, -10, 10), 1)
+x <- round(runif(10, 1, 11), 1)
 sol <- mean(log(x))
 ```
 
