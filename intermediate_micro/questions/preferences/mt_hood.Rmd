@@ -1,0 +1,25 @@
+Question
+========
+The following diagram shows a topographical map of Oregon's Mt Hood:
+
+```{r, echo=F, results="hide"}
+include_supplement("mthood.png",
+                          dir="~/Teaching/intermediate_micro/images")
+```
+![](mthood.png)
+	
+To hikers are traveling to the top of the mountain. Currently, one is located at point A and the other is located at point B. Which hiker is at a higher elevation at this time?
+
+
+Answerlist
+----------
+* A
+* B
+* Both hikers are at the same elevation
+* There's not enough information to answer this question
+	
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000

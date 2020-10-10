@@ -1,0 +1,17 @@
+Question
+========
+
+$$\sum_{i=1}^n (x_i - \bar{x}) \bar{y} = ?$$
+Answerlist
+----------
+* 0
+* $$\sum_{i=1}^n (x_i - \bar{x})y_i$$
+* $$\sum_{i=1}^n (y_i - \bar{y})y_i$$
+* $$\sum_{i=1}^n (x_i - \bar{x})x_i$$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+<!-- exshuffle: 4 -->

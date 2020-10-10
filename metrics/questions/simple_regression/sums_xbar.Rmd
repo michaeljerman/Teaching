@@ -1,0 +1,17 @@
+Question
+========
+
+$$\sum_{i=1}^n x_i = ?$$
+Answerlist
+----------
+* 0
+* $$\sum_{i=1}^n (x_i - \bar{x})$$
+* $$\bar{x}$$
+* $$n\bar{x}$$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+<!-- exshuffle: 4 -->
