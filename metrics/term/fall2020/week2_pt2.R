@@ -20,4 +20,5 @@ lm(wage ~ educ, data=wage2)
 ## First, create a new leduc variable
 wage2$log_educ <- log(wage2$educ)
 
-lm(lwage ~ log_educ, data=wage2)
+loglogmodel <- lm(lwage ~ log_educ, data=wage2)
+summary(loglogmodel)
