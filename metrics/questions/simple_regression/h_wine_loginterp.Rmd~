@@ -1,0 +1,24 @@
+Question
+========
+
+Consider the log-log model 
+
+$$deaths_i = \beta_0 + \beta_1 alcohol_i + u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita. 
+
+You estimate the equation using OLS and obtain an estimate $\hat{\beta}_1$. Is this likely to be an accurate estimate of the causal effect of alcohol consumption on death rates within a country?
+
+
+Answerlist
+----------
+* Yes, OLS always results in unbiased estimates of causal effects
+* No, the covariance of alcohol consumption and the error term $u_i$ is likely to be nonzero
+* No, the $R^2$ of the regression is very low
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 100
+exshuffle: 3

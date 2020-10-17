@@ -1,0 +1,21 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(wine)
+sol <- summary(lm(log(deaths) ~ alcohol, data=wine))$coefficients[2,1]*100
+```
+
+Question
+========
+
+Use the `wine` dataset from the `wooldridge` to estimate the following model:
+
+$$\log(deaths) = \beta_0 + \beta_1 alcohol + u$$
+
+Assume that assumptions SLR1--SLR4 are met. If the variable $alcohol$ were to increase by one unit, by what percent would we expect the death rate to increase in a country? Note: Your answer should be a percent, not a proportion.
+
+Round your answer to one decimal place.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`

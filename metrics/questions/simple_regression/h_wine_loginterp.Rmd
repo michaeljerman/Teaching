@@ -1,0 +1,17 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(wine)
+sol <- summary(lm(log(deaths) ~ I(log(alcohol)), data=wine))$coefficients[2,1]
+```
+
+Question
+========
+
+Consider the `wine` dataset from the `wooldridge` package in R. Using a simple linear regression model, calculate the alcohol elasticity of death rates in the sample of countries.
+
+Round your answer to two decimal places.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`

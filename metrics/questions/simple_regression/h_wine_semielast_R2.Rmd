@@ -1,0 +1,21 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(wine)
+sol <- summary(lm(log(deaths) ~ alcohol, data=wine))$r.squared
+```
+
+Question
+========
+
+Use the `wine` dataset from the `wooldridge` to estimate the following model:
+
+$$\log(deaths) = \beta_0 + \beta_1 alcohol + u$$
+
+What proportion of the variation in $\log(deaths)$ is explained by the variation of alcohol consumption across countries in the sample?
+
+Round your answer to one decimal place.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`

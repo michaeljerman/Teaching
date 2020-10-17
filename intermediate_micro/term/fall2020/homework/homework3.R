@@ -3,11 +3,11 @@ library(exams)
 qdir <- ("~/Teaching/intermediate_micro/questions/")
 
 q_vec <- c(
-    "preferences/nonconvex.Rmd",
-    "preferences/satiated.Rmd",
-    "preferences/violated1.Rmd",
-    "preferences/violated2.Rmd",
-    "preferences/mt_hood.Rmd"
+    "choice/corner.Rmd",
+    "choice/h_optimal1.Rmd",
+    "choice/h_optimal2.Rmd",
+    "choice/h_optimal3.Rmd",
+    "choice/h_optimal4.Rmd"
 )
 
 
@@ -18,8 +18,8 @@ exams2canvas(
   q_list, 
   n=1, 
   dir="~/Teaching/intermediate_micro/term/fall2020/homework", 
-  name="homework3",
-  points=2,
+  name="Homework 3",
+  points=1,
   maxattempts=100
 )
 
