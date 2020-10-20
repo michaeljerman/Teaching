@@ -8,6 +8,7 @@ $$log(deaths_i) = \beta_0 + \beta_1 log(alcohol_i) + u_i$$
 where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita. 
 
 What is the interpretation of $\beta_1$?
+
 Answerlist
 ----------
 * An increase of per capita alcohol consumption by 1% will increase death rates by $\beta_1$%
