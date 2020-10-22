@@ -1,7 +1,7 @@
 Question
 ========
 
-Suppose there are two goods, $c_1$ and $c_2$, where $c_1$ represents the total consumption of a composite good this year, while $c_2$ is the total amount of the composite good consumed next year. If an agent consumes less of $c_1$, they can instead consume more $c_2$. Agents can invest their savings in $c_1$ and earn interest $r$, which allows them to consume $(1+r)c_2$ more next year for every unit of $c_1$ they give up this year. If we plot the budget line for this consumer with $c_2$ on the vertical axis, what is the slope of this line?
+Suppose there are two goods, $c_1$ and $c_2$, where $c_1$ represents the total consumption of a composite good this year, while $c_2$ is the total amount of the composite good consumed next year. If an agent consumes less of $c_1$, they can instead consume more $c_2$. Agents can invest their savings in $c_1$ and earn interest $r$, which allows them to consume $(1+r)$ more next year for every unit of $c_1$ they give up this year. If we plot the budget line for this consumer with $c_2$ on the vertical axis, what is the slope of this line?
 
 Answerlist
 ----------
