@@ -1,25 +1,28 @@
 ---
-title: ""
+title: "Variance, Part II"
 output: html_document
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, eval=F)
-library(wooldridge)
+source(week3.R)
 ```
 
 ## Lecture Video
 
-**Embedded Video:**
-[https://media.oregonstate.edu/media/t/0_s77niqd8](https://media.oregonstate.edu/media/t/0_s77niqd8)
+<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&playerId=kaltura_player&entry_id=0_d28958g8&flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=0_s77niqd8" width="720" height="480"  allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>
 
-## R Example
 
 ## Practice Question
+When should we prefer more parsimonious models?
 
+1. Always
+2. Whenever we are confident that there is no omitted variable bias
+3. Whenever $R^2$ is high
+4. Whenever $R^2$ is low
 
 <div id="spoiler" style="display:none">
-
+If we are confident that there is no omitted variable bias, then we should generally prefer using more parsimonious models (2). Leaving out variables that might be correlated with our explanatory variable of interest may allow us to more precisely estimate that variable.
 </div>
 
 <button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler') .style.display=='none') {document.getElementById('spoiler') .style.display=''}else{document.getElementById('spoiler') .style.display='none'}">Show/Hide Solution</button>

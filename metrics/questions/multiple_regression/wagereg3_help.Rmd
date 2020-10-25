@@ -1,0 +1,38 @@
+```{r data generation, echo=F, results="hide"}
+library(wooldridge)
+data(wage2)
+tenure_new <- ifelse(wage2$tenure > wage2$exper, wage2$exper, wage2$tenure)
+```
+
+Question
+========
+Consider the `wage2` dataset from the `wooldridge` package.
+
+Create a new variable called `tenure_new` that is defined as:
+
+$$tenure\_new_i = \begin{cases} tenure_i &\text{ if } tenure_i \leq exper_i \\ exper_i &\text{ if } tenure_i > exper_i \end{cases}$$
+
+We can do this by first creating a copy of the `tenure` variable in the dataset, then replacing values that where the condition $tenure_i > exper_i$:
+
+```
+wage2$tenure_new <- wage2$tenure
+wage2$tenure_new[wage2_tenure > wage2$exper] <- wage2$exper[wage2_tenure > wage2$exper]
+```
+
+You can also use these `ifelse()` function:
+
+```
+wage2$tenure_new <- ifelse(wage2$tenure > wage2$exper, wage2$exper, wage2$tenure)
+```
+
+Enter `?ifelse` to learn more about how this function works. 
+
+What is the mean of $tenure\_new$? 
+
+Round your answer to two decimal places.
+
+Meta-information
+================
+extype: num
+exsolution: `r mean(tenure_new)`
+extol: 0.1
