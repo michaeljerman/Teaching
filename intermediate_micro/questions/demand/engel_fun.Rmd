@@ -1,12 +1,10 @@
 ```{r data generation, echo=F, results="hide"}
 library(MASS)
-c <- sample(c(3,7), 1)
-d <- sample(c(2,5), 1)
-p1 <- sample(c(2,3), 1)
-p2 <- sample(c(4,5), 1)
+c <- 2
+d <- 2
+p1 <- 4
+p2 <- sample(seq(1,9,.5), 1)
 m <- sample(c(11,21), 1)
-num <- MASS:::.rat(c/((c+d)*p1))$rat[1]
-denom <- MASS:::.rat(c/((c+d)*p1))$rat[2]
 ```
 
 
@@ -23,10 +21,10 @@ Find an expression for the consumer's Engel curve for good 1, $x_1(m)$.
 
 Answerlist
 ----------
-* $\dfrac{`r num` m}{`r denom`}$
-* $\dfrac{`r num` }{`r denom` m}$
-* $\dfrac{`r c` m}{`r d`}$
-* $\dfrac{`r c` }{`r d` m}$
+* $\dfrac{m}{8}$
+* $\dfrac{p_1}{8}
+* $\dfrac{p_2}{8}$
+* $\dfrac{8}{m}$
 
 
 

@@ -12,11 +12,11 @@ Question
 
 Suppose a consumer's optimal consumption of a good is determined by the equation 
 
-$$x_1^* = x_1(p_1, p_2, m)$$
+$$x_1^* = x_1(m)$$
 
-where $p_1$ is the price of good 1, $p_2$ is the price of good 2, and $m$ is the consumer's income. If
+where $m$ is the consumer's income. If
 
-$$\dfrac{\partial x_1}{\partial m } = `r d`$$
+$$\dfrac{\Delta x_1}{\Delta m } = `r d`$$
 
 which of the following must be true? (Choose the *best* answer). 
 

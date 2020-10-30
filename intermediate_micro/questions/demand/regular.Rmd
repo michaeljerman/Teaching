@@ -1,6 +1,6 @@
 Question
 ========
-Suppose a consumer has a demand curve $x_1(p_1)$ with $\dfrac{d x_1}{dp_1} < 0$. Which of the following *must* be true?
+Suppose a consumer has a demand curve $x_1(p_1)$ with $\dfrac{\Delta x_1}{\Delta p_1} < 0$. Which of the following *must* be true?
 
 Answerlist
 ----------
