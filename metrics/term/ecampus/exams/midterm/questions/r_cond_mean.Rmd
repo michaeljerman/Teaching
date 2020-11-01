@@ -1,0 +1,15 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["r_cond_mean"]]
+```
+
+Question
+========
+In the data, what is the average wage of people with more than 12 years of education?
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .001

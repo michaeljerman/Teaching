@@ -1,0 +1,22 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["r_multiple2"]]
+```
+
+Question
+========
+Consider the model 
+
+$$log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 feduc + u$$
+
+What is the t-statistic associated with the test:
+
+$$H_0: \beta_3 = 0$$
+$$H_1: \beta_3 \neq 0 $$
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .001

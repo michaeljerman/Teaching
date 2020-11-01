@@ -1,0 +1,17 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["r_semielast"]]
+```
+
+Question
+========
+Using a simple linear regression (one explanatory variable and one outcome variable), estimate the semi elasticity of education on wages. In other words, if education increases by 1 year, by what percent would you expect wage to increase?
+
+Note that your answer should be in the form of a percentage.
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .001

@@ -1,0 +1,19 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["r_cond_var"]]
+```
+
+Question
+========
+Which group has a higher variance in wages, those with less than or equal to 12 years of education (`educ <= 12`), or those with greater than 12 years of education (`educ > 12`)?
+
+Answerlist
+-------------
+* `r sol[1]`
+* `r sol[2]`
+
+Meta-information
+================
+extype: schoice
+exsolution: 10
+

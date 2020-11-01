@@ -1,0 +1,22 @@
+Question
+========
+
+Consider the regression model:
+
+$$Y = \beta_0 + \beta_1 X + u$$
+
+Which of the following assumptions would, if **not** satisfied, lead to a biased estimate of $\beta_0$ and $\beta_1$?
+
+Answerlist
+----------
+* $E(u|X) = 0$
+* $u \sim N(0, \sigma^2)$
+* $u \sim t_{n-k-1}$
+* $var(u_i) = \sigma^2$, for all $i$
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

@@ -1,0 +1,24 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["ovb"]]
+```
+
+Question
+========
+Using R, estimate the simple regression model:
+
+$$wage_i = \beta_0 + \beta_1 exper_i + u_i.$$
+
+Next, estimate the multiple regression model:
+
+$$wage_i = \beta_0 + \beta_1 exper_i + \beta_2 IQ_i + u_i.$$
+
+Calculate the omitted variable bias from the simple regression model, assuming that the multiple regression model is the "correct" model.
+
+Round your answer to three decimal places.
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.001

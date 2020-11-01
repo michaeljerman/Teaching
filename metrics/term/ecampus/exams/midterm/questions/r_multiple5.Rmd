@@ -1,0 +1,21 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["r_multiple5"]]
+```
+
+
+Question
+========
+Consider the model 
+
+$$log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 feduc + u$$
+
+Using a 10% level of significance, test the hypothesis:
+$$H_0: \beta_{4} = 0$$
+$$H_1: \beta_{4} \neq 0$$
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .001

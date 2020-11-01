@@ -1,0 +1,21 @@
+Question
+========
+Suppose you wish to estimate the marginal effect of parental education on a individual's level of education. You estimate the following model:
+
+$$educ = \beta_0 + \beta_1 meduc + \beta_2 feduc + u$$
+
+Is the OLS estimate of $\beta_2$ likely to be an unbiased estimate of the true $\beta_2$?
+
+Answerlist
+------------
+* Yes
+* No, because $E(u) != 0$
+* No, because there are many things that affect education that are not included in this model
+* No, becuase $E(u|meduc, feduc) != 0$
+
+Meta-information
+================
+extype: schoice
+exsolution: 0001
+exshuffle: 4
+

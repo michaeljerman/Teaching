@@ -1,0 +1,15 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[[1]]
+```
+
+Question
+========
+According to the data, what is the sample mean of the `lwage` variable?
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .001

@@ -1,0 +1,26 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["r_simple_hyp"]]
+```
+
+Question
+========
+Consider the model 
+
+$$lwage = \beta_0 + \beta_1 educ + u$$
+
+where $educ$ is a person's education (in years) and $lwage=\log(wage)$ is the log of annual earnings. 
+
+Suppose you wish to test the hypothesis that an extra year of education has a nonzero marginal effect on wages against a two-sided alternative at the 1% significance level. What do you conclude?
+
+Answerlist
+-------------
+* `r sol[1]`
+* `r sol[2]`
+
+Meta-information
+================
+extype: schoice
+exsolution: 10
+exshuffle: 2
+

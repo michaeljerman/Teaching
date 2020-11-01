@@ -1,0 +1,15 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["r_obs"]]
+```
+
+Question
+========
+How many total observations are there in the dataset?
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .001

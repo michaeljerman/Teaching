@@ -1,0 +1,25 @@
+Question
+========
+
+Consider the regression model:
+
+$$Y = \beta_0 + \beta_1 X + u$$
+
+Which of the following assumptions is necessary to show that 
+
+$$\dfrac{\hat{\beta}_1 - \beta_1}{se(\hat{\beta}_1)} \sim t_{n-k-1}$$
+
+Answerlist
+----------
+* $E(u|X) = 0$
+* $u \sim N(0, \sigma^2)$
+* $E(u) = 0$
+* $var(u_i) = \sigma^2$, for all $i$
+* All of the above
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 00001
+

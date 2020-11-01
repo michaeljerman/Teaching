@@ -1,0 +1,15 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["r_elast"]]
+```
+
+Question
+========
+Using a simple linear regression (one explanatory variable and one outcome variable), estimate the education elasticity of wages. In other words, if education increases by 1%, by what percent would you expect wage to increase?
+
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: .001

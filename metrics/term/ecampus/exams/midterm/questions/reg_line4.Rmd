@@ -1,0 +1,21 @@
+Question
+========
+Consider the simple linear regression equation:
+
+$$Y = \beta_0 + \beta_1 X + u$$
+
+The following diagram shows random samples from $X$ and $Y$ (as dots), along with the OLS regression line of best fit (the solid black line).
+
+```{r, echo=F, results="hide"}
+include_supplement("reg_line.png",
+                          dir="~/Teaching/metrics/questions/img")
+```
+![](reg_line.png)
+
+According to the diagram, what is the value of $y_i$, where observation $i$ is the red dot?
+
+Meta-information
+================
+extype: num
+exsolution: 9.66
+extol: .1

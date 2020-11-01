@@ -1,0 +1,18 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["wagereg"]]
+```
+
+Question
+========
+
+Using R, estimate the following model:
+$$\hat{educ}= \beta_0−\beta_1 sibs+ \beta_2meduc+\beta_3feduc$$ 
+
+Suppose that a person has two siblings and their mother and father each have 12 years of education. What is that person's expected level of education?
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.001

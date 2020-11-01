@@ -1,0 +1,30 @@
+```{r data generation, echo=F, results="hide"}
+desc <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/desc.Rda")
+```
+
+
+Question
+========
+
+For this exam you will use a unique dataset. DO NOT SHARE THIS DATASET WITH ANY OF YOUR CLASSMATES. To access your dataset, enter the command:
+
+`r desc`
+
+in R, or place this line at the top of your script file. This will create a dataframe object in R called `df` that you should use to answer each of the following questions.
+
+For numeric questions, you can copy and paste your answers from RStudio directly into Canvas, or you can round to 3 decimal places.
+
+
+Click "I understand the instructions" before moving on.
+
+Answerlist
+--------
+* I understand the instructions
+* I DO NOT understand the instructions
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 10
+

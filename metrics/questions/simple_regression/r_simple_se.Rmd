@@ -1,0 +1,19 @@
+```{r data generation, echo=F, results="hide"}
+sol_list <- readRDS("/home/mj/Teaching/metrics/term/ecampus/exams/midterm/tmp/temp_data.Rda")
+sol <- sol_list[["r_simple_se"]]
+```
+
+
+Consider the model 
+
+$$lwage = \beta_0 + \beta_1 educ + u$$
+
+where $educ$ is a person's education (in years) and $lwage=\log(wage)$ is the log of annual earnings. 
+
+What is the estimated standard error on education ($\hat{\beta}_1$)?
+
+Meta-information
+================
+extype: num
+exsolution: `r sol`
+extol: 0.001
