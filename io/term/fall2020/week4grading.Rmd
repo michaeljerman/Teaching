@@ -1,18 +1,19 @@
 ---
-title: "Week 4 Grading"
+title: "Week 6 Grading"
 output: pdf_document
 date: \today
 ---
 
 Three assignments need to be graded for this week, all for Industrial Organization and Policy. The assignments are:
 
-1. Homework Week 2
-2. Homework Week 3
-3. Discussion Week 3
+1. Homework Week 4
+2. Homework Week 5
+3. Discussion Week 4
+4. Discussion Week 5
 
 Rubrics are as follows:
 
-## Homework Week 2
+## Homework Week 3
 
 *Total estimated time: 1-2 hours*
 
@@ -29,7 +30,7 @@ Rubrics are as follows:
 	  - plus 2 points for correct answer
     - Part c: (5 points) Full credit for any reasonable-sounding answer
 
-## Homework Week 3
+## Homework Week 4
 
 *Total estimated time: 1-2 hours*
 
@@ -43,8 +44,9 @@ Rubrics are as follows:
     - (5 points) I think the answer is $1,900. I might be wrong. Seems we should give full credit for effort on this one.
 3. (5 points) The keyword you're looking for is "natural monopoly." But be generous---full credit for any discussion about "costs" or "social benefit." Minus three points for an answer like "the government does bad things and is wrong to award monopolies."
   
-## Week 3 Discussion
+## Week 3 and Week 4 Discussion
 
 *Total estimated time: 30 minuntes--1 hour*
 
 - Each person needs to have submitted two posts (speedgrader will show you all of their posts). Grade 3/5 for anyone missing a post. Feel free to subtract additional points if the conversation is noticeably bad or lazy. I don't expect you to read the comments carefully.
+
