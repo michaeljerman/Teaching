@@ -1,0 +1,13 @@
+---
+title: "Midterm Typos"
+output: pdf_document
+date: \today
+---
+
+## Question 10
+The answers should be:
+
+1. Yes
+2. No, because $E(u) \neq 0$
+3. No, because $E(u|meduc, feduc) \neq 0$
+4. No, because there are many things that affect education that are not included in this model

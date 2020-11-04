@@ -1,0 +1,41 @@
+---
+title: "Midterm Typos"
+output: pdf_document
+date: \today
+---
+
+## Question 10
+*The answers should be:*
+
+1. Yes
+2. No, because $E(u) \neq 0$
+3. No, because $E(u|meduc, feduc) \neq 0$
+4. No, because there are many things that affect education that are not included in this model
+
+## Question 16
+*Too many mistakes on this one, so it's a freebie. Enter the answer 0.2616 for full credit*
+
+
+## Question 17
+*There is no $\beta_4$ in the model, so you can't run that hypothesis test! It should be $\beta_3$ instead. The question should read:*
+
+> Consider the model 
+>
+> $$log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 feduc + u$$
+>
+> Suppose you wish to conduct the following hypothesis test at the 10% level of significance:
+> 
+> $$H_0: \beta_3 = 0$$
+> $$H_1: \beta_3 \neq 0 $$
+> 
+> What is your conclusion?
+ 
+## Question 28
+*Copy/pasted from a previous exercise. It should read $+\beta_1 ...$:*
+
+> Using R, estimate the following model:
+>
+> $$\hat{educ}= \beta_0+\beta_1 sibs+ \beta_2meduc+\beta_3feduc$$ 
+> 
+> Suppose that a person has two siblings and their mother and father each have 12 years of education. What is that person's expected level of education?
+
