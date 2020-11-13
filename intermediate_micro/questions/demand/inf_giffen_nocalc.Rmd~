@@ -1,0 +1,28 @@
+Question
+========
+
+Suppose a consumer's optimal consumption of a good is determined by the equation 
+
+$$x_1^* = x_1(p_1, p_2, m)$$
+
+where $p_1$ is the price of good 1, $p_2$ is the price of good 2, and $m$ is the consumer's income. If
+
+$$\dfrac{\partial x_1}{\partial p_1 } > 0$$
+
+which of the following must be true? 
+
+
+Answerlist
+----------
+* `r "Good 1 is an inferior good"`
+* `r "Good 1 is a normal good"`
+* `r "Good 1 and good 2 are complements"`
+* `r "Good 1 and good 2 are substitutes"`
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4

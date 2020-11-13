@@ -1,8 +1,8 @@
 ```{r data generation, echo=F, results="hide"}
-subs <- sample(seq(3, 5, by=0.1), 1)
+subs <- -sample(seq(3, 5, by=0.1), 1)
 inc <- sample(c(seq(-2, -1), seq(1, 2, by=0.1)), 1)
-sol <- ifelse(inc < 0, "Good 1 is inferior", "Good 1 is normal")
-wrongsol <- ifelse(inc > 0, "Good 1 is inferior", "Good 1 is normal")
+sol <- ifelse(inc > 0, "Good 1 is inferior", "Good 1 is normal")
+wrongsol <- ifelse(inc < 0, "Good 1 is inferior", "Good 1 is normal")
 ```
 
 

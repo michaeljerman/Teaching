@@ -1,0 +1,21 @@
+Question
+========
+Consider a firm technology given by the production function $f(L)$. What is the economic interpretation of the slope of this function?
+
+
+
+Answerlist
+----------
+* The amount production changes as a result of a change in output
+* The change in the maximum output that results from a small change in the quantity of $L$ employed
+* How much the firm prefers $L$ to all other factors 
+* How much the firm prefers $L$ to all other inputs
+* The amount of factor $L$ the firm is willing to give up for a unit of another factor
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 01000
+exshuffle: 5
