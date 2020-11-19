@@ -34,3 +34,15 @@ beta1hat_fun <- function(n){
     return(beta1hat_vec)
 }
     
+variance_fun <- function(sample_size){
+  beta1vec <- beta1hat_fun(sample_size)
+  v <- var(beta1vec)
+  return(v)
+}
+
+sample_sizes_vec <- seq(100, 1000, by=100)
+
+var_vec <- sapply(sample_sizes_vec, variance_fun)
+
+qplot(x=sample_sizes_vec, y=var_vec, geom="line") +
+  geom_smooth(method="lm")

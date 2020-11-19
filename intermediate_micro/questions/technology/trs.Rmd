@@ -8,17 +8,17 @@ Question
 ========
 Consider the production function
 
-$$f(x_1, x_2) = x_1^{`r c`} x_2^{`r d`}$$
+$$f(K, L) = K^{`r c`} L^{`r d`}$$
 
-Calculate the marginal product of factor 1.
+Calculate the marginal productivity of capital.
 
 
 Answerlist
 ----------
-* $`r c`x_1^{`r c-1`}x_2^{`r d`}$
-* $`r d`x_1^{`r c`}x_2^{`r d-1`}$
-* $`r c`x_1^{`r c`}x_2^{`r d-1`}$
-* $`r c`x_1^{`r c-1`}x_2^{`r d-1`}$
+* $`r c`K^{`r c-1`}L^{`r d`}$
+* $`r d`K^{`r c`}L^{`r d-1`}$
+* $`r c`K^{`r c`}L^{`r d-1`}$
+* $`r c`K^{`r c-1`}L^{`r d-1`}$
 
 
 
