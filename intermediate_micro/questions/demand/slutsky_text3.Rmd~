@@ -1,0 +1,23 @@
+Question
+========
+
+This question is a continuation of the previous question.
+
+A consumer's demand for a good is given by the function
+
+$$x_1 = 10 + \dfrac{m}{10p_1}$$
+
+where $p_1$ is the price of good 1 and $m$ is the consumer's income.
+
+Suppose the consumer has an income of $m=120$ and the price of good 1 is originally $p_1=2$. 
+
+Now suppose that the price of good one increases to $p_1 = 3$.
+
+How much of good 1 will the consumer demand at this new price?
+
+
+Meta-information
+================
+extype: num
+exsolution: 14
+

@@ -16,7 +16,7 @@ $$x_1^* = x_1(p_2)$$
 
 where $p_2$ is the price of good 2.
 
-$$\dfrac{d x_1}{ p_2 } = `r d`$$
+$$\dfrac{d x_1}{d p_2 } = `r d`$$
 
 which of the following must be true? (Choose the *best* answer). 
 

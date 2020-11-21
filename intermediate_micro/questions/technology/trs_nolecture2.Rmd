@@ -1,0 +1,15 @@
+Question
+========
+
+Suppose a firm has Cobb-Douglas production technology given by the function
+
+$$f(K,L) = K L^2$$
+
+The firm is profit maximizing and has chosen a production level of $y=32$. If the firm is employing 4 units of labor, how much capital is the firm employing?
+
+
+Meta-information
+================
+extype: num
+exsolution: 2
+

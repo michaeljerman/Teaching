@@ -5,29 +5,21 @@ qdir <- ("~/Teaching/intermediate_micro/questions/")
 q_vec <- c(
   "demand/engel_fun.Rmd",
   "demand/demand_fun.Rmd",
-  ## "demand/gen_demand_fun.Rmd",
   "demand/giffen_graph.Rmd",
-  ## "demand/demand_slope.Rmd",
   "demand/engel_slope.Rmd",
-  ## "demand/cross_slope.Rmd",
-  ## "demand/inf_giffen.Rmd",
+  "demand/cd_slope.Rmd",
   "slutsky/subs_effect_direct.Rmd",
   "slutsky/inc_effect_direct.Rmd",
   "slutsky/subs_sign.Rmd",
   "slutsky/normal_inf.Rmd",
-  ## "technology/mp1.Rmd",
-  ## "technology/trs.Rmd",
-  ## "cost_min/r_costmin_K.Rmd",
-  ## "cost_min/r_costmin_L.Rmd",
-  ## "cost_min/r_tc.Rmd",
-  ## "cost_min/r_atc.Rmd",
-  ## "monopoly/r_revenue.Rmd",
-  ## "monopoly/r_mr.Rmd",
-  ## "monopoly/r_cost.Rmd",
-  ## "monopoly/r_output.Rmd",
-  ## "monopoly/r_atc.Rmd",
-  ## "monopoly/r_price.Rmd",
-  ## "monopoly/r_profit.Rmd"
+  "demand/slutsky_text1.Rmd",
+  "demand/slutsky_text2.Rmd",
+  "demand/slutsky_text3.Rmd",
+  "demand/slutsky_text4.Rmd",
+  "demand/slutsky_text5.Rmd",
+  "demand/slutsky_text6.Rmd",
+  "technology/trs_nolecture.Rmd",
+  "technology/trs_nolecture2.Rmd"
 )
 
 q_list <- as.list(paste0(qdir, q_vec))

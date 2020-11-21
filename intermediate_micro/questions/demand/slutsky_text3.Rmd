@@ -1,0 +1,23 @@
+Question
+========
+
+This question is a continuation of the previous question.
+
+A consumer's demand for a good is given by the function
+
+$$x_1 = 10 + \dfrac{m}{10p_1}$$
+
+where $p_1$ is the price of good 1 and $m$ is the consumer's income.
+
+Suppose the consumer has an income of $m=120$ and the price of good 1 is originally $p_1=2$. 
+
+Now suppose that the price of good one increases to $p_1 = 3$.
+
+If the consumer were to be compensated for this price change in such a way that they would be able to consume the same amount of $x_1$ as before the price change, how much income would the consumer need? (This question is asking about the *total* amount of income that the consumer will need, **not** the change in income).
+
+
+Meta-information
+================
+extype: num
+exsolution: 136
+

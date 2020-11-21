@@ -22,7 +22,7 @@ Find an expression for the consumer's Engel curve for good 1, $x_1(m)$.
 Answerlist
 ----------
 * $\dfrac{m}{8}$
-* $\dfrac{p_1}{8}
+* $\dfrac{p_1}{8}$
 * $\dfrac{p_2}{8}$
 * $\dfrac{8}{m}$
 

@@ -1,0 +1,22 @@
+Question
+========
+
+Suppose a firm has Cobb-Douglas production technology given by the function
+
+$$f(K,L) = K^2 L^3$$
+
+The firm is targeting a production level of $y=20$. If we were to plot the isoquant associated with this production level on a graph with $K$ on the horizontal axis and $L$ on the vertical axis, what would the slope of the isoquant be?
+
+Answerlist
+-------------
+* $\dfrac{2L}{3K}$
+* $\dfrac{20}{K}$
+* $\dfrac{20}{L}$
+* $\dfrac{20}{LK}$
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
+

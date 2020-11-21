@@ -1,0 +1,28 @@
+Question
+========
+A consumer has preferences represented by the utility function:
+
+$$u(x_1, x_2) = x_1^{1/2} x_2^{2/3}$$
+
+The consumer's optimal consumption of $x_1$ is determined by the demand function $x_1 = x_1(p_1)$. When $p_1 = 4$, we observe the consumer demanding $x_1(4) = 17.5$. When the price is $p_1 = 2$, we observe the consumer demand $x_1(2) = z$, where $z$ is a positive real number. 
+
+Which of the following is a possible value for $z$?
+
+
+Answerlist
+----------
+* 18.3
+* 17.3
+* 8.75
+* 17.4
+* 2
+* 4
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 100000
+exshuffle: 6
