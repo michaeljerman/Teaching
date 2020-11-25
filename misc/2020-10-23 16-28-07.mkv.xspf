@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<playlist xmlns="http://xspf.org/ns/0/" xmlns:vlc="http://www.videolan.org/vlc/playlist/ns/0/" version="1">
+	<title>Playlist</title>
+	<trackList>
+		<track>
+			<location>https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1606300696/ei/uN-9X8u6BITokgaevajgAw/ip/73.96.136.202/id/48MFrf5ADp8.1/source/yt_live_broadcast/requiressl/yes/hfr/1/playlist_duration/30/manifest_duration/30/maudio/1/vprv/1/go/1/keepalive/yes/dover/11/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Chfr%2Cplaylist_duration%2Cmanifest_duration%2Cmaudio%2Cvprv%2Cgo%2Citag%2Cplaylist_type/sig/AOq0QJ8wRgIhAJk-V3mzu-YQnWlZaGCp0xHXXMCNnUk2GL1FB_RKu9twAiEA9hxdAx6-bBZkQEYlQqMQ3tO5IZ7u74-4DDpnBMUiv1w%3D/file/index.m3u8</location>
+			<title>Africam Tembe Elephant Park powered by EXPLORE.org</title>
+			<creator>Explore Africa</creator>
+			<annotation>Watch Africam  Tembe Elephant Park - LIVE
+
+Situated in an area that was once the ancient ‘Ivory Route&#39; linking Mozambique and Zululand, Tembe Elephant Park is renowned for having the largest elephants in Africa – and the planet! The park is remote, lying deep in the sand forests and wetlands in northern Tongaland, right on the border between KwaZulu-Natal and Mozambique.
+
+Along with seeing these gentle giants, you can also spot the rest of the Big Five – lion, leopard, black and white rhino and buffalo. There is also the tiniest antelope, the Suni, and a spectacular variety of animals and over 340 bird species. The park consists mainly of closed woodland but offers a great diversity of vegetation, lying within a transition area between tropical and sub-tropical forms.
+
+The camera is situated on the hide at one of the waterholes in the area.
+
+Visit the full multicam experience: http://explore.org
+Facebook: http://goo.gl/SFRAfX  
+Twitter: http://goo.gl/n03NNU  
+
+Be sure to visit and subscribe to all your favorite EXPLORE channels:
+
+Live Cams &amp; Highlights - https://www.youtube.com/c/ExploreLiveNatureCams
+Documentary Films - https://www.youtube.com/c/ExploreFilms</annotation>
+			<info>https://www.youtube.com/watch?v=48MFrf5ADp8</info>
+			<image>file:///home/mj/.cache/vlc/art/arturl/77772319c3d231b752ab6a8359cb4684/art</image>
+			<duration>30000</duration>
+			<extension application="http://www.videolan.org/vlc/playlist/0">
+				<vlc:id>0</vlc:id>
+			</extension>
+		</track>
+	</trackList>
+	<extension application="http://www.videolan.org/vlc/playlist/0">
+		<vlc:item tid="0"/>
+	</extension>
+</playlist>
