@@ -1,5 +1,5 @@
 ---
-title: "Week 10: Replication Exercise"
+title: "Week 10: Data and Specification"
 output: html_document
 ---
 
