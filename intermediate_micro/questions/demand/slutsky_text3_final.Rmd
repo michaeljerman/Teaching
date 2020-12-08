@@ -1,0 +1,21 @@
+Question
+========
+
+A consumer's demand for a good is given by the function
+
+$$x_1 = 20 + \dfrac{5p_1}{m}$$
+
+where $p_1$ is the price of good 1 and $m$ is the consumer's income.
+
+Suppose the consumer has an income of $m=20$ and the price of good 1 is originally $p_1=4$. 
+
+Now suppose that the price of good one increases to $p_1 = 5$.
+
+If the consumer were to be compensated for this price change in such a way that they would be able to consume the same amount of $x_1$ as before the price change, how much income would the consumer need? (This question is asking about the *total* amount of income that the consumer will need, **not** the change in income).
+
+Meta-information
+================
+extype: num
+exsolution: 41
+
+

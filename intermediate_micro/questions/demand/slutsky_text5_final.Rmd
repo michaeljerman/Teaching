@@ -1,0 +1,22 @@
+Question
+========
+
+A consumer's demand for a good is given by the function
+
+$$x_1 = 20 + \dfrac{5p_1}{m}$$
+
+where $p_1$ is the price of good 1 and $m$ is the consumer's income.
+
+Suppose the consumer has an income of $m=20$ and the price of good 1 is originally $p_1=4$. 
+
+Now suppose that the price of good one increases to $p_1 = 5$.
+
+Calculate the income effect for this price change. Round your answer to two three decimal places. 
+
+Meta-information
+================
+extype: num
+exsolution: 0.6403
+extol: 0.01
+
+

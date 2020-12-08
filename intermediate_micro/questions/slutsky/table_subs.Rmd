@@ -1,0 +1,24 @@
+Question
+========
+
+The following table shows the optimal consumption of two goods for a consumer given prices and income:
+
+| $p_1$ | $p_2$ | $m$ | $x_1$ | $x_2$ |
+|:---:|:---:|:---:|:---:|:---:|
+| 2 | 1.5 | 51 | 17 | 11.3 |
+| 3 | 1.5 | 51 | 14.7 | 10.3 |
+| 3 | 1.5 | 68 | 15.2 | 8.4 |
+| 3 | 1.5 | 65.7 | 14.9 | 9.4 |
+
+True or false: Good 1 and good 2 are substitutes.
+
+Answerlist
+-----------
+* True
+* False
+
+Meta-information
+================
+extype: schoice
+exsolution: 01
+

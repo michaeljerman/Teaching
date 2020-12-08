@@ -3,9 +3,9 @@ Question
 
 Suppose a consumer's optimal consumption of a good is determined by the equation 
 
-$$x_1^* = x_1(p_1)$$
+$$x_1^* = x_1(p_1, m)$$
 
-where $p_1$ is the price of good 1. If
+where $p_1$ is the price of good 1 and $m$ is the consumer's income. If
 
 $$\dfrac{\Delta x_1}{\Delta p_1 } > 0$$
 

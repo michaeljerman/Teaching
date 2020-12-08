@@ -1,0 +1,19 @@
+Question
+========
+
+A consumer's demand for a good is given by the function
+
+$$x_1 = 20 + \dfrac{5p_1}{m}$$
+
+where $p_1$ is the price of good 1 and $m$ is the consumer's income.
+
+Suppose the consumer has an income of $m=20$ and the price of good 1 is originally $p_1=4$. 
+
+How much of good 1 will the consumer demand?
+
+
+Meta-information
+================
+extype: num
+exsolution: 21
+

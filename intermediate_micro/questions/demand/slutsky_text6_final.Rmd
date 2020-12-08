@@ -1,0 +1,23 @@
+Question
+========
+
+A consumer's demand for a good is given by the function
+
+$$x_1 = 20 + \dfrac{5p_1}{m}$$
+
+where $p_1$ is the price of good 1 and $m$ is the consumer's income.
+
+Is good 1 a normal or inferior good?
+
+Answerlist
+-------------
+* Normal
+* Inferior
+* Neither normal nor inferior
+
+Meta-information
+================
+extype: schoice
+exsolution: 010
+exshuffle: 3
+

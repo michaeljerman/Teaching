@@ -1,0 +1,39 @@
+```{r data generation, echo=F, results="hide"}
+d <- sample(c(seq(-5,-1), seq(1,5)), 1)
+sol <- ifelse(d > 0, "Good one is a Giffen good",
+              "Good one is not a Giffen good")
+wrongsol <- ifelse(d < 0, "Good one is a Giffen good",
+              "Good one is not a Giffen good")
+```
+
+
+Question
+========
+
+Suppose a consumer's optimal consumption of a good is determined by the equation 
+
+$$x_1^* = x_1(p_1, m)$$
+
+where $p_1$ is the price of good 1 and $m$ is the consumer's income. If
+
+$$\dfrac{\Delta x_1}{\Delta p_1 } = `r d`$$
+
+which of the following must be true? (Choose the *best* answer). 
+
+
+Answerlist
+----------
+* `r sol`
+* `r wrongsol`
+* `r "Good 1 and good 2 are substitutes"`
+* `r "Good 1 and good 2 are complements"`
+
+
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 1000
+exshuffle: 4
