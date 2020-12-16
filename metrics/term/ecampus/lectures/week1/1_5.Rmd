@@ -90,4 +90,4 @@ The t-statistic (-2.54) is not less than the critical value (-2.90). We therefor
 
 
 
-[Previous](1_4.html) | [Table of contents](1_0.html) | [Next](1_6.html) 
+[Table of contents](1_0.html) | [Next](1_6.html) 
