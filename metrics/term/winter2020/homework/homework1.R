@@ -19,7 +19,7 @@ q_list <- as.list(paste0(qdir, q_vec))
 
 exams2canvas(
   q_list, 
-  n=10, 
+  n=1, 
   dir="~/Teaching/metrics/term/winter2020/homework", 
   name="homework1",
   maxattempts=100
