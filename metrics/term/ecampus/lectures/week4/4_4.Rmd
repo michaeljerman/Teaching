@@ -1,24 +1,42 @@
 ---
-title: ""
+title: "One-Sided Hypothesis Tests"
 output: html_document
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, eval=F)
-library(wooldridge)
+source("week4.R")
 ```
 
 ## Lecture Video
 
-**Embedded Video:**
-[https://media.oregonstate.edu/media/t/0_c0lqleq2](https://media.oregonstate.edu/media/t/0_c0lqleq2)
+<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&playerId=kaltura_player&entry_id=0_c0lqleq2&flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=0_7r7wibya" width="720" height="480"  allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>
 
 ## R Example
 
-## Practice Question
+By default, R conducts a two-tailed test automatically when we execute the `summary()` command. Suppose instead that we wish to conduct a one-tailed test at the 5% level for the hypothesis test:
+$$H_0: \beta_{LSAT} = 0$$
+$$H_1: \beta_{LSAT} > 0$$
+Since R doesn't report this automatically, we have to do a little bit more work. First, get the critical value $c$ for the test by typing
+```{r, eval = F}
+qt(0.95, 138)
+```
+where $138=n-k-1$ is the degrees of freedom (reported by R), where $n$ is the sample size and $k$ is the number of variables included in the regression. The "0.95" in this command refers to the significance level ($1-0.05$). Then use the t-statistic to conduct the test using the regression output and the critical value.
 
+Now we can compare the t-statistic that R reports for the $LSAT$ variable with the appropriate one-tailed critical value. As usual, we reject the null hypothesis if $t > c$. In this case, we easily reject the null hypothesis, and conclude that $LSAT$ is likely to be positively associated with (log) salary.
+
+## Practice Question
+Perform the hypothesis test 
+$$H_0: \beta_{LSAT} = 0$$
+$$H_1: \beta_{LSAT} > 0$$
+at the 1% level. What is your conclusion?
 
 <div id="spoiler" style="display:none">
+```{r, eval=T}
+qt(0.99, 138)
+```
+
+The t-statistic does not exceed the critical value, so we fail to reject the null hypothesis.
 
 </div>
 

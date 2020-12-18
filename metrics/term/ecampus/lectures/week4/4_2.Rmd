@@ -1,5 +1,5 @@
 ---
-title: ""
+title: "OLS Sampling Distribution, Part II"
 output: html_document
 ---
 
@@ -10,19 +10,34 @@ library(wooldridge)
 
 ## Lecture Video
 
-**Embedded Video:**
-[https://media.oregonstate.edu/media/t/0_6ye930n9](https://media.oregonstate.edu/media/t/0_6ye930n9)
+<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&playerId=kaltura_player&entry_id=0_6ye930n9&flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=0_7r7wibya" width="720" height="480"  allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>
+
 
 ## R Example
 
-## Practice Question
+Let's perform OLS on the following equation:
 
+$$log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$$
 
-<div id="spoiler" style="display:none">
+Note that we are regressing a dependent variable in log form on independent variables that are not in log form. Recall that in this case, we may interpret the coefficient on independent variable $j$ as:
 
-</div>
+$$\hat{\beta}_j = \dfrac{ \%\Delta Y}{\Delta X} *\dfrac{1}{100}$$
 
-<button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler') .style.display=='none') {document.getElementById('spoiler') .style.display=''}else{document.getElementById('spoiler') .style.display='none'}">Show/Hide Solution</button>
+In other words, $100\hat{\beta}_j$ is the predicted percentage change in $Y$ for a one-unit increase in $X$.
+
+In R, we can see the OLS estimates by using the `summary()` function on an `lm()` object:
+
+```{r, eval=T}
+lm1 <- lm(lsalary ~ LSAT + GPA + rank, data=lawsch85) 
+summary(lm1)
+```
+
+In the regression output (from the `summary()` function), note how R reports the t-statistic (`t value`) and the p-value (`Pr(>|t|)`) for the test:
+
+$$H_0: \beta_j = 0$$
+$$H_1: \beta_j \neq 0$$
+
+Also, note that the t-statistic is simply the coefficient estimate divided by the standard error. In the majority of situations, this hypothesis test is the one we are most interested in, as Dr. Pugatch will discuss in the next video. 
 
 
 [Previous](4_1.html) | [Table of contents](4_0.html) | [Next](4_3.html)

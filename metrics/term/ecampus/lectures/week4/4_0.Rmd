@@ -1,5 +1,5 @@
 ---
-title: "Week 4: Multiple Regression: Inference"
+title: "Week 4: Multiple Regression - Inference"
 output: html_document
 ---
 
@@ -8,17 +8,17 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 ```
 
 ## Table of contents
-1. [Hypothesis Testing](4_1.html)
-2. [](4_2.html)
-3. [](4_3.html)
-4. [](4_4.html)
-5. [](4_5.html)
-6. [](4_6.html)
-7. [](4_7.html)
-8. [](4_8.html)
-9. [](4_9.html)
-10. [](4_10.html)
-11. [](4_11.html)
+1. [OLS Sampling Distribution](4_1.html)
+2. [OLS Sampling Distribution, Part II](4_2.html)
+3. [Hypothesis Testing](4_3.html)
+4. [One-Sided Hypothesis Tests](4_4.html)
+5. [Two-Sided Hypothesis Tests](4_5.html)
+6. [Other Hypothesis Tests](4_6.html)
+7. [P-Values](4_7.html)
+8. [Economic Significance](4_8.html)
+9. [Confidence Intervals](4_9.html)
+10. [Testing Multiple Coefficients](4_10.html)
+11. [Testing Multiple Coefficients, Part II](4_11.html)
 
 
 ---
