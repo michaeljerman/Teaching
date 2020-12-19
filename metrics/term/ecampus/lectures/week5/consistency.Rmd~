@@ -1,0 +1,144 @@
+---
+title: "Asymptotics in R"
+author: "Introduction to Econometrics"
+date: "Winter 2020"
+output: 
+  beamer_presentation:
+    colortheme: "rose"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+## Don't Repeat Yourself 
+- There are often programming tasks that we want to perform over and over again
+- "Don't repeat yourself" is a common piece of advice in programming
+  - Code gets longer, harder to read
+  - Easier to make errors
+  - Harder to find errors
+- When possible, try to automate tasks that you will repeat
+
+## User Functions
+- Functions are a great way to perform the same task many times
+- In R, functions transform objects into other objects
+- Example: a function that transforms a number into another number:
+```{r, eval=T}
+my_function <- function(x){
+    y <- x + 2
+    return(y)
+}
+```
+- `my_function` is the name of the function
+- `x` is the input variable 
+- The function takes whatever is input for `x`, then adds 2, and finally saves it as a new variable called `y`
+- `return(y)` tells R what to output when the function is called
+
+## Using Functions
+```{r, eval=T}
+my_function(3)
+```
+```{r, eval=T}
+y <- 2
+my_function(y)
+```
+```{r, eval=T}
+z <- my_function(2)
+my_function(z)
+```
+
+## Simulations
+- We usually don't get to observe the performance of our estimators in the real world
+- In R we can simulate data and test our estimators in a controlled environment
+- We can generate model parameters ($\beta s$) and create data based on the parameters
+- We can then apply our econometric tools, to see how well the uncover the model parameters
+
+## Creating Model Parameters
+- Let's estimate a simple linear regression model:
+$$Y = \beta_0 + \beta_1 X + u$$
+$$u \sim N(0,\sigma)$$
+- Let's choose $\beta_0=0$, $\beta_1 = 1$, $\sigma=1$
+```{r, eval=T}
+beta0 <- 0
+beta1 <- 1
+sigma <- 1
+```
+
+## Creating Data
+- We can create a "population" of any size that we want
+  - Let's choose $N=100,000$
+- We will allow R to randomly choose the independent variable $X$ and the error $u$
+```{r, eval=T}
+N <- 1e5 # 1 times 10^5
+X <- runif(N) # Create N observations of X
+u <- rnorm(N, mean=0, sd=sigma)
+```
+- Now set the dependent variable as a function of model parameters and independent variables:
+```{r, eval=T}
+Y <- beta0 + beta1*X + u
+## Save as dataframe:
+df <- data.frame(Y=Y, X=X)
+```
+
+## Consistency
+- An estimator is *consistent* if it converges (in probability) to the true parameter as the sample size increases
+- Consistent estimators get closer and closer to the true parameter value as $n\rightarrow \infty$
+- Let's check the consistency of OLS by estimating $\beta_1$ on subsets of our "real" data
+- We'll want to run OLS multiple times for different sample sizes
+  - Don't repeat yourself!
+  
+## OLS Function
+- Let's create a function that takes a sample size $n$ and returns an estimate of $\hat{\beta}_1$ 
+
+## 
+```{r, eval=T}
+beta1_est <- function(n){
+    ## Create a new data frame from the original
+    ## Subset df, take the first n observations
+    ## The filter() function will create a subset
+    ## The row_number() function does exactly
+    ##   what you think it does
+    df_temp <- df %>%
+        filter(row_number() <= n)
+    ## Run OLS on this sample
+    lm_temp <- lm(Y ~ X, data=df_temp)
+    ## Save the beta1 coefficient
+    beta1hat <- lm_temp$coefficients[2]
+    ## Return beta1hat as the output of the function
+    return(beta1hat)
+}
+```
+
+## Test the function
+```{r, eval=T}
+## OLS estimate of beta1,
+##   using first 10 observations
+beta1_est(10)
+```
+
+- What happens as $n$ gets bigger? 
+- Is OLS consistent?
+
+## Mapping functions
+- Let's run the function on every sample size $10 \leq n \leq 1,000$
+  - We don't want to run the function 9,990 times
+- We will *map* the function over a sequence of numbers using the `sapply()` function in R
+```{r, eval=T}
+## Create vector of sample sizes
+## seq() function creates a vector of
+##   number in a sequence
+samp_size <- seq(10, 1000) # from 10 to 1,000
+beta1_vec <- sapply(samp_size, beta1_est)
+
+## Combine the vectors into a dataframe
+df_estimation <- data.frame(beta1 = beta1_vec,
+                            n = samp_size)
+```
+
+## 
+```{r, eval=T}
+qplot(x=n, y=beta1, data=df_estimation,
+      geom="line")
+```
+

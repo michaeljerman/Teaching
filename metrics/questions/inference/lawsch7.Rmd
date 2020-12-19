@@ -26,5 +26,5 @@ Meta-information
 ================
 extype: num
 exsolution: `r sol`
-extol: 1
+extol: 1000
 

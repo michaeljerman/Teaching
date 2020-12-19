@@ -17,8 +17,8 @@ $$log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 rank + \beta_4 lc
 
 Suppose you want to test the hypothesis:
 
-$$H_0: \beta_2 = 0.4 0$$
-$$H_1: \beta_2 \neq 0.40$$
+$$H_0: \beta_2 = 0.4$$
+$$H_1: \beta_2 \neq 0.4$$
 
 What is the p-value associated with this test?
 

@@ -1,0 +1,137 @@
+---
+title: "Asymptotics in R"
+author: "Introduction to Econometrics"
+date: "Winter 2020"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(tidyverse)
+```
+
+There are often programming tasks that we want to perform over and over again. "Don't repeat yourself" is a common piece of advice in programming. If you find yourself repeating the same code over and over again, a few things could happen:
+
+- Code gets longer, harder to read
+- Easier to make errors
+- Harder to find errors
+
+Whenever possible, try to automate tasks that you will repeat. How do we automate code in R? We create our own functions. Functions are a great way to perform the same task many times. Just like in mathematics, functions transform objects into other objects. We've already seen a number of examples of pre-defined functions, such as `mean()`, `sd()`, and `lm()`.
+
+Let's look at an example. We'll create a function that transforms a number into another number:
+```{r}
+my_function <- function(x){
+    y <- x + 2
+    return(y)
+}
+```
+
+A couple of things to note:
+- `my_function()` is the name of the function
+- `x` is the input variable 
+- The function takes whatever is input for `x`, then adds 2, and finally saves it as a new variable called `y`
+- `return(y)` tells R what to output when the function is called
+
+Let's try it out. Type each of these lines into the console. Try to predict what the output will be before you execute the function!
+
+```{r}
+## Example 1
+my_function(3)
+
+## Example 2
+y <- 2
+my_function(y)
+
+## Example 3
+z <- my_function(2)
+my_function(z)
+```
+
+## Simulations
+
+We usually don't get to observe the performance of our estimators in the real world. But in R, we can simulate data and test our estimators in a controlled environment. This procedure is called a *simulation*. 
+
+When we simulate data, we can generate model parameters ($\beta\text{s}$) and create data based on the parameters. We can then apply our econometric tools, to see how well the uncover the model parameters.
+
+Let's estimate a simple linear regression model:
+$$Y = \beta_0 + \beta_1 X + u$$
+$$u \sim N(0,\sigma)$$
+We'll choose $\beta_0=0$, $\beta_1 = 1$, $\sigma=1$
+
+```{r}
+beta0 <- 0
+beta1 <- 1
+sigma <- 1
+```
+
+Now we can create a "population" of any size that we want. To start, let's choose a population of size $N=100,000$. We will allow R to randomly choose the independent variable $X$ and the error $u$.
+
+```{r}
+N <- 1e5 # 1 times 10^5
+X <- runif(N) # Create N observations of X
+u <- rnorm(N, mean=0, sd=sigma)
+```
+
+Now, set the dependent variable as a function of model parameters and independent variables:
+```{r}
+Y <- beta0 + beta1*X + u
+
+## Save as dataframe:
+df <- data.frame(Y=Y, X=X)
+```
+
+## Consistency
+An estimator is *consistent* if it converges (in probability) to the true parameter as the sample size increases. In other words, consistent estimators get closer and closer to the true parameter value as $n\rightarrow \infty$. Let's check the consistency of OLS by estimating $\beta_1$ on subsets of our "real" data that we simulated previously. To do this, we'll want to run OLS multiple times for different sample sizes. We could copy and paste the code many times, but then we'd be repeating ourselves. Don't repeat yourself!
+  
+Instead, let's create a function that takes a sample size $n$ and returns an estimate of $\hat{\beta}_1$:
+
+```{r}
+beta1_est <- function(n){
+	## Create random sample of numbers between
+	##  one and 100,000 to use as an index
+	index <- sample(seq(1,1e5), n)
+	## Use the index to create a sample from the 
+	##  original data
+    df_temp <- df[index,]
+    ## Run OLS on this sample
+    lm_temp <- lm(Y ~ X, data=df_temp)
+    ## Save the beta1 coefficient
+    beta1hat <- lm_temp$coefficients[2]
+    ## Return beta1hat as the output of the function
+    return(beta1hat)
+}
+```
+
+Now let's test the function to see if everything works:
+```{r}
+## OLS estimate of beta1,
+##  using first 10 observations
+beta1_est(10)
+```
+
+What happens as $n$ gets bigger? Is OLS consistent?
+
+To do this, we want to *map* the function over many different sample sizes. Let's run the function on every sample size $10 \leq n \leq 1,000$. Since we don't want to run the function 990 times, we will map the function over a sequence of numbers using the `sapply()` function in R:
+
+```{r}
+## Create vector of sample sizes
+## seq() function creates a vector of
+##  number in a sequence
+samp_size <- seq(10, 1000) # from 10 to 1,000
+beta1_vec <- sapply(samp_size, beta1_est)
+
+## Combine the vectors into a dataframe
+df_estimation <- data.frame(beta1 = beta1_vec,
+                            n = samp_size)
+```
+
+Now we can plot the results using `ggplot2`:
+
+```{r}
+qplot(x=n, y=beta1, data=df_estimation,
+      geom="line")
+```
+
+If everything worked out, you should have a plot of the $\beta_1$ estimate against the sample size. If OLS is consistent, what would we expect this graph to look like? Does OLS appear to be consistent, given your plot?
+
+[Previous](5_4.html) | [Table of contents](5_0.html)

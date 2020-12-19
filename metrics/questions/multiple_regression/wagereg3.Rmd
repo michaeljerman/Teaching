@@ -10,7 +10,7 @@ Consider the `wage2` dataset from the `wooldridge` package.
 
 Create a new variable called `tenure_new` that is defined as:
 
-$$tenure\_new_i = \begin{cases} tenure_i &\text{ if } tenure_i \leq exper_i \\ exper_i &\text{ if } tenure_i > exper_i \end{cases}$$
+$$tenure\_new_i = \begin{cases} tenure_i &~\text{ if }~ tenure_i \leq exper_i \\ exper_i &~\text{ if }~ tenure_i > exper_i \end{cases}$$
 
 What is the mean of $tenure\_new$? 
 
