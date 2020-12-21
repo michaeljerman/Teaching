@@ -8,18 +8,18 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 ```
 
 ## Table of contents
-1. [](7_1.html)
-2. [](7_2.html)
-3. [](7_3.html)
-4. [](7_4.html)
-5. [](7_5.html)
-6. [](7_6.html)
-7. [](7_7.html)
-8. [](7_8.html)
-9. [](7_9.html)
-10. [](7_10.html)
-11. [](7_11.html)
-12. [](7_12.html)
+1. [Dummy Variables](7_1.html)
+2. [Dummy Variables, Part II](7_2.html)
+3. [Dummy Variables, Part III](7_3.html)
+4. [Dummy Variables, Inference](7_4.html)
+5. [Causal Effects](7_5.html)
+6. [Categorical Variables](7_6.html)
+7. [Ordinal Variables](7_7.html)
+8. [Dummy Interactions](7_8.html)
+9. [Dummy Variables and Slope](7_9.html)
+10. [Dummy Variables as Dependent Variables](7_10.html)
+11. [Linear Probability Model](7_11.html)
+12. [Linear Probability Model, Part II](7_12.html)
 
 ---
 

@@ -1,25 +1,43 @@
 ---
-title: ""
+title: "Ordinal Variables"
 output: html_document
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, eval=F)
-library(wooldridge)
+source("week7.R")
 ```
 
 ## Lecture Video
 
-**Embedded Video:**
-[https://media.oregonstate.edu/media/t/0_99uwbh7u](https://media.oregonstate.edu/media/t/0_99uwbh7u)
+<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&playerId=kaltura_player&entry_id=0_99uwbh7u&flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=0_7r7wibya" width="720" height="480"  allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>
+
 
 ## R Example
 
-## Practice Question
+The `beauty` dataset from the `wooldridge` package contains a variable called $looks$, which is a measure of a person's physical appearance on a scale from 1 to 5. Similar to the $satisfy$ variable, the $looks$ variable is a categorical variable, where moving between numbers may not be the most useful way to think about the problem. Instead, we should create a series of dummy variables, each one corresponding to one level of beauty. 
 
+R can create these dummy variables for us automatically in the `lm()` function. What we must do is tell R to treat the `looks` variables as a *factor* variable, which is R's way of saying *categorical variable*.
+
+Suppose we want to know how beauty affects wage, controlling for education and experience. 
+
+```{r}
+data(beauty)
+
+model_ord <- lm(lwage ~ educ + exper + factor(looks), data=beauty)
+
+summary(model_ord)
+```
+
+R has transformed the `looks` variable into a series of dummy variables. For instance, the variable `factor(looks)4` is defined as:
+
+$$factor(looks)4 = \begin{cases} 1 ~\text{ if } ~ looks = 4 \\ 0 ~\text{otherwise}\end{cases}$$
+
+## Practice Question
+Why does R omit `factor(looks)1` from the regression output?
 
 <div id="spoiler" style="display:none">
-
+Just as in the case with the $married$ and $unmarried$ variables, all of the looks dummy variables added together sum to one for each observation (each person only gets one rating). This is perfect collinearity, so as before R automatically drops one of the variables from the regression. In this case, R drops `factor(looks)1` from the regression.
 </div>
 
 <button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler') .style.display=='none') {document.getElementById('spoiler') .style.display=''}else{document.getElementById('spoiler') .style.display='none'}">Show/Hide Solution</button>

@@ -11,7 +11,7 @@
 
 
 
-<title>9_1.utf8</title>
+<title>Omitted Variables Bias</title>
 
 <script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
 // be compatible with the behavior of Pandoc < 2.8).
@@ -374,26 +374,28 @@ summary {
 
 
 
+<h1 class="title toc-ignore">Omitted Variables Bias</h1>
 
 </div>
 
 
 <div id="lecture-video" class="section level2">
 <h2>Lecture Video</h2>
-<p><strong>Embedded Video:</strong> <a href="https://media.oregonstate.edu/media/t/0_3t8xo0d4">https://media.oregonstate.edu/media/t/0_3t8xo0d4</a></p>
-</div>
-<div id="r-example" class="section level2">
-<h2>R Example</h2>
+<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&amp;playerId=kaltura_player&amp;entry_id=0_3t8xo0d4&amp;flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&amp;wid=0_7r7wibya" width="720" height="480" allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player">
+</iframe>
 </div>
 <div id="practice-question" class="section level2">
 <h2>Practice Question</h2>
+<p>Estimate the equation</p>
+<p><span class="math display">\[\widehat{\log(wage)} = \hat{\beta}_0 + \hat{\beta}_1 educ + \hat{\beta}_2 exper + \hat{\beta}_3 IQ\]</span></p>
+<p>using the <code>wage2</code> dataset. Is the OLS estimate <span class="math inline">\(\hat{\beta}_3\)</span> an unbiased estimate of the marginal effect of ability on wages?</p>
 <div id="spoiler" style="display:none">
-
+<p>No. IQ and ability are probably correlated, but the observed <span class="math inline">\(\hat{\beta}_3\)</span> contains both the true marginal effect of ability on wage as well as the correlation between IQ and ability. We can’t know the relative importance of both of those values on the observed estimate <span class="math inline">\(\hat{\beta}_3\)</span>.</p>
 </div>
 <button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById(&#39;spoiler&#39;) .style.display==&#39;none&#39;) {document.getElementById(&#39;spoiler&#39;) .style.display=&#39;&#39;}else{document.getElementById(&#39;spoiler&#39;) .style.display=&#39;none&#39;}">
 Show/Hide Solution
 </button>
-<p><a href="9_0.html">Table of contents</a> | <a href="9_2.html">Next</a></p>
+<p><a href="10_0.html">Table of contents</a> | <a href="10_2.html">Next</a></p>
 </div>
 
 

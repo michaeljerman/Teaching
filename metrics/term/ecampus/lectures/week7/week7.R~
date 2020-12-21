@@ -1,0 +1,14 @@
+library(wooldridge)
+library(ggplot2)
+
+ggplot(wage2[wage2$married==1,],
+       aes(x=educ, y=lwage)) +
+    geom_point(color="red") +
+    geom_smooth(method="lm", se=F, color="red") +
+    ggplot(wage2[wage2$married==1,],
+           aes(x=educ, y=lwage)) +
+    geom_point(color="blue") +
+    geom_smooth(method="lm", se=F, color="blue")
+
+    
+              

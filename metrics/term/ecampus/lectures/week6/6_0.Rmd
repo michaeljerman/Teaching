@@ -8,16 +8,16 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 ```
 
 ## Table of contents
-1. [](6_1.html)
-2. [](6_2.html)
-3. [](6_3.html)
-4. [](6_4.html)
-5. [](6_5.html)
-6. [](6_6.html)
-7. [](6_7.html)
-8. [](6_8.html)
-9. [](6_9.html)
-10. [](6_10.html)
+1. [Data Scaling](6_1.html)
+2. [Data Scaling, Part II](6_2.html)
+3. [Models with Quadratics](6_3.html)
+4. [Models with Quadratics, Part II](6_4.html)
+5. [Interaction Terms](6_5.html)
+6. [Goodness of Fit](6_6.html)
+7. [Adjusted R-Squared](6_7.html)
+8. [Adjusted R-Squared, Part II](6_8.html)
+9. [Bad Control](6_9.html)
+10. [Beta Coefficients](6_10.html)
 
 ---
 

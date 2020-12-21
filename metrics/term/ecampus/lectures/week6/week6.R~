@@ -1,0 +1,22 @@
+library(wooldridge)
+library(stargazer)
+
+## Load the data
+data(bwght)
+
+## estimate the baseline model
+model1 <- lm(bwght ~ cigs + faminc, data=bwght)
+
+## Display the results as a table
+stargazer(model1, type="text")
+
+## estimate the lbs model
+model2 <- lm(bwghtlbs ~ cigs + faminc, data=bwght)
+stargazer(model2, type="text")
+
+## estimate the packs model
+model3 <- lm(bwght ~ packs + faminc, data=bwght)
+stargazer(model3, type="text")
+
+## Display all three models on same table
+stargazer(model1, model2, model3, type="text")

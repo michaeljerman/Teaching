@@ -1,5 +1,5 @@
 ---
-title: ""
+title: "Linear Probability Model, Part II"
 output: html_document
 ---
 
@@ -10,19 +10,53 @@ library(wooldridge)
 
 ## Lecture Video
 
-**Embedded Video:**
-[https://media.oregonstate.edu/media/t/0_8wk9gysj](https://media.oregonstate.edu/media/t/0_8wk9gysj)
+<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&playerId=kaltura_player&entry_id=0_8wk9gysj&flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=0_7r7wibya" width="720" height="480"  allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>
+
 
 ## R Example
 
-## Practice Question
+Let's estimate and analyze a linear probability model of marriage. Estimate the following linear probability model by OLS:
 
+$$married=\beta_0+\beta_1lwage+\beta_2exper+\beta_3looks+u$$
 
-<div id="spoiler" style="display:none">
+```{r}
+lm4 <- lm(married ~ lwage + exper + looks, beauty)
+summary(lm4)
+```
 
-</div>
+Now we can obtain the predicted probability of being married conditional on log wages, experience and looks with 
 
-<button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler') .style.display=='none') {document.getElementById('spoiler') .style.display=''}else{document.getElementById('spoiler') .style.display='none'}">Show/Hide Solution</button>
+```{r}
+married_hat <- lpm$fitted.values
+```
+
+The `fitted.values` portion of the `lpm` object contains the predicted outcome variables $\widehat{married}$.
+
+Now let's check  if  the  predicted  probability  of  being  married  is  ever  outside  the  unit  interval (i.e., less than 0 or greater than 1):
+
+```{r}
+summary(married_hat) # check the min/max values here
+
+sum(married_hat > 1) # Count number of preds > 1
+sum(married_hat < 0) # Count number < 0
+```
+
+To for predictions, let's create a new variable called `marriedpred` that predicts whether someone will be married or not based on their predicted probability of marriage from our model.
+
+- If their predicted probability of marriage is at least 50%, we will predict that they are married 
+- If their predicted probability of marriage is less than 50%, we will predict that they are not married 
+  
+```{r}
+married_pred <- ifelse(married_hat < 0.5, 0, 1)
+```
+
+Now, let's check how many of our predictions from the previous step are correct
+
+```{r}
+sum(beauty$married == married_pred) # number correct
+sum(beauty$married != married_pred) # number incorrect
+```
+
 
 
 [Previous](7_11.Rmd) | [Table of contents](7_0.html) 

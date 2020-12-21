@@ -8,16 +8,16 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 ```
 
 ## Table of contents
-1. [](8_1.html)
-2. [](8_2.html)
-3. [](8_3.html)
-4. [](8_4.html)
-5. [](8_5.html)
-6. [](8_6.html)
-7. [](8_7.html)
-8. [](8_8.html)
-9. [](8_9.html)
-10. [](8_10.html)
+1. [Heteroskedasticity](8_1.html)
+2. [Efficiency and Sampling Distributions](8_2.html)
+3. [Heteroskedastic Robust Standard Errors](8_3.html)
+4. [Hypothesis Testing](8_4.html)
+5. [BP Test](8_5.html)
+6. [White Test](8_6.html)
+7. [Weighted Least Squares](8_7.html)
+8. [GLS](8_8.html)
+9. [FGLS](8_9.html)
+10. [FGLS, Part II](8_10.html)
 
 ---
 

@@ -1,28 +1,57 @@
 ---
-title: ""
+title: "Outliers"
 output: html_document
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, eval=F)
-library(wooldridge)
+source("week10.R")
 ```
 
 ## Lecture Video
 
-**Embedded Video:**
-https://media.oregonstate.edu/media/t/0_xdq6f4dw
+<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&playerId=kaltura_player&entry_id=0_xdq6f4dw&flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=0_7r7wibya" width="720" height="480"  allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>
+
 
 ## R Example
 
-## Practice Question
+Let's reproduce Figure 9.1 from the Wooldridge textbook using the `qplot()` function:
 
+```{r, eval=T}
+library(wooldridge)
 
-<div id="spoiler" style="display:none">
+data(rdchem)
 
-</div>
+qplot(x=sales, y=rdintens, data=rdchem)
+```
 
-<button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler') .style.display=='none') {document.getElementById('spoiler') .style.display=''}else{document.getElementById('spoiler') .style.display='none'}">Show/Hide Solution</button>
+We see the possible outlier. How do we get rid of it? Eyeballing the graph, we see that the outlier is the only observation that has more than 30,000 in sales. We can use this fact to filter the rdchem data to produce a different dataset that removes the outlier:
+
+```{r}
+rdchem_2 <- rdchem[rdchem$sales < 30000, ]
+```
+
+When we compare the two datasets in RStudio, we see that `rdchem_2` has one fewer observations than the original `rdchem` dataset. We can confirm this visually by adding another plot on top of the original:
+
+```{r, eval=T}
+ggplot() +
+    geom_point(data=rdchem, aes(x=sales, y=rdintens), color="red") +
+    geom_point(data=rdchem_2, aes(x=sales, y=rdintens), color="blue")
+```
+
+Note that when we add the new points in blue, they cover up all of the red points, except for the outlier.
+
+Now let's compare the regressions:
+
+```{r, eval=T}
+library(stargazer)
+
+model1 <- lm(rdintens ~ sales + profmarg, data=rdchem)
+model2 <- lm(rdintens ~ sales + profmarg, data=rdchem_2)
+
+stargazer(model1, model2, type="text")
+```
+
 
 
 [Previous](9_7.Rmd) | [Table of contents](9_0.html) | [Next](9_9.html)
