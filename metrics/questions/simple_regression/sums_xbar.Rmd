@@ -4,7 +4,7 @@ Question
 $$\sum_{i=1}^n x_i = ?$$
 Answerlist
 ----------
-* 0
+* $$0$$
 * $$\sum_{i=1}^n (x_i - \bar{x})$$
 * $$\bar{x}$$
 * $$n\bar{x}$$
