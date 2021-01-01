@@ -1,6 +1,8 @@
 ---
 title: "Stats Review: Confidence Intervals"
-output: html_document
+output: 
+  html_document:
+    css: "../test.css"
 ---
 
 ```{r setup, include=FALSE}

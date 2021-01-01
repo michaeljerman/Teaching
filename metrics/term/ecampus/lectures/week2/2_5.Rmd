@@ -1,6 +1,8 @@
 ---
 title: "Goodness of Fit"
-output: html_document
+output: 
+  html_document:
+    css: "../test.css"
 ---
 
 ```{r setup, include=FALSE}

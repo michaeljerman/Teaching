@@ -1,6 +1,8 @@
 ---
 title: "OLS Statistical Properties, Part I"
-output: html_document
+output: 
+  html_document:
+    css: "../test.css"
 ---
 
 ```{r setup, include=FALSE}

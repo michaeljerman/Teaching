@@ -1,6 +1,8 @@
 ---
 title: "Ordinary Least Squares Derivation, Part II"
-output: html_document
+output: 
+  html_document:
+    css: "../test.css"
 ---
 
 ```{r setup, include=FALSE}

@@ -1,6 +1,8 @@
 ---
 title: "Stats Review: Small Sample Hypothesis Tests"
-output: html_document
+output: 
+  html_document:
+    css: "../test.css"
 ---
 
 ```{r setup, include=FALSE}

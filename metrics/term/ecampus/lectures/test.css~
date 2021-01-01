@@ -1,0 +1,7 @@
+.hljs-number {
+    color: #0000FF;
+}
+
+a {
+	font-size: 32px;
+}
