@@ -1,0 +1,5 @@
+
+
+So far in this course we've assumed that we know the exact functional form that describes the relationship between variables in our data. This is, of course, an extremely unrealistic assumption in the real world. As researchers, we often have a lot of choices to make with respect to which variables to include, whether or not we should rescale the variables, or interact them with one another. All of these choices can affect not only our estimated marginal effects, but also our interpretation of the model parameters. 
+
+This week we will focus on how manipulating our data can affect our estimates, and we will discuss some ways in which we can compare different specifications against each other to see which might be "best." In practice, this issue of data scaling and model specification is more of an art than science, which is why econometric research is typically presented with a lot of discussion rather than just a series of numbers and hypothesis tests. Though the choice of which model to estimate is ultimately up to us, we should always be prepared to defend our choices on scientific grounds. 

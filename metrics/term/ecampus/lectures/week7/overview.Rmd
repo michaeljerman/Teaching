@@ -1,0 +1,3 @@
+Often we are presented with data that is not naturally described by numbers, such as sex, race, marital status, etc. These "categorical" variables can contain useful information and are often the topic of economic research. For example, research on the gender wage gap, racial discrimination, or policy intervention usually require us to think about categorical data in the context of ordinary least squares regression.
+
+It turns out that categorical data is fairly easy to convert into numerical data for use in OLS. These transformations allow us to use our typical OLS methods and interpretations to study marginal effects of categorical changes or differences. 

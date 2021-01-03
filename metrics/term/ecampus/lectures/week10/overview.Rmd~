@@ -1,0 +1,3 @@
+We are rarely able to get perfect data in the real world, and the data that we can get is often very messy. Sometimes we are unable to observe important variables, or sometimes important variables are measured imprecisely. 
+
+This week we will discuss a variety of data issues that often arise in practice. We will start by thinking about proxy variables, then discuss imperfectly measured variables. We close out the week by discussing sample selection bias and the effects of influential outliers. A few optional topics on specification tests are also added.

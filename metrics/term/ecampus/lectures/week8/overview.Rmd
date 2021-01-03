@@ -1,0 +1,7 @@
+In the 1970 book Economics as a Science, Kenneth Boulding shares the following joke:
+
+There is a story that has been going around about a physicist, a chemist, and an economist who were stranded on a desert island with no implements and a can of food. The physicist and the chemist each devised an ingenious mechanism for getting the can open; the economist merely said, "Assume we have a can opener"!
+
+It turns out that almost all of science ultimately relies on assumptions of one kind or another. But we should always try to identify and avoid "can opener" assumptions. These are assumptions that are completely unrealistic and can cause us to draw incorrect conclusions from the data.
+
+The homoskedasticity assumption that we've relied on thus far in the course is an example of a can-opener assumption. It rarely holds in the real world, and relying on it is almost always a mistake. Luckily, we have ways to directly test whether this assumption holds. Furthermore, we will see that we can recover consistent estimates from OLS even when this assumption doesn't hold. As a result, economists very rarely make this assumption in academic research.
