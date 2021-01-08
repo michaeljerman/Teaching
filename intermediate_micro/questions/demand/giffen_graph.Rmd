@@ -26,4 +26,4 @@ Meta-information
 ================
 extype: schoice
 exsolution: 100000
-exshuffle: 6
+exshuffle: 5

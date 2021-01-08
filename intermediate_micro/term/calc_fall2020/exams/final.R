@@ -51,4 +51,11 @@ exams2canvas(
   maxattempts=1
 )
 
+exams2nops(
+  q_list, 
+  n=1, 
+  dir="~/Teaching/intermediate_micro/term/calc_fall2020/exams", 
+  name="final"
+)
+
 
