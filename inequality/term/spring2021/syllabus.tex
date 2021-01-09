@@ -1,0 +1,604 @@
+\documentclass[12pt]{article}
+
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{times}
+\usepackage[backend=bibtex, natbib=true, style=authoryear]{biblatex}
+\usepackage{url}
+\usepackage{float}
+\usepackage[nottoc, notlof]{tocbibind}
+\usepackage{graphicx}
+\usepackage{ctable}
+\usepackage{caption}
+\usepackage{multirow}
+\usepackage{threeparttable}
+%\usepackage{subfigure}
+\usepackage{amsthm}
+\usepackage{fullpage}
+\usepackage{enumerate}
+\usepackage{setspace}
+\usepackage{epigraph}
+\usepackage{appendix}
+\usepackage{etoolbox}
+\usepackage{bm} %use \boldsymbol{} for greek bold
+\usepackage{mathrsfs} %$\mathscr{L}$ or B for script letters
+\apptocmd{\sloppy}{\hbadness 10000\relax}{}{}
+\usepackage{chngcntr}
+\usepackage{framed}
+
+\newcommand{\diff}{\mbox{Diff}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\renewcommand{\P}{\mathcal{P}}
+\newcommand{\e}{\varepsilon}
+\newcommand{\av}{\mbox{Av}}
+\renewcommand{\l}{\lim_{n\rightarrow\infty}}
+\newcommand{\be}{\mathbf{e}}
+\newcommand{\bA}{\mathbf{A}}
+\newcommand{\bS}{\mathbf{\Sigma}}
+\newcommand{\bI}{\mathbf{I}}
+\newcommand{\bU}{\mathbf{U}}
+\newcommand{\bone}{\mathbf{1}}
+\newcommand{\bM}{\mathbf{M}}
+\renewcommand{\wp}{\succeq}
+\renewcommand{\sp}{\succ}
+\newcommand{\wlp}{\preceq}
+\newcommand{\slp}{\prec}
+\newcommand{\ind}{\sim}
+\newcommand{\B}{\mathscr{B}}
+\renewcommand{\L}{\mathscr{L}}
+\newcommand{\der}[2]{\ensuremath{\dfrac{\partial #1}{\partial 
+#2}}}
+\renewcommand{\a}[1]{\begin{align*}#1\end{align*}}
+\newcommand{\anum}[1]{\begin{align}#1\end{align}}
+
+
+
+%\bibpunct{(}{)}{;}{a}{,}{,}
+
+
+\frenchspacing
+
+%\doublespace
+
+% \setcounter{secnumdepth}{0}
+
+% \renewcommand*\thechapter{\Roman{chapter}}
+% \renewcommand*\thepart{\Roman{part}}
+% %\renewcommand*\thesection{\arabic{section}.}
+% \renewcommand*\thesubsection{\Alph{subsection}.}
+% \renewcommand*\thesubsubsection{\roman{subsubsection}}
+% \renewcommand*\theparagraph{\thesubsubsection}
+% \renewcommand*\thesubparagraph{\thesubsubsection}
+% %\renewcommand*\subsection{\thesection.}
+% %\renewcommand*\subsubsection{\thesubsection.}
+% %\renewcommand*\paragraph{\thesubsubsection.}
+% %\renewcommand*\subparagraph{\theparagraph.}
+
+% \setcounter{tocdepth}{1}
+% 
+
+
+% \usepackage{titlesec}
+% \titleformat{\chapter}[display]{\normalfont\centering\bfseries}{\MakeUppercase{\chaptertitlename}~\MakeUppercase{\thechapter}}{12pt}{\MakeUppercase}
+% \titleformat{\section}[display]{\normalfont\centering\bfseries}{\thesection}{}{}
+% \titleformat{\subsection}[display]{\normalfont\bfseries}{\thesubsection}{}{}
+
+\usepackage[parfill]{parskip}
+
+\begin{document}
+
+%% \includegraphics[scale=0.4]{ecampus_logo}
+
+
+\begin{center}
+  \textbf{\textsc{Economics 491/591 \\ Economics of Inequality \\ Oregon State University \\ Spring 2021}}
+\end{center}
+
+\bigskip
+
+\hrule
+
+\bigskip
+
+\begin{center}\textbf{Instructor:} \\[0.5em] Michael Jerman \\
+michael.jerman@oregonstate.edu \end{center}
+
+\bigskip
+
+\hrule
+
+\paragraph*{Course Description:} An analysis of economic inequality. Describing and measuring inequality, historical and current trends in inequality, causes and consequences of inequality, and policy implications. 
+
+\paragraph*{Communication:} Please post all course-related questions in the Q\&A Discussion Forum so that the whole class may benefit from our conversation. Please contact me privately for matters of a personal nature. I will reply to course-related questions within 24-48 hours. I will strive to return your assignments and grades for course activities to you within five days of the due date.
+
+\paragraph*{Course Credits:} This four-credit course combines 40 hours of lecture and reading with approximately 40 to 80 hours of outside student participation.
+
+\paragraph*{Technical Assistance:} If you experience any errors or problems while in your online course, contact 24-7 Canvas Support through the Help link within Canvas. If you experience computer difficulties, need help downloading a browser or plug-in, or need assistance logging into a course, contact the IS Service Desk for assistance. You can call (541) 737-8787 or visit the IS Service Desk online. 
+
+\paragraph*{Canvas:} This course is delivered via Canvas, where you will interact with your classmates and your instructor. You will access the learning materials within the course site, such as the syllabus, class discussions, assignments, projects, and quizzes. To preview how an online course works, visit the Ecampus Course Demo. For technical assistance, please visit Ecampus Technical Help.
+
+\paragraph*{Measurable Student Learning Outcomes:} Student outcomes will be measured by performance on written assigments, quizzes, and participation. At the conclusion of the course, students will be able to:
+\begin{itemize}
+  \item Recognize economic inequality along various dimensions
+  \item Describe inequality from a normative perspective
+  \item Identify the causes and consequences of inequality
+  \item Predict how inequality will evolve in the future
+  \item Analyze policy designed to reduce inequality
+\end{itemize}
+
+In addition, students enrolled in Econ 520 will be able to analyze and critique original academic research on the subject of economic inequality.
+
+\paragraph*{Textbook:} There is no textbook for this course. Weekly readings will be posted on Canvas.
+
+\paragraph{Attendance:} Your grade will not formally depend on your attendance during the lectures, but you will be responsible for everything that is discussed in class. As a general rule you should NOT expect, slides, notes, or other materials to be made available outside of class.
+
+\paragraph{Homework:} There will be weekly homework assignments due at the beginning of class each Monday. The homework will be posted to Canvas on Wednesday evenings. You are encouraged to work together in groups, but each person must submit their own assignment. 
+
+\paragraph{Exams:} The one hour, fifty minute midterm examination is scheduled for Wednesday, 10/22. The comprehensive final examination is scheduled for Tuesday, 12/4 at 2:00PM. A non-graphing calculator is permitted for each exam. 
+
+\paragraph{Make-up and late assignment policy:} There will be no make-up exams or quizzes in this course. If the midterm exam is missed due to a \textit{documented} emergency, the weight of the exam will be moved to the final.
+
+\paragraph{Additional Assignment for Econ 591 Students:} In addition to the above requirements, students enrolled in Econ 591 must submit a term paper before the end of the term. This paper will take the form of a referee report---you will review a piece of academic research on the subject of inequality as if you were an anonymous referee for an academic journal. The report will summarize the paper, place the research into the wider literature to which it relates, review and critique the methods and findings, and ultimately provide a recommendation as to whether or not the paper should be accepted for publication. You can choose any working paper on the subject of inequality (with approval). The final paper is not to exceed ten double-spaced pages. Further details will be provided on Canvas. 
+
+
+\paragraph{Grades:} Your grade will be calculated based on the following weights:
+
+\begin{center}
+  \textbf{Econ 491} \\
+\begin{tabular}{rl}
+    Homework: & 30\% \\
+    Midterm: & 30\% \\
+    Final: & 40\%
+\end{tabular}
+\end{center}
+
+\begin{center}
+  \textbf{Econ 591} \\
+\begin{tabular}{rl}
+    Homework: & 25\% \\
+    Midterm: & 20\% \\
+    Final: & 30\% \\
+    Term Paper: & 25\%
+\end{tabular}
+\end{center}
+
+
+\paragraph*{Letter Grade}
+\begin{center}
+  \begin{tabular}{|l|l|}
+    \hline
+    Grade & Score \\
+    \hline
+    A & 93-100 \\
+    A- & 90--93 \\
+    B+ & 87--90 \\
+    B & 83-87 \\
+    B- & 80--83 \\
+    C+ & 77--80 \\
+    C & 73-77 \\
+    C- & 70--73 \\
+    D+ & 67--70 \\
+    D & 63-67 \\
+    D- & 60--63 \\
+    F & $<$60 \\
+    \hline
+\end{tabular}
+\end{center}
+
+\newpage
+
+\textbf{Course Content:} 
+
+\fbox{
+  \begin{minipage}[t]{\textwidth}
+    \smallskip
+\begin{center}Week 1: Introduction\end{center}
+
+
+\begin{minipage}[t]{\textwidth}
+  
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize
+    \textbf{Lectures}
+    \begin{itemize}
+    \item Lorenz Curves
+    \end{itemize}
+  \end{minipage}
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize    
+    \textbf{Readings}
+    \begin{itemize}
+    \item The Height of Inequality
+    \item Handbook on Poverty and Inequality
+    \end{itemize}
+  \end{minipage}
+  %% \begin{minipage}[t]{.49\textwidth}
+  %%   \footnotesize    
+  %%   \textbf{Learning Activities}
+  %%   \begin{itemize}
+  %%   \item Discussion: [1 point] Introduce yourself 
+  %%   \item Discussion: [1 point] Comparing income distributions 
+  %%   \item Assignment: [3 points] Comparing inequality across countries 
+  %%   \item Quiz: [3 points] Calculating Lorenz curves 
+  %%   \end{itemize}
+  %% \end{minipage}
+\end{minipage}
+\end{minipage}
+}
+
+
+\fbox{
+  \begin{minipage}[t]{\textwidth}
+    \smallskip
+\begin{center}Week 2: Properties of Inequality Measures\end{center}
+
+\begin{minipage}[t]{\textwidth}
+  
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize
+    \textbf{Lectures}
+    \begin{itemize}
+    \item Normative comparisons
+    \item Axiomatic comparisons
+    \item Calculating the Gini index
+    \end{itemize}
+  \end{minipage}
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize    
+    \textbf{Readings}
+    \begin{itemize}
+    \item Expected utility theory
+    \end{itemize}
+  \end{minipage}
+  %% \begin{minipage}[t]{.49\textwidth}
+  %%   \footnotesize    
+  %%   \textbf{Learning Activities}
+  %%   \begin{itemize}
+  %%   \item Discussion: [3 points] Properties of inequality measures 
+  %%   \item Assignment: [5 points] Lorenz curves and the Gini
+  %%   \end{itemize}
+  %% \end{minipage}
+\end{minipage}
+\end{minipage}
+}
+
+\fbox{
+  \begin{minipage}[t]{\textwidth}
+    \smallskip
+\begin{center}Week 3: Income Inequality in the United States\end{center}
+
+\begin{minipage}[t]{\textwidth}
+  
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize
+    \textbf{Lectures}
+    \begin{itemize}
+    \item How to read an academic paper
+    \item Reading and academic paper (example)
+    \item What is income?
+    \end{itemize}
+  \end{minipage}
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize    
+    \textbf{Readings}
+    \begin{itemize}
+    \item Piketty and Saez (2003)
+    \item Armour et al (2013)
+    \item Piketty, Saez, and Zucman (2017)
+    \item Guevenen et al (2017)
+    \end{itemize}
+  \end{minipage}
+  %% \begin{minipage}[t]{.49\textwidth}
+  %%   \footnotesize    
+  %%   \textbf{Learning Activities}
+  %%   \begin{itemize}
+  %%   \item Discussion: [4 points] Which income definition is most appropriate?
+  %%   \item Assignment: [4 points] Lifetime vs cross-sectional income
+  %%   \end{itemize}
+  %% \end{minipage}
+\end{minipage}
+\end{minipage}
+}
+
+\fbox{
+  \begin{minipage}[t]{\textwidth}
+    \smallskip
+\begin{center}Week 4: Wealth Inequality and the Top 1\% \end{center}
+
+\begin{minipage}[t]{\textwidth}
+  
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize
+    \textbf{Lectures}
+    \begin{itemize}
+    \item Wealth and income
+    \item Economic rents
+    \end{itemize}
+  \end{minipage}
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize    
+    \textbf{Readings}
+    \begin{itemize}
+    \item Wolff (2016)
+    \item Kaplan and Rauh (2013)
+    \item Bivens and Mishel (2013)
+    \end{itemize}
+  \end{minipage}
+  %% \begin{minipage}[t]{.49\textwidth}
+  %%   \footnotesize    
+  %%   \textbf{Learning Activities}
+  %%   \begin{itemize}
+  %%   \item Discussion: [4 points] The top 1\%
+  %%   \item Assignment: [4 points] Summarize an academic paper
+  %%   \end{itemize}
+  %% \end{minipage}
+\end{minipage}
+\end{minipage}
+}
+
+\fbox{
+  \begin{minipage}[t]{\textwidth}
+    \smallskip
+\begin{center}Week 5: Piketty's Capital\end{center}
+
+\begin{minipage}[t]{\textwidth}
+  
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize
+    \textbf{Lectures}
+    \begin{itemize}
+    \item Solow model
+    \item Capital in the Twenty-First Century
+    \item Piketty's two drivers of diveregence
+    \end{itemize}
+  \end{minipage}
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize    
+    \textbf{Readings}
+    \begin{itemize}
+    \item Piketty and Saez (2014)
+    \item Solow's review of Piketty
+    \item Krugman's review of Piketty
+    \end{itemize}
+  \end{minipage}
+  %% \begin{minipage}[t]{.49\textwidth}
+  %%   \footnotesize    
+  %%   \textbf{Learning Activities}
+  %%   \begin{itemize}
+  %%   \item Discussion: [3 points] Patrimonial capital
+  %%   \item Assignment: [5 points] Summarize an academic paper
+  %%   \end{itemize}
+  %% \end{minipage}
+\end{minipage}
+\end{minipage}
+}
+
+\fbox{
+  \begin{minipage}[t]{\textwidth}
+    \smallskip
+\begin{center}Week 6: Labor Market Polarization and Trade\end{center}
+
+\begin{minipage}[t]{\textwidth}
+  
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize
+    \textbf{Lectures}
+    \begin{itemize}
+    \item Labor market polarization
+    \end{itemize}
+  \end{minipage}
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize    
+    \textbf{Readings}
+    \begin{itemize}
+    \item Autor (2015)
+    \item Avery (2012)
+    \item Rodrick (2017)
+    \item Autor, Dorn, and Hanson (2016)
+    \end{itemize}
+  \end{minipage}
+  %% \begin{minipage}[t]{.49\textwidth}
+  %%   \footnotesize    
+  %%   \textbf{Learning Activities}
+  %%   \begin{itemize}
+  %%   \item Timed quiz [5 points]
+  %%   \item Discussion: [3 points] Education and wages
+  %%   \end{itemize}
+  %% \end{minipage}
+\end{minipage}
+\end{minipage}
+}
+
+\fbox{
+  \begin{minipage}[t]{\textwidth}
+    \smallskip
+\begin{center}Week 7: Mobility and mortality\end{center}
+
+\begin{minipage}[t]{\textwidth}
+  
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize
+    \textbf{Lectures}
+    \begin{itemize}
+    \item Correlation vs Causation
+    \item Identification
+    \end{itemize}
+  \end{minipage}
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize    
+    \textbf{Readings}
+    \begin{itemize}
+    \item Chetty et al (2016)
+    \item Chetty, Hendren, and Katz (2016)
+    \end{itemize}
+  \end{minipage}
+  %% \begin{minipage}[t]{.49\textwidth}
+  %%   \footnotesize    
+  %%   \textbf{Learning Activities}
+  %%   \begin{itemize}
+  %%   \item Discussion: [3 points] Environment and schooling
+  %%   \item Assignment: [5 points] Summarize an academic paper
+  %%   \end{itemize}
+  %% \end{minipage}
+\end{minipage}
+\end{minipage}
+}
+
+\fbox{
+  \begin{minipage}[t]{\textwidth}
+    \smallskip
+\begin{center}Week 8: Race and Gender\end{center}
+
+\begin{minipage}[t]{\textwidth}
+  
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize
+    \textbf{Lectures}
+    \begin{itemize}
+    \item Podcasts on race and gender
+    \end{itemize}
+  \end{minipage}
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize    
+    \textbf{Readings}
+    \begin{itemize}
+    \item Goldin (2014)
+    \item Heckman (1998)
+    \end{itemize}
+  \end{minipage}
+  %% \begin{minipage}[t]{.49\textwidth}
+  %%   \footnotesize    
+  %%   \textbf{Learning Activities}
+  %%   \begin{itemize}
+  %%   \item Discussion: [4 points] Discrimination in the labor market
+  %%   \item Assignment: [4 points] Summarize and academic paper
+  %%   \end{itemize}
+  %% \end{minipage}
+\end{minipage}
+\end{minipage}
+}
+
+\fbox{
+  \begin{minipage}[t]{\textwidth}
+    \smallskip
+\begin{center}Week 9: Growth and International Inequality \end{center}
+
+\begin{minipage}[t]{\textwidth}
+  
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize
+    \textbf{Lectures}
+    \begin{itemize}
+    \item None
+    \end{itemize}
+  \end{minipage}
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize    
+    \textbf{Readings}
+    \begin{itemize}
+    \item Our World in Data
+    \item Weil, Chapter 13
+    \item Kraay and McKenzie (2014)
+    \item Aghion, Caroli, Garcia-Penalosa (1999)
+    \end{itemize}
+  \end{minipage}
+  %% \begin{minipage}[t]{.49\textwidth}
+  %%   \footnotesize    
+  %%   \textbf{Learning Activities}
+  %%   \begin{itemize}
+  %%   \item Timed quiz [8 points]
+  %%   \end{itemize}
+  %% \end{minipage}
+\end{minipage}
+\end{minipage}
+}
+
+\fbox{
+  \begin{minipage}[t]{\textwidth}
+    \smallskip
+\begin{center}Week 10: Policy\end{center}
+
+\begin{minipage}[t]{\textwidth}
+  
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize
+    \textbf{Lectures}
+    \begin{itemize}
+    \item Monopsony labor markets
+    \end{itemize}
+  \end{minipage}
+  \begin{minipage}[t]{.49\textwidth}
+    \footnotesize    
+    \textbf{Readings}
+    \begin{itemize}
+    \item World Bank: Fact checking UBI
+    \item Saez (2016)
+    \item Atlantic magazine (2016)
+    \end{itemize}
+  \end{minipage}
+  %% \begin{minipage}[t]{.49\textwidth}
+  %%   \footnotesize    
+  %%   \textbf{Learning Activities}
+  %%   \begin{itemize}
+  %%   \item Discussion: [4 points] Leisure time and work
+  %%   \item Assignment: [4 points] Summarize and academic article
+  %%   \end{itemize}
+  %% \end{minipage}
+\end{minipage}
+\end{minipage}
+}
+
+
+\paragraph*{Discussion Participation:} Students are expected to participate in all graded discussions. While there is great flexibility in online courses, this is not a self-paced course. You will need to participate in discussions on at least two different days each week, with your first post due no later than Wednesday evening, and your second and third posts due by the end of each week.
+
+\paragraph*{Late Work Policy:} No late assignments or quizzes will be accepted. 
+
+%% \paragraph*{Guidelines for a Productive and Effective Online Classroom:}
+%% Students are expected to conduct themselves in the course (e.g., on discussion boards, email) in compliance with the university’s regulations regarding civility. Civility is an essential ingredient for academic discourse. All communications for this course should be conducted constructively, civilly, and respectfully. Differences in beliefs, opinions, and approaches are to be expected. In all you say and do for this course, be professional. Please bring any communications you believe to be in violation of this class policy to the attention of your instructor. 
+
+%% Active interaction with peers and your instructor is essential to success in this online course, paying particular attention to the following:
+%% \begin{itemize}
+%% \item Unless indicated otherwise, please complete the readings and view other instructional materials for each week before participating in the discussion board. 
+%% \item Read your posts carefully before submitting them.
+%% \item Be respectful of others and their opinions, valuing diversity in backgrounds, abilities, and experiences. 
+%% \item Challenging the ideas held by others is an integral aspect of critical thinking and the academic process. Please word your responses carefully, and recognize that others are expected to challenge your ideas. A positive atmosphere of healthy debate is encouraged.
+%% \end{itemize}
+
+
+\paragraph*{Statement Regarding Students with Disabilities:}
+Accommodations for students with disabilities are determined and approved by Disability Access Services (DAS). If you, as a student, believe you are eligible for accommodations but have not obtained approval, please contact DAS immediately at 541-737-4098 or at http://ds.oregonstate.edu. DAS notifies students and faculty members of approved academic accommodations and coordinates implementation of those accommodations. While not required, students and faculty members are encouraged to discuss details of the implementation of individual accommodations.
+
+%% \paragraph*{Accessibility of Course Materials:}
+%% All materials used in this course are accessible with the exception of weekly announcement videos (which will be uploaded ad hoc). If you require accommodations please contact Disability Access Services (DAS). 
+
+%% Additionally, Canvas, the learning management system through which this course is offered, provides a vendor statement certifying how the platform is accessible to students with disabilities.
+
+\paragraph*{Expectations for Student Conduct:} Student conduct is governed by the university’s policies, as explained in the Student Conduct Code. Students are expected to conduct themselves in the course (e.g., on discussion boards, email postings) in compliance with the university's regulations regarding civility.
+
+\paragraph*{Academic Integrity:}
+Students are expected to comply with all regulations pertaining to academic honesty. For further information, visit Student Conduct and Community Standards, or contact the office of Student Conduct and Mediation at 541-737-3656.
+
+\paragraph*{Tutoring and Writing Assistance}
+NetTutor is a leading provider of online tutoring and learner support services fully staffed by experienced, trained and monitored tutors. Students connect to live tutors from any computer that has Internet access. NetTutor provides a virtual whiteboard that allows tutors and students to work on problems in a real time environment. They also have an online writing lab where tutors critique and return essays within 24 to 48 hours. Access NetTutor from within your Canvas class by clicking on the Tools button in your course menu. 
+
+The Oregon State Online Writing Lab (OWL) is also available for students enrolled in Ecampus courses. 
+
+\paragraph{Student Evaluation of Courses:}
+The online Student Evaluation of Teaching system opens to students the Monday of dead week and closes the Monday following the end of finals. Students receive notification, instructions and the link through their ONID. They may also log into the system via Online Services. Course evaluation results are extremely important and used to help improve courses and the online learning experience for future students. Responses are anonymous (unless a student chooses to “sign” their comments, agreeing to relinquish anonymity) and unavailable to instructors until after grades have been posted. The results of scaled questions and signed comments go to both the instructor and their unit head/supervisor.  Anonymous (unsigned) comments go to the instructor only.
+
+
+
+
+
+
+
+
+
+     
+
+
+
+\end{document}
+
