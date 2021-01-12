@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020/Arch Linux) (preloaded format=pdflatex 2021.1.5)  8 JAN 2021 06:29
+This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020/Arch Linux) (preloaded format=pdflatex 2021.1.5)  11 JAN 2021 05:27
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -698,76 +698,77 @@ Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: threeparttable package is loaded.
 Package caption Info: End \AtBeginDocument code.
 LaTeX Font Info:    Trying to load font information for TS1+ptm on input line 1
-24.
+27.
 
 (/usr/share/texmf-dist/tex/latex/psnfss/ts1ptm.fd
 File: ts1ptm.fd 2001/06/04 font definitions for TS1/ptm.
 ) [1
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}]
-LaTeX Font Info:    Trying to load font information for U+msa on input line 150
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}] [2]
+LaTeX Font Info:    Trying to load font information for U+msa on input line 164
 .
- (/usr/share/texmf-dist/tex/latex/amsfonts/umsa.fd
+
+(/usr/share/texmf-dist/tex/latex/amsfonts/umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 150
+LaTeX Font Info:    Trying to load font information for U+msb on input line 164
 .
 
 (/usr/share/texmf-dist/tex/latex/amsfonts/umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-LaTeX Font Info:    Trying to load font information for U+rsfs on input line 15
-0.
+LaTeX Font Info:    Trying to load font information for U+rsfs on input line 16
+4.
 
 (/usr/share/texmf-dist/tex/latex/jknapltx/ursfs.fd
 File: ursfs.fd 1998/03/24 rsfs font definition file (jk)
-) [2] [3]
-Overfull \hbox (42.79999pt too wide) in paragraph at lines 229--230
+) [3]
+Overfull \hbox (42.79999pt too wide) in paragraph at lines 243--244
 [][] 
  []
 
 
-Overfull \hbox (42.79999pt too wide) in paragraph at lines 265--266
+Overfull \hbox (42.79999pt too wide) in paragraph at lines 279--280
 [][] 
  []
 
 
-Overfull \hbox (42.79999pt too wide) in paragraph at lines 303--304
+Overfull \hbox (42.79999pt too wide) in paragraph at lines 317--318
 [][] 
  []
 
 
-Overfull \hbox (42.79999pt too wide) in paragraph at lines 339--340
+Overfull \hbox (42.79999pt too wide) in paragraph at lines 353--354
 [][] 
  []
 
 
-Overfull \hbox (42.79999pt too wide) in paragraph at lines 376--377
+Overfull \hbox (42.79999pt too wide) in paragraph at lines 390--391
 [][] 
  []
 
 
-Overfull \hbox (42.79999pt too wide) in paragraph at lines 412--413
+Overfull \hbox (42.79999pt too wide) in paragraph at lines 426--427
 [][] 
  []
 
 
-Overfull \hbox (42.79999pt too wide) in paragraph at lines 447--448
+Overfull \hbox (42.79999pt too wide) in paragraph at lines 461--462
 [][] 
  []
 
 [4]
-Overfull \hbox (42.79999pt too wide) in paragraph at lines 481--482
+Overfull \hbox (42.79999pt too wide) in paragraph at lines 495--496
 [][] 
  []
 
 
-Overfull \hbox (42.79999pt too wide) in paragraph at lines 516--517
+Overfull \hbox (42.79999pt too wide) in paragraph at lines 530--531
 [][] 
  []
 
 
-Overfull \hbox (42.79999pt too wide) in paragraph at lines 551--552
+Overfull \hbox (42.79999pt too wide) in paragraph at lines 565--566
 [][] 
  []
 
@@ -786,7 +787,7 @@ Here is how much of TeX's memory you used:
 ts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/urw/t
 imes/utmb8a.pfb></usr/share/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/s
 hare/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on syllabus.pdf (6 pages, 59585 bytes).
+Output written on syllabus.pdf (6 pages, 59746 bytes).
 PDF statistics:
  40 PDF objects out of 1000 (max. 8388607)
  27 compressed objects within 1 object stream
