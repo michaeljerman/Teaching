@@ -222,12 +222,4 @@ Who are the players in a game of poker?
 - We don't expect to always obtain an equilibrium
 - There is *at least* one equilibrium in every game
 
-## Split the extra-credit points
-- Open the Canvas page for this class (refresh if already open)
-- Open the "Extra credit assignment" in the Week 1 module
-- Now choose the amount of extra credit that you would like to receive on the midterm exam (as a percentage) and submit the assignment
-- After everyone has submitted, I will add up all of the points chosen
-  - If the total number of points is less than or equal to the number of people in the class, then each of you will get your chosen amount of extra credit on your midterm
-  - If the total number of points is *greater* than the number of people in the class, then *nobody* gets any extra credit
-- You can communicate with each other if you'd like (be respectful!)
 

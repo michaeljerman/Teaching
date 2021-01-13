@@ -1,0 +1,225 @@
+---
+title: "Concepts"
+author: "Econ 420: Game Theory"
+output: beamer_presentation
+date: "Winter 2021"
+---
+
+
+## "Standard" economics (econ 311)
+- Agents have preferences over consumption bundles, choose bundle that optimizes their utility
+- Generally consider prices and income to be *exogenous*
+- Agents' consumption choices don't affect the choices of other agents
+- Firms maximize profits subject to constraints
+  - Perfect competition: Firms are *price takers* -- individual production decisions don't affect prices
+- These choices are called *decisions*: isolated choices that individual agents make given objectives and constraints
+
+## Game theory
+- Game theory is the study of how agents make choices in environments where the choices of others affects their outcomes *and* their choices
+- Examples:
+  - Interactions with family and friends
+  - Business decisions
+  - Athletic competition
+  - Board games
+  - Political campaigns
+  - Diplomacy 
+  - Warfare
+  - Etc, etc, etc
+
+## Example: Bertrand competition
+- Two firms selling perfect substitutes
+- Consumers perfectly observe the prices charged by each firm
+- No transportation cost -- consumers only buy from cheaper firm
+
+## 
+
+![](./img/gas.png)
+
+## Firm choices
+
+|    76 | Mobil |
+|:---:|:---:|
+| $3.30 | $3.20 |
+
+- Where will customers go?
+- What will 76 do?
+- What will Mobil do in response?
+
+## Strategic interaction
+- Game-theoretic situations differ from decision-theoretic (Econ 311) situations because they are *strategic*
+- When playing a game, a player must consider the other player's preferences when making their choices
+  - But the player must *also* recognize that the other player is considering their preferences as well
+    - The first player must also recognize that the other player recognizes that player 1 recognizes that the other player is considering player 1's preferences
+    - ...
+    - ... 
+
+## Examples
+
+- [https://youtu.be/rMz7JBRbmNo](https://youtu.be/rMz7JBRbmNo)
+- [https://youtu.be/S0qjK3TWZE8](https://youtu.be/S0qjK3TWZE8)
+
+## Example: Nim
+- At the start of the game there are two rows of lines (which represent matchsticks, coins, rocks...).  For today, the rows start with three and four lines respectively:
+
+\begin{align*}
+|~|~|~\phantom{|} \\
+|~|~|~|
+\end{align*}
+
+- On a player’s turn the player chooses one of the rows and removes (or scratches out) any number of lines as long as they are in that same row. At least one line must be removed per turn.
+- Turns alternate until the last line is removed.
+- The player who removes the last line of all wins. 
+
+## Nim
+- Does either player have an advantage?
+- What are the optimal decisions?
+
+## Decisions vs games
+- *Decisions* are choices that can be made "without concern for reaction or response from others"
+- *Strategic games* (or just *games*) are choices that occur among "mutually aware players"
+  - Players in strategic games take into account the cross-effects of their actions and the actions of other players
+
+## Classifying games
+- Games can be:
+  - Sequential or simultaneous
+  - Zero sum or non-zero sum
+  - Single stage or repeated
+    - Infinite or finite repetition
+  - Perfect or imperfect information
+  - Fixed or manipulable rules
+
+## Sequential vs simultaneous games
+- Sequential games
+  - Players take turns (one after another)
+  - Players look ahead at what might happen in the future to make choices
+- Simultaneous games
+  - Players make choices at the same time
+  - Must predict what other players will do contemporaneously 
+
+## Sequential or simultaneous?
+- Nim
+- Rock, paper, scissors
+- Chess
+- A single play in American football
+- A soccer penalty kick
+- Registering for classes
+
+## Constant-sum vs non-constant-sum games
+- Constant sum
+  - The sum total payoffs are fixed
+  - Playing the game only determines the allocation of payoffs, not the total amount
+- Zero sum
+  - A special case of constant sum where total payoffs are zero
+  - Often used to refer to constant-sum games
+- Non-constant sum
+  - Total payoffs depend on choices of players
+
+## Constant or non-constant sum?
+- Nim 
+- Rock, paper, scissors
+- Splitting the last piece of cake with someone
+- Chicken (stay straight or swerve)
+- International trade
+
+## Example
+- All-pay auction
+  - You will bid to receive $5
+  - You have to pay me your highest bid *regardless if you win or lose the auction*
+  - Everyone who bids has to pay, but only one person will win the $5
+
+## Constant-sum games
+- Constant-sum games can be either:
+  - Negative sum (war, household chores)
+  - Zero sum (sports, games with a "winner" and "loser")
+  - Positive sum (eating cake)
+- Non-constant-sum games can be any of the above, too
+  - Sometimes positive *and* negative sums are possible in the same game (all-pay auction)
+
+## Single-stage and repeated games
+- Single-stage games are played (against some particular opponents) and never again
+- Repeated games are played over and over
+  - Can be finitely or infinitely repeated
+  - Choices in one round (stage) might affect later rounds (and vice versa)
+
+## Single-stage or repeated?
+- Golden Balls (split or steal)
+- "Battle of wits" (poison cups)
+- A baseball plate appearance (pitcher vs batter)
+- OPEC oil production
+
+## Perfect and imperfect information
+- Perfect information
+  - Players know exactly what choice are available to each player and what the payoffs will be (given choices)
+- Imperfect information
+  - Uncertainty over choices or payoffs (or both)
+  - External uncertainty: "Nature" (the state of the world) changes choices or payoffs
+  - Strategic uncertainty: Imperfect information about what other players are doing or have done in the past
+
+## Perfect or imperfect information?
+- Nim
+- Chess
+- Vacation planning
+- Applying for jobs
+- Poker
+
+## Fixed and manipulable rules
+- Fixed rules can't be altered by players
+- The choices available to each player are constant and known
+
+## Fixed or manipulable rules?
+- Nim
+- Battle of wits
+- Political campaigns
+- Advertising
+
+## Defining a game
+- A strategic game must contain three elements:
+  1. Players
+  2. Strategies
+  3. Payoffs
+- We make various assumptions about these elements
+
+## Players
+- The participants in the game who make choices
+- Humans, firms, "nature", etc
+- We assume players are *rational*
+  - They can calculate outcomes from different strategies and will choose the optimum
+- We assume players have *common knowledge of the rules*
+  - Rules are fixed *at some level*
+    - Example: Releasing tax returns when running for president
+    - Example: Battle of wits
+  - Whether or not to follow rules is *itself* part of a larger game
+
+## Example
+Who are the players in a game of poker?
+
+## Strategies
+- The set of choices available to the player
+- A complete strategy is a "map" (set of instructions) on how to play a game given any possible set of choices from the other players
+- Strategies are collections of choices
+- A strategy is complete if you could give your instructions to someone else (or a machine) to do
+
+## Payoffs
+- The outcomes of the game
+- Can be profits, utility, money, wins and losses, etc
+- In this class we will assume that higher payoffs are more desirable
+- We will often need to calculate *expected payoffs* if there is some randomness or uncertainty (imperfect information)
+  - For any possible outcome $i$ with payoff $\pi_i$, expected payoffs are $\sum_i p_i \pi_i$, where $p_i$ is the probability of $i$ occurring 
+
+## Examples
+1. Suppose I flip a coin
+  - Heads: You get $100
+  - Tails: You lose $50
+2. Suppose I flip 2 coins:
+  - Heads/heads: You get $100
+  - Heads/tails: You get $20
+  - Tails/tails: You lose $40
+
+## Equilibrium
+- The outcome where nobody can do better by *unilaterally* changing their strategy
+- At equilibrium, nobody can say "I wish I had done that differently"
+- Equilibrium does *not* mean that the outcome is optimal
+- We don't expect to always obtain an equilibrium
+- There is *at least* one equilibrium in every game
+
+

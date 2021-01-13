@@ -1,0 +1,265 @@
+---
+title: "Econ 420: Game Theory"
+author: "January 12, 2021"
+output: beamer_presentation
+---
+
+
+## Classifying games
+- Games can be:
+  - Sequential or simultaneous
+  - Zero sum or non-zero sum
+  - Single stage or repeated
+    - Infinite or finite repetition
+  - Perfect or imperfect information
+  - Fixed or manipulable rules
+
+## Sequential vs simultaneous games
+- Sequential games
+  - Players take turns (one after another)
+  - Players look ahead at what might happen in the future to make choices
+- Simultaneous games
+  - Players make choices at the same time
+  - Must predict what other players will do contemporaneously 
+
+## Sequential or simultaneous?
+- Nim
+- Rock, paper, scissors
+- Chess
+- A single play in American football
+- A soccer penalty kick
+- Registering for classes
+
+## Constant-sum vs non-constant-sum games
+- Constant sum
+  - The sum total payoffs are fixed
+  - Playing the game only determines the allocation of payoffs, not the total amount
+- Zero sum
+  - A special case of constant sum where total payoffs are zero
+  - Often used to refer to constant-sum games
+- Non-constant sum
+  - Total payoffs depend on choices of players
+
+## Constant or non-constant sum?
+- Nim 
+- Rock, paper, scissors
+- Splitting the last piece of cake with someone
+- Chicken (stay straight or swerve)
+- International trade
+
+## Example
+- All-pay auction
+  - You will bid to receive $5
+  - You have to pay me your highest bid *regardless if you win or lose the auction*
+  - Everyone who bids has to pay, but only one person will win the $5
+
+## Constant-sum games
+- Constant-sum games can be either:
+  - Negative sum (war, household chores)
+  - Zero sum (sports, games with a "winner" and "loser")
+  - Positive sum (eating cake)
+- Non-constant-sum games can be any of the above, too
+  - Sometimes positive *and* negative sums are possible in the same game (all-pay auction)
+
+## Single-stage and repeated games
+- Single-stage games are played (against some particular opponents) and never again
+- Repeated games are played over and over
+  - Can be finitely or infinitely repeated
+  - Choices in one round (stage) might affect later rounds (and vice versa)
+
+## Single-stage or repeated?
+- Golden Balls (split or steal)
+- "Battle of wits" (poison cups)
+- A baseball plate appearance (pitcher vs batter)
+- OPEC oil production
+
+## Perfect and imperfect information
+- Perfect information
+  - Players know exactly what choice are available to each player and what the payoffs will be (given choices)
+- Imperfect information
+  - Uncertainty over choices or payoffs (or both)
+  - External uncertainty: "Nature" (the state of the world) changes choices or payoffs
+  - Strategic uncertainty: Imperfect information about what other players are doing or have done in the past
+
+## Perfect or imperfect information?
+- Nim
+- Chess
+- Vacation planning
+- Applying for jobs
+- Poker
+
+## Fixed and manipulable rules
+- Fixed rules can't be altered by players
+- The choices available to each player are constant and known
+
+## Fixed or manipulable rules?
+- Nim
+- Battle of wits
+- Political campaigns
+- Advertising
+
+## Defining a game
+- A strategic game must contain three elements:
+  1. Players
+  2. Strategies
+  3. Payoffs
+- We make various assumptions about these elements
+
+## Players
+- The participants in the game who make choices
+- Humans, firms, "nature", etc
+- We assume players are *rational*
+  - They can calculate outcomes from different strategies and will choose the optimum
+- We assume players have *common knowledge of the rules*
+  - Rules are fixed *at some level*
+    - Example: Releasing tax returns when running for president
+    - Example: Battle of wits
+  - Whether or not to follow rules is *itself* part of a larger game
+
+## Example
+Who are the players in a game of poker?
+
+## Strategies
+- The set of choices available to the player
+- A complete strategy is a "map" (set of instructions) on how to play a game given any possible set of choices from the other players
+- Strategies are collections of choices
+- A strategy is complete if you could give your instructions to someone else (or a machine) to do
+
+## Payoffs
+- The outcomes of the game
+- Can be profits, utility, money, wins and losses, etc
+- In this class we will assume that higher payoffs are more desirable
+- We will often need to calculate *expected payoffs* if there is some randomness or uncertainty (imperfect information)
+  - For any possible outcome $i$ with payoff $\pi_i$, expected payoffs are $\sum_i p_i \pi_i$, where $p_i$ is the probability of $i$ occurring 
+
+## Examples
+1. Suppose I flip a coin
+  - Heads: You get $100
+  - Tails: You lose $50
+2. Suppose I flip 2 coins:
+  - Heads/heads: You get $100
+  - Heads/tails: You get $20
+  - Tails/tails: You lose $40
+
+## Equilibrium
+- The outcome where nobody can do better by *unilaterally* changing their strategy
+- At equilibrium, nobody can say "I wish I had done that differently"
+- Equilibrium does *not* mean that the outcome is optimal
+- We don't expect to always obtain an equilibrium
+- There is *at least* one equilibrium in every game
+
+
+## Nim 
+- Today we'll play an alternative version of nim
+- One row of 20 lines
+- Each turn, the player must choose to remove 1, 2, or 3 lines
+- The last person to remove a line wins
+
+## Sequential games
+- Games where there is a strict order of play
+- Games where players take turns moving are sequential
+- Real-world games are generally combinations of sequential and simultaneous games
+ 
+## Game trees
+- We will visualize games using *game trees*
+- Representing a game as a tree is known as the "extensive form" of a game
+- The tree shows all components of a game: players, actions and strategies, payoffs
+
+## Nodes and branches
+- *Nodes* are points on the tree where choices are made
+  - The first node is called the *root node*
+  - The last nodes (without branches) are *terminal nodes*
+- *Branches* show the actions available for the player to choose among at any node
+- A node (and its branches) represent a "turn" for a player
+- Payoffs are listed at the terminal nodes
+  - Each player in the game gets a payoff at each node
+  - Remember: Higher numbers are always better
+
+## External uncertainty
+- With external uncertainty, we introduce nature as a "player"
+- Nature gets its own node, branches are possible outcomes
+- Players calculate expected payoffs across the possible outcomes of nature's "choice"
+
+##  
+
+![](img/GAMES4_FIG03_01.jpg)
+
+## Moves vs strategy
+- A choice of action at a node is called a *move*
+- A strategy is a *complete plan of action*
+  - A set of moves that will be performed if a certain situation arises
+  - Strategies are collections of statements like "if *X* then *Y*" for *any possible X*
+
+## Example
+- How many strategies does Ann have? 
+- What are they?
+
+## Strategies
+- Strategies must include actions at /each node where a player can move/
+- This includes the nodes that won't be reached if a player chooses a particular set of actions
+- This is because hypothetical moves might help determine which moves should be chosen at earlier nodes
+- Choices early in a game are affected by /expectations/ about what will happen later in the game
+
+## Finding equilibria in game trees
+- Consider one person's decision tree (is this a game?)
+- The player (Carmen) is considering whether or not to start smoking
+- Carmen first decides whether to start, then decides whether to continue
+- What should Carmen do?
+
+##  
+![](./img/GAMES4_FIG03_02.jpg)
+
+## A decision tree as a game
+- Previous decision tree ignore that Carmen may become addicted if she starts smoking
+  - Once addicted, quitting becomes worse (payoffs are lower)
+- Carmen knows she may become addicted and that her payoffs might change if she starts smoking
+- We can think of this as a game where the players are Carmen today and Carmen in the future (after the initial decision is made)
+- Today's Carmen and future Carmen have different payoffs
+
+##  
+![](./img/GAMES4_FIG03_03.jpg)
+
+## Pruning
+- Starting at the end, we can "prune" the branches that we know will not be chosen
+- When there is one action remaining at the final nodes, this means that the "final" decision moves back to the previous node (rollback)
+- Starting at the end and moving backward by pruning allows today's Carmen to choose the best option for herself
+- When all players use rollback analysis, the result of the game is called a *rollback equilibrium*
+
+## Smoking game
+- What are the rollback equilibrium strategies?
+- Can either player do better by changing their strategies?
+
+## 
+
+![](./img/GAMES4_FIG03_06.jpg)
+
+## Three-player game
+- How many strategies does each player have?
+- What is the rollback equilibrium?
+- What are the rollback equilibrium strategies?
+
+## Example: Ultimatum game
+- Player 1:
+  - Choose how to split 10 units so that both players get at least one unit
+- Player 2:
+  - Choose to either:
+    1. Accept the split (you get what player 1 chooses for you)
+    2. Reject the split (neither player gets anything)
+
+## Limitations of rollback analysis
+- Simple games can become difficult to express in extensive form 
+  - How many moves does the first player have in tic-tac-toe?
+  - How many moves does the second player have?
+- Some sequential games are *impossible* to express in extensive form!
+
+## 
+![](./img/GAMES4_FIG03_07.jpg)
+
+## 
+![](./img/GAMES4_FIG03_08.jpg)
+
+## Chess
+- 400 possible positions (nodes) after each player moves once
+- 9 million after the third move
+- 288 billion after the forth move
+- 40 move game: More possible positions than fundamental particles in the universe
