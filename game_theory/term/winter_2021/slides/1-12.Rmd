@@ -195,10 +195,10 @@ Who are the players in a game of poker?
 - What are they?
 
 ## Strategies
-- Strategies must include actions at /each node where a player can move/
+- Strategies must include actions at *each node where a player can move*
 - This includes the nodes that won't be reached if a player chooses a particular set of actions
 - This is because hypothetical moves might help determine which moves should be chosen at earlier nodes
-- Choices early in a game are affected by /expectations/ about what will happen later in the game
+- Choices early in a game are affected by *expectations* about what will happen later in the game
 
 ## Finding equilibria in game trees
 - Consider one person's decision tree (is this a game?)
