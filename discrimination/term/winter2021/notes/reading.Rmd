@@ -1,0 +1,113 @@
+---
+title: "Reading Economics Research Papers"
+author: "ECON 383: Economics of Discrimination"
+date: "January 19, 2021"
+output: beamer_presentation
+---
+
+## Academic research
+- Research papers are published in peer-reviewed journals
+- Authors submit papers to journals
+- Anonymous "referees" (experts) review the paper, offer feedback to the author, and ultimately decide if the paper should be published
+- Published papers that have passed the peer review process are generally considered to be robust and reliable
+
+## Economics journals
+- Two types of academic journals
+  1. General interest
+  2. Field journals
+- Top general interest journals are considered more prestigious, higher quality
+- Top journals:
+  - American Economic Review
+  - Quarterly Journal of Economics
+  - Journal of Political Economy 
+  - Econometrica
+  
+## Journal of Economic Perspectives (JEP)
+Usually the first place I look for summaries of current research/thinking
+
+> "The journal aims to publish articles that will serve several goals: to synthesize and integrate lessons learned from active lines of economic research; to provide economic analysis of public policy issues; to encourage cross-fertilization of ideas among the fields of thinking; to offer readers an accessible source for state-of-the-art economic thinking; to suggest directions for future research; to provide insights and readings for classroom use; and to address issues relating to the economics profession."
+
+
+## Working papers
+- Published journal articles go through the standard peer review process
+- Before publication, authors will often distribute "working papers" (drafts)
+- Working papers are reviewed by a wide audience 
+- Sometimes papers can be "working" for years before they are published in an academic journal
+  - Sometimes they are never published at all!
+- Sources for working papers:
+  - National Bureau of Economic Research (NBER)
+  - Author's personal website
+
+
+## Reading an economics journal article
+- A "thorough" reading of a published research article can take many hours (or even days)
+- With time constraints, we need a strategy to get the main ideas in less time
+- Practice!
+- Develop a plan/checklist
+
+## General advice
+- Don't plan on reading every word
+- Don't read each section in order
+  - The author's didn't write the paper in the order it's presented, don't read it that way!
+  - Exception: JEP
+    - Articles are more "narrative," can be read straight through
+- Become comfortable with the idea that you won't understand much of what is presented
+
+
+
+## My strategy
+
+- Read the abstract carefully. This is the information the authors think is most important for the reader to know.
+- Read the introduction
+- Skip to the conclusion (or read this first)
+- Look at every table/figure, try to understand its purpose (may have to refer to main text--Ctrl-F can be your friend!)
+
+## Questions to answer
+Every time you pick up a research article, you should be able to answer the following questions:
+
+1. What is the main research question?
+2. What methodology does the paper use?
+3. What are the main results? 
+4. What are the limitations of the main results?
+5. What are some ideas for future research?
+
+## Question 1
+What is the main research question begin asked?
+
+- The authors *should* make this clear
+- Title, abstract, and introduction are usually sufficient to answer this question
+
+## Question 2
+What methodology does the paper use?
+
+- Theory
+  - The paper uses a model to describe or predict the implications of policy
+  - What assumptions does the model make? How important are those assumptions? How reasonable are the assumptions?
+- Empirical
+  - Papers that use data to answer questions
+    - Descriptive analysis: The paper is describing historical trends and correlations in the data
+    - Causal analysis: The paper is using data to make a claim about causal relationships ("how does policy $X$ affect outcome $Y$?")
+- Review 
+  - Summarizes existing theoretical and empirical research in order to search for consensus or general findings
+Many papers will combine elements of all three.
+
+## Question 3
+What are the main results?
+
+- The authors should make this clear in the abstract, introduction, and/or conclusion
+
+## Question 4
+What are the limitations of the main results?
+
+- Empirical papers often consider "robustness" and discuss "identifying assumptions"
+- Are there limitations to the data used? 
+- Would you expect the same results to hold elsewhere?
+- What conclusions can we make? What conclusions can we *not* make?
+
+## Question 5
+What are some ideas for future research?
+
+- How might the weaknesses of the authors' arguments be addressed?
+- What questions remain open after reading the paper?
+- How can these questions be answered?
+
