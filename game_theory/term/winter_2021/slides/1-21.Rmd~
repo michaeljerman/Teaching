@@ -1,0 +1,132 @@
+---
+title: "Econ 420: Game Theory"
+author: "January 21, 2021"
+output: beamer_presentation
+---
+
+
+
+## Nash equilibrium: (Low, Middle)
+![](./img/GAMES4_FIG04_01.jpg)
+
+## Still a Nash equilibrium?
+![](./img/GAMES4_FIG04_03.jpg)
+
+## Beliefs
+- How can a player choose a best "response" if they are playing simultaneously?
+  - What are they responding to?
+- Players form *beliefs* about what other players will do
+- At the Nash equilibrium:
+  - All players choose optimal actions given their beliefs about what other players are doing
+  - The beliefs are accurate
+- If either condition doesn't hold, then not a Nash equilibrium
+
+## Will Row play Low if they believe Column isn't playing Middle?
+![](./img/GAMES4_FIG04_01.jpg)
+
+
+## What is the Nash equilibrium?
+![](./img/GAMES4_FIG04_02.jpg)
+
+## Prisoners' Dilemma
+- The story:
+  - Husband and wife are arrested for a crime and interrogated separately
+  - Both must choose to confess to the crime or deny that they committed the crime
+  - If both deny, serve 3 years for a crime that police can prove
+  - A confession is "rewarded" by police if it helps convict the other partner (who denies)
+  - If both confess, both serve a long sentence 
+
+## Prisoners' dilemma
+![](./img/GAMES4_FIG04_04.jpg)
+
+## Best responses
+1. Suppose husband believes wife will confess. What is his best response?
+2. Suppose husband believes wife will deny. What is his best response?
+
+## Dominance
+- If a strategy is *always* a best response, that strategy is a *dominant* strategy
+- If a strategy is *never* a best response, that strategy is a *dominated* strategy
+- If both players have a dominant strategy, then these strategies define the Nash equilibrium
+- In the prisoners' dilemma, confess is a dominant strategy (deny is dominated)
+- What about pick a color?
+
+## Prisoners' dilemma
+- Both players have a dominant strategy
+- Dominance solution is worse for both players than outcome where both cooperate with each other
+- The outcome that obtains from rational play (and in practice!) is a bad outcome for the players
+
+## Fiscal and monetary policy game
+![](./img/GAMES4_FIG04_05.jpg)
+
+## One player has a dominant strategy
+- Congress has a dominant strategy, Fed does not
+- But Fed knows that Congress has dominant strategy
+- Fed can choose the best response to Congress's dominant strategy
+
+## Successive elimination of dominated strategies
+- If a strategy is dominated, then it won't be played at the equilibrium
+  - Rational players won't play dominated strategies, other rational players know this about each other
+- Removing dominated strategies can simplify the game, makes finding Nash equilibrium easier
+- A game is *dominance solvable* if successive elimination of dominated strategies ends in a unique outcome (the Nash equilibrium)
+
+
+##  
+![](./img/GAMES4_FIG04_01.jpg)
+
+
+## Weak dominance
+- A strategy is *weakly dominant* if it never yields a worse outcome than any other strategy
+  - Allows for "ties" in payoffs
+- Can eliminate weekly dominated strategies to find equilibrium as well
+
+## 
+![](./img/GAMES4_FIG04_03.jpg)
+
+## Elimination of weakly dominated strategies
+- We can sometimes find a Nash equilibrium by eliminating weakly dominated strategies
+- However, we can also eliminate other Nash equilibrium with this strategy!
+
+##  
+![](./img/GAMES4_FIG04_06.jpg)
+
+## Best response analysis
+- The Nash equilibrium is a mutual best response
+- We can find the best response for each player for any given opponent strategy
+- We can use this to find a Nash equilibrium:
+  - Find the best responses for each player for *all possible* opponent strategies
+  - If one outcome is a best response for both players, then it must be a Nash equilibrium
+
+## 
+![](./img/GAMES4_FIG04_01.jpg)
+
+## 
+![](./img/GAMES4_FIG04_06.jpg)
+
+
+## Three player games
+- We need three dimensions to describe the payoff space with three players 
+- Alternatively, write multiple game matrices for two players, given the choices of a third player
+- Use best response analysis as before: find best response given strategies of *both* of the other players
+
+## 
+![](./img/GAMES4_FIG04_08.jpg)
+
+## Pure coordination
+- Many games have multiple Nash equilibria
+- If the payoffs are identical across equilibria, then it is a game of *pure coordination*
+
+## Pure coordination example
+- You are to meet someone in Corvallis. You have not been instructed where to
+meet, you have no prior understanding with the person on where to meet, and
+you cannot communicate with each other. You are simply told that you will
+have to guess where to meet, that the other person is being told the same
+thing, and that you will just have to try to make your guesses coincide. Where
+do you go?
+
+## Games with no pure strategy equilibrium
+![](./img/GAMES4_FIG04_14.jpg)
+
+## Games with no pure strategy equilibrium
+- What should players do?
+- More importantly: What *shouldn't* players do?
+

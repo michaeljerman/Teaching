@@ -1,7 +1,6 @@
 ---
 title: "The Gender Wage Gap"
 author: "ECON 383: Economics of Discrimination"
-date: "Spring Quaranterm"
 output: 
   beamer_presentation
 ---
@@ -160,7 +159,7 @@ Most of the wage gap is determined by *within industry* differences, not *betwee
 No. 
 
 - Controlling for worker characteristics "shrinks" the wage gap
-- But worker characteristics are partially determined by gender
+- But worker characteristics are (partially) determined by gender
   - These are *intermediate outcome variables*
   - Bad controls (ECON 424/427)
 - The "shrinking" wage gap (when adding controls) does mean that employer prejudice is not the *primary* cause of the wage gap
