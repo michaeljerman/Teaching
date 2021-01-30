@@ -1,61 +1,23 @@
 
-```{r data generation, echo=F, results="hide"}
-library(tidyverse)
-library(RCurl)
-p1 <- 2
-p2 <- 1
-x <- seq(0, 20, .1)
-y1 <- 30 - p1*x
-y2 <- 20 - p2*x
-y3 <- 30 - 3/2*x
-y <- sapply(1:length(x), function(i) max(y1[i], y2[i]))
-ggplot(data.frame(x=x, y=y)) + 
-  geom_line(aes(x=x, y=y)) + 
-  scale_x_continuous(expand=c(0,0)) + 
-  scale_y_continuous(expand=c(0,0)) + 
-  xlab("Rice") +
-  ylab("Composite Good") +
-    theme_bw() +
-    ggsave(filename="~/Teaching/intermediate_micro/questions/budget_sets/quant1.png",
-           height=4, width=4)
-  
-ggplot(data.frame(x=x, y=y1)) + 
-  geom_line(aes(x=x, y=y1)) + 
-  scale_x_continuous(expand=c(0,0)) + 
-  scale_y_continuous(expand=c(0,0)) + 
-  xlab("Rice") +
-  ylab("Composite Good") +
-  theme_bw() +
-    ggsave(filename="~/Teaching/intermediate_micro/questions/budget_sets/quant2.png",
-           height=4, width=4)
-
-ggplot(data.frame(x=x, y=y2)) + 
-  geom_line(aes(x=x, y=y2)) + 
-  scale_x_continuous(expand=c(0,0)) + 
-  scale_y_continuous(expand=c(0,0)) + 
-  xlab("Rice") +
-  ylab("Composite Good") +
-  theme_bw() +
-    ggsave(filename="~/Teaching/intermediate_micro/questions/budget_sets/quant3.png",
-           height=4, width=4)
-
-ggplot(data.frame(x=x, y=y3)) + 
-  geom_line(aes(x=x, y=y3)) + 
-  scale_x_continuous(expand=c(0,0)) + 
-  scale_y_continuous(expand=c(0,0)) + 
-  xlab("Rice") +
-  ylab("Composite Good") +
-  theme_bw() +
-    ggsave(filename="~/Teaching/intermediate_micro/questions/budget_sets/quant4.png",
-           height=4, width=4)
-
-```
-
 Question
 ========
 *Rudy’s Rice Shop* is a store that sells rice. Rudy prices the rice such that the first 10 pounds purchased cost $2.00 per pound, and $1.00 for each pound greater than 10. Assume that consumers are deciding between rice and a composite good. 
 
 Which figure shows the budget line for this consumer?
+
+```{r, echo=F, results="hide"}
+include_supplement("quant1.png",
+                   dir="~/Teaching/intermediate_micro/questions/budget_sets")
+include_supplement("quant2.png",
+                   dir="~/Teaching/intermediate_micro/questions/budget_sets")
+include_supplement("quant3.png",
+                   dir="~/Teaching/intermediate_micro/questions/budget_sets")
+include_supplement("quant4.png",
+                   dir="~/Teaching/intermediate_micro/questions/budget_sets")
+
+```
+
+
 
 Answerlist
 ----------

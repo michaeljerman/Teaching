@@ -1,0 +1,21 @@
+Question
+========
+Consider an agent with preferences represented by the utility function $u(x_1,x_2)$. What is the economic interpretation of $\frac{\partial u(x_1,x_2)}{\partial x_1}$?
+
+
+
+Answerlist
+----------
+* The amount utility changes as a result of a change in income
+* The change in utility that results from a small change in the quantity of $x_1$ consumed
+* How much the agent prefers $x_1$ to $x_2$
+* How much the agent prefers $x_1$ to all other goods
+* The amount of good $x_1$ the agent is willing to give up for a unit of good $x_2$
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 01000
+exshuffle: 5
