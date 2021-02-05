@@ -1,0 +1,49 @@
+---
+title: "Econ 420: Game Theory"
+author: "Feburary 4, 2021"
+output: html_document
+---
+
+
+## Question 1
+You and a rival are engaged in a game in which there are three possible outcomes: you win, your rival wins (you lose), or the two of you tie. You get a payoff of 50 if you win, a payoff of 20 if you tie, and a payoff of 0 if you lose. What is your expected payoff in each of the following situations?
+
+1. (3 points) There is a 50% chance that the game ends in a tie, but only a 10% chance that you win. (There is thus a 40% chance that you lose.)
+2. (3 points) There is a 50-50 chance that you win or lose. There are no ties.
+3. There is an 80% chance that you lose, a 10% chance that you win, and a 10% chance that you tie.
+
+## Question 2
+Consider the following sequential game expressed in extensive form:
+![](img/1.jpg)
+
+1. (10 points) List all available pure strategies for each player.
+2. (10 points) Identify the roll-back equilibrium strategies for each player.
+
+## Question 3
+Consider a version of the game Nim where there is a single pile of 4 lines (or sticks). On a player's turn, they may choose to remove 1 or 2 sticks (they must choose at least one stick). The player who chooses the last stick wins the game.
+
+1. (10 points) Express this game in extensive form using a game tree (call the player who moves first A and the player who moves second B).
+2. (10 points) Identify *all* of the roll-back equilibria for this game (recall that an equilibria is described by the strategies for the players, not the outcome).
+
+## Question 4
+Consider the following simultaneous game expressed in normal form:
+![](img/2.jpg)
+
+1. (5 points) Identify the strictly dominant and weakly dominant strategies for each player.
+2. (5 points) Identify the strictly dominated and weakly dominated strategies for each player.
+3. (5 points) Is this game dominance solvable? Explain
+4. (5 points) Identify all the pure-strategy Nash equilibria for this game.
+
+## Question 5
+Consider the restaurant-pricing game we saw in class, where two restaurants (X and Y) are competing for customers by setting the price for their signature dish. The quantity sold for each firm is:
+  \begin{align*}
+    Q_X &= 44 - 2P_X + P_Y \\
+    Q_Y &= 44 - 2P_Y + P_X
+  \end{align*}
+  Since we last discussed this problem in class, restaurant X has found a way to decrease their cost per dish to $2 per customer (restaurant Y still has a cost of $8 per customer).
+
+1. (5 points) Calculate marginal revenue and marginal cost for each firm.
+2. (5 points) Using the marginal revenue and marginal cost you calculated above, calculate the best response functions for each restaurant.
+3. (5 points) Using your answers from part (b), find the Nash equilibrium prices for each restaurant 
+4. (5 points) Suppose both restaurants are charging their NE prices. What would happen to the profits of restaurant X if they unilaterally decided to decrease their price by $1 per dish? (Note that this problem does not require any calculation to answer)
+
