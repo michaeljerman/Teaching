@@ -1,0 +1,91 @@
+---
+title: "Econ 420: Game Theory"
+author: "February 9, 2021"
+output: beamer_presentation
+---
+
+
+
+## Limitations of NE?
+Example:
+
+- Player A: Chooses "Up" or "Down"
+- Player B: Chooses "Left" or "Right"
+- Payoffs (A, B):
+  - Up, Left: (2 chocolates, 2 chocolates)
+  - Up, Right: (1 chocolates, 1 chocolates)
+  - Down, Left: (3 chocolates, 2 chocolates)
+  - Down, Right: (50% penalty on midterm, 1 chocolate) 
+
+## Why might we not see a NE?
+- Often, player A won't choose Down, because it is risky
+- Why is it risky?
+  - A might think B doesn't like chocolate
+  - A might be concerned the B will try to "spite" them
+- These options might mean that the game is *misspecified*
+  - A has uncertainty about B's payoffs
+
+## Example
+![](./img/GAMES4_FIG05_03.jpg)
+
+## Rationalization
+- Suppose games are properly specified 
+- Nash equilibrium:
+  - The choice of each player is their best response given their beliefs about what the other players are doing
+  - The beliefs are accurate
+- Does this mean that purely rational players will achieve the NE?
+
+##  
+![](./img/GAMES4_FIG05_05.jpg)
+
+## Rationalizability
+- Multiple outcomes can be supported by rational "chains" of thought
+  - Not necessarily NE
+- But not *every* outcome is supported by rationality
+- For instance: It is never rational to play a strategy that is *never a best response*
+
+##  
+![](./img/GAMES4_FIG05_06.jpg)
+
+## Rationalizability
+- Note: Not all strategies that are never a best response are dominated by some other strategy
+- Sometimes rationalizability can lead to a NE (but not always)
+
+## Mixed simultaneous and sequential games
+- Real world games are often combinations of sequential and simultaneous games
+- We can use a combination of roll-back and best response analysis to find NE of these games
+
+##  
+![](./img/GAMES4_FIG06_01.jpg)
+
+##  
+![](./img/GAMES4_FIG06_02.jpg)
+
+##  
+![](./img/GAMES4_FIG06_03.jpg)
+
+## 
+![](./img/GAMES4_FIG06_04.jpg)
+
+## Simultaneous as sequential
+- Simultaneous games with multiple equilibria might have different outcomes if played sequentially (change the rules of the game)
+- Payoffs may be better for one of the players depending on move order
+  - First or second mover advantages
+
+## Expressing simultaneous games in extensive form
+- Simultaneous-move games don't actually require players to move at the same time
+  - Players are simply unaware of what other player chooses when they make their choice
+- We can use *information sets* to describe this situation in simultaneous games
+  - We draw a circle around nodes that are in the same information set
+  - Players at a particular information set do not know which node they are at (within the set)
+
+## Expressing sequential games in normal form
+- Strategies are *complete plans of action*
+- In a sequential game, this means we must describe the action of a player at *any possible node* where they might move
+- This includes actions on *off equilibrium paths*
+
+## Subgame Perfect NE (SPNE)
+- Some NE are supported by *threats* of actions that may not be *credible* if the player is actually made to choose at that particular node
+- We can describe the NE outcomes that don't require threats as SPNE
+- A *subgame* is any possible "mini game" that results after any path of play
+- The NE that are also NE for their respective subgames are SPNE
