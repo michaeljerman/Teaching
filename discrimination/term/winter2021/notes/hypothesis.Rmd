@@ -1,0 +1,148 @@
+---
+title: "ECON 383: Economics of Discrimination"
+date: "Sampling Distributions and Hypothesis Testing"
+output: 
+  beamer_presentation
+---
+
+##  Flipping a coin
+- Suppose I flip a coin and you get to observe the outcome of that coin flip (you don't get to touch the coin)
+- You don't know if the coin is a "trick" coin or not
+- Coin possibilities:
+  - Both sides are heads
+  - One heads, one tails
+- Your job is to figure out which type of coin it is
+
+##  Toss 1
+- First flip is heads (H)
+- What can you say about the coin?
+
+##  Toss 2
+- Second flip gets heads again (HH)
+- What can you say about the coin?
+
+##  Toss 5
+- First five tosses are all heads (HHHHH)
+- What can you say about the coin?
+- How confident are you?
+
+##  Confidence
+- We know the coin is either fair or both sides are heads
+- We'd like to rule out one or the other
+- For a moment, let's assume the coin is fair
+  - What is the probability that we would get HHHHH?
+  - $\left(\dfrac{1}{2}\right)^5 = \dfrac{1}{32}$
+- We can objectively say how unlikely it is that the coin is fair
+- How many flips do we need to observe before we are confident?
+
+##  Sampling distribution
+- Suppose there is an outcome variable $y_i$
+  - $y_i$ is determined by the equation:
+$$y_i = \mu + e_i$$
+  - $\mu$ is the true *population* mean of $y_i$
+  - $e_i$ is a *random error* 
+- As scientists, we want to find out what $\mu$ is
+- We take a *random sample* of $y$ and calculate the mean
+
+##  The null hypothesis
+- Problem:
+  - We don't know the true value of $\mu$
+  - We know that our sample mean will *not* be equal to $\mu$
+- How do we know what the true value of $\mu$ is?
+  - We don't!
+  - The best we can do is *assume* a value for $\mu$, then see if our sample mean is likely given our assumption
+    - Example: Assume the coin is fair
+  - This assumption is the *null hypothesis*
+
+##  What do we know?
+- In expectation, the mean of my random sample of $y$ is equal to the true population mean $\mu$
+  - On average, a sample mean will be equal to the population mean 
+- I know the *distribution* of the sample means
+  - If the true population mean is 10, I'm unlikely to calculate a sample mean of 1,000,000
+  - How unlikely?
+
+##  Sampling distribution
+![](../img/normal.png)
+
+##  Example
+- I assume that the true mean is 0
+  $$H_0: \mu = 0$$
+- I take a random sample and calculate the average
+  $$\hat{\mu} = 0.793$$
+- How likely is it that I would calculate a sample mean larger (in magnitude) than $0.793$?
+
+##  Random sample
+![](../img/normal.png)
+
+##  Random sample
+![](../img/samp1.png)
+
+##  Random sample
+![](../img/samp1_1.png)
+
+##  P-value
+- The area under the PDF in the tails is equal to the p-value
+- It is the probability of calculating a sample mean at least as large as the one I observed *given* the null hypothesis is true
+- Small p-values mean that I am *unlikely* to observe the mean that I did
+  - We can conclude that the true population mean *probably isn't* the one I assumed
+
+##  Statistical significance
+- An estimate is statistically significant if the p-value falls below some threshold (5%, 1%, 0.1%)
+- This is the level at which we can be *reasonably confident* that the null hypothesis is false
+- "Reasonable" is subjective! 
+  - Economics: <5% (1 in 20)
+  - Particle physics: <0.00003% (1 in 3.5 million)
+
+##  Simulation
+- We can't observe the true population parameters in the real world
+- Instead, let's simulate data to build intuition
+  - We can control everything, including the true population mean
+- Simulate $y_i$ where $\mu = 0$ and standard deviation is 1
+- Conduct a series of experiments where we draw a random sample and calculate the mean
+- How many of our experiments will we reject the null $\mu = 0$? (At the 5% level)
+
+##  Simulation
+![](../img/experiment1.png)
+
+##  Simulation
+![](../img/experiment2.png)
+
+##  Simulation
+- 5% of the sample means have a p-value less than 0.05
+- That's *exactly* what we expect
+- $p=.05$ means we *expect* to be wrong 5% of the time
+- The p-value tells us how likely we are to be wrong in rejecting the null hypothesis given the null hypothesis is true 
+  - 5% of the time we conclude that the coin is *not* fair when it is in reality fair
+
+##  Treatment effects
+
+- True model:
+$$y_i = \beta_0 + \beta_1 T_i + e_i$$
+- $T_i$ is our *treatment indicator*
+  - $T_i=1$ if individual $i$ has been treated, 0 otherwise
+  - Mean for untreated group: $\beta_0$
+  - Mean for treated group: $\beta_0 + \beta_1$
+  - Difference between treated and treated groups: $\beta_1$
+  - $\beta_1$ is the *treatment effect*
+- Generally test the null hypothesis $H_0: \beta_1 = 0$
+  - Does treatment have an effect on the outcome variable?
+
+##  Examples
+- Does immigration lower wages of native workers in cities $c$ that have been exposed to immigration $T_c$?
+$$wage_c = \beta_0 + \beta_1 immigration_c + e_c$$
+- Do African-American names decrease the number of callbacks that a person gets?
+$$callbacks_i = \beta_0 + \beta_1 AAName_i + e_i$$
+- Do "ban the box" policies affect employment rates in cities that implement the policy?
+$$employment_c = \beta_0 + \beta_1 BTB_c + e_i$$
+
+
+##  Reading empirical results
+- Estimates are usually reported as two numbers:
+
+$$1.54$$
+$$(0.56)$$
+
+- The top number is the estimate of $\beta_1$ (the treatment effect)
+- The bottom number is the *standard error* (related to the p-value)
+- Rule of thumb: If the top number divided by the bottom number is greater than 2 (really, 1.96), then the estimate is significantly different from zero at the 5% level
+  - Considerate authors will use stars ($***$) to denote statistical significance
