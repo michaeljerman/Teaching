@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020/Arch Linux) (preloaded format=pdflatex 2021.1.5)  12 JAN 2021 06:43
+This is pdfTeX, Version 3.14159265-2.6-1.40.21 (TeX Live 2020/Arch Linux) (preloaded format=pdflatex 2021.2.10)  12 FEB 2021 13:20
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -776,7 +776,7 @@ Package logreq Info: Writing requests to 'syllabus.run.xml'.
  ) 
 Here is how much of TeX's memory you used:
  13099 strings out of 479383
- 227194 string characters out of 5875831
+ 227194 string characters out of 5875830
  899439 words of memory out of 5000000
  29983 multiletter control sequences out of 15000+600000
  421838 words of font info for 71 fonts, out of 8000000 for 9000
@@ -786,7 +786,7 @@ Here is how much of TeX's memory you used:
 ts/type1/public/amsfonts/cm/cmmi12.pfb></usr/share/texmf-dist/fonts/type1/urw/t
 imes/utmb8a.pfb></usr/share/texmf-dist/fonts/type1/urw/times/utmr8a.pfb></usr/s
 hare/texmf-dist/fonts/type1/urw/times/utmri8a.pfb>
-Output written on syllabus.pdf (6 pages, 58879 bytes).
+Output written on syllabus.pdf (6 pages, 59450 bytes).
 PDF statistics:
  40 PDF objects out of 1000 (max. 8388607)
  27 compressed objects within 1 object stream
