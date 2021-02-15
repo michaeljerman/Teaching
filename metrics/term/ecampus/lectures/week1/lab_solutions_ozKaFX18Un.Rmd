@@ -1,0 +1,209 @@
+---
+title: "Week 1 Lab Solutions"
+output: 
+  html_document:
+    css: "../test.css"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+Suppose $\bar{x}$ is the mean of a sample drawn from a random variable $X$, and let $(a, ~b)$ be a 95% confidence interval for $\bar{x}$. What is the probability that $a \leq \mu_X \leq b$, where $\mu_X = E(X)$?
+
+---
+
+#### Question 1 Solution
+
+Exactly 95%. That's the definition of a confidence interval. Exactly 95% of 95% confidence intervals constructed contain the true population mean.
+
+## Question 2 
+
+Suppose we conduct a survey of all students currently enrolled in this class and define the variable $x_i$ as:
+
+$$x_i = \begin{cases} 1 \text{ if the respondent is a Junior } \\ 0 \text{ otherwise} \end{cases}$$
+
+True or false: $\bar{x}$ is likely to be an accurate estimate of the proportion of students at Oregon State University who are Juniors.
+
+---
+
+#### Question 2 Solution
+
+False. As an upper division course, we would expect a higher proportion of juniors and seniors in this course. In other words, there is a non-random selection of students into this course.
+
+## Question 3
+
+Suppose the Oregon State University administration gives you observational data on student residences and GPA. You analyze the data and find a negative correlation between residential distance from campus and GPA. Would you interpret this finding as evidence that living farther from campus causes lower grades?
+
+---
+
+#### Question 3 Solution
+
+No, because distance might be correlated with other factors that affect grades, such as a student’s employment, income, family background, and age. 
+
+We will explore this more later in the class when we discuss *omitted variable bias*.
+
+## Question 4
+
+Suppose you have a vector `x` defined in R. What command would you type in order to calculate the standard deviation of `x`?
+
+
+
+---
+
+
+```{r, eval=F}
+sd(x)
+```
+
+The only two choices that work are `sd(x)` and `var(x)`. We can learn about what these functions do by typing `?sd` and `?var`.
+
+
+## Question 5
+
+Consider the following data:
+
+| $i$ | $x_i$ |
+|:---:|:---:|:---:|
+|1 | 	4|
+|2 | 	-2|
+|3 | 	7|
+|4 | 	-6|
+|5 | 	3|
+|6 | 	-4|
+|7 | 	10|
+|8 | 	-8|
+|9 | 	6|
+|10 | 	7|
+
+Use R to calculate the standard deviation of the sample for only those observations that are less than 0.
+
+---
+
+## Question 5 Solutions
+
+The hard part is typing all of the numbers into R. I like to start a new line after each comma so it is easier to see:
+
+```{r}
+x <- c(4,
+       -2,
+       7,
+       -6,
+       3,
+       -4,
+       10,
+       -8,
+       6,
+       7)
+
+## Now create vector of negative values
+y <- x[x < 0]
+
+## Find sd
+sd(y)
+```
+       
+## Question 6
+
+Consider the following data:
+| $i$ | $x_i$ |
+|:---:|:---:|:---:|
+|1 | 	-9|
+|2 | 	-4|
+|3 | 	-7|
+|4 | 	5|
+|5 | 	2|
+|6 | 	7|
+|7 | 	-4|
+|8 | 	4|
+|9 | 	8|
+|10 |	0|
+
+Use R to calculate the mean of the sample mean $\bar{x}$.
+
+
+
+---
+
+#### Question 6 Solution
+
+```{r}
+x <- c(-9,
+       -4,
+       -7,
+       5,
+       2,
+       7,
+       -4,
+       4,
+       8,
+       0)
+
+mean(x)
+```
+
+
+
+## Question 7
+
+Suppose you have a vector x defined in R. What command would you type in order to calculate the mean of x?
+
+---
+
+#### Question 7 Solution
+
+`mean(x)` is the only one that works. Try `?mean`.
+
+## Question 8
+
+Suppose we conduct a survey of all students currently enrolled in this class and define the variable $x_i$ as:
+
+$$x_i = \begin{cases} 1 \text{ if the respondent is a Junior } \\ 0 \text{ otherwise} \end{cases}$$
+
+What is the proper interpretation of the variable $\bar{x}$?
+
+---
+
+#### Question 8 Solution
+
+The proportion of students currently enrolled in this class who are Juniors
+
+## Question 9
+
+Consider the following data:
+
+| $i$ | $x_i$ |
+|:---:|:---:|:---:|
+|1 |	8|
+|2 |	-2|
+|3 |	-8|
+|4 |	2|
+|5 |	10|
+|6 |	-7|
+|7 |	4|
+|8 |	-9|
+|9 |	1|
+|10| 	-2|
+
+Calculate the sample standard deviation.
+
+---
+
+#### Question 9 Solution
+
+```{r}
+x <- c(8,
+       -2,
+       -8,
+       2,
+       10,
+       -7,
+       4,
+       -9,
+       1,
+       	-2)
+
+sd(x)
+```

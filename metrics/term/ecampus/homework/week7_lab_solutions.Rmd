@@ -1,0 +1,116 @@
+---
+title: "Week 7 Lab Solutions"
+output: 
+  html_document:
+    css: "test.css"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+Using the beauty data set from the wooldridge package, estimate the equation
+
+$$ log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4looks+u $$
+
+Suppose someone were to obtain cosmetic surgery that increased their looks rating by 1 point. What amount would you expect that person's $log(wage)$ to increase?
+
+Round your answer to two decimal places.
+
+---
+
+#### Question 1 Solution
+
+In this model, log wages are assumed to be linear in the looks scale. A one unit increase in looks will therefore increase log wage by
+
+$$ \dfrac{\Delta log(wage)}{\Delta looks} = \beta_4 $$
+
+We can estimate $\beta_4$ with OLS:
+
+```{r}
+data(beauty, package="wooldridge")
+
+model1 <- lm(lwage ~ educ + exper + I(exper^2) + looks, beauty)
+
+coefficients(model1)["looks"]
+```
+
+## Question 2
+
+Using the beauty data set from the wooldridge package, estimate the equation
+
+$$ log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4looks+u $$
+
+Suppose an additional year of schooling costs the same amount as cosmetic surgery that would increase your looks rating by 1 point. Which investment would generate the higher wage return, according to the model?
+
+---
+
+#### Question 2 Solution
+
+The marginal effect of schooling is 
+
+$$ \dfrac{\Delta log(wage)}{\Delta educ} = \beta_1 $$
+
+We are simply comparing the estimate for $\beta_1$ with the estimate for $\beta_4$:
+
+```{r}
+data(beauty, package="wooldridge")
+
+model1 <- lm(lwage ~ educ + exper + I(exper^2) + looks, beauty)
+
+diff <- coefficients(model1)["educ"] - coefficients(model1)["looks"]
+
+ifelse(as.numeric(diff) > 0,
+       "Education has higher returns",
+       "Cosmetic surgery has higher returns")
+```
+
+## Question 3
+
+Consider the following equation:
+
+$$ log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4looks+u $$
+
+Now suppose that you would like to estimate the above equation using individual dummy variables for each level of the looks variable. Using the `beauty` data set from the `wooldridge` package, estimate the equation using `{r}factor(looks)` in the model instead of `looks`.
+
+Which level of looks does R consider as the baseline?
+
+---
+
+#### Question 3 Solution
+
+```{r}
+data(beauty, package="wooldridge")
+
+model2 <- lm(lwage ~ educ + exper + I(exper^2) + factor(looks), beauty)
+
+summary(model2)
+```
+
+R reports the coefficients associated with `factor(looks)2` through `factor(looks)1`, but `factor(looks)1` does not appear in the regression results. So R is considering a `looks` value of 1 as the baseline.
+
+## Question 4
+
+Using the beauty data set from the wooldridge package, estimate the equation
+
+$$ married=\beta_0+\beta_1lwage+\beta_2exper+\beta_3looks+u $$
+
+How many of your predicted probabilities fall outside the unit interval? In other words, how many of the predicted probabilities are either greater than one or less than 0?
+
+---
+
+#### Question 4 Solution
+```{r}
+data(beauty, package="wooldridge")
+
+## Estimate the model
+lpm_model <- lm(married ~ lwage + exper + looks, beauty)
+
+## Find the predicted yhat values
+yhat <- lpm_model$fitted.values
+
+## Find number of observations greater than 1 or less than zero
+sum(yhat > 1 | yhat < 0)
+```

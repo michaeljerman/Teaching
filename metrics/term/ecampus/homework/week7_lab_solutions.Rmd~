@@ -1,0 +1,18 @@
+---
+title: "Week 7 Lab Solutions"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+Using the beauty data set from the wooldridge package, estimate the equation
+
+$$ log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4looks+u $$
+
+Suppose someone were to obtain cosmetic surgery that increased their looks rating by 1 point. What amount would you expect that person's $log(wage)$ to increase?
+
+Round your answer to two decimal places.
