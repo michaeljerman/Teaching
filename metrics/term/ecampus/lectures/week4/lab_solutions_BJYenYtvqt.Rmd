@@ -1,0 +1,211 @@
+---
+title: "Week 4 Lab Solutions"
+output: 
+  html_document:
+    css: "../test.css"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+Consider the `lawsch85` dataset from the `wooldridge` package in R.
+
+Using OLS, estimate the equation:
+
+$$log(salary)=\beta_0+\beta_1LSAT+\beta_2GPA+\beta_3rank+u$$
+
+What is the standard error associated with the OLS estimate of $\beta_2$?
+
+Round your answer to two decimal places.
+
+---
+
+#### Question 1 Solution
+```{r}
+library(wooldridge)
+
+data(lawsch85)
+
+model1 <- lm(I(log(salary)) ~ LSAT + GPA + rank, lawsch85)
+
+summary(model1)
+```
+
+We're looking for the standard error for the coefficient assigned to the GPA variable, so 0.08.
+
+## Question 2 
+
+Consider the `lawsch85` dataset from the `wooldridge` package in R.
+
+Using OLS, estimate the equation:
+
+$$log(salary)=\beta_0+\beta_1LSAT+\beta_2GPA+\beta_3rank+u$$
+
+Suppose you want to test the hypothesis:
+
+$$H_0:~\beta_2=0$$
+$$H_1:~\beta_2\neq0$$
+
+What is the p-value associated with this test?
+
+Round your answer to two decimal places.
+
+---
+
+#### Question 2 Solution
+
+Use the same code as above. Now we are looking for the p-value on GPA, which R calls `Pr(>|t|)`. The answer is `0.02`.
+
+
+
+## Question 3
+
+Consider the `lawsch85` dataset from the `wooldridge` package in R.
+
+Using OLS, estimate the equation:
+
+$$log(salary)=\beta_0+\beta_1LSAT+\beta_2GPA+\beta_3rank+u$$
+
+Suppose you want to test the hypothesis:
+
+$$H_0:~\beta_2=0$$
+$$H_1:~\beta_2\neq0$$
+
+What is the result of this test at the 5% significance level?
+
+---
+
+#### Question 3 Solution
+
+The p-value is less than 0.05, so we reject the null hypothesis and conclude that GPA has a significant effect on salary.
+
+## Question 4
+
+Consider the lawsch85 dataset from the wooldridge package in R.
+
+Using OLS, estimate the equation:
+$$log(salary)=\beta_0+\beta_1LSAT+\beta_2GPA+\beta_3rank+\beta_4lcost+\beta_5llibvol+u$$
+
+Suppose you want to test the hypothesis:
+
+$$H_0:~\beta_1=0 \text{ and } \beta_4=0$$
+$$H_1:~\beta_1\neq 0 \text{ or } \beta_4\neq 0$$
+
+What is the p-value associated with this test?
+
+Round your answer to two decimal places.
+
+---
+
+#### Question 4 Solution
+
+
+```{r, eval=T}
+
+library(wooldridge)
+library(car)
+
+data(lawsch85)
+
+lm <- lm(lsalary ~ LSAT + GPA + rank + lcost + llibvol, data=lawsch85)
+
+linearHypothesis(lm, c("LSAT = 0", "lcost = 0"))
+
+```
+
+The p-value is 0.1047.
+
+## Question 5
+
+
+Consider the lawsch85 dataset from the wooldridge package in R.
+
+Using OLS, estimate the equation:
+$$log(salary)=\beta_0+\beta_1LSAT+\beta_2GPA+\beta_3rank+\beta_4lcost+\beta_5llibvol+u$$
+
+Suppose you want to test the hypothesis:
+
+$$H_0:~\beta_2=0.4$$
+$$H_1:~\beta_2\neq 0.4$$ 
+
+What is the p-value associated with this test?
+
+Round your answer to two decimal places.
+
+---
+
+#### Question 5 Solution
+
+```{r, eval=T}
+
+library(wooldridge)
+library(car)
+
+data(lawsch85)
+
+lm <- lm(lsalary ~ LSAT + GPA + rank + lcost + llibvol, data=lawsch85)
+
+linearHypothesis(lm, c("GPA = 0.4"))
+
+```
+
+The p-value is equal to 0.09276. Note that you can also calculate this manually using the formula for a t statistic and the results from running `summary(lm)`.
+
+## Question 6
+
+Consider the `lawsch85` dataset from the `wooldridge` package in R. 
+
+Using OLS, estimate the equation:
+$$log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + u$$
+
+Suppose the median LSAT score for the students of a law school is 158 and their median college GPA is 3.5. What is the expected average salary for graduates of this law school?
+
+Hint: Note that the question is asking for average salary, not the average of $log(salary)$.
+
+Round your answer to two decimal places.
+
+---
+
+#### Question 6 Solution
+
+```{r}
+library(wooldridge)
+library(car)
+
+data(lawsch85)
+
+lm <- lm(lsalary ~ LSAT + GPA, data=lawsch85)
+
+beta_vec <- coefficients(lm)
+
+yhat <- beta_vec[1] + beta_vec[2]*158 + beta_vec[3]*3.5
+
+as.numeric(exp(yhat))
+```
+
+The `as.numeric()` function removes the column labels so as to not cause confusion. It's not necessary.
+
+## Question 7
+
+Consider the `lawsch85` dataset from the `wooldridge` package in R.
+
+What does the variable GPA refer to?
+
+---
+
+#### Question 7 Solution
+
+```{r}
+library(wooldridge)
+
+data(lawsch85)
+
+?lawsch85
+```
+
+According to R,
+
+`• *GPA:* median college GPA`

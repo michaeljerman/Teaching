@@ -1,0 +1,119 @@
+---
+title: "Week 3 Lab Solutions"
+output: 
+  html_document:
+    css: "../test.css"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+The data in the `wage2` dataset from the `wooldridge` packages was used to estimate the following equation:̂
+
+$$\hat{educ}= 10.36−0.094sibs+0.131meduc+0.210feduc,$$ 
+
+where $educ$ is years of schooling, $sibs$ is number of siblings, $meduc$ is mother’s years of schooling, and $feduc$ is father’s years of schooling (there are only men in the sample). The numbers correspond to the $\widehat{\beta}$ estimates for the variables. For the regression, $R^2=0.214$ and $n= 722$.
+
+Suppose that man $A$ has no siblings and his mother and father each have 12 years of education. Man $B$ has no siblings, and his mother and father each have 16 years of education. What is the predicted difference in years of education between $B$ and $A$?
+
+
+---
+
+#### Question 1 Solution
+
+Let's consider the predicted values for both people:
+
+$$E_A(educ| sibs = 0, meduc=feduc=12) = 10.36−0.094\cdot 0+(0.131+0.210)12 = 14.452$$
+$$E_B(educ| sibs = 0, meduc=feduc=16) = 10.36−0.094\cdot 0+(0.131+0.210)16 = 15.816$$
+
+The difference is:
+```{r}
+(0.131 + 0.210)*4
+```
+
+## Question 2 
+
+Consider the `wage2` dataset from the `wooldridge` package.
+
+---
+
+#### Question 2 Solution
+
+We'll want to use the `is.na()` function.
+
+```{r}
+library(wooldridge)
+data(wage2)
+
+table(is.na(wage2))
+```
+
+355 observations are missing.
+
+## Question 3
+
+Consider the `wage2` dataset from the `wooldridge` package.
+
+Create a new variable called `tenure_new` that is defined as:
+
+$$tenure\_new_i = \begin{cases} tenure_i &~\text{ if }~ tenure_i \leq exper_i \\ exper_i &~\text{ if }~ tenure_i > exper_i \end{cases}$$
+
+What is the mean of $tenure\_new$? 
+
+Round your answer to two decimal places.
+
+---
+
+#### Question 3 Solution
+
+Lots of different ways to do this. Here's one example using the `ifelse()` function:
+
+```{r}
+library(wooldridge)
+
+data(wage2)
+
+wage2$tenure_new <- ifelse(wage2$tenure <= wage2$exper,
+                           wage2$tenure,
+                           wage2$exper)
+
+mean(wage2$tenure_new)
+```
+
+We are estimated in the estimate for `alcohol`, so `-16.26`.
+
+
+## Question 4
+
+Consider the `wage2` dataset from the `wooldridge` package.
+
+Using R, estimate the simple regression model:
+
+$$log(wage)_i = \beta_0 + \beta_1 educ_i + u_i$$
+
+Next, estimate the multiple regression model:
+
+$$log(wage)_i = \beta_0 + \beta_1 educ_i + \beta_2 IQ_i + u_i$$
+
+Calculate the omitted variable bias from the simple regression model, assuming that the multiple regression model is the "correct" model.
+
+---
+
+#### Question 4 Solution
+
+
+```{r, eval=T}
+library(wooldridge)
+
+data(wage2)
+
+model1 <- lm(lwage ~ educ, data=wage2)
+
+model2 <- lm(lwage ~ educ + IQ, data=wage2)
+
+sol <- model1$coefficients["educ"] - model2$coefficients["educ"]
+```
+
