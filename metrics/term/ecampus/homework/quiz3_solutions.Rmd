@@ -1,0 +1,242 @@
+---
+title: "Quiz 3 (Solutions)"
+author: "Econ 424: Introduction to Econometrics"
+output: pdf_document
+---
+
+## Instructions
+Complete each of the following questions. Record your answers in a word processor (such as Microsoft Word), then upload the solutions directly to Canvas.
+
+\begin{enumerate}
+
+\item Researchers in many fields, such as transportation and energy, are interested in the determinants of household vehicle use. Consider the following model to explain the amount of automobile travel of a household: 
+
+$$miles = \beta_0 + \beta_1 dist + \beta_2 income + \beta_3 kids + \beta_4income\cdot kids + u$$
+
+where $miles$ is monthly amount of miles traveled by the household in an automobile; $dist$ is distance (in miles) to the head of household’s place of employment; $income$ is monthly household income; $kids$ is number of children in the household; $income\cdot kids$ is the interaction of these variables; and $u$ is the error term. 
+
+What is the purpose of including the interaction term $income\cdot kids$ in the regression?
+
+\begin{enumerate}
+\item The interaction allows the association between income and miles to depend on the number of children in the household and allows the association between kids and miles to depend on household income
+\item There are likely diminishing marginal miles driven for each additional child
+\item There are likely diminishing marginal miles driven for each additional dollar of income
+\item The interaction accounts for heteroscedasticity in miles driven
+\item The interaction accounts for heteroscedasticity in number of children
+\end{enumerate}
+
+\textit{Solution:} A
+
+\item You are a park manager with a team of employees who clean a city’s parks.  You collect data on the amount of trash collected by your employees based on the number of hours they work in a day.  Let $trash$ measure trash collected (in pounds) and hours measure labor  hours.   Which  of  the  following  models  would  allow  for diminishing  marginal returns to trash collection as a function of labor hours?
+
+\begin{enumerate}
+\item $trash = \beta_0 + \beta_1 hours + u$
+\item $hours = \beta_0 + \beta_1 trash + u$
+\item $trash = \beta_0 + \beta_1 hours + \beta_2 hours^2 + u$
+\item $hours = \beta_0 + \beta_1 trash + \beta_2 trash^2 + u$
+\end{enumerate}
+
+\textit{Solution:} C
+
+
+\item You  are  an  analyst  for  a  retail  company.   Your  boss  asks  you  to determine if access to public transportation is associated with customer spending.  As a first step, you formulate the following model: 
+
+$$\log(spend_i) = \underset{(1.45)}{4.6} + \underset{(0.70)}{1.32} \log(income_i) + \underset{(0.75)}{0.46} hhsize_i + \underset{(0.32)}{0.56} public_i + u_i$$
+
+where $i$ indexes customers; $spend$ is customer spending at the nearest company store; $income$ is household income; $hhsize$ is household size; and $public$ is a dummy variable that  equals  1  if  the  customer  used  public  transportation  to  arrive  at  the  store,  0 otherwise.
+
+What is the elasticity of customer spending with respect to household income?
+
+\textit{Solution:} 1.32
+
+\item You  are  an  analyst  for  a  retail  company.   Your  boss  asks  you  to determine if access to public transportation is associated with customer spending.  As a first step, you formulate the following model: 
+
+$$\log(spend_i) = \underset{(1.45)}{4.6} + \underset{(0.70)}{1.32} \log(income_i) + \underset{(0.75)}{0.46} hhsize_i + \underset{(0.32)}{0.56} public_i + u_i$$
+
+where $i$ indexes customers; $spend$ is customer spending at the nearest company store; $income$ is household income; $hhsize$ is household size; and $public$ is a dummy variable that  equals  1  if  the  customer  used  public  transportation  to  arrive  at  the  store,  0 otherwise.
+
+The model is estimated on a sample of $n=3,000$ customers.
+
+Suppose you wish to test the hypothesis that elasticity of spending with respect to household income is equal to one. What would you conclude at the 5\% level of significance?
+
+\begin{enumerate}
+\item Reject $H_0$
+\item Fail to reject $H_0$
+\item There is not enough information to answer this question
+\end{enumerate}
+
+\textit{Solution:} The t statistic is 
+
+$$t = \dfrac{1.32 - 1}{0.70} = 0.457$$
+
+The critical value for a 5\% test with $n=3000$ is 1.96. We therefore fail to reject $H_0$.
+
+\item Researchers in many fields, such as transportation and energy, are interested in the determinants of household vehicle use. Consider the following model to explain the amount of automobile travel of a household: 
+
+$$miles = \beta_0 + \beta_1 dist + \beta_2 income + \beta_3 kids + \beta_4income\cdot kids + u$$
+
+where $miles$ is monthly amount of miles traveled by the household in an automobile; $dist$ is distance (in miles) to the head of household’s place of employment; $income$ is monthly household income; $kids$ is number of children in the household; $income\cdot kids$ is the interaction of these variables; and $u$ is the error term. 
+
+Suppose you want to test whether an additional mile of distance from the head of household’s place of employment has a different association with vehicle miles than does \$1000 more in household income. Which hypothesis test would you conduct?
+
+\begin{enumerate}
+\item $H_0: \beta_1 = 1000\beta_2\\  H_1: \beta_1 \neq 1000\beta_2$
+\item $H_0: \beta_1 = \beta_2 \\ H_1: \beta_1 \neq 1000\beta_2$
+\item $H_0: 1000\beta_1 = \beta_2 \\ H_1: \beta_1 \neq 1000\beta_2$
+\item $H_0: \beta_1 = \beta_2 = 0\\ H_1: \beta_1 \neq 1000\beta_2$
+\item $H_0: \beta_1 = 1000\beta_2 = 0 \\ H_1: \beta_1 \neq 1000\beta_2$
+\end{enumerate}
+
+\textit{Solution:} A
+
+\item Consider the following regression:
+
+$$yield = \alpha + \beta z_{rain} + \delta fert + u$$
+where $yield$ is a measure of an agricultural plot’s yield, $z_{rain}$ is the z-score of rainfall
+falling on that plot, and $fert$ is the amount of fertilizer used on that plot. What is the
+proper interpretation of $\beta$ in this regression?
+
+\begin{enumerate}
+\item $\beta$ is the effect of a one cubic meter change in rainfall on yield, holding fertilizer
+usage constant.
+\item $\beta$ is the effect of a one percent change in rainfall on yield, holding fertilizer usage
+constant.
+\item $\beta$ is the effect of a one standard deviation change in rainfall on yield, holding
+fertilizer usage constant.
+\item $\beta$ is the effect of a one percentage point change in rainfall on yield, holding fertilizer
+usage constant.
+\end{enumerate}
+
+\textit{Solution:} C
+
+\item University administrators are interested in knowing whether students learn effective study habits while enrolled. One way to measure this is to determine whether high school grades (a measure of one’s study habits when entering college) are less closely tied to college grades as a student progresses. Related to this idea, consider the following model:
+
+$$colGPA = \beta_0 + \beta_1jrsr + \beta_2 hsGPA + \beta_3 hsGPA\cdot jrsr + u$$
+
+where $colGPA$ and $hsGPA$ are college and high school grade point average, respectively; $jrsr$ is a dummy variable equal to 1 if the student is a junior or senior, 0 otherwise; and $hsGPA\cdot jrsr$ is the interaction of $hsGPA$ and $jrsr$. The model considers only undergraduate students.
+
+What is the intercept for juniors and seniors?
+
+\begin{enumerate}
+\item $\beta_0$
+\item $\beta_1$
+\item $\beta_0 + \beta_1$
+\item $\beta_3$
+\end{enumerate}
+
+\textit{Solution:} C
+
+\item University administrators are interested in knowing whether students learn effective study habits while enrolled. One way to measure this is to determine whether high school grades (a measure of one’s study habits when entering college) are less closely tied to college grades as a student progresses. Related to this idea, consider the following model:
+
+$$colGPA = \beta_0 + \beta_1jrsr + \beta_2 hsGPA + \beta_3 hsGPA\cdot jrsr + u$$
+
+where $colGPA$ and $hsGPA$ are college and high school grade point average, respectively; $jrsr$ is a dummy variable equal to 1 if the student is a junior or senior, 0 otherwise; and $hsGPA\cdot jrsr$ is the interaction of $hsGPA$ and $jrsr$. The model considers only undergraduate students.
+
+Suppose you wanted to test whether freshmen/sophomores with the same high school grade as juniors/seniors earn the same college grades, on average. What is the null hypothesis of the test you would conduct?
+
+\begin{enumerate}
+\item $H_0: \beta_1 = \beta_3 = 0$
+\item $H_0: \beta_1 = 0$
+\item $H_0: \beta_3 = 0$
+\item $H_0: \beta_1 = \beta_3$
+\end{enumerate}
+
+\textit{Solution:} A
+
+\item Consider the following regression:
+
+$$grad = \alpha + \beta GPA + u$$
+
+where $grad$ is a dummy variable equal to 1 if a student graduates college and 0 otherwise, and $GPA$ is the student’s college GPA on a 0-4 scale. In other words, the regression is a linear probability model. Suppose you estimate the regression and obtain $\hat{\beta} = 0.17$. What is the proper interpretation of $\hat{\beta} = 0.17$ in this regression?
+
+\begin{enumerate}
+\item A one point increase in GPA is associated with 17 more college graduates.
+\item A one point increase in GPA is associated with a 17 percent increase in the probability that a student graduates college.
+\item A one percent increase in GPA is associated with a 17 percent increase in the probability that a student graduates college.
+\item A one point increase in GPA is associated with a 17 percentage-point increase in the probability that a student graduates college.
+\end{enumerate}
+
+\textit{Solution:} D
+
+\item University administrators are interested in knowing whether students learn effective study habits while enrolled. One way to measure this is to determine whether high school grades (a measure of one’s study habits when entering college) are less closely tied to college grades as a student progresses. Related to this idea, consider the following model:
+
+$$colGPA = \beta_0 + \beta_1jrsr + \beta_2 hsGPA + \beta_3 hsGPA\cdot jrsr + u$$
+
+where $colGPA$ and $hsGPA$ are college and high school grade point average, respectively; $jrsr$ is a dummy variable equal to 1 if the student is a junior or senior, 0 otherwise; and $hsGPA\cdot jrsr$ is the interaction of $hsGPA$ and $jrsr$. The model considers only undergraduate students.
+
+What is the marginal effect of $hsGPA$ on $colGPA$ for juniors and seniors?
+
+\begin{enumerate}
+\item $\beta_2$
+\item $\beta_3$
+\item $\beta_2 + \beta_3$
+\item $\beta_3$
+\end{enumerate}
+
+\textit{Solution:} C
+
+\item Suppose you are interested in estimating the effects of a the minimum wage increase in New Jersey in 1993. You observe employment levels at restaurants in New Jersey before and after the wage increase, and you also observe employment levels in Pennsylvania (which did not increase their minimum wage) before and after the wage increase. You estimate the equation
+
+$$emp = \beta_0 + \beta_1 D_{NJ} + \beta_2 D_{post} + \beta_3 D_{NJ} D_{post} + u$$
+
+where $D_{NJ}$ is a dummy variable equal to 1 if a restaurant is in New Jersey, and $D_{post}$ is a dummy variable equal to 1 if the observation is made after the minimum wage has increased.
+
+What is the difference in employment in Pennsylvania before and after the minimum wage increases?
+
+
+\begin{enumerate}
+\item $\beta_0$
+\item $\beta_1$
+\item $\beta_2$
+\item $\beta_3$
+\item $\beta_0 + \beta_1$
+\item $\beta_0 + \beta_2$
+\item $\beta_0 + \beta_1 + \beta_2$
+\item $\beta_0 + \beta_1 + \beta_2 + \beta_3$
+\end{enumerate}
+
+\textit{Solution:} C
+
+\item Suppose you are interested in estimating the effects of a the minimum wage increase in New Jersey in 1993. You observe employment levels at restaurants in New Jersey before and after the wage increase, and you also observe employment levels in Pennsylvania (which did not increase their minimum wage) before and after the wage increase. You estimate the equation
+
+$$emp = \beta_0 + \beta_1 D_{NJ} + \beta_2 D_{post} + \beta_3 D_{NJ} D_{post} + u$$
+
+where $D_{NJ}$ is a dummy variable equal to 1 if a restaurant is in New Jersey, and $D_{post}$ is a dummy variable equal to 1 if the observation is made after the minimum wage has increased.
+
+What is the average employment level at restaurants in New Jersey before the minimum wage is raised?
+
+
+\begin{enumerate}
+\item $\beta_0$
+\item $\beta_1$
+\item $\beta_2$
+\item $\beta_3$
+\item $\beta_0 + \beta_1$
+\item $\beta_0 + \beta_2$
+\item $\beta_0 + \beta_1 + \beta_2$
+\item $\beta_0 + \beta_1 + \beta_2 + \beta_3$
+\end{enumerate}
+
+\textit{Solution:} E
+
+\item Consider the following regression:
+
+$$tickets = \beta_0 + \beta_1 sales + \beta_2 pop + \beta_3 rock + u$$
+
+where $tickets$ is number of concert tickets sold by a musical artist, $sales$ is number
+of albums sold by that artist, and $pop$ and $rock$ are dummy variables for whether the
+artist makes pop or rock music. Hip-hop is the omitted category. What is the average
+number of ticket sales for a rock artist with zero album sales?
+
+\begin{enumerate}
+\item $\beta_0$
+\item $\beta_0 + \beta_1$
+\item $\beta_0 + \beta_2$
+\item $\beta_0 + \beta_3$
+\end{enumerate}
+
+\textit{Solution:} D
+
+\end{enumerate}
+
+

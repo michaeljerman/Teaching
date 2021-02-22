@@ -1,0 +1,152 @@
+---
+title: "Week 6 Lab Solutions"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$ log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4sleep\_hours+\beta_5educ\times sleep\_hours+u$$
+
+Suppose we want to test the hypothesis that workers with the same amount of education but different amounts of sleep have the same returns to education against a two-sided alternative hypothesis. What is the p-value associated with this test?
+
+#### Question 1 solution
+
+The marginal returns to education are 
+
+$$\dfrac{\Delta log(wage)}{\Delta educ} = \beta_1 + \beta_5 sleep\_hours$$
+
+The hypothesis in question is whether or not different amounts of sleep have an effect on the marginal effect of education. If sleep has no effect, then $\beta_5 = 0$. The hypothesis is therefore
+
+$$H_0: \beta_5 = 0$$
+$$H_1: \beta_5 \neq 0$$
+
+```{r}
+library(wooldridge)
+data(sleep75)
+
+model1 <- lm(lhrwage ~ educ + exper + I(exper^2) + I(sleep/60) +
+	         I(educ*sleep/60), data=sleep75)
+			 
+summary(model1)
+```
+
+$\beta_5$ is the coefficient on the `I(educ*sleep/60)` variable, which R reports 0.249. 
+
+## Question 2
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+u$$
+
+What are the estimated marginal returns to experience at 10 years of experience?
+
+Round your answer to two decimal places.
+
+#### Question 2 solution
+
+The marginal returns to experience are
+
+$$\dfrac{\Delta log(wage)}{\Delta exper} = \beta_2 + 2\beta_3 exper$$
+
+```{r}
+model2 <- lm(lhrwage ~ educ + exper + I(exper^2), data=sleep75)
+
+beta_vec <- coefficients(model2)
+
+b2 <- beta_vec[3]
+b3 <- beta_vec[4]
+
+b2 + 2*b3*10
+```
+
+
+
+
+## Question 3
+
+Using the sleep75 data set from the wooldridge package, estimate the equation
+
+$$log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4sleep\_hours+\beta_5educ\times sleep\_hours+u$$
+
+Consider two workers, A and B. Both workers have the same education, but worker A gets 2 more hours of sleep per night than worker B. How much larger are worker A’s returns to education than worker B’s? Round your answer to 2 decimal places.
+
+Note that your answer may be negative if worker A’s returns to education are less than worker B’s.
+
+#### Question 3 solution
+
+The returns to education are:
+
+$$\dfrac{\Delta log(wage)}{\Delta educ} = \beta_1 + \beta_5 sleep\_hours$$
+
+Suppose worker B gets $\overline{sleep\_hours}_B$ hours of sleep per night. Worker A's sleep hours are therefore $\overline{sleep\_hours}_B + 2$. Subtracting the marginal effect of worker A from that of worker B,
+
+$$\beta_1 + \beta_5 (\overline{sleep\_hours}_B + 2) - \beta_1 + \beta_5 \overline{sleep\_hours}_B = 2\beta_5$$
+
+```{r}
+model3 <- lm(lhrwage ~ educ + exper + I(exper^2) + I(sleep/60) +
+	         I(educ*sleep/60), data=sleep75)
+
+2*coefficients(model3)[6]
+```
+
+
+## Question 4
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+u$$
+
+Are the estimated returns to experience increasing, diminishing, or constant?
+
+#### Question 4 solution
+
+```{r}
+
+model4 <- lm(lhrwage ~ educ + exper + I(exper^2), data=sleep75)
+
+summary(model4)
+
+```
+
+The estimated coefficient $\hat{\beta}_3$ is negative. As experience gets larger, the marginal effect therefore gets smaller. This is consistent with diminishing marginal returns.
+
+
+
+
+## Question 5
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+u$$
+
+After how many years of experience does the estimated marginal return to experience turn from positive to negative?
+
+
+
+#### Question 5 solution
+
+The returns to experience turn from positive to negative at the point where
+
+$$\beta_2 + 2\beta_3 exper = 0$$
+
+Solving for $exper$ gives
+
+$$exper = -\dfrac{\beta_2}{2\beta_3}$$
+
+```{r}
+
+model5 <- lm(lhrwage ~ educ + exper + I(exper^2), data=sleep75)
+
+beta_vec <- coefficients(model5)
+
+b2 <- beta_vec[3]
+b3 <- beta_vec[4]
+
+-b2/(2*b3)
+```
