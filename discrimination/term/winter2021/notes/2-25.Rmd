@@ -1,0 +1,217 @@
+---
+author: "Feburary 25, 2021"
+title: "ECON 383: Economics of Discrimination"
+output: 
+  beamer_presentation
+---
+
+
+## Mobility and the "American Dream"
+- "The land of opportunity" --- hard work is what is necessary to become well-off
+- The status (or race!) of your parents shouldn't matter
+- American economy should reward good ideas and skills, not nepotism
+- How does race interact with these ideals?
+
+## Intergenerational mobility
+- The extent to which generations vary among income groups is called "intergenerational mobility"
+- How likely is it that a child of low-income parents will become high income? (upward mobility)
+- What factors influence mobility?
+
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race1.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race2.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race3.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race4.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race5.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race6.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race7.png}
+\end{center}
+
+
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race8.png}
+\end{center}
+
+## Wage gaps and mobility
+- Black/white wage gaps are persistent over time
+- Intergenerational mobility must be lower for black Americans
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race9.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race10.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race11.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race12.png}
+\end{center}
+
+## Wage gaps and mobility
+- Steady-state (equilibrium) wage gap is almost the same as the observed wage gap
+- The gaps in intergenerational opportunity are driving most of the difference in wages
+- What causes these gaps?
+  - Why are black children less likely to move up the income distribution than white children with similar parental income?
+  
+## Marriage rates
+- A large part of the difference in *mechanical* (due to the way the data is measured)
+- Most income data is measured per tax unit (family)
+- Black families smaller on average, fewer adults earning income within the tax unit
+
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race13.png}
+\end{center}
+
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race14.png}
+\end{center}
+
+## Male vs Female
+- To what extent does gender affect intergenerational mobility?
+- Is there a difference between black men and black women?
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race15.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race16.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race17.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race18.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race19.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.6]{../img/chetty_race20.png}
+\end{center}
+
+## Race and gender
+- Much of the mobility gap seems to be driven by the experiences of black men
+- Unlikely to be caused by differences in inherent ability
+  - Genetic causes unlikely to differ for men and women
+  - Test score gaps are the same for men and women
+- Policy should focus on the experiences of this group primarily
+
+## Neighborhood effects
+- We know that a child's neighborhood can have large effects on outcomes (MTO)
+- We know that neighborhoods are much different for black and white children on average (Ta-Nehisi Coates)
+- What are the characteristics of neighborhoods that seem matter?
+
+## 
+
+\begin{center}
+\includegraphics[scale=.45]{../img/chetty_race21.png}
+\end{center}
+
+## 
+
+\begin{center}
+\includegraphics[scale=.45]{../img/chetty_race22.png}
+\end{center}
+
+## Main causes:
+
+- Father presence: 
+  - Males earn less as adults when fathers not present in the home (same for black and white children)
+- Racial bias: 
+  - Implicit bias surveys (matching positive/negative words with black/white faces)
+  - Explicit bias data (Google searches for racial epithets)
+
+## Chetty et al conclusions
+
+- "Main lesson: childhood environment is an important driver of black-white gaps"
+- "But the environmental factors that matter differ by race"
+  - Experiences of black and white children vary considerably even within neighborhoods
+- "Black boys do well in nbhds. with good resources (low poverty rates) and good race-specific factors (high father presence, less racial bias)"
+  - "The problem is that there are essentially no such neighborhoods in America" (!)
+    - 4.2% of black children, 62.5% of white children
+- "Mobility into and out of poverty is a central determinant of racial disparities"
+  - Black children much less likely to escape poverty than white children
+  
+## Policy
+
+- Transfer payments and minimum wages unlikely to have persistent effects (mobility is mostly unaffected)
+  - What does this mean for Ta-Nehisi Coates? 
+    - *Moral* arguments may be different than *economic* arguments!
+- Reducing segregation can improve income absolutely, but does not affect gaps
+- Policy should be targeted within neighborhoods, improves environment for specific groups (eg. black boys)
+  - Mentoring programs
+  - Education to reduce racial bias
+  - Criminal justice reforms
+
