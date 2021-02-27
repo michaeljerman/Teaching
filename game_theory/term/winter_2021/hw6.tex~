@@ -1,0 +1,117 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries Economics 420}{\bfseries Final Homework/Exam Review}{\bfseries June 7, 2018}
+\runningheader{\bfseries Economics 420}{\bfseries Final Homework/Exam Review}{\bfseries June 7, 2018}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em]
+This is the final homework assignment for this course. All of the questions are from the final exams from previous terms, so consider this to be a practice exam as well as a homework assignment. \textit{Note that there are no first-half questions (before the midterm) here, but the final exam will be comprehensive}. You only need to complete 3 of the 7 questions for full credit on the homework. }}}
+\end{center}
+
+\begin{questions}
+
+
+  \question Consider the following game between two players, 1 and 2:
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/3.jpg}
+  \end{center}
+  \begin{parts}
+    \part Express this game in normal form (as a game table) and identify \textit{all} of the pure-strategy Nash equilibria. 
+    \part Which of the Nash equilibria you identified above are subgame perfect? Explain.
+  \end{parts}
+
+  %%   \question Consider the following sequential game expressed in extensive form:
+  %% \begin{center}
+  %%   \includegraphics[width=.5\textwidth]{img/1.jpg}
+  %% \end{center}
+
+  %% The first payoff listed corresponds to Scarecrow, the second payoff is for Tinman, and the last is for Lion (Scarecrow, Tinman, Lion).
+
+  %% \begin{parts}
+  %%   \part List all available pure strategies for each player.
+  %%   \newpage
+    
+  %%   \part Identify the roll-back equilibrium strategies for each player.
+  %%   \vspace{\stretch{1}}
+  %% \end{parts}
+
+      \question Consider the following sequential game expressed in strategic form:
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/4_13.jpg}
+  \end{center}
+
+  \begin{parts}
+    \part Find all 3 of the Nash equilibria for this game.
+    \part Calculate the payoffs for each player at each of the Nash equilibria.
+  \end{parts}
+
+  \question Recall the Tennis game discussed in class:
+
+
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/7_1.jpg}
+  \end{center}
+
+  The Nash equilibrium for this game has Evert playing DL 70\% of the time and Navratilova playing DL 60\% of the time.
+
+  Now suppose that Navratilova improves her ability to defend against DL so that Evert's probability of success by playing DL against Navratilova's DL drops from 50\% to 30\% (Navratilova's probability increases from 50\% to 70\%). How will Navratilova's Nash equilibrium strategy change as a result? Explain. 
+
+  \question  Consider a trade game between the United States and Japan:
+
+  
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/9_4.jpg}
+  \end{center}
+
+  \begin{parts}
+    \part Find the pure strategy Nash equilibrium to this game. Is there another outcome that the US would prefer?
+
+    \part Explain how the United States can do better by changing the rules of the game by utilizing a promise or a threat, and identify the rollback equilibrium of this new game. How could the US make this promise/threat credible?
+\end{parts}
+
+\question What is the relationship between stable evolutionary equilibria and rationality? 
+
+\question Consider the restaurant pricing game discussed in class:
+
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/10_2.jpg}
+  \end{center}
+
+  \begin{parts}
+    \part Find the pure-strategy Nash equilibrium to this game. 
+    \part Is this game a prisoners' dilemma? Explain your answer.
+    \part Suppose this game is played an infinite number of times. Yvonne decides to use a \textit{grim-trigger} strategy, wherein she continuously chooses a price of 26 (cooperation) as long as Xavier does the same, but she will choose 20 (defection) forever once Xavier chooses to defect.
+
+    Knowing Yvonne's strategy, Xavier must decide whether to defect in the first round (and all subsequent rounds) or cooperate forever. If the discount factor between rounds is $r=0.10$, should Xavier defect or cooperate?
+
+    \textit{Recall:}
+
+    \[ X + \dfrac{X}{1+r} + \dfrac{X}{(1+r)^2}+ \dfrac{X}{(1+r)^3} + \dots = \dfrac{X}{r} \]
+
+    \part Now suppose that each town in America contains two restaurants that compete against each other. Restaurant owners are one of two ``phenotypes''; they either cooperate and set a price of 26 or defect and set a price of 20. In each market, the restaurant that earns lower profits will be outcompeted by the higher profit restaurant and leave the market, at which point it will be replaced by another restaurant.
+
+    If all the restaurants are initially run by cooperative managers (who always choose a price of 26), can defecting restaurant owners ``invade'' the population? What is the evolutionarily-stable equilibrium?
+
+
+\end{parts}
+
+\question Model some strategic element the Cuban Missile Crisis as a game. Clearly identify the players, strategies, and payoffs for each player. Describe any Nash equilibria to this game.
+
+    
+\end{questions}
+
+	
+
+\end{document}
