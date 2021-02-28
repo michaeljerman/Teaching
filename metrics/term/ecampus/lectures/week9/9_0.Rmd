@@ -1,0 +1,28 @@
+---
+title: "Week 9: Data and Specification"
+output: 
+  html_document:
+    css: "../test.css"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+```
+
+## Table of contents
+1. [Omitted Variables Bias](9_1.html)
+2. [Omitted Variables Bias, Part II](9_2.html)
+3. [Measurement Error](9_3.html)
+4. [Measurement Error, Part II](9_4.html)
+5. [Measurement Error, Part III](9_5.html)
+6. [Random Slopes](9_6.html)
+7. [Nonrandom Samples](9_7.html)
+8. [Outliers](9_8.html)
+9. [Outliers, Part II](9_9.html)
+10. [RESET Test (Optional)](9_10.html)
+11. [Davidson Mackinnon Test (Optional)](9_11.html)
+
+---
+
+[Begin](9_1.html)
+
