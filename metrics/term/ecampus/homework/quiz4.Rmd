@@ -1,0 +1,81 @@
+---
+title: "Quiz 4"
+author: "Econ 424: Introduction to Econometrics"
+output: pdf_document
+---
+
+## Instructions
+Complete each of the following questions. Record your answers in a word processor (such as Microsoft Word), then upload the solutions directly to Canvas.
+
+\begin{enumerate}
+
+\item Which of the following expressions for the conditional variance of the regression error term $V(u|X)$ reflects heteroskedasticiy?
+
+
+\begin{enumerate}
+\item $V(u|X)=\sigma^2$
+\item $V(u|X)= `r v[1]`\sigma^2$
+\item $V(u|X) = `r v[2]`\beta_1\sigma^2$
+\item $V(u|X) = \frac{1}{X}\sigma^2$
+\end{enumerate}
+
+
+
+\item Consider the following regression model:
+
+$$Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + \beta_3X_3 + u$$
+
+You are concerned about the possibility of heteroskedasticity in the regression errors $u$ and want to test for its presence using the Breusch-Pagan test. What equation would estimate?
+
+\begin{enumerate}
+
+\item $\hat{u}^2 = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+\item $\hat{u} = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+\item $u^2 = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+\item $u = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+\end{enumerate}
+
+
+\item Suppose you regress log wages on years of schooling, work experience, and work experience squared. After conducting tests for heteroskedasticity, you decide to re-estimate the model using heteroskedasticity-robust standard errors. Denote the coefficient on years of schooling in the model with conventional (homoskedastic) standard errors as
+$\hat{\beta}_{educ}^0$ and the coefficient on years of schooling in the model with heteroscedastic-robust standard errors as $\hat{\beta}_{educ}^1$. Which relationship is most likely between $\hat{\beta}_{educ}^0$ and $\hat{\beta}_{educ}^1$?
+
+\begin{enumerate}
+\item $\hat{\beta}_{educ}^0 > \hat{\beta}_{educ}^1$
+\item $\hat{\beta}_{educ}^0 < \hat{\beta}_{educ}^1$
+\item $\hat{\beta}_{educ}^0 = \hat{\beta}_{educ}^1$
+\item There is not information information to know.
+\end{enumerate}
+
+
+\item Consider the following model:
+
+$$colGPA = \beta_0 + \beta_1skipped + u$$
+
+where $colGPA$ is undergraduate grade point average and $skipped$ is average number of classes skipped per week.  You collect data on these variables from a sample of undergraduates.  The following figure shows the scatterplot of the data, along with the OLS regression line.
+
+\includegraphics[scale=.5]{fig1.png}
+
+Based on the figure, what assumption of the OLS regression model (if any) appears to be violated? 
+
+\begin{enumerate}
+\item $E(u|X) = 0$
+\item $V(u|X) = 0$
+\item $\frac{\Delta colGPA}{\Delta skipped} = \beta_1$
+\item $u$ is normally distributed
+\end{enumerate}
+
+
+\item Suppose you regress log wages on years of schooling, work experience, and work experience squared. After conducting tests for heteroskedasticity, you decide to re-estimate the model using heteroskedasticity-robust standard errors. Denote the coefficient on years of schooling in the model with conventional (homoskedastic) standard errors as
+$\hat{\beta}_{educ}^0$ and the coefficient on years of schooling in the model with heteroscedastic-robust standard errors as $\hat{\beta}_{educ}^1$. What must be true of the relationship relationship between $se\left(\hat{\beta}_{educ}^0\right)$ and $se\left(\hat{\beta}_{educ}^1\right)$?
+
+\begin{enumerate}
+\item $se\left(\hat{\beta}_{educ}^0\right) > se\left(\hat{\beta}_{educ}^1\right)$
+\item $se\left(\hat{\beta}_{educ}^0\right) < se\left(\hat{\beta}_{educ}^1\right)$
+\item $se\left(\hat{\beta}_{educ}^0\right) = se\left(\hat{\beta}_{educ}^1\right)$
+\item There is not information information to know.
+\end{enumerate}
+
+
+\end{enumerate}
+
+

@@ -1,0 +1,142 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries Econ 424}{\bfseries Quiz 4}{}
+\runningheader{\bfseries Econ 424}{\bfseries Quiz 4}{}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%% \printanswers
+
+\begin{document}
+
+
+  
+\paragraph{Instructions}
+Complete each of the following questions. Record your answers in a word processor (such as Microsoft Word), then upload the solutions directly to Canvas.
+
+\begin{questions}
+  
+\question Which of the following expressions for the conditional variance of the regression error term $V(u|X)$ reflects heteroskedasticiy?
+
+
+\begin{choices}
+\choice $V(u|X)=\sigma^2$
+\choice $V(u|X)= 2\sigma^2$
+\choice $V(u|X) = 4\beta_1\sigma^2$
+\choice $V(u|X) = \frac{1}{X}\sigma^2$
+\end{choices}
+
+
+
+\question Consider the following regression model:
+
+$$Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + \beta_3X_3 + u$$
+
+You are concerned about the possibility of heteroskedasticity in the regression errors $u$ and want to test for its presence using the Breusch-Pagan test. What equation would estimate?
+
+\begin{choices}
+
+\choice $\hat{u}^2 = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+\choice $\hat{u} = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+\choice $u^2 = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+\choice $u = \gamma_0 + \gamma_1 X_1 + \gamma_2 X_2 + \gamma_3 X_3 + v$
+\end{choices}
+
+
+\question Suppose you regress log wages on years of schooling, work experience, and work experience squared. After conducting tests for heteroskedasticity, you decide to re-estimate the model using heteroskedasticity-robust standard errors. Denote the coefficient on years of schooling in the model with conventional (homoskedastic) standard errors as
+$\hat{\beta}_{educ}^0$ and the coefficient on years of schooling in the model with heteroscedastic-robust standard errors as $\hat{\beta}_{educ}^1$. Which relationship is most likely between $\hat{\beta}_{educ}^0$ and $\hat{\beta}_{educ}^1$?
+
+\begin{choices}
+\choice $\hat{\beta}_{educ}^0 > \hat{\beta}_{educ}^1$
+\choice $\hat{\beta}_{educ}^0 < \hat{\beta}_{educ}^1$
+\choice $\hat{\beta}_{educ}^0 = \hat{\beta}_{educ}^1$
+\choice There is not information information to know.
+\end{choices}
+
+
+\question Consider the following model:
+
+$$colGPA = \beta_0 + \beta_1skipped + u$$
+
+where $colGPA$ is undergraduate grade point average and $skipped$ is average number of classes skipped per week.  You collect data on these variables from a sample of undergraduates.  The following figure shows the scatterplot of the data, along with the OLS regression line.
+
+\includegraphics[scale=.5]{colgpa.png}
+
+Based on the figure, what assumption of the OLS regression model (if any) appears to be violated? 
+
+\begin{choices}
+\choice $E(u|X) = 0$
+\choice $V(u|X) = 0$
+\choice $\frac{\Delta colGPA}{\Delta skipped} = \beta_1$
+\choice $u$ is normally distributed
+\end{choices}
+
+
+\question Suppose you regress log wages on years of schooling, work experience, and work experience squared. After conducting tests for heteroskedasticity, you decide to re-estimate the model using heteroskedasticity-robust standard errors. Denote the coefficient on years of schooling in the model with conventional (homoskedastic) standard errors as
+$\hat{\beta}_{educ}^0$ and the coefficient on years of schooling in the model with heteroscedastic-robust standard errors as $\hat{\beta}_{educ}^1$. What must be true of the relationship relationship between $se\left(\hat{\beta}_{educ}^0\right)$ and $se\left(\hat{\beta}_{educ}^1\right)$?
+
+\begin{choices}
+\choice $se\left(\hat{\beta}_{educ}^0\right) > se\left(\hat{\beta}_{educ}^1\right)$
+\choice $se\left(\hat{\beta}_{educ}^0\right) < se\left(\hat{\beta}_{educ}^1\right)$
+\choice $se\left(\hat{\beta}_{educ}^0\right) = se\left(\hat{\beta}_{educ}^1\right)$
+\choice There is not information information to know.
+\end{choices}
+
+\newpage
+
+\question Consider the following R code:
+\begin{verbatim}
+> model1 <- lm(lsalary ~ lsales + roe + ros, data=ceosal1)
+> ceosal1$yhatsq <- model1$fitted.values^2
+> ceosal1$yhatcu <- model1$fitted.values^3
+> reset_model <- lm(lsalary ~ lsales + roe + ros + yhatsq + yhatcu, data=ceosal1)
+> linearHypothesis(reset_model, c("yhatsq = 0", "yhatcu = 0"))
+Linear hypothesis test
+
+Hypothesis:
+yhatsq = 0
+yhatcu = 0
+
+Model 1: restricted model
+Model 2: lsalary ~ lsales + roe + ros + yhatsq + yhatcu
+
+  Res.Df    RSS Df Sum of Sq      F  Pr(>F)  
+1    205 47.861                              
+2    203 46.209  2    1.6519 3.6285 0.02829 *
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+\end{verbatim}
+
+Does the estimated model appear to be misspecified? Briefly explain your answer.
+
+\question Suppose you wish to test for the effect of education on wages. You are worried that regressing (log) wage on education would yield a biased estimate of the marginal effect of education because you believe that a person's ability could be a source of omitted variable bias. While you cannot directly observe ability, you have data on a person's IQ score, which you can use as a proxy for ability.
+
+You estimate the equation:
+
+\[ log(wage) = \beta_0 + \beta_1 education + \beta_2 IQ + u \]
+
+Is $\hat{\beta}_2$ likely to be an unbiased estimate of the marginal effect of ability on wage? Why or why not?
+
+\question Suppose you estimate the equation
+
+\[ colGPA = \beta_0 + \beta_1 faminc + \beta_2 hsGPA + \beta_3 SAT + u\]
+
+where $faminc$ is a student's family income that is reported on a survey when the student is in college. Because the data are self reported, you believe that the family income data recorded in $faminc$ is not the exact income that a family has, but rather an approximation or best-guess. Which of the following is likely to be true about the estimated relationship between family income and college GPA $\hat{\beta}_1$ and the true relationship between family income and college GPA $\beta_1$?
+
+\begin{choices}
+\choice $E(\hat{\beta}_1) = \beta_1$
+\choice $E(\hat{\beta}_1) > \beta_1$
+\choice $E(\hat{\beta}_1) < \beta_1$
+\choice $E(\hat{\beta}_1) = 0$
+\end{choices}
+
+
+\end{questions}
+
+\end{document}
