@@ -1,5 +1,5 @@
 ---
-title: "Week 10: Data and Specification"
+title: "Week 10: OLS in the Real World: Growth Regressions"
 output: html_document
 ---
 
@@ -8,17 +8,12 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 ```
 
 ## Table of contents
-1. [Omitted Variables Bias](10_1.html)
-2. [Omitted Variables Bias, Part II](10_2.html)
-3. [Measurement Error](10_3.html)
-4. [Measurement Error, Part II](10_4.html)
-5. [Measurement Error, Part III](10_5.html)
-6. [Random Slopes](10_6.html)
-7. [Nonrandom Samples](10_7.html)
-8. [Outliers](10_8.html)
-9. [Outliers, Part II](10_9.html)
-10. [RESET Test (Optional)](10_10.html)
-10. [Davidson Mackinnon Test (Optional)](10_11.html)
+1. [The Solow Model](10_1.html)
+2. [Mankiw, Romer, and Weil](10_2.html)
+3. [The Penn World Table](10_3.html)
+4. [Setting up the Data](10_4.html)
+5. [Estimating the Model](10_5.html)
+6. [Adding Human Capital](10_6.html)
 
 ---
 

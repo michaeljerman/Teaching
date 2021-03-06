@@ -1,0 +1,22 @@
+library(pwt10)
+
+df85 <- pwt10.0[pwt10.0$year == 1985,]
+df60 <- pwt10.0[pwt10.0$year == 1960,]
+
+YL <- df85$rgdpna/df85$emp
+
+n <- (log(df85$emp) - log(df60$emp))/35
+
+I <- df85$cda - df85$ccon
+
+s <- I/df85$cgdpe
+
+model1 <- lm(I(log(YL)) ~ I(log(s)) + I(log(n+0.05)))
+summary(model1)
+linearHypothesis(model1, "I(log(s)) = I(log(n + 0.05))")
+
+model2 <- lm(I(log(YL)) ~ I(log(s)) + I(log(n+0.05)) + I(log(df85$hc)))
+summary(model2)
+linearHypothesis(model2, "I(log(s)) = I(log(n + 0.05))")
+
+model3 <- lm(I(log(YL)) ~ I(log(s) - log(n+0.05)) + I(log(df85$hc)))

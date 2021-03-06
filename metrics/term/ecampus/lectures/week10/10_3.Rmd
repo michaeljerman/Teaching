@@ -1,5 +1,5 @@
 ---
-title: "Measurement Error"
+title: "The Penn World Table"
 output: html_document
 ---
 
@@ -8,11 +8,20 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 library(wooldridge)
 ```
 
-## Lecture Video
+To test the Solow model, MRW used a newly constructed dataset on cross-country growth rates that later became known as the [Penn World Table](https://www.rug.nl/ggdc/productivity/pwt/?lang=en). These data have become one of the most commonly used resources for comparing growth and income levels across countries. 
 
-<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&playerId=kaltura_player&entry_id=0_1hslr91d&flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=0_7r7wibya" width="720" height="480"  allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>
+We can access the latest version of the Penn World Table (version 10.0, as of 2020) using R by installing the `pwt10` package:
+
+```{r, eval=F}
+install.packages("pwt10")
+```
+
+When loaded, the package adds a dataframe called `pwt10.0` into R. Install the package, and spend a few minutes reading about the different variables included in the data:
+
+```{r, eval=F}
+library(pwt10)
+?pwt10.0
+```
 
 
-
-
-[Previous](9_2.Rmd) | [Table of contents](9_0.html) | [Next](9_4.html)
+[Previous](10_2.Rmd) | [Table of contents](10_0.html) | [Next](10_4.html)

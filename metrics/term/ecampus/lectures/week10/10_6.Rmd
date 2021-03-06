@@ -1,18 +1,59 @@
 ---
-title: "Random Slopes"
+title: "Adding Human Capital"
 output: html_document
 ---
 
 ```{r setup, include=FALSE}
 knitr::opts_chunk$set(echo = TRUE, eval=F)
-library(wooldridge)
+source('mrw.R')
 ```
 
-## Lecture Video
+The previous results suggest that the Solow model is wrong. So should we discard it forever?
 
-<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&playerId=kaltura_player&entry_id=0_d9rkt48q&flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=0_7r7wibya" width="720" height="480"  allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>
+*Not so fast,* say Mankiw, Romer, and Weil. It's not that the Solow model is wrong, they say, but rather that it is incomplete. Specifically, they show that "an augmented Solow model that includes accumulation of human as well as physical capital provides an excellent description of the cross-country data." In other words, MRW argue that human capital is an *omitted variable* that is causing the OLS estimates to be biased in the previous regressions. 
 
+MRW argue that a better model to estimate is of the form:
 
+\[ \log \left(\dfrac{Y}{L}\right) = \beta_0 + \beta_1 \log(s) + \beta_2 \log(n + g + \delta) + \beta_3 \log(h) + u \]
 
+where $h$ is the human capital of a country in 1985. MRW use the average years of schooling to measure human capital, but the PWT has a more sophisticated measure that we can use:
 
-[Previous](9_5.Rmd) | [Table of contents](9_0.html) | [Next](9_7.html)
+```{r}
+h <- df85$hc
+```
+
+Now estimate the augmented model:
+
+```{r, eval=T}
+model_aug <- lm(logYL ~ logs + logngdelta + h)
+summary(model_aug)
+```
+
+Note how much the parameter estimates of $\beta_1$ and $\beta_2$ have changed from the previous regression, suggesting a high-degree of omitted variable bias. 
+
+Now let's return to the predictions of the Solow model. First, recall the prediction that $\beta_1 = -\beta_2$:
+
+```{r, eval=T}
+linearHypothesis(model_aug, "logs = -logngdelta")
+```
+
+We fail to reject the hypothesis that $\beta_1 = -\beta_2$, as the Solow model predicts.
+
+Next, return to the restricted version of the model, where $\beta_1$ and $\beta_2$ are forced to be the same:
+
+\[ \log \left(\dfrac{Y}{L}\right) = \beta_0 + \beta_1 \left(\log(s) - \log(n + g + \delta)\right) + \beta_3 \log(h) + u \]
+
+```{r, eval=T}
+model_aug_rest <- lm(logYL ~ I(logs - logngdelta) + h)
+summary(model_aug_rest)
+```
+
+And once again, test the hypothesis $\beta_1 = 0.5$ (which corresponds to $\alpha=1/3$):
+
+```{r, eval=T}
+linearHypothesis(model_aug_rest, "I(logs - logngdelta) = 0.5")
+```
+
+Once again, we fail to reject a main prediction of the Solow model!
+
+[Previous](10_5.Rmd) | [Table of contents](10_0.html) 

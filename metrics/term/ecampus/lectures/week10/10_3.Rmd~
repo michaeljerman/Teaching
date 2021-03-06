@@ -1,5 +1,5 @@
 ---
-title: ""
+title: "Mankiw, Romer, and Weil"
 output: html_document
 ---
 
@@ -8,21 +8,22 @@ knitr::opts_chunk$set(echo = TRUE, eval=F)
 library(wooldridge)
 ```
 
-## Lecture Video
+In 1992, economists Greg Mankiw, David Romer, and David Weil decided that they would use ordinary least squares to test the Solow model. Their paper, entitled *A Contribution to the Empirics of Economic Growth* (also published in the Quarterly Journal of Economics), begins with the famous line: "This paper takes Robert Solow seriously." 
 
-**Embedded Video:**
-https://media.oregonstate.edu/media/t/0_cd393y9p
+Mankiw, Romer, and Weil begin by noting that the Solow model predicts that a country's national income is described by the following equation:
 
-## R Example
+\[ \log \left(\dfrac{Y}{L}\right) = \alpha + \dfrac{\alpha}{1-\alpha} \log(s) - \dfrac{\alpha}{1-\alpha} \log(n + g + \delta) + \varepsilon \]
 
-## Practice Question
+The variables are defined as follows:
+
+- $Y$: National income (GDP)
+- $L$: The number of workers 
+- $\alpha$: The capital share of national income
+- $s$: National savings rate
+- $n$: The growth rate in the number of workers
+- $g$: The growth rate in productivity
+- $\delta$: The depreciation rate of physical capital
 
 
-<div id="spoiler" style="display:none">
 
-</div>
-
-<button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler') .style.display=='none') {document.getElementById('spoiler') .style.display=''}else{document.getElementById('spoiler') .style.display='none'}">Show/Hide Solution</button>
-
-
-[Previous](9_2.Rmd) | [Table of contents](9_0.html) | [Next](9_4.html)
+[Previous](10_2.Rmd) | [Table of contents](10_0.html) | [Next](10_4.html)
