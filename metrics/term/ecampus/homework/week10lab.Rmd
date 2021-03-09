@@ -1,0 +1,101 @@
+---
+title: "Week 10 -- Lab"
+author: "Econ 424: Introduction to Econometrics"
+output: pdf_document
+---
+
+## Question 1
+
+Mankiw, Romer, and Weil estimate two versions of the Solow model:
+
+\begin{align}
+\log \left(\dfrac{Y}{L}\right) &= \beta_0 + \beta_1 \log(s) + \beta_2 \log(n + g + \delta) + u \\
+\log \left(\dfrac{Y}{L}\right) &= \beta_0 + \beta_1 \log(s) +\beta_2 \log(n + g + \delta) + \beta_3 \log(h) + u 
+\end{align}
+
+When they include the variable $\log(h)$ in the second model, they find that the OLS estimates for $\beta_1$ and $\beta_2$ change considerably from the results of estimating the first model. Using what we've learned in this class, briefly discuss why you think the estimates change.
+
+*Hint: Mankiw, Romer, and Weil have some discussion on this in Section II of their paper.*
+
+## Question 2
+
+In this week's workbook, we replicated the Mankiw, Romer, and Weil results using data from the years 1960-1985. For the remainder of this assignment, we will estimate the same model using data from the years 1995-2019 (the last year available in the Penn World Table is 2019). 
+
+Begin by creating the $Y/L$ variable for 2019. For how many countries in our data do we observe this variable? How does this compare to the number of countries that we observe this variable for in the year 1985?
+
+## Question 3
+
+Create the remainder of the variables that we will use in estimating equations 1 and 2 above:
+
+- The log savings rate in 2019
+- The number of employees in 2019
+- The average growth rate of workers between 1985 and 2019
+
+The same variables for 1985 should already be in your R workspace after completing the workbook.
+
+In the data, what is the average growth rate of the number of workers $n$ between 1985 and 2019? 
+
+*Hint: There are 25 years from 1960 to 1985, but 34 years from 1985 to 2019. This question is asking for the global average of growth rates for all countries--the mean of the variable $n$.*
+
+## Question 4
+Using data from the years 1985-2019, estimate the equation:
+
+\[\log \left(\dfrac{Y}{L}\right) = \beta_0 + \beta_1 \log(s) + \beta_2 \log(n + g + \delta) + u \]
+
+What are the OLS estimates of $\beta_1$ and $\beta_2$?
+
+## Question 5
+
+Perform the hypothesis test:
+
+$H_0: \beta_1 = -\beta_2$
+
+$H_1: \beta_1 \neq -\beta_2$
+
+What is the p-value associated with this test? Does the "traditional" Solow model appear to describe the data over the period 1985-2019?
+
+## Question 6
+
+Recall that the model we are estimating is of the form:
+
+\[ \log \left(\dfrac{Y}{L}\right) = \alpha + \dfrac{\alpha}{1-\alpha} \log(s) - \dfrac{\alpha}{1-\alpha} \log(n + g + \delta) + \varepsilon \]
+
+We can write this as:
+
+\[ \log \left(\dfrac{Y}{L}\right) = \alpha + \dfrac{\alpha}{1-\alpha}\left[ \log(s) - \log(n + g + \delta)\right] + \varepsilon \]
+
+Using data from 1985-2019, estimate this model using OLS:
+
+\[\log \left(\dfrac{Y}{L}\right) = \beta_0 + \beta_1 \left[\log(s) - \log(n + g + \delta)\right] + u \]
+
+What is the OLS estimate of $\beta_1$ for this model?
+
+## Question 7
+
+Note that $\beta_1 = \dfrac{\alpha}{1-\alpha}$. From other research, we know that $\alpha = 1/3$ (more or less). If we wanted to test that $\alpha=1/3$ for the period 1985-2019, what hypothesis test would we run? What is the result of that test?
+
+## Question 8
+
+Create a human capital variable for 2019 and include it in the previously estimated models:
+
+\[ \log \left(\dfrac{Y}{L}\right) = \beta_0 + \beta_1 \log(s) +\beta_2 \log(n + g + \delta) + \beta_3 \log(h) + u \]
+
+What are the OLS estimates of $\beta_1$, $\beta_2$, and $\beta_3$?
+
+## Question 9
+
+For the model estimated in question 8, what is the p-value associated with the test
+
+$H_0: \beta_1 = -\beta_2$
+
+$H_1: \beta_1 \neq -\beta_2$
+
+How does this compare to the p-value you estimated for the same test on the model without human capital (question 6)? Which model seems to do a better job of explaining the data for the period 1985-2019?
+
+## Question 10
+
+Now estimate the restricted model
+
+\[ \log \left(\dfrac{Y}{L}\right) = \beta_0 + \beta_1 \left[\log(s) - \log(n + g + \delta)\right] + \beta_3 \log(h) + u \]
+
+What is the $\alpha$ implied by the $\beta_1$ estimate? Does this estimate differ statistically from $1/3$?
