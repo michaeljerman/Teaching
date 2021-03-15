@@ -1,12 +1,9 @@
 Question
 ========
 
-Consider the `hprice3` dataset from the `wooldridge` package in R. 
-
 Suppose you wish to estimate the following equation:
 
-$$log(price) = \beta_0 + \beta_1 log(area) + \beta_2 rooms +$$
-$$+ \beta_3 baths + \beta_4 age + \beta_5 age^2 + u$$
+$$Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + u$$
 
 Let $\hat{\beta}_1$ be the OLS estimate of $\beta_1$ when performing OLS with conventional standard errors, and let $\tilde{\beta}_1$ be the OLS estimate of $\beta_1$ when using heteroscedastic-robust standard errors.
 

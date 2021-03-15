@@ -1,0 +1,51 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+\usepackage{multirow}
+\usepackage{float}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries Economics 424}{\bfseries Final Exam}{\bfseries Winter, 2021}
+\runningheader{\bfseries Economics 424}{\bfseries Final Exam}{\bfseries
+ Winter, 2021}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em]
+Write your name in the space provided below. \\[.5em] There are 15 multiple-choice questions worth 2 points each, and 6 long-answer questions worth a total of 90 points. You will have until 8:00PM to complete the exam, which means you have one minute for each point. It is likely that you will run out of time, so budget your time accordingly. }}}
+\end{center}
+
+\vspace{\stretch{1}}
+
+\centering \makebox[.7\textwidth]{Name:\enspace\hrulefill}
+
+
+\vspace{\stretch{1}}
+
+\centering \makebox[.2\textwidth]{Score:\enspace\hrulefill /120}
+
+\newpage
+
+
+
+\fbox{\parbox{5.5in}{\centering \textbf{PART I: MULTIPLE CHOICE QUESTIONS} \\ Mark the circle that corresponds to the correct answer. There is only 1 correct answer per question. Each question is worth 2 points.}}
+
+\begin{questions}
+
+\question[2] Refer to the following diagram:
+
+
+
+
+
+\end{questions}
+
+\end{document}
