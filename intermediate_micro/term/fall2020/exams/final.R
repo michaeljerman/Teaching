@@ -36,8 +36,8 @@ q_vec <- c(
     "monopoly/p_comp.Rmd",
     "monopoly/c_comp.Rmd",    
     "monopoly/pi_comp.Rmd"
-    ## "oligopoly/ne.Rmd",
-    ## "oligopoly/ne_deviate.Rmd"
+    "oligopoly/ne.Rmd",
+    "oligopoly/ne_deviate.Rmd"
 )
 
 q_list <- as.list(paste0(qdir, q_vec))

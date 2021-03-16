@@ -1,0 +1,22 @@
+Question
+========
+
+The following table shows the optimal consumption of two goods for a consumer given prices and income:
+
+| $p_1$ | $p_2$ | $m$ | $x_1$ | $x_2$ |
+|:---:|:---:|:---:|:---:|:---:|
+| 6 | 3 | 20 | 2 | 10 |
+| 5 | 3 | 20 | 4 | 4 |
+| 5 | 3 | 18 | 2.5 | 8 |
+
+Calculate the income effect effect for good 1, $\Delta x_1^n$.
+
+Round your answer to two decimal places.
+
+
+
+Meta-information
+================
+extype: num
+exsolution: 0.5
+extol: 0.1
