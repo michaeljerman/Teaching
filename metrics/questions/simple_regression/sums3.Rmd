@@ -6,10 +6,10 @@ $$\sum_{i=1}^n (x_i - \bar{x})^2 = ?$$
 Hint: Use your answer to the previous question.
 Answerlist
 ----------
-* 0
-* $$\sum_{i=1}^n (x_i - \bar{x})y_i$$
-* $$\sum_{i=1}^n (y_i - \bar{y})y_i$$
-* $$\sum_{i=1}^n (x_i - \bar{x})x_i$$
+* $0$
+* $\sum_{i=1}^n (x_i - \bar{x})y_i$
+* $\sum_{i=1}^n (y_i - \bar{y})y_i$
+* $\sum_{i=1}^n (x_i - \bar{x})x_i$
 
 
 Meta-information

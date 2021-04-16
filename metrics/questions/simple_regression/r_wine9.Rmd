@@ -1,4 +1,3 @@
-
 ```{r data generation, echo=F, results="hide"}
 library(wooldridge)
 library(tidyverse)
