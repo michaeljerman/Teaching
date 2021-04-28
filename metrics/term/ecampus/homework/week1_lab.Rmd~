@@ -1,0 +1,72 @@
+---
+title: "Week 8 -- Lab"
+author: "Econ 424: Introduction to Econometrics"
+output: pdf_document
+---
+
+## Question 1
+
+Consider the `hprice3` dataset from the `wooldridge` package in R.
+
+Suppose you wish to estimate the following equation:
+
+$$log(price)=\beta_0+\beta_1log(area)+\beta_2rooms+\beta_3baths+\beta_4age+u$$
+
+Use a scatterplot to compare $log(price)$ against each of the covariates in the regression. Which independent variable seems to exhibit the strongest visual evidence of heteroscedastic errors?
+
+## Question 2
+
+Consider the `hprice3` dataset from the `wooldridge` package in R.
+
+Suppose you wish to estimate the following equation:
+
+$$log(price)=\beta_0+\beta_1log(area)+\beta_2rooms+\beta_3baths+\beta_4age+\beta_5age^2+u$$
+
+Using heteroscedastic-robust standard errors, conduct the hypothesis test
+
+$$H_0:\beta_3 = 0$$
+$$H_1:\beta_3\neq 0$$
+
+What is the t-value associated with this test?
+
+## Question 3
+Consider the `hprice3` dataset from the `wooldridge` package in R.
+
+Suppose you wish to estimate the following equation:
+
+$$log(price)=\beta_0+\beta_1log(area)+\beta_2rooms+\beta_3baths+\beta_4age+\beta_5age^2+u$$
+
+Let $\hat{\beta}_1$ be the OLS estimate of $\beta_1$ when performing OLS with conventional standard errors, and let $\tilde{\beta}_1$ be the OLS estimate of $\tilde{\beta}_1$ when using heteroscedastic-robust standard errors.
+
+Calculate $\hat{\beta}_1-\tilde{\beta}_1$.
+
+
+## Question 4
+
+Consider the `hprice3` dataset from the `wooldridge` package in R.
+
+Suppose you wish to estimate the following equation:
+
+$$log(price)=\beta_0+\beta_1log(area)+\beta_2rooms+\beta_3baths+\beta_4age+\beta_5age^2+u$$
+
+Consider a two-sided test of the null hypothesis $H_0:\beta_i=0$ at the 5% significance level for each coefficient. For which coefficients (if any) would your conclusion about $H_0$ change depending on whether you use conventional or heteroscedastic-robust standard errors?
+
+## Question 5
+
+Consider the `hprice3` dataset from the `wooldridge` package in R.
+
+Suppose you wish to estimate the following equation:
+
+$$log(price)=\beta_0+\beta_1log(area)+\beta_2rooms+\beta_3baths+\beta_4age+\beta_5age^2+u$$
+
+
+Conduct a Breusch-Pagan test for heteroscedasticity. At a 5% significance level, what do you conclude with respect to the existence of heteroscedasticity in the model?
+
+## Question 6
+Consider the `hprice3` dataset from the `wooldridge` package in R.
+
+Suppose you wish to estimate the following equation:
+
+$$log(price)=\beta_0+\beta_1log(area)+\beta_2rooms+\beta_3baths+\beta_4age+\beta_5age^2+u$$
+
+Conduct a White test for heteroscedasticity. What is the F-statistic associated with this test?
