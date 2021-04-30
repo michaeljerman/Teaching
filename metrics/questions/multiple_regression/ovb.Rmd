@@ -2,7 +2,7 @@
 library(wooldridge)
 data(wage2)
 lms <- lm(lwage ~ educ, data=wage2)
-lmm <- lm(lwage ~ educ + KWW, data=wage2)
+lmm <- lm(lwage ~ educ + IQ, data=wage2)
 sol <- lms$coefficients["educ"] - lmm$coefficients["educ"]
 ```
 
@@ -16,7 +16,7 @@ $$log(wage)_i = \beta_0 + \beta_1 educ_i + u_i.$$
 
 Next, estimate the multiple regression model:
 
-$$log(wage)_i = \beta_0 + \beta_1 educ_i + \beta_2 KWW_i + u_i.$$
+$$log(wage)_i = \beta_0 + \beta_1 educ_i + \beta_2 IQ_i + u_i.$$
 
 Calculate the omitted variable bias from the simple regression model, assuming that the multiple regression model is the "correct" model.
 

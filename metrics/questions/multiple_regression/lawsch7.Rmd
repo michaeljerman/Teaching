@@ -22,7 +22,7 @@ Using a 1% level of significance, test the hypothesis:
 $$H_0: \beta_{`r b`} = 1$$
 $$H_1: \beta_{`r b`} \neq 1$$
 
-What is the t statistic associated with this test? (Note that a t statistic is different from an F statistic, and note that it is possible for your answer to be a negative number.)
+What is the t statistic associated with this test? (Note that it is possible for your answer to be a negative number.)
 
 Round your answer to two decimal places.
 

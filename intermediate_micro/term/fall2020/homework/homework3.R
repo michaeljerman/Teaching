@@ -7,7 +7,9 @@ q_vec <- c(
     "choice/h_optimal1.Rmd",
     "choice/h_optimal2.Rmd",
     "choice/h_optimal3.Rmd",
-    "choice/h_optimal4.Rmd"
+    "choice/h_optimal4.Rmd",
+    "demand/demand_fun.Rmd",
+    "demand/demand_fun.Rmd"    
 )
 
 
