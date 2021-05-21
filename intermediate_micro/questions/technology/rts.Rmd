@@ -1,0 +1,20 @@
+Question
+========
+A firm has technology given by the production function $f(K, L) = K^3 L$. What are the firm's returns to scale?
+
+
+Answerlist
+----------
+* Increasing RTS
+* Decreasing RTS
+* Constant RTS
+* Diminishing TRS
+* Linear TRS
+
+
+
+Meta-information
+================
+extype: schoice
+exsolution: 10000
+exshuffle: 5
