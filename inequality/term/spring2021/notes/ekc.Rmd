@@ -1,0 +1,113 @@
+---
+title: "Economics of Inequality"
+date: "June 2, 2021"
+output: 
+  beamer_presentation
+---
+
+
+## Environmental Kuznets Curve
+- Kuznets "inverted U"
+  - Inequality starts low, gets higher as country develops, then falls again
+- Environmental Kuznets Curve (ECK): How does pollution change as national (average) income increases?  
+  - Inverted U?
+    - Pollution increases with industrialization, but environmental quality is a normal goo
+  - Race to the bottom?
+    - Rich countries outsource dirty production to low-income countries with poor environmental standards
+  - New technology?
+    - New production methods use novel pollutants, regulation always lags behind (microplastic, rare earth minerals, etc)
+	
+## 
+![](img/ekc.png)
+
+## 
+![](img/dasgupta_fig2.png)
+
+## 
+![](img/dasgupta_fig5.png)
+
+## Why do rich countries have more environmental regulation?
+- Abatement is a normal good
+- Monitoring and enforcement is cheaper with more human capital/better institutions
+- Information: Better education leads to more awareness
+
+## Why do poor countries have less environmental regulation?
+
+- A puzzle!
+- Poor environmental quality in developing countries
+  - High health and productivity costs
+- It appears that households have low willingness to pay for environmental quality in developing countries. Why?
+
+##
+![](img/greenstone_fig2a.png)
+
+##
+![](img/greenstone_fig2b.png)
+
+## Solutions?
+- "Envirodevonomics" (Greenstone and Jack, 2015)
+  - Equimarginal considerations: Additional income has more marginal benefit than additional environmental quality
+  - Marginal costs of abatement are very high in developing world
+  - Bad political incentives/rent seeking
+  - Weak property rights (Coase theorem) -- true WTP might be higher than observed
+  
+## Example: Wastewater Treatment in India
+- USA: 14,780 wastewater treatment plants
+- India: 234 (as of 2008)
+- Rivers are important source of drinking/cooking water, have spiritual and religious significance
+- By EPA standards, most rivers unhealthy for bathing
+
+## 
+![](img/ganges.jpg)
+  
+## India water pollution
+- Government has spent billions to address river pollution, little effect on pollution levels
+- Poor infrastructure -- drainage systems are haphazard 
+- High capital costs for building infrastructure
+- Political economy -- wastewater treatment facilities respond to electoral considerations instead of pollution considerations
+- Lack of oversight: Many wastewater treatment plants are non-operational or operate well below capacity
+
+## Research questions
+- Difficult to measure pollution and effects in developing world
+- More water/air pollution monitoring in Oregon than in all of India!
+- Health records are difficult obtain in developing world
+
+## Modern solutions
+- Advances in machine learning and satellite technology can provide global estimates of air pollution
+  - No need for "on the ground" measurements
+- Example: "Aerosol Optical Depth" (AOD) can be regularly measured by satellites, highly correlated with $\text{PM}_{2.5}$ concentrations
+
+## AOD
+![](img/aod.png)
+
+## Oregon, May 2021
+![](img/aod_may_or.png)
+
+## India, May 2021
+![](img/aod_may.png)
+
+## Environmental Justice
+- How is pollution exposure distributed within the United States?
+- Are there variations in exposure by income? Race?
+
+## 
+![](img/timmins_fig1.png)
+
+## 
+![](img/timmins_fig2.png)
+
+## 
+![](img/timmins_fig3.png)
+
+## Mechanisms
+- "Disproportionate sitting"
+  - Polluting firms choose locations away from their peer (race, income) group
+  - Firms might also be choosing cheap land, areas also chosen by low-income households
+- "Coming to the nuisance"
+  - Polluting firms may depress land value in the vicinity 
+  - Low income households follow low land prices, end up in high-pollution areas
+- "Broken windows" signaling
+  - Low environmental quality is signal for lack of general public support for area
+  
+## 
+![](img/timmins_fig5.png)

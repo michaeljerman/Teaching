@@ -4,7 +4,7 @@ qdir <- ("~/Teaching/intermediate_micro/questions/")
 
 q_vec <- c(
     "demand/giffen_graph.Rmd",
-    "technology/mp1_nocalc.Rmd",
+    "technology/mp1_noclac.Rmd",
     "technology/trs_nolecture2.Rmd",
     "technology/trs_nolecture.Rmd",
     "technology/trs.Rmd"
