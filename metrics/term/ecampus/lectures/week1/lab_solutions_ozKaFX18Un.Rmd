@@ -63,85 +63,47 @@ The only two choices that work are `sd(x)` and `var(x)`. We can learn about what
 
 ## Question 5
 
-Consider the following data:
+## Question 5
 
-| $i$ | $x_i$ |
-|:---:|:---:|:---:|
-|1 | 	4|
-|2 | 	-2|
-|3 | 	7|
-|4 | 	-6|
-|5 | 	3|
-|6 | 	-4|
-|7 | 	10|
-|8 | 	-8|
-|9 | 	6|
-|10 | 	7|
+Suppose your data contains the following observations for variable $x$:
 
-Use R to calculate the standard deviation of the sample for only those observations that are less than 0.
+`4, -9, 3,  3,  7,  2, -3,  5, -9, -6,  1,  1,  4, -7,  0, -9, -7, -9, -2, -6`
+
+Use R to calculate the mean of the sample mean $\bar{x}$.
 
 ---
 
 ## Question 5 Solutions
 
-The hard part is typing all of the numbers into R. I like to start a new line after each comma so it is easier to see:
+First copy and paste the vector into R, then wrap all the numbers in the `c()` function:
 
 ```{r}
-x <- c(4,
-       -2,
-       7,
-       -6,
-       3,
-       -4,
-       10,
-       -8,
-       6,
-       7)
+x <- c(4, -9, 3,  3,  7,  2, -3,  5, -9, -6,  1,  1,  4, -7,  0, -9, -7, -9, -2, -6)
 
-## Now create vector of negative values
-y <- x[x < 0]
-
-## Find sd
-sd(y)
+mean(x)
 ```
        
 ## Question 6
 
-Consider the following data:
-| $i$ | $x_i$ |
-|:---:|:---:|:---:|
-|1 | 	-9|
-|2 | 	-4|
-|3 | 	-7|
-|4 | 	5|
-|5 | 	2|
-|6 | 	7|
-|7 | 	-4|
-|8 | 	4|
-|9 | 	8|
-|10 |	0|
+Suppose your data contains the following observations for variable $x$:
 
-Use R to calculate the mean of the sample mean $\bar{x}$.
+`8, -3, 7, 6, -1, -8, -8, -4, 1, -4, -9, -5, -9, -2, -1, -6, 10, -6,  0`
 
-
+Use R to calculate the standard deviation of the sample for only those observations that are less than 0. (*Hint: Copy and paste all of the numbers into R, then try to write a command that automatically selects the negative numbers*)
 
 ---
 
 #### Question 6 Solution
 
 ```{r}
-x <- c(-9,
-       -4,
-       -7,
-       5,
-       2,
-       7,
-       -4,
-       4,
-       8,
-       0)
+x <- c(8, -3, 7, 6, -1, -8, -8, -4, 1, -4, -9, -5, -9, -2, -1, -6, 10, -6,  0)
 
-mean(x)
+## Now create vector of negative values
+y <- x[x < 0]
+
+## Find sd
+sd(y)
+
 ```
 
 
@@ -172,20 +134,9 @@ The proportion of students currently enrolled in this class who are Juniors
 
 ## Question 9
 
-Consider the following data:
+Suppose your data contains the following observations for variable $x$:
 
-| $i$ | $x_i$ |
-|:---:|:---:|:---:|
-|1 |	8|
-|2 |	-2|
-|3 |	-8|
-|4 |	2|
-|5 |	10|
-|6 |	-7|
-|7 |	4|
-|8 |	-9|
-|9 |	1|
-|10| 	-2|
+`0, -2, -4, 10,  7, -7, -4, -9,  4,  8,  4, -1,  8,  3, 10,  3,  3, 10, -8,  3`
 
 Calculate the sample standard deviation.
 
@@ -194,16 +145,23 @@ Calculate the sample standard deviation.
 #### Question 9 Solution
 
 ```{r}
-x <- c(8,
-       -2,
-       -8,
-       2,
-       10,
-       -7,
-       4,
-       -9,
-       1,
-       	-2)
-
+x <- c(0, -2, -4, 10,  7, -7, -4, -9,  4,  8,  4, -1,  8,  3, 10,  3,  3, 10, -8,  3)
 sd(x)
+```
+
+## Question 10
+Suppose $X$ is a random variable with standard deviation 150. You take a sample of size $n=10,000$ from the population and calculate a sample mean of $\bar{x} = 0.4$. Calculate the p-value associated with the two-sided hypothesis test:  
+
+$$H_0: \mu = 3.4$$  
+
+$$H_1: \mu \neq 3.4$$  
+
+(*Hint: Use the `pnorm()` function to find the area under a pdf.*)
+
+---
+
+#### Question 10 Solution
+
+```{r}
+2*pnorm(0.4, mean = 3.4, sd = 150 / sqrt(10000))
 ```

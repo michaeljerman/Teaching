@@ -24,4 +24,4 @@ library(pwt10)
 ```
 
 
-[Previous](10_2.Rmd) | [Table of contents](10_0.html) | [Next](10_4.html)
+[Previous](10_2.html) | [Table of contents](10_0.html) | [Next](10_4.html)

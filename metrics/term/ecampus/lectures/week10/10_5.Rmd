@@ -55,4 +55,4 @@ linearHypothesis(model_restricted, "I(logs - logngdelta)=0.5")
 We easily reject the null hypothesis. It seems that the Solow model does not do a good job of explaining the data at all!
 
 
-[Previous](10_4.Rmd) | [Table of contents](10_0.html) | [Next](10_6.html)
+[Previous](10_4.html) | [Table of contents](10_0.html) | [Next](10_6.html)

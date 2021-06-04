@@ -55,4 +55,4 @@ Finally, MRW simply "assume that $g + \delta$ is $0.05$". We therefore construct
 logngdelta <- log(n + 0.05)
 ```
 
-[Previous](10_3.Rmd) | [Table of contents](10_0.html) | [Next](10_5.html)
+[Previous](10_3.html) | [Table of contents](10_0.html) | [Next](10_5.html)

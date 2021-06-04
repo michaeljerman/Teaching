@@ -36,4 +36,4 @@ $H_0: \beta_1 = -\beta_2$
 $H_1: \beta_1 \neq -\beta_2$
 
 
-[Previous](10_1.Rmd) | [Table of contents](10_0.html) | [Next](10_3.html)
+[Previous](10_1.html) | [Table of contents](10_0.html) | [Next](10_3.html)

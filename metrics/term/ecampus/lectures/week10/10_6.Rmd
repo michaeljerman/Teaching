@@ -25,7 +25,7 @@ h <- df85$hc
 Now estimate the augmented model:
 
 ```{r, eval=T}
-model_aug <- lm(logYL ~ logs + logngdelta + h)
+model_aug <- lm(logYL ~ logs + logngdelta + I(log(h)))
 summary(model_aug)
 ```
 
@@ -44,7 +44,7 @@ Next, return to the restricted version of the model, where $\beta_1$ and $\beta_
 \[ \log \left(\dfrac{Y}{L}\right) = \beta_0 + \beta_1 \left(\log(s) - \log(n + g + \delta)\right) + \beta_3 \log(h) + u \]
 
 ```{r, eval=T}
-model_aug_rest <- lm(logYL ~ I(logs - logngdelta) + h)
+model_aug_rest <- lm(logYL ~ I(logs - logngdelta) + I(log(h)))
 summary(model_aug_rest)
 ```
 
@@ -56,4 +56,4 @@ linearHypothesis(model_aug_rest, "I(logs - logngdelta) = 0.5")
 
 Once again, we fail to reject a main prediction of the Solow model!
 
-[Previous](10_5.Rmd) | [Table of contents](10_0.html) 
+[Previous](10_5.html) | [Table of contents](10_0.html) 
