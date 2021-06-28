@@ -1,0 +1,178 @@
+---
+title: "Week 2 | Lab"
+author: "Econ 424: Introduction to Econometrics"
+output: 
+  html_document:
+    css: "../test.css"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+Consider the model
+
+$$deaths_i=\beta_0+\beta_1alcoholi+u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita.
+
+What is the outcome variable?
+
+
+<!-- --- -->
+
+<!-- #### Question 1 Solution -->
+
+<!-- The outcome variable is the dependent variable on the left hand side of the equation, $deaths_i$. -->
+
+## Question 2 
+
+Consider the model
+
+$$deaths_i=\beta_0+\beta_1alcohol_i+u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita.
+
+What is the explanatory variable?
+
+<!-- --- -->
+
+<!-- #### Question 2 Solution -->
+
+<!-- The explanatory variable is the *in*dependent variable on the right hand side of the equation, $alcohol_i$. -->
+
+## Question 3
+
+Consider the model
+
+$$deaths_i=\beta_0+\beta_1alcohol_i+u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita.
+
+Using the `wine` dataset from the `wooldridge` package in R, regress the death rate on alcohol. What is the estimated coefficient on alcohol ($\hat{\beta}_1$)?
+
+Round your answer to two decimal places.
+
+<!-- --- -->
+
+<!-- #### Question 3 Solution -->
+<!-- ```{r} -->
+<!-- library(wooldridge) -->
+
+<!-- data(wine) -->
+
+<!-- lm(deaths ~ alcohol, data=wine) -->
+<!-- ``` -->
+
+<!-- We are estimated in the estimate for `alcohol`, so `-16.26`. -->
+
+
+## Question 4
+
+Consider the model
+
+$$log(deaths)_i=\beta_0+\beta_1log(alcohol)_i+u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita.
+
+Using the `wine` dataset from the `wooldridge` package in R, regress the death rate on alcohol. What is the estimated coefficient on alcohol ($\beta_1$)?
+
+Round your answer to two decimal places.
+
+
+<!-- --- -->
+
+<!-- #### Question 4 Solution -->
+
+<!-- Lots of different ways to do this. Here are a few examples: -->
+
+<!-- ```{r, eval=T} -->
+<!-- ## Method 1 -->
+<!-- library(wooldridge) -->
+
+<!-- data(wine) -->
+
+<!-- lm(I(log(deaths)) ~ I(log(alcohol)), data=wine) -->
+<!-- ``` -->
+
+<!-- ```{r, eval=T} -->
+<!-- ## Method 2 -->
+<!-- library(wooldridge) -->
+
+<!-- data(wine) -->
+
+<!-- wine$logdeaths <- log(wine$deaths) -->
+<!-- wine$logalcohol <- log(wine$alcohol) -->
+
+<!-- lm(logdeaths ~ logalcohol, data=wine) -->
+<!-- ``` -->
+
+<!-- ```{r, eval=T} -->
+<!-- ## Method 3 (advanced) -->
+<!-- library(tidyverse) -->
+<!-- library(wooldridge) -->
+
+<!-- data(wine) -->
+
+<!-- df <- wine %>% -->
+<!-- 	mutate(logdeaths = log(deaths), -->
+<!-- 	       logalcohol = log(alcohol)) -->
+
+<!-- lm(logdeaths ~ logalcohol, data=df) -->
+<!-- ``` -->
+
+<!-- In all cases we're looking for the number associated with the $log(alcohol)$ variable. -->
+
+## Question 5
+
+Consider the model
+
+$$deaths_i=\beta_0+\beta_1alcohol_i+u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita.
+
+What is the interpretation of $\beta_1$?
+
+<!-- --- -->
+
+<!-- ## Question 5 Solution -->
+
+<!-- An increase of per capita alcohol consumption by 1 liter will result in $\beta_1$ more deaths per 100,000 people  -->
+
+       
+## Question 6
+
+Consider the `wine` dataset from the `wooldridge` package in R. Which country has the lowest reported death rate in the data?
+
+
+<!-- --- -->
+
+<!-- #### Question 6 Solution -->
+
+<!-- Lots of ways to do this. While you can simply click on the dataset and find the smallest number in the deaths column, this method will only work if there is a very small number of observations. -->
+
+<!-- ```{r} -->
+<!-- ## method 1 -->
+
+<!-- min_deaths <- min(wine$deaths) -->
+
+<!-- wine$country[wine$deaths == min_deaths] -->
+<!-- ``` -->
+
+<!-- ```{r} -->
+<!-- ## method 2 -->
+
+<!-- wine$country[which(wine$deaths == min(wine$deaths))] -->
+<!-- ``` -->
+
+<!-- ```{r} -->
+<!-- ## method 3  -->
+
+<!-- library(tidyverse) -->
+
+<!-- wine %>% -->
+<!-- 	arrange(deaths) %>% -->
+<!-- 	filter(row_number() == 1) -->
+<!-- ``` -->
