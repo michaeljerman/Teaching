@@ -1,0 +1,102 @@
+---
+title: "Quiz 2 Solutions"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+Consider the regression model:
+
+$$Y = \beta_0 + \beta_1 X + u$$
+
+Which of the following assumptions is necessary to show that 
+
+$$\dfrac{\hat{\beta}_1 - \beta_1}{se(\hat{\beta}_1)} \sim t_{n-k-1}$$
+
+- $E(u|X) = 0$
+- $u \sim N(0, \sigma^2)$
+- $E(u) = 0$
+- $var(u_i) = \sigma^2$, for all $i$
+- All of the above
+
+*Solution:* All of the above. With a finite sample size, the error term $u$ must be normally distributed for the t-tests to be valid.
+
+## Question 2
+
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+
+$$\widehat{yield} = \underset{(1314)}{2053.434} - \underset{(107.81)}{293.531} ozone$$
+
+The standard errors are reported in parentheses underneath the coefficient estimates.
+
+Suppose we want to test the hypothesis
+$$H_0: \beta_{ozone} = 0$$
+$$H_1: \beta_{ozone} \neq 0$$
+where $\beta_{ozone}$ is the coefficient on the $ozone$ variable. 
+
+In a few sentences, describe in words (no math) what this hypothesis test means. 
+
+*Solution:* The purpose of this hypothesis test is to determine whether or not ozone concentrations have an effect on crop yields. The null hypothesis is that ozone has no effect on yields. If the null hypothesis is rejected, then we conclude that ozone is likely to have an effect on crop yields.
+
+## Question 3
+
+Suppose you regress $Y$ on $X_1$ and obtain an $R^2$ of $0.2$. Then you regress $Y$ on $X_1$ and $X_2$ and obtain an $R^2$ of $0.3$. What can you conclude about the statistical significance
+of $\beta_2$, the coefficient on $X_2$?
+
+- $\beta_2$ is significantly different from zero at the 1% level
+- $\beta_2$ is not significantly different from zero
+- $\beta_2$ is significantly different from zero at the 5% level
+- there is not enough information to answer this question
+
+*Solution:* There is not enough information to answer this question. In general, there is no relationship between $R^2$ and the statistical significance of any of the estimated parameters $\hat{\beta}_j$.
+
+## Question 4
+
+Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+
+$$\widehat{yield} = \underset{(1314)}{2053.434} - \underset{(107.81)}{293.531} ozone$$
+
+The standard errors are reported in parentheses underneath the coefficient estimates.
+
+Suppose we want to test the hypothesis
+$$H_0: \beta_{ozone} = 0$$
+$$H_1: \beta_{ozone} \neq 0$$
+where $\beta_{ozone}$ is the coefficient on the $ozone$ variable. What is the t-value associated with this test?
+
+Round your answer to two decimal places.
+
+*Solution:* The t-value is $\frac{-293.531}{107.81}$, which according to R is:
+
+```{r, class.source="bg-success"}
+-293.531/107.81
+```
+
+Note the negative sign. The estimate of $\beta_{ozone}$ is negative.
+
+## Question 5
+
+Suppose you are interested in estimating the equation
+
+$$colgpa = \beta_0 + \beta_1 hsperc + \beta_2 sat + u$$
+
+where $colgpa$ is college grade point average, $hsperc$ is the high school percentile rank (from the top), and $sat$ is the SAT score. 
+
+Suppose you estimate the equation twice, once with a sample size of $n=100$ and again with a sample size of $n=10,000$. Which sample size will result in more robust hypothesis tests? Briefly explain your answer. 
+
+## Solution
+
+Because $u$ is unlikely to be normally distributed (see below), the test statistics will not follow a t-distribution with finite sample sizes. The hypothesis tests will therefore be invalid. However, we know that OLS is consistent, so hypothesis tests become less and less invalid as the sample size gets bigger. We should therefore prefer a large sample size.
+
+## Question 6
+
+Suppose you are interested in estimating the equation
+
+$$colgpa = \beta_0 + \beta_1 hsperc + \beta_2 sat + u$$
+
+where $colgpa$ is college grade point average, $hsperc$ is the high school percentile rank (from the top), and $sat$ is the SAT score. Is the error term $u$ likely to be normally distributed? Briefly explain.
+
+*Solution:* No. If $u$ were normally distributed, then values of, for instance, -1,000,000 would be possible (probability greater than 0). But GPA is bounded below by 0, so values of $u$ that would make GPA less than zero (or greater than 4) are not possible in the real world. Therefore the assumption that $u$ is normally distributed is false.
