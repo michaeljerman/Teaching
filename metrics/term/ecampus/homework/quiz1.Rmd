@@ -1,0 +1,293 @@
+---
+title: "Week 1 | Quiz Solutions"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+Suppose we conduct a survey of all students currently enrolled in this class and define the variable $x_i$ as:
+
+$$x_i = \begin{cases} 1 \text{ if the respondent is a Junior } \\ 0 \text{ otherwise} \end{cases}$$
+
+What is the proper interpretation of the variable $\bar{x}$?
+
+---
+
+#### Question 1 Solution
+
+The proportion of students currently enrolled in this class who are Juniors.
+
+## Question 2
+
+Consider the `wagepan` dataset from the `wooldridge` package in R (you can load this dataset using `data(wagepan)` after loading the `wooldridge` package).
+
+Calculate the mean of the natural log of the variable `hours`.
+
+Round your answer to the nearest 2 decimal places.
+
+---
+
+#### Question 2 Solution
+
+```{r}
+library(wooldridge)
+data(wagepan)
+mean(log(wagepan$hours))
+```
+
+## Question 3
+
+Consider the `k401ksubs` dataset from the `wooldridge` package in R (you can load this dataset using `data(k401ksubs)` after loading the `wooldridge` package).
+
+According to the data, what percentage of men in the sample have an IRA savings account?
+
+Round your answer to two decimal places.
+
+---
+
+#### Question 3 Solution
+
+```{r}
+library(wooldridge)
+data(k401ksubs)
+mean(k401ksubs$pira[k401ksubs$male==1])
+```
+
+## Question 4
+Consider the `wagepan` dataset from the `wooldridge` package in R (you can load this dataset using `data(wagepan)` after loading the `wooldridge` package).
+
+How many missing observations of the variable `hours` appear in the data?
+
+---
+
+#### Question 4 Solution
+```{r}
+library(wooldridge)
+data(wagepan)
+sum(is.na(wagepan$hours))
+```
+
+## Question 5
+
+Suppose we conduct a survey of all students currently enrolled in this class and define the variable $x_i$ as:
+
+$$x_i = \begin{cases} 1 \text{ if the respondent is a Junior } \\ 0 \text{ otherwise} \end{cases}$$
+
+True or false: $\bar{x}$ is likely to be an accurate estimate of the proportion of students at Oregon State University who are Juniors.
+
+----
+
+#### Question 5 Solution
+
+False. The selection of students in this class is a nonrandom representation of the OSU student body.
+
+## Question 6
+
+Suppose the Oregon State University administration gives you observational data on student residences and GPA. You analyze the data and find a negative correlation between residential distance from campus and GPA. Would you interpret this finding as evidence that living farther from campus causes lower grades? 
+
+---
+
+#### Question 6 Solution
+
+No, because distance might be correlated with other factors that affect grades, such as a student’s employment, income, family background, and age. 
+
+## Question 7
+
+What is the difference between $\beta$ and $\hat{\beta}$?
+
+---
+
+#### Question 7 Solution
+
+$\beta$ is the true population parameter while $\hat{\beta}$ is an estimate of $\beta$
+
+## Question 8
+
+Consider the regression model:
+
+$$Y = \beta_0 + \beta_1 X + u$$
+
+Which of the following assumptions would, if **not** satisfied, lead to a biased estimate of $\beta_0$ and $\beta_1$?
+
+---
+
+#### Question 8 Solution
+
+$E(u|X) = 0$.
+
+
+## Question 9
+
+Suppose $\hat{\beta}$ is an unbiased estimate of $\beta$. Which of the following must be true?
+
+---
+
+#### Question 9 Solution
+
+$E(\hat{\beta}) = \beta$
+
+## Question 10
+
+Consider the regression model 
+
+$$Y = \beta_0 + \beta_1X + u$$ 
+
+Suppose the sample covariance between $X$ and $Y$ is 3 and the sample variance of $X$ is 6. In an OLS regression of $Y$ on $X$, What will be the OLS estimate of $\hat{\beta}_1$?
+
+---
+
+#### Question 10 Solution
+
+$3/6 = 1/2$
+
+## Question 11
+
+
+$$\sum_{i=1}^n (x_i - \bar{x})\bar{y} = ?$$
+
+---
+
+#### Question 11 Solution
+
+0
+
+
+
+<!-- ## Question 11 -->
+
+<!-- Consider the model: -->
+
+<!-- $$y_i = \beta_0 + u_i$$ -->
+
+<!-- Find the OLS estimate for $\beta_0$. In other words, find the value of $\hat{\beta}_0$ that minimizes the expression: -->
+
+<!-- $$\sum_{i=1}^n \hat{u}_i^2$$ -->
+
+<!-- --- -->
+
+<!-- #### Question 11 Solution -->
+
+<!-- $\frac{1}{n} \sum_{i=1}^n y_i$. Note that this is the sample mean. A regression of a variable on a constant returns the sample mean.  -->
+
+## Question 12
+
+$$\sum_{i=1}^n x_i = ?$$
+
+---
+
+#### Question 12 Solution
+
+$n\bar{x}$
+
+<!-- ## Question 13 -->
+
+<!-- $$\sum_{i=1}^n (x_i - \bar{x}) \bar{y} = ?$$ -->
+
+<!-- --- -->
+
+<!-- #### Question 12 Solution -->
+
+<!-- $0$ -->
+
+
+
+## Question 13
+
+Which  of  the  following  can  cause  OLS  estimators  to  be biased?  (Hint:  Think about whether they violate any of the assumptions required to establish unbiasedness of OLS.)
+
+---
+
+#### Question 13 Solution
+
+Omitting an important variable
+
+
+## Question 14
+
+Consider the following regression:
+
+$$yield = \alpha + \beta z_{rain} + \delta fert + u$$
+where $yield$ is a measure of an agricultural plot’s yield, $z_{rain}$ is the z-score of rainfall
+falling on that plot, and $fert$ is the amount of fertilizer used on that plot. What is the
+proper interpretation of $\beta$ in this regression?
+
+
+---
+
+#### Question 14 Solution
+
+$\beta$ is the effect of a one standard deviation change in rainfall on yield, holding
+fertilizer usage constant.
+
+
+## Question 15
+
+Consider the following regression:
+
+$$Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + \beta_3X_1 X_2 + u$$
+
+What is the marginal effect of $X_1$ on $Y$, holding $X_2$ fixed?
+
+---
+
+#### Question 15 Solution
+
+$\beta_1 + \beta_3 X_2$
+
+## Question 16
+
+The data in the `wage2` dataset from the `wooldridge` packages was used to estimate the following equation:̂
+
+$$\hat{educ}= 10.36−0.094sibs+0.131meduc+0.210feduc,$$ 
+
+$$R^2=0.214, ~~n= 722$$
+
+where $educ$ is years of schooling, $sibs$ is number of siblings, $meduc$ is mother’s years of schooling, and $feduc$ is father’s years of schooling (there are only men in the sample).
+
+Interpret (in words) the meaning of the estimated coefficient on $meduc$.
+
+---
+
+#### Question 16 Solution
+
+A one unit increase in $meduc$ will lead to an estimated 0.131 increase in education on average, holding all other variables constant.
+
+## Question 17
+
+Suppose a researcher wants to study the causal effect of police on crime using data from a random sample of U.S. counties.  The researcher plans to regress crime rate ($crimrate$) on the (per capita) size of the county’s police force ($policepc$): 
+
+$$crimrate=\beta_0+\beta_1policepc+u$$ 
+
+Explain why excluding county per capita income (incpc) as an explanatory variable from the regression might lead to omitted variable bias.
+
+---
+
+#### Question 17 Solution
+
+
+Omitted variable bias occurs when an excluded variable is correlated with both the size of the police force and the crime rate of an area. A potential example is average income level, which is (negatively) correlated with crime, and positively correlated with the number of police officers (through increased tax revenue and more demand for police services). 
+
+## Question 18
+
+The data in the `wage2` dataset from the `wooldridge` packages was used to estimate the following equation:̂
+
+$$\hat{educ}= 10.36−0.094sibs+0.131meduc+0.210feduc,$$ 
+
+$$R^2=0.214, ~~n= 722$$
+
+where $educ$ is years of schooling, $sibs$ is number of siblings, $meduc$ is mother’s years of schooling, and $feduc$ is father’s years of schooling (there are only men in the sample).
+
+Suppose that man A has no siblings and his mother and father each have 12 years of education. Man B has no siblings, and his mother and father each have 16 years of education. What is the predicted difference in years of education between B and A?
+
+#### Question 18 Solution
+
+We are interested in the difference in the conditional expectation of education across person B and A:
+
+$$ E(educ | sibs = 0, meduc = 16, feduc = 16) - E(educ | sibs = 0, meduc = 12, feduc = 12) $$
+$$ 10.36 - 0.094(0) + 0.131(16) + 0.210(16) - [10.36 - 0.094(0) + 0.131(16) + 0.210(16)]$$
+$$ 16(0.131 + 0.210) - 12(0.131 + 210)$$
+$$ 4(0.131 + 0.210) = 1.364 $$ 
