@@ -1,0 +1,64 @@
+---
+title: "Week 6 | Lab"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$ log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4sleep\_hours+\beta_5educ\times sleep\_hours+u$$
+
+Suppose we want to test the hypothesis that workers with the same amount of education but different amounts of sleep have the same returns to education against a two-sided alternative hypothesis. What is the p-value associated with this test?
+
+
+## Question 2
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+u$$
+
+What are the estimated marginal returns to experience at 10 years of experience?
+
+Round your answer to two decimal places.
+
+
+
+
+
+## Question 3
+
+Using the sleep75 data set from the wooldridge package, estimate the equation
+
+$$log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4sleep\_hours+\beta_5educ\times sleep\_hours+u$$
+
+Consider two workers, A and B. Both workers have the same education, but worker A gets 2 more hours of sleep per night than worker B. How much larger are worker A’s returns to education than worker B’s? Round your answer to 2 decimal places.
+
+Note that your answer may be negative if worker A’s returns to education are less than worker B’s.
+
+
+
+## Question 4
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+u$$
+
+Are the estimated returns to experience increasing, diminishing, or constant?
+
+
+
+## Question 5
+
+Using the `sleep75` data set from the `wooldridge` package, estimate the equation
+
+$$log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+u$$
+
+After how many years of experience does the estimated marginal return to experience turn from positive to negative?
+
+
+
