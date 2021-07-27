@@ -1,0 +1,54 @@
+---
+title: "Week 7 | Lab"
+author: "Econ 424: Introduction to Econometrics"
+output: html_document
+---
+
+## Instructions
+Complete each of the following questions. Record your answers in a word processor (such as Microsoft Word), then upload the solutions directly to Canvas.
+
+## Question 1
+
+Using the `beauty` data set from the `wooldridge` package, estimate the equation
+
+$$ log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4looks+u $$
+
+Suppose someone were to obtain cosmetic surgery that increased their looks rating by 1 point. What amount would you expect that person's $log(wage)$ to increase?
+
+Round your answer to two decimal places.
+
+## Question 2
+
+Using the `beauty` data set from the `wooldridge` package, estimate the equation
+
+$$ log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4looks+u $$
+
+Suppose an additional year of schooling costs the same amount as cosmetic surgery that would increase your looks rating by 1 point. Which investment would generate the higher wage return, according to the model?
+
+## Question 3
+
+Consider the following equation:
+
+$$ log(wage)=\beta_0+\beta_1educ+\beta_2exper+\beta_3exper^2+\beta_4looks+u $$
+
+Now suppose that you would like to estimate the above equation using individual dummy variables for each level of the looks variable. Using the `beauty` data set from the `wooldridge` package, estimate the equation using `factor(looks)` in the model instead of `looks`.
+
+Which level of looks does R consider as the baseline?
+
+a. $looks = 1$
+a. $looks = 2$
+a. $looks = 3$
+a. $looks = 4$
+a. $looks = 5$
+
+
+## Question 4
+
+Using the `beauty` data set from the `wooldridge` package, estimate the equation
+
+$$ married=\beta_0+\beta_1lwage+\beta_2exper+\beta_3looks+u $$
+
+How many of your predicted probabilities fall outside the unit interval? In other words, how many of the predicted probabilities are either greater than one or less than 0?
+
+
+
