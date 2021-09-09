@@ -1,0 +1,531 @@
+\documentclass[addpoints, 12pt]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+\usepackage{multirow}
+\usepackage{float}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries Economics 424}{\bfseries Final Exam}{\bfseries Summer, 2021}
+\runningheader{\bfseries Economics 424}{\bfseries Final Exam}{\bfseries
+ Winter, 2021}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%% \printanswers
+
+\begin{document}
+
+\begin{center}
+\fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em] \small
+      Complete each of the following questions. Record your answers in a word processor (such as Microsoft Word), then upload the solutions directly to Canvas. \\[.5em]
+
+      The answers must be your own. If you have any questions, please contact the instructor directly. Do not discuss answers with your classmates. \\[.5em]
+      
+
+The exam is due on Sunday, March 21 at 11:59PM PST.}}}
+\end{center}
+
+
+\begin{questions}
+
+\question[1] Suppose we conduct a survey of all students currently enrolled in this class and define the variable $x_i$ as:
+
+\[ x_i = \begin{cases} 1 \text{ if the respondent is a Freshman } \\ 0 \text{ otherwise} \end{cases}\]
+What is the proper interpretation of the variable $\bar{x}$?
+\begin{choices}
+\choice The proportion of students at Oregon State University who are Freshmen
+\choice The proportion of students at all American universities who are Freshmen
+\CorrectChoice The proportion of students currently enrolled in this class who are Freshmen
+\choice The total number of students currently enrolled in this class who are Freshmen
+\end{choices}
+
+\question[1] Consider the \texttt{k401ksubs} dataset from the \texttt{wooldridge} package in R (you can load this dataset using \texttt{data(k401ksubs)} after loading the \texttt{wooldridge} package).
+
+According to the data, what proportion of men in the sample have an IRA savings account?
+
+Round your answer to two decimal places.
+
+%% \textit{Solution:}
+
+%% \begin{verbatim}
+%% > library(wooldridge)
+%% > mean(k401ksubs$pira[k401ksubs$male==1])
+%% [1] 0.2231013
+%% \end{verbatim}
+
+\question[1] Suppose you have a vector \texttt{x} defined in R. What command would you type in order to calculate the mean of \texttt{x}?
+
+\begin{choices}
+\CorrectChoice \texttt{mean(x)}
+\choice \texttt{m(x)}
+\choice \texttt{mean x}
+\choice \texttt{mean of x}
+\end{choices}
+
+\question[1] Suppose we conduct a survey of all students currently enrolled in this class and define the variable $x_i$ as:
+
+$$x_i = \begin{cases} 1 \text{ if the respondent is a Junior } \\ 0 \text{ otherwise} \end{cases}$$
+
+True or false: $\bar{x}$ is likely to be an accurate estimate of the proportion of students at Oregon State University who are Juniors.
+
+%% \textit{Solution:} False. The students in this course are not a random selection of students at OSU.
+
+
+\question[1] Suppose $\bar{x}$ is the mean of a sample drawn from a random variable $X$, and let $(a, ~b)$ be a 90\% confidence interval for $\bar{x}$. What is the probability that $a \leq \mu_X \leq b$, where $\mu_X = E(X)$?
+
+\begin{choices}
+\CorrectChoice Exactly 90\%
+\choice Approximately 90\%
+\choice Exactly 10\%
+\choice Approximately 10\%
+\end{choices}
+
+\question[1] What is the difference between $\beta$ and $\hat{\beta}$?
+
+\begin{choices}
+\CorrectChoice $\beta$ is the true population parameter while $\hat{\beta}$ is an estimate of $\beta$
+\choice $\hat{\beta}$ is the true population parameter while $\beta$ is an estimate of $\hat{\beta}$
+\choice $\hat{\beta}$ has more style than $\beta$ (because of the hat).
+\choice $\hat{\beta}$ is the variance of $\beta$
+\end{choices}
+
+\question[1] Consider the \texttt{wine} dataset from the \texttt{wooldridge} package in R. Using a simple linear regression model, calculate the alcohol elasticity of death rates in the sample of countries.
+
+Round your answer to two decimal places.
+
+%% \texttt{Solution:}
+%% \begin{verbatim}
+%% > library(wooldridge)
+%% > model7 <- lm(I(log(deaths)) ~ I(log(alcohol)), wine)
+%% > coefficients(model7)[2]
+%% I(log(alcohol)) 
+%%     -0.05576423 
+%% \end{verbatim}
+
+
+\question[1] Use the \texttt{wine} dataset from the \texttt{wooldridge} to estimate the following model:
+
+$$\log(deaths) = \beta_0 + \beta_1 alcohol + u$$
+
+What proportion of the variation in $\log(deaths)$ is explained by the variation of alcohol consumption across countries in the sample?
+
+Round your answer to two decimal places.
+
+%% \textit{Solution:}
+%% \begin{verbatim}
+%% > library(wooldridge)
+%% > model8 <- lm(I(log(deaths)) ~ alcohol, wine)
+%% > summary(model8)$r.squared
+%% [1] 0.1700438
+%% \end{verbatim}
+
+
+\question[1] Use the \texttt{wine} dataset from the \texttt{wooldridge} to estimate the following model:
+
+$$\log(deaths) = \beta_0 + \beta_1 alcohol + u$$
+
+Assume that assumptions SLR1--SLR4 are met. If the variable $alcohol$ were to increase by one unit, by what percent would we expect the death rate to increase in a country? Note: Your answer should be a percent, not a proportion.
+
+Round your answer to one decimal place.
+
+%% \texttt{Solution:}
+%% \begin{verbatim}
+%% > library(wooldridge)
+%% > model9 <- lm(I(log(deaths)) ~ alcohol, wine)
+%% > coefficients(model9)[2]
+%%     alcohol 
+%% -0.01942769 
+%% \end{verbatim}
+
+\question[1] Consider the model 
+
+$$lwage = \beta_0 + \beta_1 educ + u$$
+
+where $educ$ is a person's education (in years) and $lwage=\log(wage)$ is the log of annual earnings. 
+
+Using the \texttt{htv} dataset from the \texttt{wooldridge} package in R, regress log wage on education. 
+
+Suppose you wish to test the hypothesis that an extra year of education has an effect on wages against a two-sided alternative at the 1\% significance level. What do you conclude?
+
+%% \textit{Solution:}
+%% \begin{verbatim}
+%% > library(wooldridge)
+%% > library(car)
+%% > model10 <- lm(lwage ~ educ, htv)
+%% > linearHypothesis(model10, "educ = 0")
+%% Linear hypothesis test
+
+%% Hypothesis:
+%% educ = 0
+
+%% Model 1: restricted model
+%% Model 2: lwage ~ educ
+
+%%   Res.Df    RSS Df Sum of Sq      F    Pr(>F)    
+%% 1   1229 433.22                                  
+%% 2   1228 363.23  1     69.99 236.62 < 2.2e-16 ***
+%% ---
+%% Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+%% \end{verbatim}
+
+The p-value is less than 0.01, so the null hypothesis is rejected.
+
+\question Consider the simple linear regression equation:
+
+$$Y = \beta_0 + \beta_1 X + u$$
+
+The following diagram shows random samples from $X$ and $Y$ (as dots), along with the OLS regression line of best fit (the solid black line).
+
+\begin{center}
+  \includegraphics[scale=.9]{/home/mj/Teaching/metrics/questions/img/reg_line.png}
+\end{center}
+
+\begin{parts}
+  \part[1] What is the OLS estimate of $\beta_0$? %% \textit{Solution:} 20.00
+  \part[1] What is the OLS estimate of $\beta_1$? %% \textit{Solution:} -2
+  \part[1] What is the value of $x_i$, where observation $i$ is the red dot? %% \textit{Solution:} 7.01
+  \part[1] What is the value of $y_i$, where observation $i$ is the red dot? %% \textit{Solution:} 9.66
+  \part[1] What is the value of $\hat{u}_i$, where observation $i$ is the red dot? %% \textit{Solution:}
+  9.66 - 5.98 = 3.68
+  \part[1] What is the value of $\hat{y}_i$, where observation $i$ is the red dot? %% \textit{Solution:} 5.98
+\end{parts}
+
+\question[1] Consider the log-log model 
+
+$$log(deaths_i) = \beta_0 + \beta_1 log(alcohol_i) + u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita. 
+
+In words, briefly describe the variable $\beta_1$ represents.
+
+%% \textit{Solution:} A one percent increase in alcohol consumption is associated with a $\beta_1$ percent increase in the death rate, on average.
+
+\question[1] Consider the model 
+
+$$deaths_i = \beta_0 + \beta_1 alcohol_i + u_i$$
+
+where $deaths_i$ is the death rate in country $i$ (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita. 
+
+You estimate the equation using OLS and obtain an estimate $\hat{\beta}_1$. Is this likely to be an accurate estimate of the causal effect of alcohol consumption on death rates within a country? Briefly explain.
+
+%% \textit{Solution:} No. There is likely to be omitted variable bias in this regression. For instance, average income in a country is likely to be correlated with both alcohol and deaths, as both alcohol and health are normal goods.
+
+\question[1] Consider the \texttt{lawsch85} dataset from the \texttt{wooldridge} package in R (you can load this dataset using \texttt{data(lawsch85)} after loading the \texttt{wooldridge} package).
+
+Using R, estimate the following equation:
+$$lsalary = \beta_0 + \beta_1 LSAT + \beta_2 GPA +\beta_3 lcost + \beta_4 llibvol + u$$
+
+In the regression output, R automatically reports the t-statistic associated with a hypothesis test for the variable \texttt{GPA}. What is the hypothesis test that R is performing?
+
+%% \textit{Solution:} \[ H_0: \beta_2 = 0 \] \[ H_1: \beta_2 \neq 0 \]
+
+
+\question[1] Consider the \texttt{lawsch85} dataset from the \texttt{wooldridge} package in R (you can load this dataset using \texttt{data(lawsch85)} after loading the \texttt{wooldridge} package).
+
+Using R, estimate the following equation:
+$$lsalary = \beta_0 + \beta_1 LSAT + \beta_2 GPA +\beta_3 lcost + \beta_4 llibvol + u$$
+
+What is the t statistic associated with the OLS estimate of $\beta_{2}$?
+
+Round your answer to two decimal places.
+
+%% \textit{Solution:}
+%% \begin{verbatim}
+%% > library(wooldridge)
+%% > model15 <- lm(lsalary ~ LSAT + GPA + lcost + llibvol, lawsch85)
+%% > summary(model15)$coefficients["GPA", "t value"]
+%% [1] 5.230395
+%% \end{verbatim}
+
+
+
+\question[1] Consider the \texttt{lawsch85} dataset from the \texttt{wooldridge} package in R (you can load this dataset using \texttt{data(lawsch85)} after loading the \texttt{wooldridge} package).
+
+Using R, estimate the following equation:
+$$lsalary = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 lcost + \beta_4 llibvol + u$$
+
+Using a 1\% level of significance, test the hypothesis:
+$$H_0: \beta_{3} = \beta_{4}$$
+$$H_1: \beta_{3} \neq \beta_{4}$$
+
+What is the F statistic associated with this test? What do you conclude?
+
+%% \textit{Solution:}
+%% \begin{verbatim}
+%% > library(wooldridge)
+%% > library(car)
+%% > model16 <- lm(lsalary ~ LSAT + GPA + lcost + llibvol, lawsch85)
+%% > linearHypothesis(model16, "lcost = llibvol")
+%% Linear hypothesis test
+
+%% Hypothesis:
+%% lcost - llibvol = 0
+
+%% Model 1: restricted model
+%% Model 2: lsalary ~ LSAT + GPA + lcost + llibvol
+
+%%   Res.Df    RSS Df Sum of Sq      F Pr(>F)
+%% 1    132 2.8419                           
+%% 2    131 2.7930  1  0.048916 2.2943 0.1323
+%% \end{verbatim}
+%% The F-stat is 2.2943.
+
+\question[1] Suppose you regress $Y$ on $X_1$ and obtain an $R^2$ of $0.2$. Then you regress $Y$ on $X_1$ and $X_2$ and obtain an $R^2$ of $0.3$. What can you conclude about the statistical significance
+of $\beta_2$, the coefficient on $X_2$? Briefly explain.
+
+%% \textit{Solution:} You cannot conclude anything about the significance of $\beta_2$. For the most part, $R^2$ is unrelated to the statistical significance of the individual coefficients.
+
+\question[1] The data in the \texttt{wage2} dataset from the \texttt{wooldridge} packages was used to estimate the following equation:
+
+$$\widehat{educ}= 10.36-0.094sibs+0.131meduc+0.210feduc,$$ 
+
+$$R^2=0.214, ~~n= 722$$
+
+where $educ$ is years of schooling, $sibs$ is number of siblings, $meduc$ is mother’s years of schooling, and $feduc$ is father’s years of schooling (there are only men in the sample).
+
+Interpret (in words) the meaning of the estimated coefficient on $meduc$.
+
+%% \textit{Solution:} As mother's education increases by one unit, education is expected to increase by 0.131 units, holding sibs and feduc constant. 
+
+\question[1] Suppose a researcher wants to study the causal effect of police on crime using data from a random sample of U.S. counties.  The researcher plans to regress crime rate ($crimrate$) on the (per capita) size of the county’s police force ($policepc$): 
+
+$$crimrate=\beta_0+\beta_1policepc+u$$ 
+
+Explain why excluding county per capita income (incpc) as an explanatory variable from the regression might lead to omitted variable bias.
+
+%% \textit{Solution:} Crime increases as there are fewer opportunities for work in the formal labor market. Also, wealthier areas tend to have higher tax revenues and therefore are likely to have more police officers. Therefore, income is correlated with both crime rates and the number of police.
+
+\question[1] Dr. A.S. Heagle at North Carolina State University studied the effects of ozone pollution on soybean yield. Four dose levels of ozone and the resulting mean seed yield of were measured. The dose of ozone is the average concentration (parts per million, ppm) during the growing season. Yield is reported in grams per plants. He is interested in whether or not ozone effects soybean yield. This generated the following results:
+
+$$\widehat{yield} = \underset{(1314)}{2053.434} - \underset{(107.81)}{293.531} ozone$$
+
+The standard errors are reported in parentheses underneath the coefficient estimates.
+
+Suppose we want to test the hypothesis
+$$H_0: \beta_{ozone} = 0$$
+$$H_1: \beta_{ozone} \neq 0$$
+where $\beta_{ozone}$ is the coefficient on the $ozone$ variable. 
+
+In a few sentences, describe in words (no math) what this hypothesis test means.
+
+%% \textit{Solution:} The hypothesis test is testing whether or not ozone concentrations have an effect on crop yields. The null hypothesis is that ozone concentration has no effect on yields.
+
+\question[1] Consider the \texttt{wage1} dataset from the \texttt{wooldridge} pacakge.
+
+Suppose we are trying to decide between two different models. Model 1 is:
+
+$$wage = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 tenure + u,$$
+
+while model 2 is:
+
+$$\log(wage) = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 tenure + u.$$
+
+Using R, estimate the two models:
+
+\begin{verbatim}
+model_1 <- lm(wage ~ educ + exper + tenure, data=wage1)
+model_2 <- lm(log(wage) ~ educ + exper + tenure, data=wage1)
+\end{verbatim}
+
+Next, plot a histogram of the estimated residuals with the \texttt{hist()} function:
+
+\begin{verbatim}
+hist(model_1$residuals)
+hist(model_2$residuals)
+\end{verbatim}
+
+Recall that assumption 6 is:
+
+$$u \sim N(0, \sigma^2)$$
+
+Based on the histograms produced above, for which model do you think assumption 6 most likely holds? Briefly explain your answer.
+
+%% \textit{Solution:} The residuals in model 1 appear to be skewed to the right. Model 2 residuals are more normal looking (the distribution is symmetric). Therefore, model 1 is more likely to have assumption 6 holding.
+
+\question[1] Researchers in many fields, such as transportation and energy, are interested in the determinants of household vehicle use. Consider the following model to explain the amount of automobile travel of a household: 
+
+$$miles = \beta_0 + \beta_1 dist + \beta_2 income + \beta_3 kids + \beta_4income\cdot kids + u$$
+
+where $miles$ is monthly amount of miles traveled by the household in an automobile; $dist$ is distance (in miles) to the head of household’s place of employment; $income$ is monthly household income; $kids$ is number of children in the household; $income\cdot kids$ is the interaction of these variables; and $u$ is the error term. 
+
+What is the purpose of including the interaction term $income\cdot kids$ in the regression? Briefly explain.
+
+%% \textit{Solution:} The interaction term allows the marginal effect of kids on travel miles to vary based on income. 
+
+\question[1] You  are  an  analyst  for  a  retail  company.   Your  boss  asks  you  to determine if access to public transportation is associated with customer spending.  As a first step, you formulate the following model: 
+
+$$\log(spend_i) = \beta_0 + \beta_1 \log(income_i) + \beta_2 hhsize_i + \beta_3 public_i + u_i$$
+
+where $i$ indexes customers; $spend$ is customer spending at the nearest company store; $income$ is household income; $hhsize$ is household size; and $public$ is a dummy variable that  equals  1  if  the  customer  used  public  transportation  to  arrive  at  the  store,  0 otherwise.
+
+What is the elasticity of customer spending with respect to household income?
+
+%% \textit{Solution:} $\beta_1$.
+
+\question[1] Researchers in many fields, such as transportation and energy, are interested in the determinants of household vehicle use. Consider the following model to explain the amount of automobile travel of a household: 
+
+$$miles = \beta_0 + \beta_1 dist + \beta_2 income + \beta_3 kids + \beta_4income\cdot kids + u$$
+
+where $miles$ is monthly amount of miles traveled by the household in an automobile; $dist$ is distance (in miles) to the head of household’s place of employment; $income$ is monthly household income; $kids$ is number of children in the household; $income\cdot kids$ is the interaction of these variables; and $u$ is the error term. 
+
+Suppose you want to test whether an additional mile of distance from the head of household’s place of employment has a different association with vehicle miles than does \$1,000 more in household income. Write down the hypothesis test that you would conduct.
+
+%% \textit{Solution:}
+
+%% \[H_0: \beta_1 = 1000\beta_2\] \[ H_1: \beta_1 \neq 1000\beta_2\]
+
+\question[1] Suppose you are interested in estimating the effects of a the minimum wage increase in New Jersey in 1993. You observe employment levels at restaurants in New Jersey before and after the wage increase, and you also observe employment levels in Pennsylvania (which did not increase their minimum wage) before and after the wage increase. You estimate the equation
+
+$$emp = \beta_0 + \beta_1 D_{NJ} + \beta_2 D_{post} + \beta_3 D_{NJ} D_{post} + u$$
+
+where $D_{NJ}$ is a dummy variable equal to 1 if a restaurant is in New Jersey, and $D_{post}$ is a dummy variable equal to 1 if the observation is made after the minimum wage has increased.
+
+What is the average employment level at restaurants in Pennsylvania after the minimum wage is raised in New Jersey?
+
+%% \textit{Solution:} $\beta_0 + \beta_2$
+
+\question[1] Consider the \texttt{hprice3} dataset from the \texttt{wooldridge} package in R. 
+
+Suppose you wish to estimate the following equation:
+
+$$log(price) = \beta_0 + \beta_1 log(area) + \beta_2 rooms + \beta_3 baths + \beta_4 age + \beta_5 age^2 + u$$
+
+Conduct a Breusch-Pagan test for heteroscedasticity. At a 10\% significance level, what do you conclude?
+
+%% \textit{Solution:}
+%% \begin{verbatim}
+%% library(wooldridge)
+%% model26 <- lm(lprice ~ larea + rooms + baths + age + I(age^2), hprice3)
+%% hprice3$uhatsq <- model26$residuals^2
+%% model26b <- lm(uhatsq ~ larea + rooms + baths + age + I(age^2), hprice3)
+%% summary(model26b)
+
+
+%% Call:
+%% lm(formula = uhatsq ~ larea + rooms + baths + age + I(age^2), 
+%%     data = hprice3)
+
+%% Residuals:
+%%      Min       1Q   Median       3Q      Max 
+%% -0.13698 -0.06079 -0.03630  0.01296  1.83431 
+
+%% Coefficients:
+%%               Estimate Std. Error t value Pr(>|t|)  
+%% (Intercept) -3.165e-01  2.408e-01  -1.315   0.1896  
+%% larea        6.511e-02  3.587e-02   1.815   0.0704 .
+%% rooms       -1.613e-02  1.227e-02  -1.314   0.1897  
+%% baths        1.175e-03  1.961e-02   0.060   0.9523  
+%% age          7.808e-05  8.700e-04   0.090   0.9285  
+%% I(age^2)     7.914e-07  5.590e-06   0.142   0.8875  
+%% ---
+%% Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+%% Residual standard error: 0.1466 on 315 degrees of freedom
+%% Multiple R-squared:  0.01766,	Adjusted R-squared:  0.002066 
+%% F-statistic: 1.132 on 5 and 315 DF,  p-value: 0.343
+%% \end{verbatim}
+
+%% The p-value is 0.343. We fail to reject the null, and conclude that there is no evidence of heteroscedasticity in the model.
+
+\question[1] Suppose you wish to estimate the following equation:
+
+$$Y = \beta_0 + \beta_1 X_1 + \beta_2 X_2 + u$$
+
+Let $\hat{\beta}_1$ be the OLS estimate of $\beta_1$ when performing OLS with conventional standard errors, and let $\tilde{\beta}_1$ be the OLS estimate of $\beta_1$ when using heteroscedastic-robust standard errors.
+
+Calculate $\hat{\beta}_1 - \tilde{\beta}_1$.
+
+%% \textit{Solution:} $\hat{\beta}_1 - \tilde{\beta}_1 = 0$
+
+\question[1] Consider the \texttt{cps91} dataset from the \texttt{wooldridge} package in R. 
+
+Suppose you wish to estimate the following equation:
+
+$$lwage = \beta_0 + \beta_1 educ + u$$
+
+Using heteroscedastic-robust standard errors, conduct the hypothesis test
+
+$$H_0: \beta_{1} = 0$$
+$$H_1: \beta_{1} \neq 0$$
+
+What is the t-value associated with this test?
+
+%% \textit{Solution:}
+%% \begin{verbatim}
+%% > library(wooldridge)
+%% > library(car)
+%% > library(lmtest)
+%% > model28 <- lm(lwage ~ educ, cps91)
+%% > het_errors <- hccm(model28, type="hc2")
+%% > coeftest(model28, vcov = het_errors)
+
+%% t test of coefficients:
+
+%%              Estimate Std. Error t value  Pr(>|t|)    
+%% (Intercept) 0.9384546  0.0496682  18.895 < 2.2e-16 ***
+%% educ        0.0937965  0.0036772  25.507 < 2.2e-16 ***
+%% ---
+%% Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+%% \end{verbatim}
+
+%% The t stat is 25.507.
+
+
+\question[1] Consider the \texttt{hprice3} dataset from the \texttt{wooldridge} package in R. 
+
+Estimate the following equation with OLS:
+
+$$log(price) = \beta_0 + \beta_1 log(area) + \beta_2 rooms + \beta_3 baths + \beta_4 age + \beta_5 age^2 + u$$
+
+Next, regress the squared residuals against the original covariates. First, estimate the unrestricted model:
+
+$$\hat{u}^2 = \delta_0 + \delta_1 log(area) + \delta_2 rooms + \delta_3 baths + \delta_4 age + \delta_5 age^2 + v$$
+
+Then estimate the restricted model:
+$$\hat{u}^2 = \delta_0 + v$$
+
+Let $R^2_{ur}$ be the $R^2$ from the estimation of the unrestricted model, and let $R^2_{r}$ be the $R^2$ from the restricted model. Calculate:
+
+$$R^2_{ur} - R^2_{r}$$
+
+%% \textit{Solution:}
+%% \begin{verbatim}
+%% > library(wooldridge)
+%% > model29 <- lm(lprice ~ larea + rooms + baths + age + I(age^2), hprice3)
+%% > model29_r <- lm(lprice ~ 1, hprice3)
+
+%% > summary(model29)$r.squared - summary(model29_r)$r.squared
+%% \end{verbatim}
+
+\question[1] In the textbook \textit{Introduction to Economic Growth}, the author (Daron Acemoglu) discusses the empirical strategy of Mankiw, Romer, and Weil's paper that we discussed in this course. Acemoglu notes that ``we need to assume that there are no human capital externalities---meaning that the human capital of a worker does not directly increase the productivity of other workers. There are reasons why human capital externalities may exist, and some economists believe that they are important.''
+
+If human capital externalities exist, which of the OLS assumptions will be violated in Mankiw, Romer, and Weil's regressions? Briefly explain.
+
+%% \textit{Solution:} Many possible answers. Human capital externalities would create an omitted variable that is correlated with income (through productivity), which would violate assumption 4.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\end{questions}
+
+\end{document}
