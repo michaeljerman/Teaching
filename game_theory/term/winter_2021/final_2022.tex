@@ -1,0 +1,216 @@
+\documentclass[addpoints]{exam}
+\usepackage{amsmath}
+\usepackage{graphicx}
+\usepackage{mathrsfs}
+\usepackage{url}
+
+
+\pagestyle{headandfoot}
+\firstpageheader{\bfseries Economics 420}{\bfseries Final Exam}{\bfseries Winter, 2022}
+\runningheader{\bfseries Economics 420}{\bfseries Final Exam}{\bfseries Winter, 2022}
+\firstpagefooter{}{}{}
+\runningfooter{}{Page \thepage\ of \numpages}{}
+
+%\printanswers
+
+\begin{document}
+
+\begin{center}
+\fbox{\fbox{\parbox{5.5in}{\centering \textbf{INSTRUCTIONS} \\[.5em]
+
+      Complete each of the questions. Your answers can contain a mixture of math, words, and diagrams if you think it is appropriate. Submit your answers through Canvas (your answers may be either typed or hand-written).}}}
+
+
+\end{center}
+
+
+\begin{questions}
+
+  %% \question[10] You and a rival are engaged in a game in which there are three possible outcomes: you win, your rival wins (you lose), or the two of you tie. You get a payoff of 50 if you win, a payoff of 20 if you tie, and a payoff of 0 if you lose. What is your expected payoff in each of the following situations?
+  %% \begin{parts}
+  %%   \part[3] There is a 50\% chance that the game ends in a tie, but only a 10\% chance that you win. (There is thus a 40\% chance that you lose.)
+  %%   \vspace{\stretch{1}}
+  %%   \part[3] There is a 50-50 chance that you win or lose. There are no ties.
+  %%   \vspace{\stretch{1}}
+  %%   \part[4] There is an 80\% chance that you lose, a 10\% chance that you win, and a 10\% chance that you tie.
+  %%   \vspace{\stretch{1}}
+  %% \end{parts}
+
+  %% \newpage
+
+  \question[15] Consider the following sequential game expressed in extensive form:
+
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/1.jpg}
+  \end{center}
+
+  The payoffs are ordered (Scarecrow, Tinman, Lion).
+  
+  \begin{parts}
+    \part[10] List all available pure strategies for each player.
+    
+    \part[5] Identify the roll-back equilibrium strategies for each player.
+  \end{parts}
+
+%%   \question[10] Consider a version of the game Nim where there is a single pile of just 3 lines (or sticks). On a player's turn, they may choose to remove 1 or 2 sticks. The player who moves first has the option to pass (they can choose 0 sticks on the first move only). The player who chooses the last stick wins the game.
+%%   \begin{parts}
+%%     \part[5] Express this game in extensive form using a game tree (call the player who moves first A and the player who moves second B).
+
+%% \vspace{\stretch{1}}
+%%     \part[5] Identify the roll-back equilibrium strategies for each player.
+%% \vspace{\stretch{1}}
+
+
+%%   \end{parts}
+
+  \question[20] Two players named A and B play a sequential move game. Player A moves first, and chooses between the strategies \textit{up} or \textit{down}. If A chooses \textit{up}, a coin is flipped. If the result of the toss is heads, then A receives 10 dollars, and B receives 5 dollars. If the result is tails, then A receives 5 dollars, while B receives 10 dollars. Note that B doesn't move if A chooses \textit{up}.
+
+  If A instead chooses \textit{down}, then it is B's move. B chooses between \textit{left} and \textit{right}. If B chooses \textit{left}, then A receives 3 dollars and B receives 8 dollars. If B chooses \textit{right}, then A receives 7 dollars and B receives 4 dollars.
+
+  Both players have VNM utility functions $u(D) = \sqrt{D}$
+
+  \begin{parts}
+    \part[10] Express this game as a game tree, where the payoffs are expressed in terms of utility.
+
+    \part[10] What is the rollback equilibrium to this game?
+
+    \end{parts}
+
+  %% \question[20] Consider the following simultaneous game expressed in normal form:
+  %% \begin{center}
+  %%   \includegraphics[width=.5\textwidth]{img/2.jpg}
+  %% \end{center}
+  %% \begin{parts}
+  %%   \part[5] Identify the strictly dominant and weakly dominant strategies for each player.
+  %%   \vspace{\stretch{1}}
+  %%   \part[5] Identify the strictly dominated and weakly dominated strategies for each player.
+  %%   \vspace{\stretch{1}}
+  %%   \newpage
+
+  %%   \part[5] Is this game dominance solvable? Explain
+  %%   \vspace{\stretch{1}}
+  %%   \part[5] Identify all the pure-strategy Nash equilibria for this game.
+  %%   \vspace{\stretch{1}}    
+  %% \end{parts}
+  
+  %% \newpage
+
+  %% \question[20] Consider the restaurant-pricing game we saw in class, where two restaurants (X and Y) are competing for customers by setting the price for their signature dish. The quantity sold for each firm is:
+  %% \begin{align*}
+  %%   Q_X &= 44 - 2P_X + P_Y \\
+  %%   Q_Y &= 44 - 2P_Y + P_X
+  %% \end{align*}
+  %% Since we last discussed this problem in class, restaurant X has found a way to decrease their cost per dish to \$2 per customer (restaurant Y still has a cost of \$8 per customer).
+  %% \begin{parts}
+  %%   \part[5] Calculate marginal revenue and marginal cost for each firm.
+  %%   \vspace{\stretch{1}}
+  %%   \part[5] Using the marginal revenue and marginal cost you calculated above, calculate the best response functions for each restaurant.
+  %%   \vspace{\stretch{1}}
+
+  %%   \newpage
+    
+  %%   \part[5] Using your answers from part (b), find the Nash equilibrium prices for each restaurant (if you are unable to calculate an answer for part b, you can instead describe in words how you would find the NE).
+  %%   \vspace{\stretch{2}}
+  %%   \part[5] Suppose both restaurants are charging their NE prices. What would happen to the profits of restaurant X if they unilaterally decided to decrease their price by \$1 per dish?
+  %%   \vspace{\stretch{1}}
+  %% \end{parts}
+
+  %% \newpage
+
+%%   \question[5] Consider the following game between two players, A and B:
+%%   \begin{center}
+%%     \includegraphics[width=.5\textwidth]{/home/mj/Teaching/game_theory/term/spring2019/homework/hw2_5.png}
+%%   \end{center}
+
+%% Which of the outcomes to the game are rationalizable? Explain.
+%%     \vspace{\stretch{1}}
+
+    \question[10] Suppose you are interested in attending a Portland Trail Blazers game (the local NBA basketball team). You do not buy a ticket ahead of time, and instead decide to purchase a ticket in front of the stadium from the secondary ticket market from a ticket reseller. Before each quarter of the game begins, you meet with the reseller and engage in bargaining over the price of the ticket. You and the reseller alternate offers each quarter, with the reseller sets the initial offer before the first quarter.
+
+    You would like to watch the game in its entirety, so you value the first quarter the highest, at \$100. You value the second and third quarters at \$25. Lastly, you value the fourth (and final) quarter at \$40.
+
+    What is the Nash bargaining solution to this negotiation? 
+
+
+
+  
+
+
+%% New example
+  \question[20] Consider the following game between two players, 1 and 2:
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/3.jpg}
+  \end{center}
+    Express this game in normal form (as a game table) and identify \textit{all} of the pure-strategy Nash equilibria.
+
+    
+  
+      \question[15] Consider the following sequential game expressed in strategic form:
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/4_13.jpg}
+  \end{center}
+
+  \begin{parts}
+    \part[10] Find all 3 of the Nash equilibria for this game.
+
+
+    \part[5] Suppose James decides to play $Swerve$ with probability $p=2/3$ (note that this may or may not be an equilibrium strategy). What is Dean's expected payoff if Dean plays the pure strategy $Straight$? 
+  \end{parts}
+
+  
+  \question[15] Recall the Tennis game discussed in class:
+
+
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/7_1.jpg}
+  \end{center}
+
+
+Suppose that initially both players are choosing their Nash equilibrium strategies, but suddenly Navratilova improves her ability to defend against DL so that Evert's probability of success by playing DL against Navratilova's DL drops from 50\% to 30\% (Navratilova's probability increases from 50\% to 70\%). Using words (no math), explain how and why the Nash equilibrium will change as a result of this change. 
+
+
+  \question[15]  Consider a trade game between the United States and Japan:
+
+  
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/9_4.jpg}
+  \end{center}
+
+  \begin{parts}
+    \part[5] Find the pure strategy Nash equilibrium to this game. Is there another outcome that the US would prefer?
+
+    
+    \part[10] Explain how the United States can do better by changing the rules of the game by utilizing a promise or a threat, and identify the rollback equilibrium of this new game. How could the US make this promise/threat credible?
+
+\end{parts}
+
+\question[20] Consider the restaurant pricing game discussed in class:
+
+  \begin{center}
+    \includegraphics[width=.5\textwidth]{img/10_2.jpg}
+  \end{center}
+
+  \begin{parts}
+
+    \part[10] Suppose this game is played an infinite number of times. Yvonne decides to use a \textit{grim-trigger} strategy, wherein she continuously chooses a price of 26 (cooperation) as long as Xavier does the same, but she will choose 20 (defection) forever once Xavier chooses to defect.
+
+    Knowing Yvonne's strategy, Xavier must decide whether to defect in the first round (and all subsequent rounds) or cooperate forever. If the discount factor between rounds is $r=0.05$, should Xavier defect or cooperate?
+
+    %% \textit{Recall:}
+
+    %% \[ X + \dfrac{X}{1+r} + \dfrac{X}{(1+r)^2}+ \dfrac{X}{(1+r)^3} + \dots = \dfrac{X}{r} \]
+
+
+    \part[10] Now suppose that each town in America contains two restaurants that compete against each other. Restaurant owners are one of two ``phenotypes''; they either cooperate and set a price of 26 or defect and set a price of 20. In each market, the restaurant that earns lower profits will be outcompeted by the higher profit restaurant and leave the market, at which point it will be replaced by another restaurant.
+
+    If all the restaurants are initially run by defecting managers (who always choose a price of 20), can cooperating restaurant owners ``invade'' the population? What is the evolutionarily-stable equilibrium?
+
+
+
+  \end{parts}
+    
+\end{questions}
+
+	
+
+\end{document}
