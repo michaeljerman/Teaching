@@ -1,0 +1,35 @@
+---
+title: "Homework 2"
+output: 
+  pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+## Question 1
+Consider the `wage2` dataset from the wooldridge package.
+
+Using R, estimate the multiple regression model:
+
+$$educ_i=\beta_0 + \beta_1 sibs_i + \beta_2 meduc_i + \beta_3 feduc_i + u_i$$.
+
+Find the OLS estimates $\hat{\beta}_0$, $\hat{\beta}_1$, $\hat{\beta}_2$, and $\hat{\beta}_3$. Using words, describe the economic interpretation of each of these variables. Do the OLS estimates seem reasonable? 
+
+## Question 2
+
+Consider the regression from the previous question. What is the $R^2$ of the regression? Interpret in words the meaning of this estimate of $R^2$.
+
+## Question 3
+
+Consider the `wage2` dataset from the wooldridge package.
+
+Using R, estimate the simple regression model:
+
+$$ log(wage)_i=\beta_0+\beta_1educ_i+u_i $$
+
+Next, estimate the multiple regression model:
+
+$$ log(wage)_i=\beta_0+\beta_1educ_i+ \beta_2 IQ_i + u_i $$
+
+How does the OLS estimate of $\beta_1$ change between the two regressions? Why do you think it changes in this way?

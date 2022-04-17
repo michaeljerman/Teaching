@@ -1,0 +1,80 @@
+---
+title: "Homework 1"
+output: 
+  pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+
+## Question 1
+
+Suppose the Oregon State University administration gives you observational data on student residences and GPA. You analyze the data and find a negative correlation between residential distance from campus and GPA. Would you interpret this finding as evidence that living farther from campus causes lower grades?
+
+## Question 2
+
+Suppose you have a vector `x` defined in R. What command would you type in order to calculate the standard deviation of `x`?
+
+## Question 3
+
+Suppose your data contains the following observations for variable $x$:
+
+`4, -9, 3,  3,  7,  2, -3,  5, -9, -6,  1,  1,  4, -7,  0, -9, -7, -9, -2, -6`
+
+Use R to calculate the mean of the sample mean $\bar{x}$.
+
+
+## Question 4
+
+Suppose your data contains the following observations for variable $x$:
+
+`4, -9, 3,  3,  7,  2, -3,  5, -9, -6,  1,  1,  4, -7,  0, -9, -7, -9, -2, -6`
+
+Use R to calculate the standard deviation of the sample for only those observations that are less than 0. (*Hint: Copy and paste all of the numbers into R, then try to write a command that automatically selects the negative numbers*)
+
+## Question 5
+Consider the model
+
+$$liver_i=\beta_0+\beta_1 alcohol_i + u_i$$
+
+where $liver_i$
+is the liver disease death rate in country i (per 100,000 people) and $alcohol_i$ is the liters of alcohol from wine consumed, per capita.
+
+What is the outcome variable?
+
+## Question 6
+
+Consider the model from the previous question.
+
+What is the explanatory variable?
+
+## Question 7
+
+Consider the model from the previous question.
+
+Using the `wine` dataset from the `wooldridge` package in R, regress the death rate on alcohol. What is the estimated coefficient on alcohol ($\beta_1$)?
+
+Round your answer to two decimal places.
+
+## Question 8
+
+Consider the model from the previous question.
+
+What is the economic interpretation of the variable interpretation of $\beta_1$?
+
+
+## Question 9
+
+Consider the `wine` dataset from the wooldridge package in R. Which country has the lowest reported death rate in the data?
+
+## Question 10 
+\textit{(Harder -- work together!)} Suppose $X$ is a random variable with standard deviation 150. You take a sample of size $n=10,000$ from the population and calculate a sample mean of $\bar{x} = 0.4$. Calculate the p-value associated with the two-sided hypothesis test:  
+
+$$H_0: \mu = 3.4$$  
+
+$$H_1: \mu \neq 3.4$$  
+
+(*Hint: Use the `pnorm()` function to find the area under a pdf.*)
+
