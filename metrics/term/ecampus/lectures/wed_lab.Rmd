@@ -1,0 +1,280 @@
+---
+title: "Wednesday Remote Lab"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=F)
+library(wooldridge)
+```
+
+## P-values and Hypothesis Testing
+
+For this example, we'll use the `lawsch85` dataset from the `wooldridge` packages. Open a new R script file, and load the data with:
+
+```{r}
+library(wooldridge)
+data(lawsch85)
+```
+
+We can get more information about this dataset, including what the variables represent and who compiled the data, by typing:
+
+```{r}
+?lawsch85
+```
+
+Note that RStudio opens the "Help" window, and displays the details about the data. Take a moment to read through the documentation, paying particular attention to what the variables represent and how they are measured.
+
+Let's perform OLS on the following equation:
+
+$$log(salary) = \beta_0 + \beta_1 LSAT + \beta_2 GPA + \beta_3 rank + u$$
+
+Note that we are regressing a dependent variable in log form on independent variables that are not in log form. Recall that in this case, we may interpret the coefficient on independent variable $j$ as:
+
+$$\hat{\beta}_j = \dfrac{ \%\Delta Y}{\Delta X} *\dfrac{1}{100}$$
+
+In other words, $100\hat{\beta}_j$ is the predicted percentage change in $Y$ for a one-unit increase in $X$.
+
+In R, we can see the OLS estimates by using the `summary()` function on an `lm()` object:
+
+```{r, eval=T}
+lm1 <- lm(lsalary ~ LSAT + GPA + rank, data=lawsch85) 
+summary(lm1)
+```
+
+In the regression output (from the `summary()` function), note how R reports the t-statistic (`t value`) and the p-value (`Pr(>|t|)`) for the test:
+
+$$H_0: \beta_j = 0$$
+$$H_1: \beta_j \neq 0$$
+
+Also, note that the t-statistic is simply the coefficient estimate divided by the standard error. In the majority of situations, this hypothesis test is the one we are most interested in.
+
+To test other hypothesis, we can use the `linearHypothesis()` function from the `car` package. First, install the package into R (you only need to do this once):
+
+```{r}
+install.packages("car")
+```
+
+Next, load the package and test the hypothesis
+$$H_0: \beta_{GPA} = 1$$
+$$H_1: \beta_{GPA} \neq 1$$
+
+```{r, eval=T}
+library(car)
+
+linearHypothesis(lm1, "GPA = 1")
+```
+
+Note that we place the null hypothesis in quotes. What we're looking for is the value under `Pr(>F)`. In this case, R reports `< 2.2e-16`, which is scientific notation meaning that the p-value for this test is less than $2.2\times 10^{-16}$. This is a very, very small number! It is, in fact, the smallest number that R can calculate (this is called "machine zero"). 
+
+### Practice Question
+Test the hypothesis 
+
+$$H_0: \beta_{GPA} = 0.2$$
+$$H_1: \beta_{GPA} \neq 0.2$$
+
+at the 1% level. What is your conclusion?
+
+<div id="spoiler" style="display:none">
+```{r, eval=T}
+linearHypothesis(lm1, "GPA = 0.2")
+```
+
+The p-value is much larger than 0.01. We fail to reject the null hypothesis at the 1% level.
+</div>
+
+
+
+<button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler') .style.display=='none') {document.getElementById('spoiler') .style.display=''}else{document.getElementById('spoiler') .style.display='none'}">Show/Hide Solution</button>
+
+---
+
+
+## Testing Joint Hypotheses
+
+Watch the following videos:
+
+```
+<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&playerId=kaltura_player&entry_id=0_5vg9fhsy&flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=0_7r7wibya" width="720" height="480"  allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>
+
+<iframe id="kaltura_player" src="https://cdnapisec.kaltura.com/p/391241/sp/39124100/embedIframeJs/uiconf_id/22119142/partner_id/391241?iframeembed=true&playerId=kaltura_player&entry_id=0_zp4o45kj&flashvars[localizationCode]=en&amp;flashvars[leadWithHTML5]=true&amp;flashvars[sideBarContainer.plugin]=true&amp;flashvars[sideBarContainer.position]=left&amp;flashvars[sideBarContainer.clickToClose]=true&amp;flashvars[chapters.plugin]=true&amp;flashvars[chapters.layout]=vertical&amp;flashvars[chapters.thumbnailRotator]=false&amp;flashvars[streamSelector.plugin]=true&amp;flashvars[EmbedPlayer.SpinnerTarget]=videoHolder&amp;flashvars[dualScreen.plugin]=true&amp;flashvars[hotspots.plugin]=1&amp;flashvars[Kaltura.addCrossoriginToIframe]=true&amp;&wid=0_7r7wibya" width="720" height="480"  allow="autoplay *; fullscreen *; encrypted-media *" sandbox="allow-forms allow-same-origin allow-scripts allow-top-navigation allow-pointer-lock allow-popups allow-modals allow-orientation-lock allow-popups-to-escape-sandbox allow-presentation allow-top-navigation-by-user-activation" frameborder="0" title="Kaltura Player"></iframe>
+```
+
+## R Example
+
+Recall when we previously used the `linearHypothesis()` function that R reported an F-statistic instead of a t-statistic. This F is the same F-statistic that Dr. Pugatch is discussing above. (It turns out that the p-values for F tests and t tests are the same when you're just considering one coefficient at a time). Knowing that, we can test (almost) any hypothesis we can think of using the previously seen `linearHypothesis()` function. For instance, let's start with:
+
+$$H_0: \beta_{LSAT} = \beta_{GPA}$$
+$$H_0: \beta_{LSAT} \neq \beta_{GPA}$$
+
+```{r, eval=T}
+linearHypothesis(lm1, "LSAT = GPA")
+```
+
+R reports the F and the p-value, which allows us to quickly and easily perform tests on multiple coefficients.
+
+Note also that R reports an F-statistic when we execute the `summary()` function on the model object:
+
+```{r, eval=T}
+summary(lm1)
+```
+
+On the last line, we see that F is equal to 223.9. What does this refer to? This is the F-statistic associated with the test that *all* of the coefficients are equal to zero:
+
+$$H_0: \beta_{LSAT} = \beta_{GPA} = \beta_{rank} = 0$$
+$$H_0: \beta_{LSAT} \neq 0 \text{ or } \beta_{GPA} \neq 0 \text{ or } \beta_{rank} \neq 0$$
+
+
+### Practice Question
+Test the following hypothesis at the 99% level:
+
+$$H_0: \beta_{LSAT} = \beta_{GPA} = 1$$
+$$H_0: \beta_{LSAT} \neq 1 \text{ or } \beta_{GPA} \neq 1$$
+
+
+<div id="spoiler2" style="display:none">
+```{r, eval=T}
+linearHypothesis(lm1, c("LSAT = 1", "GPA = 1"))
+```
+</div>
+
+<button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler2') .style.display=='none') {document.getElementById('spoiler2') .style.display=''}else{document.getElementById('spoiler2') .style.display='none'}">Show/Hide Solution</button>
+
+---
+
+## Omitted Variable Bias
+
+Recall the simple linear regression of education on wages:
+
+$$wage = \beta_0 + \beta_1 educ + u$$
+
+As discussed in class, we might be concerned that assumption SLR4 doesn't hold because some of our unexplained factors in $u$ may be related to both education and wages. Specifically, we might think that we should include experience as an explanatory variable:
+
+$$wage = \beta_0 + \beta_1 educ + \beta_2 exper + u$$
+
+Luckily, the `wage2` dataset includes an experience variable, called `exper`. Estimating the multiple regression model is as simple as adding this variable to our `lm()` call:
+
+```{r, eval = T}
+data(wage2)
+
+mlr <- lm(wage ~ educ + exper, data=wage2)
+summary(mlr)
+```
+
+We now have estimates of $\widehat{\beta_0}$, $\widehat{\beta_1}$, and $\widehat{\beta_2}$. R reports these estimates in the "Estimate" column in the summary output, where `(Intercept)` corresponds to $\widehat{\beta_0}$, `educ` refers to $\widehat{\beta_1}$, and `exper` refers to $\widehat{\beta_2}$. 
+
+### Practice Question
+
+Estimate the model:
+
+$$wage = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 age + u$$
+
+<div id="spoiler3" style="display:none">
+```{r}
+mlr2 <- lm(wage ~ educ + exper + age, data=wage2)
+summary(mlr2)
+```
+</div>
+
+<button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler3') .style.display=='none') {document.getElementById('spoiler3') .style.display=''}else{document.getElementById('spoiler3') .style.display='none'}">Show/Hide Solution</button>
+
+---
+
+Now let's specify three models:
+
+$$\tilde{wage} = \tilde{\beta}_0 + \tilde{\beta}_1 educ$$
+$$\widehat{wage} = \widehat{\beta}_0 + \widehat{\beta}_1 educ + \widehat{\beta}_2 exper$$
+$$\widehat{exper} = \widehat{\delta}_0 + \widehat{\delta}_1 educ$$
+
+Recall from our discussion on omitted variable bias, we would expect 
+
+$$\tilde{\beta}_1 = \widehat{\delta}_1\widehat{\beta}_1$$
+
+Let's see if this is the case.
+
+Estimating the models in R:
+
+```{r, eval=T, results=F}
+tilde_reg <- lm(wage ~ educ, data=wage2)
+hat_reg <- lm(wage ~ educ + exper, data=wage2)
+delta_reg <- lm(exper ~ educ, data=wage2)
+```
+
+We'd like to compare the coefficients from each of the models, but it's tedious to copy and paste the output from each command. Instead, let's use the `coefficients()` function in R, which extracts the coefficients of the model as a vector of values. For instance, if we want to find (and save) the estimate $\tilde{\beta}_1$, we tell R to get the second coefficient from the `tilde_reg` regression (the coefficients are listed in order, starting with $\beta_0$):
+
+```{r, eval=T, results=F}
+beta1tilde <- coefficients(tilde_reg)[2]
+beta1hat <- coefficients(hat_reg)[2]
+beta2hat <- coefficients(hat_reg)[3]
+delta1hat <- coefficients(delta_reg)[2]
+```
+
+We can now compare the coefficient estimates across the models:
+
+```{r, eval=T}
+c(beta1tilde, beta1hat + beta2hat*delta1hat)
+```
+
+Both numbers are the same, as expected.
+
+Now we can estimate the size of the omitted variable bias that is caused by the omission of the experience variable by simply multiplying $\widehat{\beta}_2$ by $\widehat{\delta}_1$:
+
+```{r, eval=T}
+beta2hat*delta1hat
+```
+
+According to the calculation, the simple linear regression appears to *underestimate* $\beta_1$ when we omit experience as an explanatory variable.
+
+### Practice Question
+
+We can't observe ability directly. However, the `wage2` dataset has a variable that records people's score on an IQ exam, which is likely correlated with ability. If we include the IQ variable in the multiple regression model, what would we expect to happen to the estimate of $\beta_1$, the coefficient on education?
+
+<div id="spoiler4" style="display:none">
+We expect people with higher IQ scores to have higher income on average ($beta_2 > 0$), and we also expect people with high IQ scores to stay in school for a longer period of time ($\delta_1 > 0$). The ability omitted variable is therefore likely biasing our estimates upward, and by including IQ in our regression we would expect the estimate of $\beta_1$ to decrease.
+</div>
+
+<button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler4') .style.display=='none') {document.getElementById('spoiler4') .style.display=''}else{document.getElementById('spoiler4') .style.display='none'}">Show/Hide Solution</button>
+
+---
+
+## Multicollinearity
+
+What happens if we try to estimate a model with perfect multicolinearity?
+
+Let's create a new variable in the `wage2` dataset that measures the amount of post high-school education that an individual receives:
+
+```{r, eval=T}
+wage2$post_highschool <- wage2$educ - 12
+summary(wage2$post_highschool)
+```
+
+Note that the `post_highschool` is equal to 4 if `educ` is equal to 16 (4 additional years of schooling after high school). 
+
+Now let's try to include both `educ` and `post_highschool` in the same model:
+
+```{r, eval=T}
+colinear_reg <- lm(wage ~ educ + post_highschool, wage2)
+summary(colinear_reg)
+```
+
+The output `NA` is R's way of saying that a variable cannot be estimated. Here, R drops the `post_highschool` variable, then proceeds to estimate the simple linear regression as if `post_highschool` were not included. 
+
+### Practice Question
+Suppose we are interested in the effect of education and experience on wages. We create a new variable that is the sum of education and experience, and included in the following regression:
+
+$$wage = \beta_0 + \beta_1 educ + \beta_2 exper + \beta_3 (educ + exper) + u$$
+
+Can we estimate this model? Why or why not?
+
+<div id="spoiler5" style="display:none">
+We cannot estimate this model. $(educ + exper)$ is a linear combination of the component variables, and is therefore perfectly colinear. 
+
+```{r, eval=T}
+wage2$educ_exper <- wage2$educ + wage2$exper
+sum_reg <- lm(wage ~ educ + exper + educ_exper, data=wage2)
+summary(sum_reg)
+```
+</div>
+
+<button title="Click to Show/Hide Content" type="button" onclick="if(document.getElementById('spoiler5') .style.display=='none') {document.getElementById('spoiler5') .style.display=''}else{document.getElementById('spoiler5') .style.display='none'}">Show/Hide Solution</button>
+
