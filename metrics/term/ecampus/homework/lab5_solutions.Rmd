@@ -1,0 +1,84 @@
+---
+title: "Week 5 | Lab Solutions"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE, eval=T)
+```
+
+## Question 1
+
+
+
+Download the file [simulation.R](simulation.R) and open it in RStudio. Execute all of the code in the script.
+
+The function `beta1hat_fun()` simulates 1,000 econometric analyses of a dataset created from $n$ random samples from the population. In other words, `beta1hat_fun(10)` gives the results of 1,000 OLS estimates of beta 1 using a random sample of size $n=10$ for each estimate. 
+
+What is the sample variance of the distribution of the beta 1 estimates when the sample size is $n=10$?
+
+---
+
+#### Question 1 Solution
+
+```{r, eval = F}
+var(beta1hat_fun(10))
+[1] 0.1410767
+```
+
+The script uses randomly simulated data, so your answer will vary slightly depending on the random samples that you get. 
+
+
+
+## Question 2
+What is the sample variance of the distribution of beta 1 estimates when the sample size is $n=100$?
+
+---
+
+#### Question 2 Solution
+
+```{r, eval = F}
+var(beta1hat_fun(100))
+[1] 0.009969055
+```
+
+Once again, your answer will be slightly different. However, it will be substantially smaller than the variance when `n = 10`.
+
+
+## Question 3
+
+
+Calculate the sample variance for $n=100, n=200, n=200, ... , n=1,000$. Using the `qplot()` function, create a plot of the variance of the OLS estimates (on the vertical axis) against the sample size $n$ (on the horizontal axis). Save the plot and upload to Canvas below.
+
+*Note: This question is difficult, and will likely take some time and many lines of code to complete. If you are unable to get a solution that you are happy with, be sure to include the code for your best attempt in your solutions. Partial credit may be awarded.*
+
+---
+
+#### Question 3 Solution
+
+```{r, eval = F}
+## Create vector of sample sizes
+samp_sizes <- seq(100, 1000, by = 100)
+
+## Loop over sample sizes using sapply
+## You could also do each one individually, but loops speed things up
+
+var_vec <- sapply(samp_sizes, function(x) var(beta1hat_fun(x)))
+
+## Create plot
+qplot(x = samp_sizes, y = var_vec) + 
+    xlab("sample size") + 
+	ylab("OLS variance") +
+	theme_bw()
+```
+
+## Question 4
+
+
+According to your answers to the above questions, is the estimator created by the simulation.R script appear to be consistent? Explain.
+
+---
+
+#### Question 4 Solution
+
+Yes. The variance appears to approach zero as the sample size gets larger, as we would expect if the OLS estimate were consistent. 
